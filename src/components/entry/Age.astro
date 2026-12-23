@@ -1,0 +1,138 @@
+---
+/** An age: its doorway, its map, its story, and what belongs to it. */
+import Base from '../../layouts/Base.astro';
+import Ledger from './Ledger.astro';
+import Sources from './Sources.astro';
+import '../../styles/entry.css';
+import '../../styles/age.css';
+import { t } from '../../i18n/index.ts';
+import { ages, byDate, heroIn, library, live, pic } from '../../lib/library.ts';
+import type { Entry } from '../../lib/library.ts';
+import { renderEntry } from '../../lib/article.ts';
+import { creditLine, img, imageUrl, figure } from '../../lib/img.ts';
+import { cap, datesOf, structured, typeLabel } from '../../lib/present.ts';
+import { minimap, extentFile } from '../../lib/minimap.ts';
+import { at, pigment } from '../../lib/atlasdata.ts';
+import { year } from '../../lib/dates.ts';
+import { link, kindPath } from '../../lib/routes.ts';
+import type { Locale } from '../../lib/routes.ts';
+import { KINDS } from '../../lib/schema.ts';
+import type { Kind } from '../../lib/schema.ts';
+import { OPENINGS } from '../../lib/openings.ts';
+import { figureIds } from '../../lib/markdown.ts';
+interface Props { locale: Locale; entry: Entry }
+const { locale, entry: e } = Astro.props;
+const lib = library(locale);
+const w = t(locale);
+const all = ages(lib), n = all.findIndex((a) => a.id === e.id), prev = all[n - 1], next = all[n + 1];
+const hero = heroIn(lib, e)!;
+const { html, claims, refs } = renderEntry(lib, e, locale);
+const inside = [...lib.entries.values()].filter((x) => live(x) && x.kind !== 'period' && x.kind !== 'region' && x.period.includes(e.id)).sort((a, b) => a.weight - b.weight || byDate(a, b));
+const home = (k: Kind) => inside.filter((x) => x.kind === k).sort((a, b) => Number(b.period[0] === e.id) - Number(a.period[0] === e.id) || a.weight - b.weight || byDate(a, b));
+const people = home('person'), places = home('place'), objects = home('object').filter((x) => heroIn(lib, x)), states = [...home('culture'), ...home('polity')].sort(byDate), events = home('event').sort(byDate);
+const ideas = (['tradition', 'knowledge', 'art', 'life', 'trade', 'work', 'debate'] as Kind[]).map((k) => [k, home(k).sort(byDate)] as const).filter(([, l]) => l.length);
+// the moment inside the age when most states are on the map
+const from = Math.max(e.start ?? -3000, -3300), to = Math.min(e.end ?? 1947, 1947);
+let best = from, most = -1;
+for (let y = from; y <= to; y += Math.max(1, Math.round((to - from) / 40))) { const k = new Set(at(extentFile.extents, y).filter((x) => x.e).map((x) => x.e)).size; if (k > most) { most = k; best = y; } }
+const drawn = at(extentFile.extents, best).filter((x) => x.e);
+// one line of the key for each state, under the name of its largest part
+const names = [...new Map(drawn.sort((a, b) => a.s - b.s).map((x) => [x.e, x.n])).entries()].reverse();
+const map = most > 0 ? minimap({ extents: drawn.map((x) => ({ d: x.d, colour: pigment(x.e), strong: true, kind: x.k })), rivers: 2, label: `Map of ${names.map(([, x]) => x).join(', ')} about ${year(best)}` }) : '';
+const inBody = new Set(figureIds(e.body));
+const extra = e.images.filter((x) => !inBody.has(x)).map((x) => pic(lib, x)!);
+---
+<Base locale={locale} title={e.title} description={e.summary} type="article" age={e.id} section="ages" image={imageUrl(hero, 1600)} imageAlt={hero.alt} data={structured(lib, e, locale)}>
+  <article data-pagefind-body>
+    <header class="agehead fieldage">
+      <div class="wrap agehead-in">
+        <div>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href={link(locale, '/ages/')}>Ages</a></nav>
+          <h1 data-pagefind-meta="title">{e.title}</h1>
+          <p class="dates">{cap(datesOf(e))}</p>
+          <p class="lead">{e.summary}</p>
+        </div>
+        <figure class="agedoor">
+          <a class="fig-open" href={imageUrl(hero)} data-view={hero.id} style={`clip-path:url(#open-${e.id})`} set:html={img(hero, { sizes: '(min-width: 60rem) 26rem, 70vw', eager: true })} />
+          <figcaption>{hero.caption} The frame follows {OPENINGS[e.id].after}.<small set:html={creditLine(hero)} /></figcaption>
+        </figure>
+      </div>
+      <span hidden data-pagefind-filter="Kind">{KINDS.period.many}</span><span hidden data-pagefind-filter="Age">{e.title}</span>
+    </header>
+    <div class="wrap age-body">
+      <div class="prose" set:html={html} />
+      {map && (
+        <figure class="agemap">
+          <Fragment set:html={map} />
+          <figcaption>
+            <strong>About {year(best)}</strong>
+            <ul class="agemap-key">{names.slice(0, 14).map(([id, x]) => <li><span class="swatch" style={`--c:${pigment(id)}`} /><a href={link(locale, lib.entries.get(id)!.path)} data-k={id}>{x}</a></li>)}</ul>
+            Outlines are approximate. <a href={link(locale, `/atlas/?year=${best}`)}>Open this year in the atlas</a>
+          </figcaption>
+        </figure>
+      )}
+    </div>
+    {extra.length > 0 && <div class={`wrap age-pics r${extra.length % 3}`} set:html={extra.map((a) => figure(a, 'tile', { sizes: '(min-width: 60rem) 30rem, 90vw' })).join('')} />}
+    <div class="wrap age-claims"><Ledger claims={claims} heading={w.article.howWeKnow} note={w.article.howWeKnowNote} aboutHref={link(locale, '/about/evidence/')} /></div>
+  </article>
+
+  {states.length > 0 && (
+    <section class="wrap age-sec" aria-labelledby="states">
+      <h2 id="states">Who held power</h2>
+      <p class="statelist">{states.map((s) => <a href={link(locale, s.path)} data-k={s.id} class:list={[s.weight === 1 && 'is-1']}>{s.title}<span>{datesOf(s)}</span></a>)}</p>
+    </section>
+  )}
+  {people.length > 0 && (
+    <section class="age-people" aria-labelledby="people">
+      <div class="wrap">
+        <h2 id="people">People</h2>
+        <ul class="faces">
+          {people.slice(0, 12).map((p) => (
+            <li><a href={link(locale, p.path)} data-k={p.id}>
+              {heroIn(lib, p) ? <Fragment set:html={img(heroIn(lib, p)!, { sizes: '12rem', alt: '' })} /> : <span class="noface" aria-hidden="true">{p.title[0]}</span>}
+              <strong>{p.title}</strong><span>{typeLabel(p)}</span>
+            </a></li>
+          ))}
+        </ul>
+        {people.length > 12 && <p class="also">Also {people.slice(12).map((p, i) => <>{i > 0 && ', '}<a href={link(locale, p.path)} data-k={p.id}>{p.title}</a></>)}.</p>}
+      </div>
+    </section>
+  )}
+  {places.length > 0 && (
+    <section class="wrap age-sec" aria-labelledby="places">
+      <h2 id="places">Places to see</h2>
+      <ul class="placegrid">
+        {places.slice(0, 5).map((p) => (
+          <li><a href={link(locale, p.path)} data-k={p.id}>{heroIn(lib, p) && <Fragment set:html={img(heroIn(lib, p)!, { sizes: '(min-width: 60rem) 40rem, 90vw', alt: '' })} />}<strong>{p.title}</strong></a></li>
+        ))}
+      </ul>
+      {places.length > 5 && <p class="also">Also {places.slice(5).map((p, i) => <>{i > 0 && ', '}<a href={link(locale, p.path)} data-k={p.id}>{p.title}</a></>)}.</p>}
+    </section>
+  )}
+  {events.length > 0 && (
+    <section class="wrap age-sec age-events" aria-labelledby="events">
+      <h2 id="events">What happened</h2>
+      <ol>{events.map((v) => <li><span>{cap(datesOf(v))}</span><div><a href={link(locale, v.path)} data-k={v.id}>{v.title}</a><p>{v.summary}</p></div></li>)}</ol>
+    </section>
+  )}
+  {objects.length > 0 && (
+    <section class="night age-objects" aria-labelledby="objects">
+      <div class="wrap">
+        <h2 id="objects">Things that survived</h2>
+        <ul>{objects.slice(0, 10).map((o) => <li><a href={link(locale, o.path)} data-k={o.id}><Fragment set:html={img(heroIn(lib, o)!, { sizes: '14rem', alt: '' })} /><span>{o.title}</span></a></li>)}</ul>
+        <p><a class="more" href={link(locale, `${kindPath('object')}?age=${e.id}`)}>All objects of this age</a></p>
+      </div>
+    </section>
+  )}
+  {ideas.length > 0 && (
+    <section class="wrap age-sec age-ideas" aria-labelledby="ideas">
+      <h2 id="ideas">Ideas, arts and daily life</h2>
+      <dl>{ideas.map(([k, l]) => <div><dt>{KINDS[k].many}</dt><dd>{l.map((x, i) => <>{i > 0 && ', '}<a href={link(locale, x.path)} data-k={x.id}>{x.title}</a></>)}</dd></div>)}</dl>
+    </section>
+  )}
+  <div class="wrap age-src"><Sources refs={refs} heading={w.article.sources} /></div>
+  <nav class="ageturn flush" aria-label="Neighbouring ages">
+    {prev ? <a class="fieldage" data-age={prev.id} href={link(locale, prev.path)} rel="prev"><small>Before</small><strong>{prev.title}</strong><span>{datesOf(prev)}</span></a> : <span />}
+    {next ? <a class="fieldage" data-age={next.id} href={link(locale, next.path)} rel="next"><small>After</small><strong>{next.title}</strong><span>{datesOf(next)}</span></a> : <span />}
+  </nav>
+</Base>

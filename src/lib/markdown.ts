@@ -57,7 +57,8 @@ export function render(src: string, hooks: RenderHooks): { html: string; heading
   };
   md.renderer.rules.table_open = () => '<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>';
   md.renderer.rules.table_close = () => '</table></div>';
-  return { html: md.render(src), headings };
+  // citations follow the punctuation, without a space: “… of Kalinga.¹”
+  return { html: md.render(src.replace(/\s+(\[@[^\]]+\])([.,;:?!]?)/g, '$2$1')), headings };
 }
 
 export function parseCite(s: string): { id: string; at?: string }[] {

@@ -1,0 +1,16 @@
+---
+/** Every encyclopaedia entry: /people/ashoka/, /places/sanchi/, /ages/gupta-age/ … */
+import Article from '../../../components/entry/Article.astro';
+import Age from '../../../components/entry/Age.astro';
+import { library, live } from '../../../lib/library.ts';
+import { LOCALES, locales } from '../../../lib/routes.ts';
+import { KINDS } from '../../../lib/schema.ts';
+export function getStaticPaths() {
+  return locales.flatMap((locale) => [...library(locale).entries.values()].filter(live).map((entry) => ({
+    params: { lang: LOCALES[locale].prefix || undefined, section: KINDS[entry.kind].path, id: entry.id },
+    props: { locale, entry },
+  })));
+}
+const { locale, entry } = Astro.props;
+---
+{entry.kind === 'period' ? <Age locale={locale} entry={entry} /> : <Article locale={locale} entry={entry} />}

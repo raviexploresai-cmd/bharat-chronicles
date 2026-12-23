@@ -1,0 +1,33 @@
+---
+/** Declared relationships as sentences of links, one line for each kind of tie. */
+import { get, live, relationsOf } from '../../lib/library.ts';
+import type { Entry, Library } from '../../lib/library.ts';
+import { link } from '../../lib/routes.ts';
+import type { Locale } from '../../lib/routes.ts';
+import { KINDS } from '../../lib/schema.ts';
+interface Props { lib: Library; entry: Entry; locale: Locale; heading: string; graph: string }
+const { lib, entry, locale, heading, graph } = Astro.props;
+const all = relationsOf(lib, entry.id);
+const groups = all.filter((g) => g.rel !== 'see').map((g) => ({ label: g.label, items: g.ids.map((x) => get(lib, x)).filter(live) }));
+// loosely related entries are sorted by the kind of thing they are
+const named = new Set(all.filter((g) => g.rel !== 'see').flatMap((g) => g.ids));
+const loose = all.find((g) => g.rel === 'see')?.ids.filter((x) => !named.has(x)).map((x) => get(lib, x)).filter(live) ?? [];
+for (const k of Object.keys(KINDS) as (keyof typeof KINDS)[]) {
+  const items = loose.filter((e) => e.kind === k);
+  if (items.length) groups.push({ label: KINDS[k].many, items });
+}
+---
+{groups.length > 0 && (
+  <section class="ties" aria-labelledby="connections">
+    <h2 id="connections">{heading}</h2>
+    <dl>
+      {groups.filter((g) => g.items.length).map((g) => (
+        <div>
+          <dt>{g.label}</dt>
+          <dd>{g.items.map((e, i) => <Fragment>{i > 0 && ', '}<a class="k" href={link(locale, e.path)} data-k={e.id}>{e.title}</a></Fragment>)}</dd>
+        </div>
+      ))}
+    </dl>
+    <p><a class="more" href={link(locale, `/connections/?of=${entry.id}`)}>{graph}</a></p>
+  </section>
+)}

@@ -1,0 +1,10 @@
+---
+import type { Reference } from '../../lib/article.ts';
+import { sourceLine } from '../../lib/article.ts';
+interface Props { refs: Reference[]; heading: string }
+const { refs, heading } = Astro.props;
+---
+<section class="sources" aria-labelledby="sources">
+  <h2 id="sources">{heading}</h2>
+  <ol>{refs.map((r) => <li id={`ref-${r.n}`} value={r.n} set:html={sourceLine(r.source) + (r.at.length ? ` <span class="ref-note">Cited: ${r.at.join('; ')}.</span>` : '')} />)}</ol>
+</section>

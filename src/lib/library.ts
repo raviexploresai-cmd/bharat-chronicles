@@ -36,6 +36,7 @@ export const get = (lib: Library, id: string): Entry => {
   return e;
 };
 export const pic = (lib: Library, id?: string): Asset | undefined => (id ? lib.assets.get(id) : undefined);
+export const heroIn = (lib: Library, e: Entry) => pic(lib, e.hero);
 /** The age an entry is coloured by: its first period, or its region's neutral tone. */
 export const ageOf = (e: Entry) => (e.kind === 'period' ? e.id : e.period[0]);
 

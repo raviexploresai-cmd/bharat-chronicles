@@ -1,0 +1,80 @@
+.agehead-in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: end; padding-top: clamp(2rem, 4vw, 4rem); }
+.agehead h1 { font-size: var(--s7); max-width: 11ch; }
+.agehead .dates { font: 560 var(--s3)/1.4 var(--ui); color: var(--gold); margin: 1rem 0 1.4rem; }
+.agehead .lead { max-width: 34rem; }
+.agehead-in > :first-child { padding-bottom: clamp(2rem, 5vw, 4.5rem); }
+.agehead .crumbs a { color: inherit; }
+.agedoor { max-width: 26rem; margin-left: auto; width: 100%; }
+.agedoor .fig-open { display: block; aspect-ratio: 100 / 132; }
+.agedoor img { width: 100%; height: 100%; object-fit: cover; }
+.agedoor figcaption { color: var(--ink-2); padding-bottom: 1.6rem; }
+.agedoor small { color: var(--ink-3); }
+@media (max-width: 52rem) { .agehead-in { grid-template-columns: 1fr; gap: 0; } .agedoor { margin: 0; max-width: 21rem; } .agehead-in > :first-child { padding-bottom: 1.6rem; } }
+.age-body { display: grid; grid-template-columns: minmax(0, 43rem) minmax(16rem, 28rem); justify-content: space-between; gap: 3rem clamp(2rem, 5vw, 5rem); margin-top: clamp(2.4rem, 5vw, 5rem); }
+.agemap { align-self: start; position: sticky; top: 6rem; }
+.agemap .mm { border: 1px solid var(--line-2); outline: 1px solid var(--line-2); outline-offset: 4px; }
+.agemap figcaption { padding-top: 1rem; }
+.agemap strong { font: 600 1.15rem/1.3 var(--display); color: var(--ink); }
+.agemap-key { display: flex; flex-wrap: wrap; gap: 0.15rem 1rem; padding: 0.35rem 0 0.5rem; }
+.agemap-key a { text-decoration: none; }
+.agemap-key a:hover { text-decoration: underline; }
+@media (max-width: 60rem) { .age-body { grid-template-columns: 1fr; } .agemap { position: static; } }
+.age-pics { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.8rem 1.4rem; margin-top: 3rem; }
+.age-pics .fig { margin: 0; grid-column: span 2; }
+.age-pics.r2 .fig:nth-child(-n + 2) { grid-column: span 3; }
+.age-pics.r1 .fig:first-child { grid-column: 1 / -1; }
+.age-pics img { aspect-ratio: 4 / 3; object-fit: cover; }
+.age-pics.r1 .fig:first-child img { aspect-ratio: 21 / 9; }
+@media (max-width: 44rem) { .age-pics .fig.fig { grid-column: 1 / -1; } }
+.age-claims .ledger { max-width: 60rem; margin-top: var(--band); }
+.age-claims h2, .age-src h2 { font-size: var(--s4); }
+.age-src { max-width: 60rem; margin-top: 4rem; }
+@media (min-width: 60rem) { .age-src { margin-left: max(var(--gut), (100% - var(--wide)) / 2); } }
+.age-sec, .age-people { margin-top: var(--band); }
+.age-sec > h2, .age-people h2, .age-objects h2 { font-size: var(--s5); margin-bottom: 1.6rem; }
+.statelist { display: flex; flex-wrap: wrap; gap: 0.5rem 1.8rem; align-items: baseline; }
+.statelist a { font: 520 1.25rem/1.35 var(--display); color: var(--ink); text-decoration: none; }
+.statelist a.is-1 { font-size: var(--s4); font-weight: 640; }
+.statelist a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.statelist span { font: 400 var(--s1)/1 var(--ui); color: var(--ink-3); margin-left: 0.5rem; }
+.age-people { background: var(--leaf); padding-block: clamp(2.6rem, 5vw, 4.5rem); }
+.faces { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.2rem, 1fr)); gap: 1.7rem 1.3rem; }
+.faces a { text-decoration: none; color: var(--ink); display: block; }
+.faces img, .noface { width: 100%; aspect-ratio: 1 / 1.16; object-fit: cover; object-position: 50% 18%; border-radius: 50% 50% 0 0 / 43% 43% 0 0; }
+.noface { display: grid; place-items: center; font: 600 3.2rem/1 var(--display); background: var(--age-field); color: #fbf5e8; }
+.faces strong { display: block; font: 600 1.12rem/1.2 var(--display); margin-top: 0.7rem; }
+.faces a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; }
+.faces span:last-child { font: 400 var(--s1)/1.4 var(--ui); color: var(--ink-3); }
+.also { font: 400 1rem/1.6 var(--ui); margin-top: 1.7rem; color: var(--ink-2); max-width: 60rem; }
+.placegrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.4rem; }
+.placegrid li { grid-column: span 2; }
+.placegrid li:nth-child(-n + 2) { grid-column: span 3; }
+.placegrid a { display: block; text-decoration: none; color: var(--ink); }
+.placegrid img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.placegrid strong { display: block; font: 600 1.25rem/1.25 var(--display); margin-top: 0.6rem; }
+.placegrid a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; }
+@media (max-width: 44rem) { .placegrid li, .placegrid li:nth-child(-n + 2) { grid-column: 1 / -1; } }
+.age-events ol { list-style: none; border-top: 2px solid var(--age); max-width: 62rem; }
+.age-events li { display: grid; grid-template-columns: 11rem 1fr; gap: 0.2rem 1.6rem; padding: 0.95rem 0; border-bottom: 1px solid var(--line); }
+.age-events span { font: 560 1rem/1.5 var(--ui); color: var(--age-text); }
+.age-events a { font: 600 1.25rem/1.25 var(--display); color: var(--ink); text-decoration: none; }
+.age-events a:hover { text-decoration: underline; }
+.age-events p { font: 400 1rem/1.5 var(--ui); color: var(--ink-2); }
+@media (max-width: 40rem) { .age-events li { grid-template-columns: 1fr; } }
+.age-objects { margin-top: var(--band); padding-block: clamp(2.6rem, 6vw, 5rem); }
+.age-objects ul { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.8rem 1.4rem; align-items: end; margin-bottom: 1.8rem; }
+.age-objects li a { text-decoration: none; color: var(--on-night); display: block; }
+.age-objects img { width: 100%; aspect-ratio: 1; object-fit: contain; background: none; }
+.age-objects span { display: block; border-top: 1px solid var(--gold-line); padding-top: 0.6rem; font: 500 1rem/1.3 var(--ui); min-height: 3.4em; }
+@media (max-width: 60rem) { .age-objects ul { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); } }
+.age-ideas dl > div { display: grid; grid-template-columns: 15rem 1fr; gap: 0.2rem 1.6rem; padding: 0.8rem 0; border-top: 1px solid var(--line); font: 400 1.05rem/1.55 var(--ui); }
+.age-ideas dt { color: var(--ink-3); }
+@media (max-width: 40rem) { .age-ideas dl > div { grid-template-columns: 1fr; } }
+.ageturn { display: grid; grid-template-columns: 1fr 1fr; margin-top: var(--band); }
+.ageturn a { padding: clamp(1.6rem, 4vw, 3.4rem) max(var(--gut), (100vw - var(--wide)) / 2); text-decoration: none; display: grid; gap: 0.3rem; }
+.ageturn a[rel='prev'] { padding-right: var(--gut); }
+.ageturn a[rel='next'] { text-align: right; padding-left: var(--gut); }
+.ageturn small, .ageturn span { font: 500 var(--s1)/1.3 var(--ui); color: var(--ink-2); }
+.ageturn strong { font: 600 var(--s4)/1.15 var(--display); }
+.ageturn a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; }
+@media (max-width: 40rem) { .ageturn { grid-template-columns: 1fr; } .ageturn a[rel] { text-align: left; padding-inline: var(--gut); } }

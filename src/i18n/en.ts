@@ -11,7 +11,7 @@ export const en = {
   },
   article: {
     facts: 'At a glance', contents: 'On this page', howWeKnow: 'How we know', howWeKnowNote: 'What each main statement rests on, and how firmly.',
-    connections: 'Connections', sources: 'Sources', further: 'Read next', mentioned: 'Also mentioned in', where: 'Where', when: 'When', reviewed: 'Last checked', gallery: 'Pictures',
+    connections: 'Connections', sources: 'Sources', further: 'Read next', mentioned: 'Also mentioned in', where: 'Where', when: 'When', reviewed: 'Last checked on', gallery: 'Pictures',
     openAtlas: 'Open in the atlas', openGraph: 'See this in the web of connections', previous: 'Earlier', next: 'Later', of: 'of',
   },
 } as const;

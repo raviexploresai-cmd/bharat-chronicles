@@ -1,0 +1,22 @@
+---
+/** "How we know": each main statement with the kind of evidence behind it. */
+import { EVIDENCE } from '../../lib/schema.ts';
+import type { Evidence } from '../../lib/schema.ts';
+interface Props { claims: { text: string; is: Evidence; why: string; cites: string }[]; heading: string; note: string; aboutHref: string }
+const { claims, heading, note, aboutHref } = Astro.props;
+---
+<section class="ledger" aria-labelledby="how-we-know">
+  <h2 id="how-we-know">{heading}</h2>
+  <p class="meta">{note} <a href={aboutHref}>What the marks mean</a></p>
+  <ol class="claims">
+    {claims.map((c) => (
+      <li>
+        <p class="claim">{c.text}</p>
+        <div>
+          <span class={`ev ev-${c.is}`}>{EVIDENCE[c.is].label}</span>
+          <p class="why">{c.why}<Fragment set:html={c.cites} /></p>
+        </div>
+      </li>
+    ))}
+  </ol>
+</section>

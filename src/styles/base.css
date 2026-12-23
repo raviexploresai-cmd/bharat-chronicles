@@ -73,6 +73,7 @@ table { border-collapse: collapse; }
 }
 
 /* footer */
+main:has(> .flush:last-child) + .foot { margin-top: 0; }
 .foot { background: var(--night); color: var(--on-night-2); margin-top: var(--band); font: 400 1rem/1.55 var(--ui); }
 .foot a { color: var(--on-night); text-decoration: none; }
 .foot a:hover { text-decoration: underline; }

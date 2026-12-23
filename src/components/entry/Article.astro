@@ -1,0 +1,95 @@
+---
+/** The page of any entry that is not an age. */
+import Base from '../../layouts/Base.astro';
+import Head from './Head.astro';
+import Ledger from './Ledger.astro';
+import Links from './Links.astro';
+import Sources from './Sources.astro';
+import Next from './Next.astro';
+import '../../styles/entry.css';
+import { t } from '../../i18n/index.ts';
+import { ageOf, get, heroIn, library, mentionsOf, pic } from '../../lib/library.ts';
+import type { Entry } from '../../lib/library.ts';
+import { renderEntry } from '../../lib/article.ts';
+import { figure, imageUrl } from '../../lib/img.ts';
+import { ageTitle, certainty, factsOf, structured } from '../../lib/present.ts';
+import { minimap, frame } from '../../lib/minimap.ts';
+import { project } from '../../lib/projection.ts';
+import { link } from '../../lib/routes.ts';
+import type { Locale } from '../../lib/routes.ts';
+import { KINDS } from '../../lib/schema.ts';
+import { figureIds } from '../../lib/markdown.ts';
+interface Props { locale: Locale; entry: Entry }
+const { locale, entry: e } = Astro.props;
+const lib = library(locale);
+const w = t(locale);
+const hero = heroIn(lib, e);
+const { html, headings, claims, refs } = renderEntry(lib, e, locale);
+const facts = factsOf(lib, e);
+const inBody = new Set(figureIds(e.body));
+// a state opens on its map, so its picture joins the gallery
+const headIsMap = (e.kind === 'polity' || e.kind === 'culture');
+const gallery = [...new Set([...(headIsMap || e.kind === 'debate' ? [e.hero] : []), ...e.images])].filter((x): x is string => !!x && !inBody.has(x)).map((x) => pic(lib, x)!);
+const lead = gallery.length && (headIsMap || e.kind === 'debate') ? gallery.shift() : undefined;
+const mentions = mentionsOf(lib, e.id).filter((m) => m.kind !== 'period');
+const toc = headings.filter((h) => h.level === 2);
+let spot = '';
+if (e.place) {
+  const [x, y] = project(e.place.lon, e.place.lat);
+  spot = minimap({ view: frame([x - 90, y - 90, x + 90, y + 90], 0, 330, 1.15), points: [{ lon: e.place.lon, lat: e.place.lat, main: true, label: e.kind === 'region' ? undefined : e.title.length < 22 ? e.title : undefined }], rivers: 3, label: `Map showing where ${e.title} is` });
+}
+const section = ['place', 'object', 'work'].includes(e.kind) ? 'collections' : 'explore';
+---
+<Base locale={locale} title={e.title} description={e.summary} type="article" age={ageOf(e)} section={section}
+  image={hero ? imageUrl(hero, 1600) : undefined} imageAlt={hero?.alt} data={structured(lib, e, locale)}>
+  <article data-pagefind-body>
+    <Head lib={lib} e={e} locale={locale} hero={hero} />
+    <span hidden data-pagefind-filter="Kind">{KINDS[e.kind].many}</span>
+    {ageOf(e) && <span hidden data-pagefind-filter="Age">{ageTitle(lib, e)}</span>}
+    {e.regions.map((r) => <span hidden data-pagefind-filter="Region">{get(lib, r).title}</span>)}
+    {hero && <span hidden data-pagefind-meta="image">{imageUrl(hero, 480)}</span>}
+    <div class="wrap body">
+      <aside class="rail" data-pagefind-ignore>
+        <section aria-labelledby="facts">
+          <h2 id="facts">{w.article.facts}</h2>
+          <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        </section>
+        {spot && (
+          <figure class="spot">
+            <Fragment set:html={spot} />
+            <figcaption>{certainty(e)}{certainty(e) && '. '}<a href={link(locale, `/atlas/?at=${e.id}`)}>{w.article.openAtlas}</a></figcaption>
+          </figure>
+        )}
+        {e.regions.length > 0 && e.kind !== 'region' && <p class="rail-links"><span>Regions</span> {e.regions.map((r, i) => <>{i > 0 && ', '}<a href={link(locale, get(lib, r).path)}>{get(lib, r).title}</a></>)}</p>}
+        {toc.length > 2 && (
+          <nav class="toc" aria-label={w.article.contents}>
+            <h2>{w.article.contents}</h2>
+            <ol>
+              {toc.map((h) => <li><a href={`#${h.id}`}>{h.text}</a></li>)}
+              {claims.length > 0 && <li><a href="#how-we-know">{w.article.howWeKnow}</a></li>}
+              <li><a href="#sources">{w.article.sources}</a></li>
+            </ol>
+          </nav>
+        )}
+      </aside>
+      <div class="text">
+        {lead && <Fragment set:html={figure(lead, lead.h > lead.w * 1.05 ? 'right' : 'wide', { eager: true })} />}
+        <div class="prose" set:html={html} />
+        {claims.length > 0 && <Ledger claims={claims} heading={w.article.howWeKnow} note={w.article.howWeKnowNote} aboutHref={link(locale, '/about/evidence/')} />}
+        {gallery.length > 0 && (
+          <section class="gallery" aria-labelledby="pictures">
+            <h2 id="pictures">{w.article.gallery}</h2>
+            <div class={`gallery-in n${Math.min(gallery.length, 4)}`} set:html={gallery.map((a) => figure(a, 'tile', { sizes: '(min-width: 60rem) 22rem, 90vw' })).join('')} />
+          </section>
+        )}
+        <div data-pagefind-ignore>
+          <Links lib={lib} entry={e} locale={locale} heading={w.article.connections} graph={w.article.openGraph} />
+          {mentions.length > 0 && <p class="mentions"><span>{w.article.mentioned}</span> {mentions.slice(0, 24).map((m, i) => <>{i > 0 && ', '}<a class="k" href={link(locale, m.path)} data-k={m.id}>{m.title}</a></>)}{mentions.length > 24 && ` and ${mentions.length - 24} more`}.</p>}
+          <Sources refs={refs} heading={w.article.sources} />
+          <p class="meta stamp">{w.article.reviewed} {new Date(e.reviewed).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}. <a href={link(locale, '/about/evidence/')}>How entries are written and checked</a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+  <Next lib={lib} e={e} locale={locale} w={w} />
+</Base>

@@ -1,0 +1,45 @@
+---
+/** The opening of an entry. Its shape depends on what the entry is about. */
+import type { Entry, Library, Asset } from '../../lib/library.ts';
+import { ageOf, get } from '../../lib/library.ts';
+import { creditLine, img, imageUrl } from '../../lib/img.ts';
+import { datesOf, inline, typeLabel } from '../../lib/present.ts';
+import { link, kindPath } from '../../lib/routes.ts';
+import type { Locale } from '../../lib/routes.ts';
+import { KINDS } from '../../lib/schema.ts';
+import { extentMap, peak } from '../../lib/minimap.ts';
+import { year } from '../../lib/dates.ts';
+interface Props { lib: Library; e: Entry; locale: Locale; hero?: Asset }
+const { lib, e, locale, hero } = Astro.props;
+const age = ageOf(e) ? get(lib, ageOf(e)!) : undefined;
+const top = e.kind === 'polity' || e.kind === 'culture' ? peak(e.id) : undefined;
+const map = top ? extentMap(e.id, e.title, top.year, 1.12) : undefined;
+const upright = hero && hero.h > hero.w * 0.95;
+const look = map ? 'map' : e.kind === 'debate' ? 'question' : e.kind === 'person' && hero ? 'portrait' : (e.kind === 'object' || e.kind === 'work') && hero ? 'object' : hero ? (upright ? 'upright' : 'panorama') : 'plain';
+const sizes = look === 'panorama' ? '(min-width: 84rem) 84rem, 100vw' : '(min-width: 60rem) 45vw, 100vw';
+---
+<header class:list={['head', `head-${look}`]}>
+  <div class="wrap head-in">
+    <div class="head-text">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href={link(locale, kindPath(e.kind))}>{KINDS[e.kind].many}</a>
+        {age && e.kind !== 'region' && <><span aria-hidden="true">/</span><a href={link(locale, age.path)}>{age.title}</a></>}
+      </nav>
+      <h1 data-pagefind-meta="title">{e.title}</h1>
+      {e.alt.length > 0 && <p class="aka">Also {e.alt.join(', ')}</p>}
+      <p class="dates">{typeLabel(e)}{e.start !== undefined && e.kind !== 'region' && <>, {inline(datesOf(e))}</>}</p>
+      <p class="lead" data-pagefind-meta="summary">{e.summary}</p>
+    </div>
+    {map ? (
+      <figure class="head-map">
+        <Fragment set:html={map} />
+        <figcaption>About {year(top!.year)}, when it was largest on our maps. Outlines are approximate. <a href={link(locale, `/atlas/?year=${top!.year}&state=${e.id}`)}>Open in the atlas</a></figcaption>
+      </figure>
+    ) : hero && look !== 'question' ? (
+      <figure class="head-pic">
+        <a class="fig-open" href={imageUrl(hero)} data-view={hero.id} set:html={img(hero, { sizes, eager: true })} />
+        <figcaption>{hero.caption}<small set:html={creditLine(hero)} /></figcaption>
+      </figure>
+    ) : null}
+  </div>
+</header>

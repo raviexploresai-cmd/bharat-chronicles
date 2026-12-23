@@ -1,0 +1,40 @@
+---
+/** Where to go from here: three entries with pictures, the rest as a plain list, and the neighbours in time. */
+import { ageOf, byDate, heroIn, neighbours, ofKind } from '../../lib/library.ts';
+import type { Entry, Library } from '../../lib/library.ts';
+import { datesOf, typeLabel } from '../../lib/present.ts';
+import { img } from '../../lib/img.ts';
+import { link } from '../../lib/routes.ts';
+import type { Locale } from '../../lib/routes.ts';
+import type { Words } from '../../i18n/en.ts';
+interface Props { lib: Library; e: Entry; locale: Locale; w: Words }
+const { lib, e, locale, w } = Astro.props;
+const near = neighbours(lib, e.id, 12);
+const shown = new Set([e.hero]);
+const withPic = near.filter((x) => x.hero && !shown.has(x.hero) && shown.add(x.hero)).slice(0, 3);
+const rest = near.filter((x) => !withPic.includes(x)).slice(0, 6);
+const row = ofKind(lib, e.kind).sort(byDate);
+const at = row.findIndex((x) => x.id === e.id);
+const prev = row[at - 1], next = row[at + 1];
+---
+<section class="onward noprint flush" aria-labelledby="next">
+  <div class="wrap">
+    <h2 id="next">{w.article.further}</h2>
+    <div class="onward-in">
+      {withPic.map((x) => (
+        <a class="onward-pic" href={link(locale, x.path)} data-age={ageOf(x)}>
+          <Fragment set:html={img(heroIn(lib, x)!, { sizes: '(min-width: 60rem) 20rem, 80vw', alt: '' })} />
+          <strong>{x.title}</strong>
+          <span>{typeLabel(x)}{x.start !== undefined && `, ${datesOf(x)}`}</span>
+        </a>
+      ))}
+      {rest.length > 0 && <ul class="onward-list">{rest.map((x) => <li><a href={link(locale, x.path)} data-k={x.id}>{x.title}</a></li>)}</ul>}
+    </div>
+    {e.kind !== 'region' && e.kind !== 'debate' && (prev || next) && (
+      <nav class="turn" aria-label="Neighbours in time">
+        {prev ? <a href={link(locale, prev.path)} rel="prev"><small>{w.article.previous}</small>{prev.title}</a> : <span />}
+        {next ? <a href={link(locale, next.path)} rel="next"><small>{w.article.next}</small>{next.title}</a> : <span />}
+      </nav>
+    )}
+  </div>
+</section>
