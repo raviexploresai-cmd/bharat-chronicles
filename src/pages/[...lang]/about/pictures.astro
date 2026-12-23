@@ -1,0 +1,38 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AboutNav from '../../../components/AboutNav.astro';
+import '../../../styles/pages.css';
+import { library } from '../../../lib/library.ts';
+import { link, perLocale } from '../../../lib/routes.ts';
+import { crumbs } from '../../../lib/present.ts';
+import { holder, licenceFamily } from '../../../lib/archive.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const assets = [...library(locale).assets.values()];
+const n = (f: (a: (typeof assets)[number]) => boolean) => assets.filter(f).length;
+const ASKS: Record<string, string> = {
+  'Public domain': 'Nothing. Copyright has expired or never applied. Naming the maker and museum is good manners.', CC0: 'Nothing. The museum or photographer gave up their rights.',
+  'CC BY': 'Name the maker, link the licence, and say if you changed the picture.', 'CC BY-SA': 'The same, and share any changed version under the same licence.', 'Free Art License': 'Name the maker, and keep the same licence on copies and changed versions.',
+};
+const fams = [...new Set(assets.map(licenceFamily))].map((l) => [l, n((a) => licenceFamily(a) === l)] as const).sort((a, b) => b[1] - a[1]);
+const description = 'Where the pictures come from, how they were checked, and what their licences ask of you.';
+---
+<Base locale={locale} title="Pictures and licences" description={description} section="about" data={crumbs([['About', '/about/'], ['Pictures and licences', '/about/pictures/']], locale)}>
+  <div class="wrap about">
+    <AboutNav locale={locale} here="/about/pictures/" />
+    <article class="prose">
+      <h1>Pictures and licences</h1>
+      <p>All {assets.length} pictures show real things: excavated objects, coins, buildings, manuscripts, paintings, maps and old photographs. None was generated or altered beyond resizing. Copies are stored with the site, so the pages do not depend on any other server.</p>
+      <h2>How they were checked</h2>
+      <p>{n((a) => a.verification === 'museum-record')} pictures carry details copied from the catalogue record of the museum that holds the object: date, material, size, accession number and how it was acquired. {n((a) => a.verification === 'photographer-record')} rest on the photographer’s own description, and {n((a) => a.verification === 'archive-record')} on the record of an archive or library. Where a record leaves something out, such as the place an object was found, the caption does not fill the gap.</p>
+      <h2>What the licences ask</h2>
+      <div class="scroll"><table class="tidy"><thead><tr><th scope="col">Licence</th><th scope="col">Pictures</th><th scope="col">If you reuse one</th></tr></thead>
+        <tbody>{fams.map(([l, k]) => <tr><th scope="row">{l}</th><td>{k}</td><td>{ASKS[l] ?? 'See the licence itself.'}</td></tr>)}</tbody></table></div>
+      <h2>Portraits</h2>
+      <p>Few people in this history were painted from life before the sixteenth century. A coin, a later temple relief or a nineteenth-century print may be all there is. Captions say what a picture is and when it was made, so that a later artist’s idea of Kalidasa is not taken for his face.</p>
+      <h2>Museums</h2>
+      <p>{n((a) => holder(a) === 'Metropolitan Museum of Art')} pictures come from the open collection of the Metropolitan Museum of Art in New York, and others from the National Museum of Asian Art in Washington. That says more about which museums share their photographs freely than about where the best collections are. Museums in India, Pakistan, Bangladesh, Nepal and Sri Lanka hold far more than can be shown here.</p>
+      <p><a class="more" href={link(locale, '/archive/')}>Browse all the pictures and their credits</a></p>
+    </article>
+  </div>
+</Base>

@@ -1,0 +1,41 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AboutNav from '../../../components/AboutNav.astro';
+import '../../../styles/pages.css';
+import { link, perLocale } from '../../../lib/routes.ts';
+import { crumbs } from '../../../lib/present.ts';
+import { EXTENT_KINDS } from '../../../lib/atlasdata.ts';
+import { extentFile } from '../../../lib/minimap.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const n = extentFile.extents.length, own = extentFile.extents.filter((x) => x.own).length;
+const description = 'Where the outlines, rivers and relief in the atlas come from, what was changed, and why no historical border on a map like this is exact.';
+---
+<Base locale={locale} title="How the maps were made" description={description} section="about" data={crumbs([['About', '/about/'], ['How the maps were made', '/about/maps/']], locale)}>
+  <div class="wrap about">
+    <AboutNav locale={locale} here="/about/maps/" />
+    <article class="prose">
+      <h1>How the maps were made</h1>
+      <p>A border on a map looks like a fact. For most of this history it is an estimate. Kings controlled towns, roads and river valleys. The hills and forests between them often answered to nobody, and a chief might send gifts to two overlords in one year. Read every outline in the atlas as “somewhere near here”.</p>
+      <h2>Outlines of states</h2>
+      <p>Most outlines come from <a href="https://doi.org/10.1038/s41597-025-04516-9">Cliopatria</a>, a dataset of world political geography by James S. Bennett and colleagues, published in Scientific Data in 2025 and shared under the Creative Commons Attribution 4.0 licence. This project selected the shapes that touch the subcontinent, simplified them, matched them to its own articles, corrected dates that conflicted with the articles, and left out shapes that rested on a chronicler’s boast alone. Of the {n.toLocaleString('en-GB')} shapes drawn, {own} are sketches made for this site from the published core areas of states missing from the dataset.</p>
+      <h2>What the line styles mean</h2>
+      <dl class="evlist">{Object.values(EXTENT_KINDS).map((k) => <div><dt><strong>{k.label}</strong></dt><dd><p>{k.note}</p></dd></div>)}</dl>
+      <h2>Changes made to the dataset</h2>
+      <ul>
+        <li>Mughal rule is drawn only to 1757. After that the emperor’s name was still on the coins, while others governed.</li>
+        <li>The early great states and the Indus cities are shown as zones and points, because no line between them can be justified.</li>
+        <li>Kashmir’s dynasties are drawn as the valley and its surroundings. The far larger conquests claimed for them in the Rajatarangini are not drawn.</li>
+        <li>The dynasties of the Delhi Sultanate share one outline and one article.</li>
+        <li>About 565 princely states existed in 1947. The larger ones are drawn; the rest are included in the outline of British India.</li>
+      </ul>
+      <h2>Land, rivers and relief</h2>
+      <p>Coasts, lakes and rivers come from <a href="https://www.naturalearthdata.com/">Natural Earth</a>, which is in the public domain. Modern reservoirs were removed. Rivers follow their present beds, and several have moved a long way: the Brahmaputra took its present course through Bengal after 1787, the Tista shifted in the same flood, and the bed of the Ghaggar-Hakra, along which hundreds of Indus settlements stood, is now dry for most of the year. The shading of mountains was computed from the open <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> elevation data, which combine SRTM, GMTED2010 and ETOPO1.</p>
+      <h2>Modern borders</h2>
+      <p>No modern international border is drawn anywhere on this site. Present-day country names are given in the text so that a place can be found.</p>
+      <h2>Projection</h2>
+      <p>All maps use one Lambert conformal conic projection with standard parallels at 12° and 32° north, centred on 22° north and 79° east. Shapes are true and distances are close to true across the subcontinent.</p>
+      <p><a class="more" href={link(locale, '/atlas/')}>Open the atlas</a></p>
+    </article>
+  </div>
+</Base>

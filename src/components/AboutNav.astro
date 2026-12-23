@@ -1,0 +1,8 @@
+---
+import { link } from '../lib/routes.ts';
+import type { Locale } from '../lib/routes.ts';
+interface Props { locale: Locale; here: string }
+const { locale, here } = Astro.props;
+const items = [['/about/', 'What this is'], ['/about/evidence/', 'How evidence is marked'], ['/about/maps/', 'How the maps were made'], ['/about/pictures/', 'Pictures and licences'], ['/sources/', 'Sources'], ['/debates/', 'Open questions']];
+---
+<nav class="aboutnav" aria-label="About the project">{items.map(([h, n]) => <a href={link(locale, h)} aria-current={h === here ? 'page' : undefined}>{n}</a>)}</nav>

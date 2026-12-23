@@ -5,7 +5,7 @@ let box: HTMLElement | undefined;
 let timer = 0;
 
 async function show(a: HTMLElement) {
-  cards ??= fetch('/data/cards.json').then((r) => r.json());
+  cards ??= fetch(`${document.documentElement.dataset.base}/data/cards.json`).then((r) => r.json());
   const c = (await cards)[a.dataset.k!];
   if (!c || !a.isConnected || !a.matches(':hover, :focus-visible')) return;
   box ??= document.body.appendChild(Object.assign(document.createElement('div'), { className: 'peek', id: 'peek' }));

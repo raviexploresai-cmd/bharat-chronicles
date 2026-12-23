@@ -1,0 +1,10 @@
+/artefacts/* /objects/:splat 301
+/artifacts/* /objects/:splat 301
+/monuments/* /places/:splat 301
+/dynasties/ /states/ 301
+/empires/ /states/ 301
+/battles/ /events/ 301
+/documents/ /works/ 301
+/bibliography/ /sources/ 301
+/graph/ /connections/ 301
+/quiz/ /discover/ 301

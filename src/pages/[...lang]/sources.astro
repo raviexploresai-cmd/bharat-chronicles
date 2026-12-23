@@ -1,0 +1,46 @@
+---
+/** The bibliography, with the entries that cite each source. */
+import Base from '../../layouts/Base.astro';
+import Finder from '../../components/Finder.astro';
+import '../../styles/lists.css';
+import '../../styles/pages.css';
+import { t } from '../../i18n/index.ts';
+import { get, library } from '../../lib/library.ts';
+import { link, perLocale } from '../../lib/routes.ts';
+import { crumbs } from '../../lib/present.ts';
+import { sourceLine } from '../../lib/article.ts';
+import { citedIn } from '../../lib/archive.ts';
+import type { Source } from '../../lib/schema.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), w = t(locale), cited = citedIn(lib);
+const GROUPS: [string, string, Source['kind'][]][] = [
+  ['primary', 'Primary sources, editions and translations', ['primary']], ['books', 'Books', ['book']], ['articles', 'Articles and chapters', ['article', 'chapter']], ['reports', 'Reports and official documents', ['report']],
+  ['web', 'Reference works, datasets and websites', ['reference', 'web', 'data']], ['museum', 'Museum records', ['museum']],
+];
+const surname = (s: Source) => (s.by ? s.by.replace(/\s*\(.*?\)/g, '').split(/,| and /)[0].trim().split(' ').at(-1)! : s.title.replace(/^(The|A) /, ''));
+const all = [...lib.sources.values()].filter((s) => cited.has(s.id));
+const groups = GROUPS.map(([id, name, kinds]) => ({ id, name, list: all.filter((s) => kinds.includes(s.kind)).sort((a, b) => surname(a).localeCompare(surname(b)) || Number(a.year ?? 0) - Number(b.year ?? 0)) })).filter((g) => g.list.length);
+const f = [{ key: 'kind', label: 'Kind', options: groups.map((g) => ({ value: g.id, label: g.name, n: g.list.length })) }];
+const description = `The ${all.length} books, papers, documents, inscriptions and museum records cited on the site, with the articles that use them.`;
+---
+<Base locale={locale} title="Sources and bibliography" description={description} section="about" data={crumbs([['Sources', '/sources/']], locale)}>
+  <header class="wrap sec-head"><h1>Sources and bibliography</h1><p class="lead">{description} Titles, authors and identifiers were checked against library, publisher or museum records. Being listed here does not mean that every page of a book was consulted: where an article relies on a particular passage, the note in the article says so.</p></header>
+  <Finder facets={f} total={all.length} hint="Author, title or year" />
+  <div class="wrap found bib">
+    <p class="nothing" data-nothing hidden>{w.finder.nothing}</p>
+    {groups.map((g) => (
+      <section data-group aria-labelledby={g.id}>
+        <h2 class="group-title" id={g.id}>{g.name}</h2>
+        <ul class="biblist">
+          {g.list.map((s) => { const c = cited.get(s.id)!; return (
+            <li data-item={s.id} data-kind={g.id} data-find={[s.by, s.title, s.in, s.pub, s.year].filter(Boolean).join(' ').toLowerCase()}>
+              <p set:html={sourceLine(s)} />
+              <p class="bib-in">Used in {c.slice(0, 6).map((x, i) => <>{i > 0 && ', '}<a href={link(locale, get(lib, x).path)} data-k={x}>{get(lib, x).title}</a></>)}{c.length > 6 && ` and ${c.length - 6} more`}</p>
+            </li>
+          ); })}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

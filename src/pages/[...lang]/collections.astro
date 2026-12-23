@@ -1,0 +1,43 @@
+---
+/** The museum side of the site: objects, places, texts, pictures, and who keeps them. */
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages.css';
+import '../../styles/lists.css';
+import { get, heroIn, library, ofKind, pic } from '../../lib/library.ts';
+import { link, perLocale } from '../../lib/routes.ts';
+import { cap, crumbs, datesOf } from '../../lib/present.ts';
+import { img, imageUrl } from '../../lib/img.ts';
+import { FOLDER_NAMES, holder } from '../../lib/archive.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), assets = [...lib.assets.values()];
+const count = (f: (x: (typeof assets)[number]) => string | undefined) => { const m = new Map<string, number>(); for (const a of assets) { const k = f(a); if (k) m.set(k, (m.get(k) ?? 0) + 1); } return [...m].sort((a, b) => b[1] - a[1]); };
+const folders = count((a) => a.folder), museums = count(holder).filter(([n]) => !/^Private/.test(n));
+const objects = ofKind(lib, 'object').filter((o) => heroIn(lib, o)).sort((a, b) => a.weight - b.weight);
+const table = ['unicorn-seal', 'nataraja', 'coin-kanishka', 'chess-set', 'animal-carpet'].map((x) => get(lib, x));
+const text = get(lib, 'akbarnama'), door = pic(lib, get(lib, 'taj-mahal').hero)!;
+const description = 'Real objects, buildings, manuscripts, maps and photographs, each with its maker, material, date and present home as far as they are recorded.';
+---
+<Base locale={locale} title="Collections" description={description} section="collections" image={imageUrl(door, 1600)} data={crumbs([['Collections', '/collections/']], locale)}>
+  <header class="wrap sec-head"><h1>Collections</h1><p class="lead">{description}</p></header>
+  <section class="night coll-objects" aria-labelledby="c-objects">
+    <div class="wrap">
+      <div class="coll-head"><h2 id="c-objects"><a href={link(locale, '/objects/')}>Objects</a></h2><p>{objects.length} seals, bronzes, coins, paintings, textiles and weapons. Filter them by age, material, region, maker state or museum.</p></div>
+      <ul class="shelf">{table.map((o) => <li><a href={link(locale, o.path)} data-k={o.id}><Fragment set:html={img(heroIn(lib, o)!, { sizes: '16rem', alt: '' })} /><div><strong>{o.title}</strong><span>{cap(datesOf(o))}</span></div></a></li>)}</ul>
+    </div>
+  </section>
+  <section class="wrap coll-pair">
+    <a href={link(locale, '/places/')} class="coll-big"><Fragment set:html={img(door, { sizes: '(min-width: 60rem) 50rem, 100vw', alt: '' })} /><h2>Sites and monuments</h2><p>{ofKind(lib, 'place').length} caves, cities, temples, mosques, tombs and forts on one map, with filters for faith, style, material and patron.</p></a>
+    <a href={link(locale, '/works/')} class="coll-side"><Fragment set:html={img(heroIn(lib, text)!, { sizes: '(min-width: 60rem) 30rem, 100vw', alt: '' })} /><h2>Texts and documents</h2><p>{ofKind(lib, 'work').length} works, from the Rigveda to the state papers of 1947, and how each one reached us.</p></a>
+  </section>
+  <section class="wrap coll-archive" aria-labelledby="c-archive">
+    <div class="coll-head"><h2 id="c-archive"><a href={link(locale, '/archive/')}>Picture archive</a></h2><p>All {assets.length} pictures used on the site, with maker, licence and source.</p></div>
+    <ul class="folders">
+      {folders.map(([f, n]) => { const a = assets.find((x) => x.folder === f && x.w >= x.h) ?? assets.find((x) => x.folder === f)!; return <li><a href={link(locale, `/archive/?folder=${f}`)}><Fragment set:html={img(a, { sizes: '10rem', alt: '' })} /><strong>{FOLDER_NAMES[f]}</strong><span>{n}</span></a></li>; })}
+    </ul>
+  </section>
+  <section class="wrap coll-museums" aria-labelledby="c-museums">
+    <div class="coll-head"><h2 id="c-museums">Where these things are kept</h2><p>Many of the finest pieces left the subcontinent under colonial rule or through the art trade. The museum record, printed with each picture, says how each was acquired when that is known.</p></div>
+    <ul class="museums">{museums.map(([m, n]) => <li><a href={link(locale, `/archive/?holder=${encodeURIComponent(m)}`)}>{m}</a><span>{n}</span></li>)}</ul>
+  </section>
+</Base>

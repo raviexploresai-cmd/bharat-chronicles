@@ -1,0 +1,37 @@
+---
+/** The ages in order, each behind its own doorway. */
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages.css';
+import { t } from '../../i18n/index.ts';
+import { ages, heroIn, library, live, get } from '../../lib/library.ts';
+import { link, perLocale } from '../../lib/routes.ts';
+import { cap, crumbs, datesOf } from '../../lib/present.ts';
+import { img, imageUrl } from '../../lib/img.ts';
+import { OPENINGS } from '../../lib/openings.ts';
+import { brahmi } from '../../lib/numerals.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), w = t(locale), list = ages(lib);
+const inside = (id: string) => [...lib.entries.values()].filter((e) => live(e) && e.period.includes(id) && !['period', 'region'].includes(e.kind));
+const pick = (id: string) => inside(id).filter((e) => e.period[0] === id && ['culture', 'polity', 'person', 'place', 'event'].includes(e.kind)).sort((a, b) => a.weight - b.weight || (a.start ?? 0) - (b.start ?? 0)).slice(0, 5);
+---
+<Base locale={locale} title="Ages" description={w.sections.period} section="ages" image={imageUrl(heroIn(lib, get(lib, 'indus-age'))!, 1600)} data={crumbs([['Ages', '/ages/']], locale)}>
+  <header class="wrap sec-head"><h1>Ages</h1><p class="lead">{w.sections.period}</p></header>
+  <ol class="ages">
+    {list.map((e, i) => (
+      <li class="fieldage" data-age={e.id}>
+        <div class="wrap age-row">
+          <a class="age-door" href={link(locale, e.path)} tabindex="-1" aria-hidden="true" style={`clip-path:url(#open-${e.id})`} set:html={img(heroIn(lib, e)!, { sizes: '20rem', alt: '', eager: i < 2 })} />
+          <div>
+            <h2><a href={link(locale, e.path)}>{e.title}</a></h2>
+            <p class="dates">{cap(datesOf(e))}</p>
+            <p>{e.summary}</p>
+            <p class="age-picks">{pick(e.id).map((x) => <a href={link(locale, x.path)} data-k={x.id}>{x.title.replace(/^The /, '')}</a>)}</p>
+          </div>
+          <div class="age-n" aria-hidden="true"><i>{i < 12 ? brahmi(i + 1) : ''}</i><small>{inside(e.id).length} entries. The frame follows {OPENINGS[e.id].after}.</small></div>
+        </div>
+      </li>
+    ))}
+  </ol>
+  <div class="flush" />
+</Base>

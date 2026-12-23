@@ -1,0 +1,144 @@
+---
+/** The front page of each section: /people/, /states/, /places/, /objects/ … */
+import Base from '../../../layouts/Base.astro';
+import Finder from '../../../components/Finder.astro';
+import '../../../styles/lists.css';
+import { t } from '../../../i18n/index.ts';
+import { ageOf, ages, get, heroIn, library, ofKind, pic } from '../../../lib/library.ts';
+import type { Entry } from '../../../lib/library.ts';
+import { LOCALES, locales, link } from '../../../lib/routes.ts';
+import { KINDS, TYPES } from '../../../lib/schema.ts';
+import type { Kind } from '../../../lib/schema.ts';
+import { attrs, facets } from '../../../lib/facets.ts';
+import { cap, crumbs, datesOf, typeLabel } from '../../../lib/present.ts';
+import { img, imageUrl } from '../../../lib/img.ts';
+import { openingIcon } from '../../../lib/openings.ts';
+import { pigment } from '../../../lib/atlasdata.ts';
+import { project } from '../../../lib/projection.ts';
+import { year } from '../../../lib/dates.ts';
+import { SITE } from '../../../../site.config.mjs';
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => (Object.keys(KINDS) as Kind[]).filter((k) => k !== 'period').map((kind) => ({
+    params: { lang: LOCALES[locale].prefix || undefined, section: KINDS[kind].path }, props: { locale, kind },
+  })));
+}
+const { locale, kind } = Astro.props;
+const lib = library(locale), w = t(locale), list = ofKind(lib, kind);
+const intro = w.sections[kind], title = KINDS[kind].many;
+const f = facets(lib, kind, list);
+const a = (e: Entry) => attrs(lib, e, f);
+const href = (e: Entry) => link(locale, e.path);
+const byAge = ages(lib).map((g) => [g, list.filter((e) => ageOf(e) === g.id)] as const).filter(([, l]) => l.length);
+const night = kind === 'object';
+const hasFinder = f.length > 0;
+const group = (order: string[]) => order.map((x) => [x, list.filter((e) => e.type === x)] as const).filter(([, l]) => l.length);
+
+// reign bars: 650 BCE to 1950
+const FROM = -650, TO = 1950, at = (y: number) => (Math.min(Math.max(y, FROM), TO) - FROM) / (TO - FROM) * 100;
+const ticks = [-500, -250, 1, 250, 500, 750, 1000, 1250, 1500, 1750];
+
+const lead = [...list].filter((e) => heroIn(lib, e)).sort((x, y) => x.weight - y.weight)[0];
+const placeOf = (e: Entry) => [e.place?.name && e.place.name !== e.title ? e.place.name : '', e.place?.country].filter(Boolean).join(', ');
+const data = [{ '@type': 'CollectionPage', name: title, description: intro, url: new URL(link(locale, `/${KINDS[kind].path}/`), SITE.url).href, inLanguage: locale }, crumbs([[title, `/${KINDS[kind].path}/`]], locale)];
+const section = ['place', 'object', 'work'].includes(kind) ? 'collections' : 'explore';
+const workTypes = ['inscription', 'religious-text', 'literary-work', 'scientific-text', 'chronicle', 'manuscript', 'historical-document'];
+---
+<Base locale={locale} title={title} description={intro} section={section} night={night} data={data} image={lead && imageUrl(heroIn(lib, lead)!, 1600)} imageAlt={lead && heroIn(lib, lead)!.alt}>
+  <div class:list={[night && 'night', 'secpage']}>
+    <header class:list={['wrap sec-head', kind === 'place' && 'with-side']}>
+      <div>
+        <h1>{title}</h1>
+        <p class="lead">{intro}</p>
+      </div>
+      {kind === 'place' && (
+        <figure class="sitemap-map">
+          <svg class="mm" viewBox="120 90 760 800" role="group" aria-label="Map of the sites and monuments in the list below">
+            <use href="/atlas/base.svg#land" class="mm-land" style="stroke-width:1.6" />
+            <g class="mm-rivers"><use href="/atlas/base.svg#r1" style="stroke-width:2.6" /><use href="/atlas/base.svg#r2" style="stroke-width:1.6" /></g>
+            {list.filter((e) => e.place).map((e) => { const [x, y] = project(e.place!.lon, e.place!.lat); return (
+              <a href={href(e)} class="dot" data-dot={e.id} data-k={e.id} data-age={ageOf(e)} tabindex="-1" aria-label={e.title}><circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="7.5" /></a>
+            ); })}
+          </svg>
+        </figure>
+      )}
+    </header>
+    {hasFinder && <Finder facets={f} total={list.length} />}
+    <div class="wrap found">
+      <p class="nothing" data-nothing hidden>{w.finder.nothing}</p>
+
+      {kind === 'person' && byAge.map(([g, l]) => (
+        <section class="agegroup" data-age={g.id} data-group>
+          <header><Fragment set:html={openingIcon(g.id)} /><a href={href(g)}>{g.title}</a><span>{cap(datesOf(g))}</span></header>
+          <ul class="faces">
+            {l.map((p) => <li {...a(p)}><a href={href(p)} data-k={p.id}>
+              {heroIn(lib, p) ? <Fragment set:html={img(heroIn(lib, p)!, { sizes: '12rem', alt: '' })} /> : <span class="noface" aria-hidden="true">{p.title[0]}</span>}
+              <strong>{p.title}</strong><span>{typeLabel(p)}, {datesOf(p)}</span></a></li>)}
+          </ul>
+        </section>
+      ))}
+
+      {kind === 'polity' && (
+        <div class="reigns" style={`--cell:${100 / ((TO - FROM) / 250)}%`}>
+          <div class="reigns-axis" aria-hidden="true">{ticks.map((y) => <span style={`left:${at(y)}%`}>{y === 1 ? '1 CE' : y < 0 ? year(y) : y}</span>)}</div>
+          <ol data-list>
+            {list.map((p) => { const s = p.start ?? FROM, e = p.end ?? s + 50; return (
+              <li {...a(p)}>
+                <a href={href(p)} data-k={p.id} class:list={[p.weight === 1 && 'is-1']}>{p.title.replace(/^The /, '')}</a>
+                <div class="track"><div class:list={['bar', p.circa && 'is-soft', at(e) > 72 && 'is-late']} style={`left:${at(s).toFixed(2)}%;width:${(at(e) - at(s)).toFixed(2)}%;--c:${pigment(p.id)}`}><span>{datesOf(p)}</span></div></div>
+              </li>
+            ); })}
+          </ol>
+        </div>
+      )}
+
+      {kind === 'place' && (
+        <ul class="places" data-list>
+          {[...list].sort((x, y) => x.weight - y.weight || x.title.localeCompare(y.title)).map((p) => <li {...a(p)}><a href={href(p)} data-k={p.id}>
+            {heroIn(lib, p) ? <Fragment set:html={img(heroIn(lib, p)!, { sizes: '(min-width: 60rem) 21rem, 90vw', alt: '' })} /> : <div class="nopic" data-age={ageOf(p)} set:html={openingIcon(ageOf(p)!)} />}
+            <strong>{p.title}</strong><span>{[typeLabel(p), datesOf(p)].filter(Boolean).join(', ')}</span><span>{placeOf(p)}</span></a></li>)}
+        </ul>
+      )}
+
+      {kind === 'object' && (
+        <ul class="shelf" data-list>
+          {list.map((p) => { const h = heroIn(lib, p); return <li {...a(p)}><a href={href(p)} data-k={p.id}>
+            {h && <Fragment set:html={img(h, { sizes: '16rem', alt: '' })} />}
+            <div><strong>{p.title}</strong><span>{cap(datesOf(p))}</span><span>{h?.verification === 'museum-record' && h.material ? cap(h.material) : typeLabel(p)}</span></div></a></li>; })}
+        </ul>
+      )}
+
+      {kind === 'event' && (
+        <ol class="chron" data-list>
+          {list.map((p) => <li {...a(p)}>
+            <p class="when">{cap(datesOf(p))}<small>{typeLabel(p)}</small></p>
+            <div><h2><a href={href(p)} data-k={p.id}>{p.title}</a></h2><p>{p.summary}</p></div>
+            {heroIn(lib, p) ? <a href={href(p)} tabindex="-1" aria-hidden="true" set:html={img(heroIn(lib, p)!, { sizes: '15rem', alt: '' })} /> : <span />}
+          </li>)}
+        </ol>
+      )}
+
+      {kind === 'work' && group(workTypes).map(([x, l]) => (
+        <section data-group>
+          <h2 class="group-title">{({ inscription: 'Inscriptions', 'religious-text': 'Religious texts', 'literary-work': 'Literature and epics', 'scientific-text': 'Treatises', chronicle: 'Chronicles and memoirs', manuscript: 'Manuscripts', 'historical-document': 'State papers' } as Record<string, string>)[x] ?? TYPES[x as keyof typeof TYPES][1]}</h2>
+          <ul class="texts">
+            {l.map((p) => <li {...a(p)}><a href={href(p)} data-k={p.id}>
+              {heroIn(lib, p) ? <Fragment set:html={img(heroIn(lib, p)!, { sizes: '7rem', alt: '' })} /> : <span class="nopic" data-age={ageOf(p)} aria-hidden="true">{p.title.replace(/^The /, '')[0]}</span>}
+              <div><strong>{p.title}</strong><span class="meta">{cap(datesOf(p))}</span><p>{p.summary}</p></div></a></li>)}
+          </ul>
+        </section>
+      ))}
+
+      {kind === 'debate' && <ol class="questions">{list.map((p) => <li><a href={href(p)}><h2>{p.title}</h2><p>{p.summary}</p></a></li>)}</ol>}
+
+      {['tradition', 'knowledge', 'art', 'life', 'trade', 'region', 'culture'].includes(kind) && (
+        <ul class="plates" data-list>
+          {(kind === 'region' ? [...list].sort((x, y) => x.title.localeCompare(y.title)) : list).map((p) => <li class="plate" {...a(p)}><a href={href(p)} data-k={p.id}>
+            {heroIn(lib, p) ? <Fragment set:html={img(heroIn(lib, p)!, { sizes: '(min-width: 60rem) 46rem, 90vw', alt: '' })} /> : <div class="nopic" data-age={ageOf(p) ?? 'epilogue'} set:html={openingIcon(ageOf(p) ?? 'epilogue')} />}
+            <h2>{p.title}</h2>{kind !== 'region' && datesOf(p) && <p class="meta">{cap(datesOf(p))}</p>}<p>{p.summary}</p></a></li>)}
+        </ul>
+      )}
+    </div>
+    {night && <div style="height:var(--band)" />}
+  </div>
+</Base>

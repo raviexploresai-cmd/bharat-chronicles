@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/pages.css';
+import { ages, library } from '../lib/library.ts';
+import { DEFAULT_LOCALE, link } from '../lib/routes.ts';
+import type { Locale } from '../lib/routes.ts';
+import { openingIcon } from '../lib/openings.ts';
+const locale = DEFAULT_LOCALE as Locale;
+---
+<Base locale={locale} title="Page not found" description="There is no page at this address." noindex night>
+  <div class="night lost flush">
+    <div class="wrap">
+      <h1>No door here</h1>
+      <p class="lead">There is no page at this address. It may have moved, or the link may have a typing mistake. Try a <a href={link(locale, '/search/')}>search</a>, the <a href={link(locale, '/explore/')}>contents page</a>, or one of these doors.</p>
+      <ul class="lost-doors">{ages(library(locale)).map((a) => <li><a href={link(locale, a.path)} data-age={a.id}><Fragment set:html={openingIcon(a.id)} /><span>{a.title}</span></a></li>)}</ul>
+    </div>
+  </div>
+</Base>

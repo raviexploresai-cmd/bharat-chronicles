@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages.css';
+import { link, perLocale, kindPath } from '../../lib/routes.ts';
+import { KINDS } from '../../lib/schema.ts';
+import type { Kind } from '../../lib/schema.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const tries = ['Ashoka', 'zero', 'cotton', 'Vijayanagara', 'women', 'famine', 'Silk Road', 'Tamil', 'steel', 'Partition'];
+---
+<Base locale={locale} title="Search" description="Search every article by name, word or subject." noindex>
+  <div class="wrap searchpage">
+    <h1>Search</h1>
+    <form role="search" action={link(locale, '/search/')} data-search>
+      <label class="sr" for="q">Search the encyclopaedia</label>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="A person, place, dynasty, idea…" />
+      <button class="btn">Search</button>
+    </form>
+    <div class="searchbody">
+      <div data-facets class="searchfacets"></div>
+      <div>
+        <p class="meta" data-status aria-live="polite"></p>
+        <ol class="hits" data-hits></ol>
+        <button class="btn" type="button" data-morehits hidden>Show more</button>
+        <div data-start>
+          <p class="lead">Try one of these:</p>
+          <p class="tries">{tries.map((t) => <a href={`?q=${encodeURIComponent(t)}`}>{t}</a>)}</p>
+          <p class="lead">Or go to a section:</p>
+          <p class="tries">{(Object.keys(KINDS) as Kind[]).map((k) => <a href={link(locale, kindPath(k))}>{KINDS[k].many}</a>)}</p>
+        </div>
+        <noscript><p>Search needs JavaScript. The <a href={link(locale, '/explore/')}>contents page</a> lists every section.</p></noscript>
+      </div>
+    </div>
+  </div>
+  <script>import '../../scripts/search.ts';</script>
+</Base>

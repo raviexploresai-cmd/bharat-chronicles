@@ -40,7 +40,7 @@ const preview = new URL(image ?? '/og.jpg', SITE.url).href;
 const json = data ? (Array.isArray(data) ? data : [data]).map((d) => JSON.stringify({ '@context': 'https://schema.org', ...d }).replace(/</g, '\\u003c')) : [];
 ---
 <!doctype html>
-<html lang={LOCALES[locale].htmlLang} dir={LOCALES[locale].dir} data-theme="light">
+<html lang={LOCALES[locale].htmlLang} dir={LOCALES[locale].dir} data-theme="light" data-base={LOCALES[locale].prefix ? `/${LOCALES[locale].prefix}` : ''}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

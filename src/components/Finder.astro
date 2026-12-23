@@ -1,0 +1,17 @@
+---
+/** The filter bar above a list. */
+import type { Facet } from '../lib/facets.ts';
+interface Props { facets: Facet[]; total: number; hint?: string }
+const { facets, total, hint = 'Name or word' } = Astro.props;
+---
+<form class="finder" data-finder role="search" aria-label="Narrow the list">
+  <div class="wrap finder-in">
+    <label>Find<input type="search" name="q" placeholder={hint} autocomplete="off" /></label>
+    {facets.map((f) => (
+      <label>{f.label}<select name={f.key}><option value="">All</option>{f.options.map((o) => <option value={o.value}>{o.label} ({o.n})</option>)}</select></label>
+    ))}
+    <button class="finder-toggle" type="button" data-more aria-expanded="false">More filters</button>
+    <div class="finder-out"><span data-count aria-live="polite">{total} entries</span><button type="button" data-clear hidden>Clear</button></div>
+  </div>
+</form>
+<script>import '../scripts/explorer.ts';</script>

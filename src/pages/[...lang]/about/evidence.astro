@@ -1,0 +1,51 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AboutNav from '../../../components/AboutNav.astro';
+import '../../../styles/pages.css';
+import { library, live } from '../../../lib/library.ts';
+import { link, perLocale } from '../../../lib/routes.ts';
+import { crumbs } from '../../../lib/present.ts';
+import { EVIDENCE } from '../../../lib/schema.ts';
+import type { Evidence } from '../../../lib/schema.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), entries = [...lib.entries.values()].filter(live);
+const EXAMPLE: Record<Evidence, string> = { documented: 'ashoka', archaeological: 'mohenjo-daro', scholarly: 'indo-greeks', traditional: 'kalidasa', disputed: 'mughal-decline', approximate: 'maurya-empire', unknown: 'indus-script' };
+const rows = (Object.keys(EVIDENCE) as Evidence[]).map((k) => {
+  const all = entries.flatMap((e) => e.claims.filter((c) => c.is === k).map((c) => ({ e, c })));
+  return { k, n: all.length, ex: all.find((x) => x.e.id === EXAMPLE[k]) ?? all[0] };
+});
+const total = rows.reduce((n, r) => n + r.n, 0);
+const description = 'Seven marks show what each main statement rests on, from a surviving record of the time to a question the evidence cannot answer.';
+---
+<Base locale={locale} title="How evidence is marked" description={description} section="about" data={crumbs([['About', '/about/'], ['How evidence is marked', '/about/evidence/']], locale)}>
+  <div class="wrap about">
+    <AboutNav locale={locale} here="/about/evidence/" />
+    <article class="prose">
+      <h1>How evidence is marked</h1>
+      <p>Historians know some things because a king had them carved in stone, some because a trench was dug in the right place, and some only because a poet repeated them centuries later. Each article ends its main text with a short ledger called “How we know”. It takes the statements that matter most and gives each one a mark.</p>
+      <dl class="evlist">
+        {rows.map((r) => (
+          <div>
+            <dt><span class={`ev ev-${r.k}`}>{EVIDENCE[r.k].label}</span></dt>
+            <dd><p>{EVIDENCE[r.k].note} Used {r.n} times.</p>
+              {r.ex && <blockquote><p>“{r.ex.c.text}”</p><footer>{r.ex.c.why} From <a href={link(locale, r.ex.e.path)}>{r.ex.e.title}</a></footer></blockquote>}</dd>
+          </div>
+        ))}
+      </dl>
+      <p>There are {total.toLocaleString('en-GB')} marked statements in this edition.</p>
+      <h2>Which sources come first</h2>
+      <ol>
+        <li>Records made at the time: inscriptions, coins, letters, official papers, dated manuscripts.</li>
+        <li>Excavation reports, museum records and archives.</li>
+        <li>Books and articles by historians and archaeologists, from university presses and peer-reviewed journals.</li>
+        <li>Reference works by museums, UNESCO and government archaeological services.</li>
+      </ol>
+      <p>A record made at the time is not always true. Kings boasted, and tax officials rounded. The note beside each mark says what the record is, so that you can weigh it.</p>
+      <h2>Dates</h2>
+      <p>Years are given as BCE and CE. “About” means an estimate. Many early dates depend on one another: the dates of the Buddha, for instance, are counted backwards from Ashoka, and Ashoka’s from the Greek kings he names. When one link in such a chain moves, the others move too.</p>
+      <h2>Citations</h2>
+      <p>The small raised numbers lead to the list of sources at the foot of each page. A page or section number is given only where it was checked. A book listed without one is cited for its general argument or coverage. <a href={link(locale, '/sources/')}>The bibliography</a> lists every source on the site with the articles that use it.</p>
+    </article>
+  </div>
+</Base>

@@ -1,0 +1,49 @@
+---
+/** Every picture on the site, with its credit. */
+import Base from '../../layouts/Base.astro';
+import Finder from '../../components/Finder.astro';
+import '../../styles/lists.css';
+import '../../styles/pages.css';
+import { t } from '../../i18n/index.ts';
+import { ages, get, library } from '../../lib/library.ts';
+import { link, perLocale } from '../../lib/routes.ts';
+import { cap, crumbs } from '../../lib/present.ts';
+import { creditLine, esc, img, imageUrl } from '../../lib/img.ts';
+import { FOLDER_NAMES, holder, licenceFamily, shownIn } from '../../lib/archive.ts';
+import type { Facet } from '../../lib/facets.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), w = t(locale), order = ages(lib).map((a) => a.id);
+const list = [...lib.assets.values()].sort((a, b) => order.indexOf(a.period) - order.indexOf(b.period));
+const where = shownIn(lib);
+const facet = (key: string, label: string, of: (a: (typeof list)[number]) => string | undefined, name = (v: string) => v, sort = true): Facet => {
+  const n = new Map<string, number>();
+  for (const a of list) { const v = of(a); if (v) n.set(v, (n.get(v) ?? 0) + 1); }
+  const o = [...n].map(([value, k]) => ({ value, label: name(value), n: k }));
+  return { key, label, options: sort ? o.sort((a, b) => a.label.localeCompare(b.label)) : o };
+};
+const f = [facet('age', 'Age', (a) => a.period, (v) => get(lib, v).title, false), facet('folder', 'Kind', (a) => a.folder, (v) => FOLDER_NAMES[v]), facet('holder', 'Kept in', holder), facet('licence', 'Licence', licenceFamily)];
+const description = `All ${list.length} pictures used on the site: real objects, places, maps, manuscripts and photographs, each with its maker, licence and source.`;
+---
+<Base locale={locale} title="Picture archive" description={description} section="collections" data={crumbs([['Collections', '/collections/'], ['Picture archive', '/archive/']], locale)}>
+  <header class="wrap sec-head"><h1>Picture archive</h1><p class="lead">{description} Open a picture to enlarge it and read its record.</p></header>
+  <Finder facets={f} total={list.length} hint="Subject, place, maker" />
+  <div class="wrap found">
+    <p class="nothing" data-nothing hidden>{w.finder.nothing}</p>
+    <ul class="contact" data-list>
+      {list.map((a) => (
+        <li style={`--r:${(a.w / a.h).toFixed(3)}`} data-item={a.id} data-find={[a.title, a.alt, a.caption, a.creator, a.collection, a.place, a.material].filter(Boolean).join(' ').toLowerCase()} data-age={a.period} data-folder={a.folder} data-holder={holder(a)} data-licence={licenceFamily(a)}>
+          <figure>
+            <a href={imageUrl(a)} data-view={a.id} set:html={img(a, { sizes: '22rem' })} />
+            <figcaption><strong>{a.title}</strong><div class="more-cap">
+              <p>{a.caption}</p>
+              <dl>{[['Made', a.made], ['Where', a.place], ['Material', a.material], ['Size', a.dimensions], ['Accession number', a.accession], ['Acquired', a.credit], ['Photographed', a.photographed]].filter(([, v]) => v).map(([k, v]) => <div><dt>{k}</dt><dd>{cap(v!)}</dd></div>)}</dl>
+              <small set:html={creditLine(a)} />
+              {where.get(a.id) && <small>Shown in <Fragment set:html={where.get(a.id)!.slice(0, 4).map((x) => `<a href="${link(locale, get(lib, x).path)}">${esc(get(lib, x).title)}</a>`).join(', ')} /></small>}
+            </div></figcaption>
+          </figure>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

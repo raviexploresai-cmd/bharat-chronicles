@@ -1,0 +1,53 @@
+---
+/** A contents page for the whole encyclopaedia. */
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages.css';
+import { t } from '../../i18n/index.ts';
+import { heroIn, library, ofKind, get } from '../../lib/library.ts';
+import { kindPath, link, perLocale } from '../../lib/routes.ts';
+import { crumbs } from '../../lib/present.ts';
+import { img, imageUrl } from '../../lib/img.ts';
+import { KINDS } from '../../lib/schema.ts';
+import type { Kind } from '../../lib/schema.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), w = t(locale);
+const kinds: [Kind, string][] = [['culture', 'mohenjo-daro'], ['polity', 'maurya-empire'], ['person', 'akbar'], ['event', 'quit-india'], ['tradition', 'buddhism'], ['knowledge', 'astronomy'], ['art', 'gandhara-art'], ['life', 'clothing'], ['trade', 'spice-trade'], ['region', 'bengal'], ['debate', 'indus-decline']];
+const lead = (k: Kind, id: string) => { const e = lib.entries.get(id); const h = e && heroIn(lib, e); return h ?? ofKind(lib, k).filter((x) => heroIn(lib, x)).sort((a, b) => a.weight - b.weight).map((x) => heroIn(lib, x)!)[0]; };
+const tools: [string, string, string][] = [
+  ['Historical atlas', '/atlas/', 'Move a slider through five thousand years of states, cities and routes.'],
+  ['Timeline', '/timeline/', 'Ten streams of history side by side.'],
+  ['Web of connections', '/connections/', 'Who ruled, built, taught, fought and wrote, drawn as a network.'],
+  ['Compare civilisations', '/compare/', 'Two or three societies side by side, on fourteen points.'],
+  ['Dynasties and families', '/families/', 'Family trees, with the doubtful links marked.'],
+  ['The road to 1947', '/road-to-1947/', 'From the revolt of 1857 to two new flags.'],
+];
+const description = 'A contents page for the encyclopaedia: civilisations, states, people, events, ideas, arts, daily life, trade, regions and open questions.';
+---
+<Base locale={locale} title="Explore" description={description} section="explore" image={imageUrl(lead('person', 'akbar'), 1600)} data={crumbs([['Explore', '/explore/']], locale)}>
+  <header class="wrap sec-head"><h1>Explore</h1><p class="lead">{lib.entries.size} entries, tied to one another by {lib.edges.length.toLocaleString('en-GB')} recorded relationships. Start with a subject, or use one of the tools to see many entries at once.</p></header>
+  <div class="wrap contents">
+    <ul class="contents-list">
+      {kinds.map(([k, id]) => { const l = ofKind(lib, k), top = [...l].sort((a, b) => a.weight - b.weight).slice(0, 5); return (
+        <li>
+          <a class="contents-pic" href={link(locale, kindPath(k))} tabindex="-1" aria-hidden="true" set:html={img(lead(k, id), { sizes: '14rem', alt: '' })} />
+          <div>
+            <h2><a href={link(locale, kindPath(k))}>{KINDS[k].many}</a> <span>{l.length}</span></h2>
+            <p>{w.sections[k]}</p>
+            <p class="contents-top">{top.map((e, i) => <>{i > 0 && ', '}<a href={link(locale, e.path)} data-k={e.id}>{e.title}</a></>)}</p>
+          </div>
+        </li>
+      ); })}
+    </ul>
+    <aside class="tools-list night" aria-labelledby="tools">
+      <h2 id="tools">See many things at once</h2>
+      <ul class="plain">{tools.map(([n, h, d]) => <li><a href={link(locale, h)}><strong>{n}</strong><span>{d}</span></a></li>)}</ul>
+      <h3>Collections</h3>
+      <ul class="plain">
+        <li><a href={link(locale, '/places/')}><strong>Sites and monuments</strong><span>{ofKind(lib, 'place').length} places, with a map and filters.</span></a></li>
+        <li><a href={link(locale, '/objects/')}><strong>Objects</strong><span>{ofKind(lib, 'object').length} seals, coins, bronzes, paintings and textiles.</span></a></li>
+        <li><a href={link(locale, '/works/')}><strong>Texts and documents</strong><span>{ofKind(lib, 'work').length} hymns, edicts, epics, treatises and state papers.</span></a></li>
+      </ul>
+    </aside>
+  </div>
+</Base>

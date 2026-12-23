@@ -1,0 +1,40 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AboutNav from '../../../components/AboutNav.astro';
+import '../../../styles/pages.css';
+import { library, live } from '../../../lib/library.ts';
+import { link, perLocale } from '../../../lib/routes.ts';
+import { crumbs } from '../../../lib/present.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), entries = [...lib.entries.values()].filter(live);
+const words = Math.round(entries.reduce((n, e) => n + e.words, 0) / 1000) * 1000;
+const L = (p: string) => link(locale, p);
+const description = 'What Bharat Chronicles covers, how it was written, what it leaves out, and how to report a mistake.';
+---
+<Base locale={locale} title="About" description={description} section="about" data={crumbs([['About', '/about/']], locale)}>
+  <div class="wrap about">
+    <AboutNav locale={locale} here="/about/" />
+    <article class="prose">
+      <h1>About Bharat Chronicles</h1>
+      <p>This is a free encyclopaedia and atlas of the history of the Indian subcontinent, from the first stone tools to August 1947, with a short epilogue. It covers the land that is now India, Pakistan, Bangladesh, Nepal, Bhutan and Sri Lanka, and Afghanistan where its history joins theirs. Today’s borders are recent. The articles use them only to say where a place can be found now.</p>
+      <h2>What is here</h2>
+      <p>The first edition has {entries.length} entries and about {words.toLocaleString('en-GB')} words, {lib.assets.size} pictures and {lib.sources.size} listed sources. That is a beginning. Large subjects are treated briefly, and many people, places and communities do not have an entry yet. The gaps are uneven too: states that left inscriptions and archives are easier to write about than people who left none.</p>
+      <h2>How it was written</h2>
+      <p>The text was drafted with the help of an AI system, working from published scholarship and museum records, and checked for consistency by software. It has not been reviewed by outside specialists. Every article lists its sources, and its main statements are marked to show <a href={L('/about/evidence/')}>what kind of evidence they rest on</a>. Please treat an article as a starting point, and go to the sources for anything you plan to cite.</p>
+      <h2>How it tries to be fair</h2>
+      <ul>
+        <li>Religious belief is described as belief, and events as far as evidence allows.</li>
+        <li>Victories, conversions, famines and massacres are reported without praise or excuse. Numbers of the dead are given with their source and their uncertainty.</li>
+        <li>Where historians disagree, the disagreement is set out. The largest ones have pages of their own under <a href={L('/debates/')}>Open questions</a>.</li>
+        <li>Names follow common use in English-language scholarship. Older or local names are given beside them.</li>
+      </ul>
+      <h2>What it does not do</h2>
+      <p>There are no invented portraits, reconstructed “photographs” or generated pictures. If no likeness of a person survives, the page says so. There are no accounts, advertisements, cookies or trackers. The site keeps one thing in your browser: whether you prefer the light or the dark page.</p>
+      <h2>Using this material</h2>
+      <p>Pictures keep the licences printed beside them. Most are in the public domain or under a Creative Commons licence, and many require you to name the photographer. <a href={L('/about/pictures/')}>Pictures and licences</a> explains what each one asks of you. Map outlines derive from the Cliopatria dataset under CC BY 4.0, as described in <a href={L('/about/maps/')}>How the maps were made</a>.</p>
+      <h2>Mistakes</h2>
+      <p>There will be some. If you find one, note the page, the sentence and a source that corrects it, and tell the person who runs this site. Corrections are recorded in the project’s change log.</p>
+    </article>
+  </div>
+</Base>
