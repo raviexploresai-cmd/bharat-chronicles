@@ -29,6 +29,7 @@ claims:
     is: traditional
     why: "Told by Xuanzang and in Tibetan histories, five centuries and more later."
     refs: [harvey-2013, beal-1884]
+refs: [sims-williams-1996, falk-2001, singh-2008]
 stream: political
 weight: 2
 ---

@@ -23,6 +23,7 @@ claims:
     is: traditional
     why: Told of the ragas Dipak and Megh. The earliest reports praise his voice and mention no miracles.
     refs: [hawley-2015, schimmel-2004]
+refs: [wade-1998, richards-1993]
 stream: art
 weight: 3
 ---

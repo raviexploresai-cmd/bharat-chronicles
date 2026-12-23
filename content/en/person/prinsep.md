@@ -21,6 +21,7 @@ claims:
     is: documented
     why: "He described it himself in June 1837. Each ended with the same letters, which he guessed to be danam, \"gift\"."
     refs: [salomon-1998]
+refs: [salomon-1998, allchin-1995, singh-2008]
 stream: archaeology
 weight: 3
 ---

@@ -18,6 +18,8 @@ for (const locale of Object.keys(LOCALES)) {
     const f = `public/assets/${a.folder}/${a.id}-${w}.webp`;
     if (!existsSync(f)) problems.push(`image ${a.id}: ${f} does not exist`);
   }
+  const atlas = JSON.parse(readFileSync('public/atlas/extents.json', 'utf8')).extents;
+  for (const id of new Set(atlas.map((x) => x.e).filter(Boolean))) if (!lib.entries.has(id)) problems.push(`atlas: extent points to missing entry "${id}"`);
   const usedSources = new Set(), usedAssets = new Set();
   for (const e of lib.entries.values()) {
     const cited = [...e.body.matchAll(/\[@([^\]]+)\]/g)].flatMap((m) => m[1].split(';').map((x) => x.trim().replace(/^@/, '').split(',')[0]));

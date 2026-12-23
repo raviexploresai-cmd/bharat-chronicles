@@ -27,6 +27,7 @@ claims:
     is: disputed
     why: "The figure is in his biography, written by a disciple. The excavated cells could not have housed so many."
     refs: [beal-1884, singh-2008]
+refs: [beal-1884, singh-2008]
 stream: religion
 weight: 2
 ---

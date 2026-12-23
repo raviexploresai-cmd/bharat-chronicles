@@ -22,6 +22,7 @@ claims:
     is: approximate
     why: He knows of coins and of Greek writing or people. Patanjali wrote about him around 150 BCE.
     refs: [salomon-1998, pollock-2006]
+refs: [singh-2008, pollock-2006, selin-2008]
 stream: science
 weight: 2
 ---

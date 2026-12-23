@@ -15,6 +15,7 @@ facts:
   Papers: "Three notebooks and a \"lost\" one, found in 1976"
 rel:
   see: [mathematics, c-v-raman, kerala-school]
+refs: [kanigel-2004]
 stream: science
 weight: 2
 ---

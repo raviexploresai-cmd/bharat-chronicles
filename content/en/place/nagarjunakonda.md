@@ -29,6 +29,7 @@ claims:
     is: documented
     why: "Inscriptions name Chamtasiri, aunt of a king, and other ladies of the court, while the kings themselves boast of Vedic sacrifices."
     refs: [singh-2008]
+refs: [shimada-2012, singh-2008, fogelin-2015]
 stream: archaeology
 weight: 3
 ---

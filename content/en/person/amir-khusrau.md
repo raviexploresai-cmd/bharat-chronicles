@@ -27,6 +27,7 @@ claims:
     is: traditional
     why: He says that he wrote in Hindavi for friends and did not collect it. The surviving texts are in much later language.
     refs: [singh-2008, hawley-2015]
+refs: [schimmel-2004, jackson-1999, wade-1998]
 stream: literature
 weight: 2
 ---

@@ -21,6 +21,7 @@ claims:
     is: approximate
     why: "His hero Agnimitra ruled about 150 BCE, and the Aihole inscription of 634 mentions him as famous. His knowledge of Hunas on the Oxus narrows the range."
     refs: [singh-2008, pollock-2006]
+refs: [pollock-2006, singh-2008, thapar-2002]
 stream: literature
 weight: 2
 ---

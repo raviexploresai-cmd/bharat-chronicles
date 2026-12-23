@@ -23,6 +23,7 @@ place: { lat: 23.536, lon: 77.772, name: "Udayagiri, Madhya Pradesh", country: "
 rel:
   built-by: [chandragupta-ii]
   see: [gupta-empire, temple-architecture, vaishnavism-shaivism]
+refs: [harle-1994, singh-2008, huntington-1985]
 stream: art
 weight: 3
 ---

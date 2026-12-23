@@ -16,6 +16,7 @@ facts:
 rel:
   see: [ramanujan, british-raj]
   at: [calcutta]
+refs: [nobel-raman, venkataraman-1988]
 stream: science
 weight: 3
 ---
