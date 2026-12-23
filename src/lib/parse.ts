@@ -16,6 +16,16 @@ export interface Library {
   problems: string[];
 }
 
+/** A museum's own catalogue record is a source: entries cite it as `rec-<image id>`. */
+export function recordSource(a: Asset): Source | undefined {
+  if (a.verification !== 'museum-record') return undefined;
+  return sourceSchema.parse({
+    id: `rec-${a.id}`, kind: 'museum', by: a.collection, title: a.title,
+    note: a.accession ? `Object record, accession number ${a.accession}` : 'Object record',
+    url: a.source, checked: `Record read on ${a.retrieved}`,
+  });
+}
+
 export function buildLibrary(files: Record<string, string>, sourcesYaml: string, assetsJson: string): Library {
   const problems: string[] = [];
   const entries = new Map<string, Entry>();
@@ -33,6 +43,8 @@ export function buildLibrary(files: Record<string, string>, sourcesYaml: string,
     if (!r.success) { problems.push(`asset ${JSON.stringify((raw as any)?.id)}: ${r.error.issues.map((i) => `${i.path.join('.')} ${i.message}`).join('; ')}`); continue; }
     if (assets.has(r.data.id)) problems.push(`asset ${r.data.id}: duplicate id`);
     assets.set(r.data.id, r.data);
+    const record = recordSource(r.data);
+    if (record) sources.set(record.id, record);
   }
   for (const [file, text] of Object.entries(files)) {
     const m = /content\/([a-z-]+)\/([a-z]+)\/([a-z0-9-]+)\.md$/.exec(file);

@@ -15,7 +15,7 @@ facts:
 place: { lat: 29.39, lon: 76.93, name: "Panipat, Haryana", country: "India", certainty: "exact" }
 rel:
   combatant: [mughal-empire, sur-empire]
-  see: [akbar, first-panipat, sher-shah-suri, akbarnama]
+  see: [akbar, first-panipat, sher-shah, akbarnama]
 claims:
   - text: Akbar himself killed the wounded prisoner.
     is: disputed

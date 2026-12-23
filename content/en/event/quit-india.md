@@ -16,7 +16,7 @@ facts:
   Troops used: 57 battalions
 place: { lat: 18.96, lon: 72.81, name: "Gowalia Tank, Bombay", country: "India", certainty: "exact" }
 rel:
-  participant: [gandhi, jawaharlal-nehru, vallabhbhai-patel]
+  participant: [gandhi, nehru, vallabhbhai-patel]
   caused-by: [government-act-1935]
   see: [women-freedom-movement, ina, bengal-famine-1943]
   opposed: [british-raj]

@@ -15,6 +15,7 @@ facts:
 place: { lat: 26.17, lon: 91.68, name: "Saraighat, Guwahati", country: "India", certainty: "exact" }
 rel:
   combatant: [ahom-kingdom, mughal-empire]
+  participant: [lachit-borphukan]
   see: [aurangzeb, sivasagar]
 claims:
   - text: "Lachit cut off his own uncle's head for neglecting a rampart: \"My uncle is not greater than my country.\""

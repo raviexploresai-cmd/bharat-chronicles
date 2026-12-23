@@ -16,7 +16,7 @@ facts:
 place: { lat: 9.75, lon: 76.40, name: "Vaikom, Kerala", country: "India", certainty: "exact" }
 rel:
   participant: [periyar, gandhi, ambedkar]
-  see: [caste, travancore-cochin, jyotirao-phule]
+  see: [caste, travancore, jyotirao-savitribai-phule]
 stream: social
 weight: 2
 ---

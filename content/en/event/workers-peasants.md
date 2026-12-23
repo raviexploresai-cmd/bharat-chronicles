@@ -25,7 +25,7 @@ In May 1862 twelve hundred railway workers at Howrah stopped work. They asked fo
 
 ## In the mills
 
-A mill in Bombay ran from first to last light. Children started at seven. Men had a job through a *jobber*, whom they paid, and slept in shifts in one-room *chawls*. N. M. Lokhande, a follower of [[jyotirao-phule|Phule]], collected over five thousand signatures in 1884 for a weekly holiday and got it six years later.
+A mill in Bombay ran from first to last light. Children started at seven. Men had a job through a *jobber*, whom they paid, and slept in shifts in one-room *chawls*. N. M. Lokhande, a follower of [[jyotirao-savitribai-phule|Phule]], collected over five thousand signatures in 1884 for a weekly holiday and got it six years later.
 
 When [[tilak]] was sentenced in July 1908 the mills stood still for six days, and soldiers fired on the crowd. Prices rose after 1914, and with them came strikes and unions. B. P. Wadia and the scholar Thiru. Vi. Kalyanasundaram founded the first regular one among textile workers in Madras. In 1928 Bombay's mill hands stayed out for six months, under communists, and forced the owners to withdraw their plan. The next year the government put thirty-one organisers on trial at Meerut and kept them there for four years.
 

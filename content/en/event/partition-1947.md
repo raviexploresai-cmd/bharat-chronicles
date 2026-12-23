@@ -18,7 +18,7 @@ facts:
 place: { lat: 31.60, lon: 74.57, name: "The Punjab border at Wagah and Attari", country: "India, Pakistan", certainty: "exact" }
 rel:
   caused-by: [cabinet-mission]
-  participant: [jinnah, jawaharlal-nehru, vallabhbhai-patel]
+  participant: [jinnah, nehru, vallabhbhai-patel]
   led-to: [independence-1947, princely-states-1947]
   see: [gandhi, muslim-league, humayuns-tomb, golden-temple, dhaka, calcutta]
 claims:

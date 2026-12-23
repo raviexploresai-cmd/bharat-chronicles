@@ -16,7 +16,7 @@ facts:
   Losses: "Perhaps 60,000 to 70,000 dead, many of them camp followers"
 place: { lat: 29.39, lon: 76.97, name: "Panipat, Haryana", country: "India", certainty: "exact" }
 rel:
-  combatant: [marathas, durrani-empire, awadh]
+  combatant: [marathas, durranis, awadh]
   see: [bajirao-i, sikh-misls, plassey]
 claims:
   - text: The number of soldiers and dead.

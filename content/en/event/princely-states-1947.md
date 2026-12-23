@@ -19,7 +19,7 @@ place: { lat: 34.09, lon: 74.80, name: "Srinagar", country: "Jammu and Kashmir",
 rel:
   participant: [vallabhbhai-patel]
   caused-by: [partition-1947]
-  see: [hyderabad-state, jammu-kashmir-state, kashmir, travancore-cochin, independence-1947]
+  see: [hyderabad-state, kashmir, travancore, independence-1947]
 claims:
   - text: The status of Jammu and Kashmir.
     is: disputed
@@ -37,4 +37,4 @@ The states ranged from Hyderabad, nearly as large as Great Britain, to estates o
 
 **[[hyderabad-state|Hyderabad]]**, with eighty-five per cent Hindus and a Muslim Nizam, wished to be independent. A militia, the Razakars, terrorised opponents. The Indian army took the state in five days. In the weeks after that Muslims were massacred in the Marathwada districts and elsewhere. A government mission put the dead at 27,000 to 40,000 at the least. Its report was kept secret for decades.
 
-**[[jammu-kashmir-state|Jammu and Kashmir]]** had a Muslim majority and a Hindu Maharaja who hesitated. A revolt in Poonch and killings of Muslims in Jammu were followed on 22 October by an invasion of tribesmen from Pakistan, who looted Baramulla. The Maharaja signed, and Indian troops were flown to Srinagar. A ceasefire in January 1949 left a line which, with small changes, is there today [@guha-2007; @metcalf-2012].
+**[[kashmir|Jammu and Kashmir]]** had a Muslim majority and a Hindu Maharaja who hesitated. A revolt in Poonch and killings of Muslims in Jammu were followed on 22 October by an invasion of tribesmen from Pakistan, who looted Baramulla. The Maharaja signed, and Indian troops were flown to Srinagar. A ceasefire in January 1949 left a line which, with small changes, is there today [@guha-2007; @metcalf-2012].

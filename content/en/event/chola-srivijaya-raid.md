@@ -17,7 +17,7 @@ facts:
 place: { lat: 5.65, lon: 100.5, name: "Kedah, Malay Peninsula", country: "Malaysia", certainty: "approximate" }
 rel:
   combatant: [cholas]
-  see: [rajendra-chola, indian-ocean-trade, merchant-guilds, thanjavur-temple]
+  see: [rajendra-i, indian-ocean-trade, merchant-guilds, thanjavur-temple]
 claims:
   - text: "The fleet attacked thirteen or so places in Sumatra, the Malay Peninsula and the Nicobars."
     is: documented

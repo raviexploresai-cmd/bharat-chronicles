@@ -15,7 +15,7 @@ facts:
   Commanders: Muhammad of Ghor and Prithviraj III
 place: { lat: 29.78, lon: 76.94, name: "Taraori, Haryana", country: "India", certainty: "approximate" }
 rel:
-  combatant: [chahamanas, ghurids]
+  combatant: [rajput-kingdoms, ghurids]
   led-to: [delhi-sultanate]
   see: [iltutmish, qutb-complex]
 claims:

@@ -17,7 +17,7 @@ facts:
 place: { lat: 29.72, lon: 77.07, name: "Karnal, Haryana", country: "India", certainty: "exact" }
 rel:
   combatant: [mughal-empire]
-  see: [red-fort, mughal-decline, durrani-empire, hyderabad-state, awadh]
+  see: [red-fort, mughal-decline, durranis, hyderabad-state, awadh]
 claims:
   - text: Twenty to thirty thousand people were killed in Delhi in about six hours.
     is: approximate

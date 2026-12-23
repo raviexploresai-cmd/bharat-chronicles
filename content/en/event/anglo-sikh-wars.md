@@ -16,7 +16,7 @@ facts:
 place: { lat: 31.17, lon: 74.85, name: "Sobraon, on the Sutlej", country: "India", certainty: "exact" }
 rel:
   combatant: [sikh-empire, east-india-company]
-  see: [ranjit-singh, lahore-fort, jammu-kashmir-state]
+  see: [ranjit-singh, lahore-fort, kashmir]
 stream: colonial
 weight: 2
 ---

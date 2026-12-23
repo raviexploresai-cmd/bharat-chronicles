@@ -16,7 +16,7 @@ facts:
   Pact with the Viceroy: 5 March 1931
 place: { lat: 20.89, lon: 72.80, name: "Dandi, Gujarat", country: "India", certainty: "exact" }
 rel:
-  participant: [gandhi, sarojini-naidu, jawaharlal-nehru, abdul-ghaffar-khan]
+  participant: [gandhi, sarojini-naidu, nehru, abdul-ghaffar-khan]
   caused-by: [khilafat-noncooperation]
   led-to: [government-act-1935, poona-pact]
   see: [women-freedom-movement, revolutionary-nationalists, workers-peasants]
@@ -33,7 +33,7 @@ stream: political
 weight: 1
 ---
 
-At midnight on the last day of 1929, on the bank of the Ravi in Lahore, the Congress under [[jawaharlal-nehru|Nehru]] declared that its goal was complete independence. How to get it was left to [[gandhi|Gandhi]]. He thought for six weeks, and chose salt.
+At midnight on the last day of 1929, on the bank of the Ravi in Lahore, the Congress under [[nehru|Nehru]] declared that its goal was complete independence. How to get it was left to [[gandhi|Gandhi]]. He thought for six weeks, and chose salt.
 
 His colleagues were taken aback. The tax came to a few annas a head per year. But it fell on every person in the country, most heavily on the poorest, and making salt from sea water was a crime. Anybody who lived by the sea could commit it.
 

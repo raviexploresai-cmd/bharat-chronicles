@@ -17,7 +17,7 @@ place: { lat: 28.61, lon: 77.20, name: "New Delhi", country: "India", certainty:
 rel:
   caused-by: [civil-disobedience]
   led-to: [quit-india]
-  see: [muslim-league, indian-constitution, jawaharlal-nehru]
+  see: [muslim-league, indian-constitution, nehru]
 stream: political
 weight: 3
 ---

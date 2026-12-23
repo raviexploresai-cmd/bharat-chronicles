@@ -15,7 +15,7 @@ facts:
   In the Constituent Assembly: Fifteen
 rel:
   participant: [sarojini-naidu, annie-besant, pandita-ramabai]
-  see: [women, civil-disobedience, quit-india, ina, rani-lakshmibai, begum-rokeya, savitribai-phule, congress-founding]
+  see: [women, civil-disobedience, quit-india, ina, rani-lakshmibai, begum-rokeya, jyotirao-savitribai-phule, congress-founding]
 claims:
   - text: Seventeen thousand of some eighty thousand people arrested in the salt campaign were women.
     is: approximate
