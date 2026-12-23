@@ -26,4 +26,4 @@ After [[guru-gobind-singh|Guru Gobind Singh]] died in 1708, Banda Singh, a forme
 
 For the next half century Sikhs lived as guerrillas in forest and semi-desert. The invasions of Nadir Shah and Ahmad Shah weakened every other power. In February 1762 the Afghans killed perhaps ten thousand or more Sikhs in one day, remembered as the Great Slaughter. Two years later the survivors struck coins at Lahore.
 
-The bands, called *misls*, met twice a year at [[golden-temple|Amritsar]], where decisions of the assembled community had the force of the Guru's word. They offered villages protection in return for a fifth or a quarter of the crop [@grewal-1998]. By the 1770s they were fighting each other. In 1799 the nineteen-year-old head of the Sukerchakia misl, [[ranjit-singh]], took Lahore.
+The bands, called *misls*, met twice a year at [[golden-temple|Amritsar]], where decisions of the assembled community had the force of the Guru's word. They offered villages protection in return for a fifth or a quarter of the crop [@grewal-1998]. By the 1770s they were fighting each other. In 1799 the eighteen-year-old head of the Sukerchakia misl, [[ranjit-singh]], took Lahore.
