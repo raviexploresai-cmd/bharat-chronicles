@@ -1,0 +1,44 @@
+# Heartlands drawn by Bharat Chronicles for states the source dataset leaves out.
+# Each is a schematic core area placed around known capitals and natural features. None is a boundary.
+- { entry: indus-civilisation, name: Harappan sites, from: -2600, to: -1900, as: core, note: "Spread of known Mature Harappan settlements. It shows shared material culture, not a state.",
+    ring: [[62.0,25.2],[63.6,25.0],[66.6,24.7],[68.2,23.0],[69.0,22.1],[70.6,20.8],[72.6,21.3],[72.9,22.6],[72.2,23.9],[73.6,25.6],[75.2,27.6],[77.5,28.2],[77.9,29.6],[76.6,31.0],[75.0,31.6],[72.8,32.4],[70.6,32.9],[69.4,31.2],[67.6,29.2],[66.0,27.2],[63.8,26.4]] }
+- { entry: painted-grey-ware, name: Kuru–Panchala country, from: -1100, to: -600, as: core, note: "The land later Vedic texts describe, which broadly matches the Painted Grey Ware area.",
+    ring: [[74.8,29.6],[76.2,30.6],[77.6,30.2],[79.0,29.2],[80.4,27.8],[81.2,26.6],[79.6,26.2],[78.0,26.8],[76.4,27.6],[75.2,28.4]] }
+- { entry: licchavi-malla-nepal, name: Licchavi Nepal, from: 450, to: 880, as: core, note: "Dated stone inscriptions centre on the Kathmandu Valley.",
+    ring: [[84.3,28.0],[85.0,28.3],[85.9,28.0],[86.1,27.5],[85.5,27.2],[84.7,27.4]] }
+- { entry: western-gangas, name: Western Gangas, from: 350, to: 1000, as: core, note: "Gangavadi, in what is now southern Karnataka.",
+    ring: [[75.9,13.4],[76.6,13.9],[77.8,13.5],[78.3,12.9],[77.6,12.1],[76.7,11.8],[76.0,12.4]] }
+- { entry: badami-chalukyas, name: Eastern Chalukyas of Vengi, from: 624, to: 1075, as: core, note: "The Krishna and Godavari deltas.",
+    ring: [[80.0,15.9],[80.0,16.9],[80.9,17.6],[82.2,17.9],[83.1,17.8],[82.4,16.9],[81.4,16.2],[80.7,15.7]] }
+- { entry: cheras, name: Cheras of Makotai, from: 800, to: 1124, as: core, note: "Known mainly from temple inscriptions on the Kerala coast.",
+    ring: [[75.2,11.9],[75.8,11.9],[76.5,10.9],[77.0,9.6],[76.6,9.0],[76.2,9.6],[75.8,10.8]] }
+- { entry: rajput-kingdoms, name: Mewar, from: 1326, to: 1568, as: core, note: "The Sisodia heartland around Chittor and Udaipur.",
+    ring: [[73.1,24.4],[73.5,25.5],[74.4,25.9],[75.3,25.4],[75.3,24.5],[74.4,23.9],[73.6,23.8]] }
+- { entry: rajput-kingdoms, name: Marwar, from: 1428, to: 1581, as: core, note: "The Rathore heartland around Mandore and Jodhpur.",
+    ring: [[71.4,26.2],[72.4,27.4],[73.9,27.5],[74.4,26.6],[73.7,25.7],[72.4,25.2],[71.5,25.4]] }
+- { entry: gujarat-sultanate, name: Gujarat Sultanate, from: 1407, to: 1573, as: core, note: "Gujarat and Kathiawar; Champaner and Malwa were held for shorter periods.",
+    ring: [[69.0,22.3],[70.2,21.0],[71.4,20.8],[72.7,20.6],[73.5,21.2],[74.1,22.6],[73.5,24.2],[72.2,24.5],[71.0,23.8],[70.0,23.2]] }
+- { entry: malwa-jaunpur, name: Malwa Sultanate, from: 1401, to: 1531, as: core, note: "The Malwa plateau around Mandu.",
+    ring: [[74.7,22.4],[75.0,23.8],[76.3,24.7],[78.0,24.3],[78.4,23.0],[77.2,22.1],[75.8,21.9]] }
+- { entry: deccan-sultanates, name: Khandesh, from: 1382, to: 1601, as: core, note: "The Faruqi sultans on the Tapti.",
+    ring: [[74.1,21.3],[74.9,21.7],[76.3,21.7],[76.6,21.2],[75.7,20.7],[74.5,20.7]] }
+- { entry: eastern-gangas, name: Gajapatis, from: 1440, to: 1541, as: core, note: "The coast from Odisha to the Godavari. At times Gajapati armies held land as far as the Kaveri.",
+    ring: [[87.2,21.8],[86.3,22.2],[85.0,21.4],[83.8,20.2],[82.4,18.7],[81.2,17.3],[81.9,16.7],[83.4,17.9],[85.2,19.6],[86.6,20.4]] }
+- { entry: ahom-kingdom, name: Ahoms, from: 1228, to: 1520, as: core, note: "The early kingdom around Charaideo, in the upper Brahmaputra valley.",
+    ring: [[94.2,26.7],[94.8,27.3],[95.6,27.4],[95.7,27.0],[95.0,26.6]] }
+- { entry: ahom-kingdom, name: Ahom kingdom, from: 1521, to: 1826, as: core, note: "The Brahmaputra valley. The western frontier with the Mughals settled near the Manas river after 1682.",
+    ring: [[91.0,26.6],[92.4,26.9],[93.8,27.1],[94.9,27.6],[95.9,27.7],[95.8,27.0],[94.4,26.3],[92.9,26.1],[91.6,25.9],[91.0,26.1]] }
+- { entry: kandy, name: Kandy, from: 1592, to: 1815, as: core, note: "The central highlands, never taken by the Portuguese or the Dutch.",
+    ring: [[80.4,7.5],[80.7,7.9],[81.2,7.7],[81.3,7.0],[80.9,6.6],[80.5,6.8]] }
+- { entry: travancore, name: Travancore, from: 1729, to: 1947, as: subordinate, note: "Expanded north under Marthanda Varma. A British protected state from 1795.",
+    ring: [[77.55,8.1],[77.4,8.9],[77.3,9.6],[77.0,10.1],[76.5,10.0],[76.35,9.6],[76.6,8.9],[77.0,8.3]] }
+- { entry: muziris, name: Calicut, from: 1200, to: 1766, as: core, note: "The Zamorins' port kingdom on the Malabar coast.",
+    ring: [[75.6,11.6],[76.1,11.5],[76.5,10.9],[76.2,10.5],[75.9,10.7]] }
+- { entry: jats-rohillas, name: Rohillas, from: 1721, to: 1774, as: core, note: "Afghan-led states in the upper Ganga plain.",
+    ring: [[78.4,29.3],[79.3,29.1],[80.2,28.4],[79.7,27.8],[78.8,28.1]] }
+- { entry: jats-rohillas, name: Bharatpur, from: 1722, to: 1805, as: core, note: "The Jat kingdom around Bharatpur and Deeg.",
+    ring: [[76.9,27.0],[77.1,27.8],[77.9,27.9],[78.2,27.2],[77.6,26.7]] }
+- { entry: bahmani-sultanate, name: Raichur Doab, from: 1350, to: 1565, as: contested, note: "Fertile land between the Krishna and the Tungabhadra, fought over by Vijayanagara and its northern neighbours for two centuries.",
+    ring: [[75.9,15.9],[76.6,16.3],[77.4,16.5],[78.2,16.1],[78.1,15.9],[77.3,15.9],[76.6,15.5],[76.1,15.3]] }
+- { entry: gurjara-pratiharas, name: Kannauj, from: 780, to: 910, as: contested, note: "Kannauj, the prize in the long struggle between Pratiharas, Palas and Rashtrakutas.",
+    ring: [[78.4,27.9],[79.6,28.0],[81.0,27.0],[81.9,25.7],[81.2,25.6],[79.9,26.3],[78.7,27.0]] }

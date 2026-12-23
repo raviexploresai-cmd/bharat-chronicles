@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+originals/
+*.log
+.DS_Store
+tests/e2e/output/
+__pycache__/

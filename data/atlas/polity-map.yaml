@@ -1,0 +1,148 @@
+# Which Cliopatria records the atlas draws, how they are named here, and how firmly each extent is known.
+# Fields: clio (name in the dataset), entry (our article), name (map label), from/to (years kept), as (drawing class), note.
+# Drawing classes: documented | approximate | reconstruction | influence | subordinate | contested | core
+# Records not listed are not drawn. Reasons for exclusions are in docs/MAP_DATA_METHODOLOGY.md.
+states:
+  - { clio: Magadha - Haryanka Dynasty, entry: magadha, name: Magadha, as: reconstruction, note: "Extent inferred from later Buddhist and Jain texts; no contemporary record gives a boundary." }
+  - { clio: Magadha - Shaishunaga Dynasty, entry: magadha, name: Magadha, as: reconstruction, note: "Extent inferred from later texts, chiefly the Puranas and the Pali chronicles." }
+  - { clio: Nanda Empire, entry: nanda-empire, as: reconstruction, note: "Greek writers report a large state on the Ganga; its limits are inferred from Puranic and Kalinga evidence." }
+  - { clio: Maurya Empire, entry: maurya-empire, from: -321, to: -185, as: reconstruction, note: "The outline follows the spread of Ashoka's edicts. Many historians think control was a network of cities and roads with loosely held country between them." }
+  - { clio: Kalinga, entry: kalinga-war, name: Kalinga, from: -318, to: -262, as: reconstruction, note: "Known from Ashoka's Rock Edict XIII, which records its conquest." }
+  - { clio: Mahameghavahana Dynasty, entry: hathigumpha, name: Kalinga under Kharavela, as: reconstruction, note: "Rests on one inscription, the Hathigumpha record of Kharavela, whose date is disputed." }
+  - { clio: Early Cheras, entry: early-tamil-polities, name: Cheras, as: reconstruction, note: "Heartland suggested by Sangam poems, Tamil-Brahmi inscriptions and Roman trade finds." }
+  - { clio: Early Pandyas, entry: early-tamil-polities, name: Pandyas, as: reconstruction, note: "Heartland suggested by Sangam poems and inscriptions near Madurai." }
+  - { clio: Early Cholas, entry: early-tamil-polities, name: Cholas, as: reconstruction, note: "Heartland suggested by Sangam poems and excavation at Kaveripattinam and Uraiyur." }
+  - { clio: Anurādhapura, entry: anuradhapura-kingdom, name: Anuradhapura, as: approximate, note: "Rulers claimed the whole island. In practice authority centred on the irrigated northern plains." }
+  - { clio: Satavahana Dynasty, entry: satavahanas, name: Satavahanas, from: -100, as: reconstruction, note: "Based on coins and on inscriptions at Naneghat, Nashik and Amaravati. The start date is debated." }
+  - { clio: Shunga Empire, entry: shunga-kanva, name: Shungas, from: -185, as: reconstruction, note: "Very few inscriptions name the dynasty, and its reach is uncertain." }
+  - { clio: Kanva Dynasty, entry: shunga-kanva, name: Kanvas, as: reconstruction, note: "Known almost entirely from the Puranas." }
+  - { clio: Indo-Greeks, entry: indo-greeks, name: Indo-Greeks, as: reconstruction, note: "Reconstructed mainly from where coins are found, which shows circulation rather than rule." }
+  - { clio: Indo-Scythians, entry: indo-scythians, name: Indo-Scythians, to: 60, as: reconstruction, note: "Reconstructed from coins and from Kharoshthi inscriptions at Taxila and Mathura." }
+  - { clio: Indo-Parthians, entry: indo-scythians, name: Indo-Parthians, as: reconstruction, note: "Reconstructed from the coins of Gondophares and his successors." }
+  - { clio: Kushan Empire, entry: kushan-empire, name: Kushans, as: reconstruction, note: "The Rabatak inscription claims cities as far as Champa. How that claim relates to direct rule is debated." }
+  - { clio: Eastern Kushans, entry: kushan-empire, name: Later Kushans, as: reconstruction, note: "Known from debased coinage after Vasudeva." }
+  - { clio: Western Kushans, entry: kushan-empire, name: Western Kushans, as: reconstruction }
+  - { clio: Western Satraps, entry: western-kshatrapas, name: Western Kshatrapas, as: approximate, note: "Dated coins and the Junagadh inscription of Rudradaman fix the core in Gujarat and Malwa." }
+  - { clio: Indo-Sasanian Empire, entry: kushan-empire, name: Kushano-Sasanians, as: reconstruction }
+  - { clio: Vakataka Kingdom, entry: vakatakas, name: Vakatakas, as: approximate, note: "Copper-plate grants fix the core in Vidarbha." }
+  - { clio: Late Pallava Empire, entry: pallavas, name: Pallavas, from: 300, to: 895, as: approximate, note: "Inscriptions place the core around Kanchipuram. The northern frontier with the Chalukyas moved constantly." }
+  - { clio: Yaudheya Republic, entry: gupta-empire, name: Yaudheyas, as: reconstruction, note: "Known from coins, seals and the Allahabad pillar inscription." }
+  - { clio: Gupta Empire, entry: gupta-empire, name: Guptas, as: reconstruction, note: "The Allahabad pillar separates land ruled directly from frontier kings who paid tribute. The outline includes both." }
+  - { clio: Kadamba Empire, entry: badami-chalukyas, name: Kadambas, as: approximate }
+  - { clio: Kalabhra Dynasty, entry: pandyas, name: Kalabhras, as: reconstruction, note: "A poorly documented interval; later inscriptions describe them with hostility." }
+  - { clio: Kamarupa Kingdom, entry: kamarupa, name: Kamarupa, as: approximate, note: "Copper-plate grants and Xuanzang's account place it in the Brahmaputra valley." }
+  - { clio: Kidarites, entry: huns-in-india, name: Kidarites, as: reconstruction }
+  - { clio: Hephthalites, entry: huns-in-india, name: Hunas and Hephthalites, as: reconstruction, note: "The Alchon Huns who fought in India and the Hephthalites of Bactria are now usually treated as distinct groups; the source dataset merges them." }
+  - { clio: Maitraka Dynasty, entry: gupta-empire, name: Maitrakas of Valabhi, as: approximate }
+  - { clio: Chalukya Dynasty, entry: badami-chalukyas, name: Chalukyas of Badami, as: approximate, note: "The Aihole inscription of 634 lists conquests that were not all held." }
+  - { clio: Maukhari Dynasty, entry: pushyabhuti-harsha, name: Maukharis, as: reconstruction }
+  - { clio: Turk Shahis, entry: sind-arabs, name: Kabul Shahis, as: reconstruction }
+  - { clio: Kashmir, entry: kashmir-kingdoms, name: Kashmir, as: approximate, note: "Kalhana's Rajatarangini describes campaigns far beyond the valley. Most historians treat the longest ones as exaggeration." }
+  - { clio: Pandya Dynasty, entry: pandyas, name: Pandyas, as: approximate }
+  - { clio: Gauda Kingdom, entry: palas, name: Gauda, as: reconstruction, note: "The kingdom of Shashanka, known from a few inscriptions and from hostile accounts." }
+  - { clio: Harsha's Empire, entry: pushyabhuti-harsha, name: Harsha's realm, as: reconstruction, note: "Combines land Harsha ruled with allies and tributaries named by Xuanzang and Bana." }
+  - { clio: Khadga Dynasty, entry: palas, name: Khadgas, as: approximate }
+  - { clio: Gurjara-Pratihara Dynasty, entry: gurjara-pratiharas, name: Pratiharas, as: approximate, note: "A hierarchy of vassal kings rather than one administered territory." }
+  - { clio: Pala Empire, entry: palas, name: Palas, as: approximate, note: "Bengal and Bihar are secure. Claims over north India under Dharmapala were claims of overlordship." }
+  - { clio: Rashtrakuta Dynasty, entry: rashtrakutas, name: Rashtrakutas, as: approximate, note: "The Deccan core is well attested by copper plates; northern and southern limits shifted with each campaign." }
+  - { clio: Chola Empire, entry: cholas, name: Cholas, as: approximate, note: "The Kaveri delta core is documented by thousands of temple inscriptions. Outlying conquests were often ruled through local kings." }
+  - { clio: Sind-Habbari Dynasty, entry: sind-arabs, name: Emirate of Sindh, as: approximate }
+  - { clio: Chandra Dynasty, entry: palas, name: Chandras, as: approximate }
+  - { clio: Chaulukya Dynasty, entry: chaulukyas, name: Chaulukyas, as: approximate }
+  - { clio: Chandela Kingdom, entry: rajput-kingdoms, name: Chandellas, as: approximate }
+  - { clio: Paramara Dynasty, entry: rajput-kingdoms, name: Paramaras, as: approximate }
+  - { clio: Chauhan Dynasty, entry: rajput-kingdoms, name: Chahamanas, as: approximate }
+  - { clio: Gahadavala Dynasty, entry: rajput-kingdoms, name: Gahadavalas, as: approximate }
+  - { clio: Ghaznavid Empire, entry: ghaznavids, name: Ghaznavids, as: approximate, note: "Punjab was governed from Lahore. Mahmud's raids reached much further than his rule." }
+  - { clio: Western Chalukya Empire, entry: kalyani-chalukyas, name: Chalukyas of Kalyani, as: approximate }
+  - { clio: Eastern Ganga Kingdom, entry: eastern-gangas, name: Eastern Gangas, as: approximate }
+  - { clio: Sena Dynasty, entry: senas, name: Senas, as: approximate }
+  - { clio: Kingdom of Polonnaruwa, entry: polonnaruwa-kingdom, name: Polonnaruwa, as: approximate }
+  - { clio: Hoysala Kingdom, entry: hoysalas, name: Hoysalas, as: approximate }
+  - { clio: Ghurid Dynasty, entry: ghurids, name: Ghurids, as: approximate }
+  - { clio: Kakatiya Dynasty, entry: kakatiyas, name: Kakatiyas, as: approximate }
+  - { clio: Yadava Dynasty, entry: yadavas, name: Yadavas, as: approximate }
+  - { clio: Kathmandu, entry: licchavi-malla-nepal, name: Malla Nepal, as: approximate }
+  - { clio: (Delhi Sultanate), entry: delhi-sultanate, name: Delhi Sultanate, as: approximate, note: "Garrison towns and their revenue districts, with much independent country between them." }
+  - { clio: Pandya Empire, entry: pandyas, name: Pandyas, as: approximate }
+  - { clio: Ceylon kingdoms, entry: polonnaruwa-kingdom, name: Sinhala kingdoms, as: approximate }
+  - { clio: Jaffna kingdom, entry: polonnaruwa-kingdom, name: Jaffna, as: approximate }
+  - { clio: Kingdom of Gampola, entry: polonnaruwa-kingdom, name: Gampola, as: approximate }
+  - { clio: Kingdom of Kotte, entry: kandy, name: Kotte, as: approximate }
+  - { clio: Kashmiri Sultanate, entry: kashmir-sultanate, name: Kashmir Sultanate, as: approximate }
+  - { clio: Sultanate of Bengal, entry: bengal-sultanate, name: Bengal Sultanate, as: approximate }
+  - { clio: Hussain Shahi Dynasty, entry: bengal-sultanate, name: Bengal Sultanate, as: approximate }
+  - { clio: Sind-Samma Dynasty, entry: sind-arabs, name: Sammas of Sindh, as: approximate }
+  - { clio: Vijayanagara Empire, entry: vijayanagara, name: Vijayanagara, as: approximate, note: "The capital region was administered closely. Further south, nayaka commanders held land in return for troops and revenue." }
+  - { clio: Bahmani Sultanate, entry: bahmani-sultanate, name: Bahmanis, as: approximate }
+  - { clio: Jaunpur Sultanate, entry: malwa-jaunpur, name: Jaunpur, as: approximate }
+  - { clio: Ahmadnagar Sultanate, entry: deccan-sultanates, name: Ahmadnagar, to: 1636, as: approximate }
+  - { clio: Berar Sultanate, entry: deccan-sultanates, name: Berar, to: 1574, as: approximate }
+  - { clio: Bijapur Sultanate, entry: deccan-sultanates, name: Bijapur, as: approximate }
+  - { clio: Bidar Sultanate, entry: deccan-sultanates, name: Bidar, as: approximate }
+  - { clio: Golconda Sultanate, entry: deccan-sultanates, name: Golconda, as: approximate, to: 1687 }
+  - { clio: Nayaks of Madurai, entry: nayakas, name: Madurai Nayakas, as: approximate }
+  - { clio: Nayaks of Thanjavur, entry: nayakas, name: Thanjavur Nayakas, as: approximate }
+  - { clio: Mughal Empire, entry: mughal-empire, name: Mughal Empire, to: 1757, as: documented, note: "Provinces are documented from Akbar's reign onward, but control in hills, forests and the far Deccan was uneven. After about 1720 provincial governors were largely independent." }
+  - { clio: Sur Empire, entry: sur-empire, name: Sur Empire, as: approximate }
+  - { clio: Portuguese Empire, entry: portuguese-india, name: Portuguese, as: documented, small: true }
+  - { clio: Portuguese Colonies, entry: portuguese-india, name: Portuguese, as: documented, small: true }
+  - { clio: Portuguese Republic, entry: portuguese-india, name: Portuguese, as: documented, small: true }
+  - { clio: Estado Novo, entry: portuguese-india, name: Portuguese, as: documented, small: true }
+  - { clio: Portuguese Ceylon, entry: portuguese-india, name: Portuguese Ceylon, as: approximate }
+  - { clio: Kingdom of Mysore, entry: mysore, name: Mysore, as: approximate }
+  - { clio: Gorkha Kingdom, entry: gorkha-nepal, name: Gorkha and the hill states, as: approximate, note: "Before 1743 this area held dozens of small hill kingdoms, of which Gorkha was one." }
+  - { clio: Dutch Ceylon, entry: dutch-in-south-asia, name: Dutch Ceylon, as: approximate }
+  - { clio: Dutch East India Company, entry: dutch-in-south-asia, name: Dutch, as: documented, small: true }
+  - { clio: Kingdom of Bhutan, entry: bhutan-state, name: Bhutan, as: approximate }
+  - { clio: English Colonial Empire, entry: east-india-company, name: English Company, as: documented, small: true }
+  - { clio: French India, entry: french-india, name: French, as: documented, small: true }
+  - { clio: Danish India, entry: east-india-company, name: Danish, as: documented, small: true }
+  - { clio: Maratha Empire, entry: marathas, name: Marathas, as: approximate, note: "Combines land governed directly with land that only paid chauth, a share of revenue." }
+  - { clio: Thanjavur Maratha Kingdom, entry: marathas, name: Thanjavur Marathas, as: approximate }
+  - { clio: Sikhs, entry: sikh-misls, name: Sikhs under Banda, as: approximate }
+  - { clio: Carnatic Sultanate, entry: arcot-carnatic, name: Arcot, as: approximate }
+  - { clio: Nawabs of Bengal, entry: bengal-nawabs, name: Bengal, as: approximate }
+  - { clio: Nawab of Awadh, entry: awadh, name: Awadh, as: approximate }
+  - { clio: Hyderabad State, entry: hyderabad-state, name: Hyderabad, to: 1798, as: approximate }
+  - { clio: Hyderabad State, entry: hyderabad-state, name: Hyderabad, from: 1799, as: subordinate, note: "An internally governed state under British paramountcy by treaty from 1798." }
+  - { clio: Afsharid Iran, entry: nadir-shah-delhi, name: Nadir Shah, as: approximate }
+  - { clio: Durrani Empire, entry: durranis, name: Durranis, as: approximate }
+  - { clio: British East India Company, entry: east-india-company, name: East India Company, as: documented, note: "Includes territory held by treaty allies. Company maps drew firmer lines than its officials could enforce." }
+  - { clio: Sikh Confederacy, entry: sikh-misls, name: Sikh misls, as: approximate }
+  - { clio: Kingdom of Nepal, entry: gorkha-nepal, name: Nepal, as: approximate }
+  - { clio: British Ceylon, entry: british-raj, name: British Ceylon, as: documented }
+  - { clio: Sikh Empire, entry: sikh-empire, name: Sikh Empire, as: approximate }
+  - { clio: Kashmir and Jammu, entry: princely-states, name: Jammu and Kashmir, as: subordinate, note: "A princely state created by the Treaty of Amritsar in 1846." }
+  - { clio: British Raj, entry: british-raj, name: British Raj, to: 1947, as: documented, note: "Some 565 princely states, not drawn separately here, covered about two-fifths of the area." }
+neighbours:
+  - { clio: Achaemenid Empire, name: Achaemenid Persia }
+  - { clio: Macedonian Empire, name: Alexander and successors }
+  - { clio: Seleucid Empire, name: Seleucids }
+  - { clio: Greco-Bactrian Kingdom, name: Greco-Bactria }
+  - { clio: Yuezhi, name: Yuezhi, from: -130 }
+  - { clio: Parthian Empire, name: Parthia }
+  - { clio: Sasanian Empire, name: Sasanian Persia }
+  - { clio: Tibetan Empire, name: Tibetan Empire }
+  - { clio: Umayyad Caliphate, name: Umayyad Caliphate }
+  - { clio: Abbasid Caliphate, name: Abbasid Caliphate }
+  - { clio: Saffarid Dynasty, name: Saffarids }
+  - { clio: Samanid Empire, name: Samanids }
+  - { clio: Great Seljuk Empire, name: Seljuks }
+  - { clio: Khwarezmid Empire, name: Khwarazm }
+  - { clio: Mongol Empire, name: Mongol Empire }
+  - { clio: Ilkhanate, name: Ilkhanate }
+  - { clio: Chagatai Khanate, name: Chagatai Khanate }
+  - { clio: Timurid Empire, name: Timurids }
+  - { clio: Tibet, name: Tibet }
+  - { clio: Safavid Dynasty, name: Safavid Persia }
+  - { clio: Khanate of Bukhara, name: Bukhara }
+  - { clio: Pyu City-States, name: Pyu cities }
+  - { clio: Pagan Kingdom, name: Pagan }
+  - { clio: Ava Kingdom, name: Ava }
+  - { clio: Kingdom of Mrauk U, name: Arakan }
+  - { clio: Toungoo Dynasty, name: Toungoo Burma }
+  - { clio: Konbaung Dynasty, name: Konbaung Burma }
+  - { clio: Burma, name: Burma, to: 1885 }
+  - { clio: Emirate of Afghanistan, name: Afghanistan }
+  - { clio: Kingdom of Afghanistan, name: Afghanistan }

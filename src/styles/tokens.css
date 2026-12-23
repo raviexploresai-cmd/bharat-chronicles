@@ -1,0 +1,100 @@
+/* Colour, type and space. docs/DESIGN_SYSTEM.md explains every decision here. */
+:root {
+  color-scheme: light;
+  --paper: #f7f3e9;
+  --leaf: #ece2cd;
+  --card: #fcfaf4;
+  --ink: #1b1a24;
+  --ink-2: #47424f;
+  --ink-3: #655f6b;
+  --line: #d9cfba;
+  --line-2: #bfb296;
+  --night: #121839;
+  --night-2: #1c2450;
+  --night-3: #2b3569;
+  --on-night: #f3ecdc;
+  --on-night-2: #b9b6cb;
+  --gold: #8a6420;
+  --gold-line: #b48f45;
+  --gold-hi: #dcbf7e;
+  --saffron: #c4761c;
+  --maroon: #6b1e2a;
+  --link: #27397a;
+  --link-line: #9ba6cf;
+  --focus: #b4512f;
+  --shade: 27 26 36;
+
+  --map-sea: #dfe3e2;
+  --map-land: #f3ebd9;
+  --map-edge: #a99d84;
+  --map-river: #7d9bb0;
+  --map-text: #2b2833;
+
+  --display: 'Eczar Variable', 'Eczar', Georgia, serif;
+  --text: 'Tiro Devanagari Sanskrit', 'Tiro Devanagari Hindi', Georgia, serif;
+  --ui: 'Anek Latin Variable', 'Anek Latin', 'Segoe UI', system-ui, sans-serif;
+  --brahmi: 'Noto Sans Brahmi', sans-serif;
+
+  --s0: 0.8125rem;
+  --s1: 0.9375rem;
+  --s2: 1.0625rem;
+  --s3: 1.25rem;
+  --s4: clamp(1.4rem, 1.2rem + 0.8vw, 1.8rem);
+  --s5: clamp(1.75rem, 1.35rem + 1.6vw, 2.6rem);
+  --s6: clamp(2.2rem, 1.5rem + 2.8vw, 3.9rem);
+  --s7: clamp(2.7rem, 1.4rem + 5.4vw, 6.2rem);
+
+  --gut: clamp(1.1rem, 0.6rem + 2.2vw, 3rem);
+  --wide: 84rem;
+  --band: clamp(4rem, 2.5rem + 6vw, 8.5rem);
+
+  /* the colour of the age a page belongs to; set by data-age below */
+  --age: #8a6420;
+  --age-field: #5d4417;
+  --age-text: #7a581b;
+}
+
+/* Ages take the colour of a material of their time. --age draws, --age-field carries ivory text, --age-text is safe on paper. */
+[data-age='stone-age'] { --age: #7c766c; --age-field: #4c4841; --age-text: #5d574e; }
+[data-age='first-farmers'] { --age: #b0764d; --age-field: #6e452a; --age-text: #83502e; }
+[data-age='indus-age'] { --age: #b8472b; --age-field: #7e2b18; --age-text: #96351d; }
+[data-age='vedic-iron-age'] { --age: #56666f; --age-field: #36434a; --age-text: #465660; }
+[data-age='magadha-maurya'] { --age: #ab8a58; --age-field: #64502f; --age-text: #765c33; }
+[data-age='kushan-satavahana'] { --age: #4f6c7f; --age-field: #2f4655; --age-text: #3d596b; }
+[data-age='gupta-age'] { --age: #bc8f2c; --age-field: #6b4e10; --age-text: #7d5b12; }
+[data-age='regional-kingdoms'] { --age: #66753f; --age-field: #3d4822; --age-text: #505e2d; }
+[data-age='sultanates-vijayanagara'] { --age: #1f757e; --age-field: #12474d; --age-text: #175d65; }
+[data-age='mughal-age'] { --age: #923436; --age-field: #641f22; --age-text: #842b2e; }
+[data-age='company-age'] { --age: #2f4390; --age-field: #1f2e68; --age-text: #2b3e87; }
+[data-age='raj-freedom'] { --age: #55504a; --age-field: #33302c; --age-text: #4a453f; }
+[data-age='epilogue'] { --age: #2f5b45; --age-field: #1f3f30; --age-text: #295340; }
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #0f132b;
+  --leaf: #1a2042;
+  --card: #161b39;
+  --ink: #f1e9d9;
+  --ink-2: #c9c2ba;
+  --ink-3: #a49fae;
+  --line: #2c345d;
+  --line-2: #46507f;
+  --night: #0a0d20;
+  --night-2: #151b3c;
+  --night-3: #252e5c;
+  --gold: #dcbf7e;
+  --gold-line: #9c7f42;
+  --saffron: #e2a04c;
+  --maroon: #d98a90;
+  --link: #aebcf2;
+  --link-line: #56649f;
+  --focus: #f0a27f;
+  --shade: 0 0 0;
+  --map-sea: #0c1026;
+  --map-land: #232a50;
+  --map-edge: #5d689d;
+  --map-river: #5f83ad;
+  --map-text: #f1e9d9;
+}
+:root[data-theme='dark'] [data-age] { --age-text: color-mix(in oklab, var(--age) 52%, #fff2dc); }
+:root[data-theme='dark'] { --age-text: #dcbf7e; }
