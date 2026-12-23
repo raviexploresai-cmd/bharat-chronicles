@@ -1,0 +1,2322 @@
+# Every source the site cites. "checked" says how the record was confirmed. See docs/SOURCES_AND_BIBLIOGRAPHY.md.
+
+# Books, papers, translations and official documents
+- id: "thapar-2002"
+  kind: "book"
+  by: "Romila Thapar"
+  title: "The Penguin History of Early India: From the Origins to AD 1300"
+  pub: "Penguin Books"
+  year: 2002
+  isbn: "978-0-14-302989-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "singh-2008"
+  kind: "book"
+  by: "Upinder Singh"
+  title: "A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century"
+  pub: "Pearson Education"
+  year: 2008
+  isbn: "978-81-317-1120-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "kulke-2016"
+  kind: "book"
+  by: "Hermann Kulke and Dietmar Rothermund"
+  title: "A History of India, 6th edition"
+  pub: "Routledge"
+  year: 2016
+  isbn: "978-1-317-24212-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "asher-talbot-2006"
+  kind: "book"
+  by: "Catherine B. Asher and Cynthia Talbot"
+  title: "India before Europe"
+  pub: "Cambridge University Press"
+  year: 2006
+  isbn: "978-0-521-80904-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "metcalf-2012"
+  kind: "book"
+  by: "Barbara D. Metcalf and Thomas R. Metcalf"
+  title: "A Concise History of Modern India, 3rd edition"
+  pub: "Cambridge University Press"
+  year: 2012
+  isbn: "978-1-107-02649-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bose-jalal-2004"
+  kind: "book"
+  by: "Sugata Bose and Ayesha Jalal"
+  title: "Modern South Asia: History, Culture, Political Economy, 2nd edition"
+  pub: "Routledge"
+  year: 2004
+  isbn: "978-0-203-71253-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bandyopadhyay-2004"
+  kind: "book"
+  by: "Sekhar Bandyopadhyay"
+  title: "From Plassey to Partition: A History of Modern India"
+  pub: "Orient Longman"
+  year: 2004
+  isbn: "978-81-250-2596-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sarkar-1989"
+  kind: "book"
+  by: "Sumit Sarkar"
+  title: "Modern India: 1885–1947"
+  pub: "Macmillan"
+  year: 1989
+  isbn: "978-1-349-19712-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "ludden-2013"
+  kind: "book"
+  by: "David Ludden"
+  title: "India and South Asia: A Short History"
+  pub: "Oneworld"
+  year: 2013
+  isbn: "978-1-78074-108-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "chandra-1989"
+  kind: "book"
+  by: "Bipan Chandra, Mridula Mukherjee, Aditya Mukherjee, K. N. Panikkar and Sucheta Mahajan"
+  title: "India’s Struggle for Independence"
+  pub: "Penguin Books"
+  year: 1989
+  isbn: "978-0-14-010781-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "markovits-2004"
+  kind: "book"
+  by: "Claude Markovits (editor)"
+  title: "A History of Modern India, 1480–1950"
+  pub: "Anthem Press"
+  year: 2004
+  isbn: "978-1-84331-004-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "stein-2010"
+  kind: "book"
+  by: "Burton Stein, edited by David Arnold"
+  title: "A History of India, 2nd edition"
+  pub: "Wiley-Blackwell"
+  year: 2010
+  isbn: "978-1-4051-9509-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "avari-2016"
+  kind: "book"
+  by: "Burjor Avari"
+  title: "India: The Ancient Past: A History of the Indian Subcontinent from c. 7000 BCE to CE 1200, 2nd edition"
+  pub: "Routledge"
+  year: 2016
+  isbn: "978-1-317-23673-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "dyson-2018"
+  kind: "book"
+  by: "Tim Dyson"
+  title: "A Population History of India: From the First Modern People to the Present Day"
+  pub: "Oxford University Press"
+  year: 2018
+  isbn: "978-0-19-882905-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "fisher-2018"
+  kind: "book"
+  by: "Michael H. Fisher"
+  title: "An Environmental History of India: From Earliest Times to the Twenty-First Century"
+  pub: "Cambridge University Press"
+  year: 2018
+  isbn: "978-1-107-11162-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "schwartzberg-1978"
+  kind: "reference"
+  by: "Joseph E. Schwartzberg (editor)"
+  title: "A Historical Atlas of South Asia"
+  pub: "University of Chicago Press"
+  year: 1978
+  isbn: "0-226-74221-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "heitzman-2008"
+  kind: "book"
+  by: "James Heitzman"
+  title: "The City in South Asia"
+  pub: "Routledge"
+  year: 2008
+  isbn: "978-1-134-28963-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "raychaudhuri-habib-1982"
+  kind: "book"
+  by: "Tapan Raychaudhuri and Irfan Habib (editors)"
+  title: "The Cambridge Economic History of India, volume 1, c. 1200–c. 1750"
+  pub: "Cambridge University Press; Orient Longman"
+  year: 1982
+  isbn: "978-81-250-2731-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "pappu-2011"
+  kind: "article"
+  by: "Shanti Pappu, Yanni Gunnell, Kumar Akhilesh and others"
+  title: "Early Pleistocene Presence of Acheulian Hominins in South India"
+  in: "Science 331 (6024), 1596–1599"
+  year: 2011
+  doi: "10.1126/science.1200183"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "akhilesh-2018"
+  kind: "article"
+  by: "Kumar Akhilesh, Shanti Pappu, Haresh M. Rajapara and others"
+  title: "Early Middle Palaeolithic culture in India around 385–172 ka reframes Out of Africa models"
+  in: "Nature 554, 97–101"
+  year: 2018
+  doi: "10.1038/nature25444"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "petraglia-allchin-2007"
+  kind: "book"
+  by: "Michael D. Petraglia and Bridget Allchin (editors)"
+  title: "The Evolution and History of Human Populations in South Asia"
+  pub: "Springer"
+  year: 2007
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "mathpal-1984"
+  kind: "book"
+  by: "Yashodhar Mathpal"
+  title: "Prehistoric Painting of Bhimbetka"
+  pub: "Abhinav Publications"
+  year: 1984
+  isbn: "978-81-7017-193-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "fuller-2006"
+  kind: "article"
+  by: "Dorian Q Fuller"
+  title: "Agricultural Origins and Frontiers in South Asia: A Working Synthesis"
+  in: "Journal of World Prehistory 20, 1–86"
+  year: 2006
+  doi: "10.1007/s10963-006-9006-8"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "coppa-2006"
+  kind: "article"
+  by: "A. Coppa, L. Bondioli, A. Cucina and others"
+  title: "Early Neolithic tradition of dentistry"
+  in: "Nature 440, 755–756"
+  year: 2006
+  doi: "10.1038/440755a"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "mutin-2025"
+  kind: "article"
+  by: "Benjamin Mutin, Antoine Zazzo, Luca Bondioli and others"
+  title: "New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley"
+  in: "Scientific Reports 15"
+  year: 2025
+  doi: "10.1038/s41598-025-92621-5"
+  checked: "PubMed record and the summary at harappa.com, 23 December 2026"
+- id: "coningham-2015"
+  kind: "book"
+  by: "Robin Coningham and Ruth Young"
+  title: "The Archaeology of South Asia: From the Indus to Asoka, c. 6500 BCE–200 CE"
+  pub: "Cambridge University Press"
+  year: 2015
+  isbn: "978-0-521-84697-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "possehl-2002"
+  kind: "book"
+  by: "Gregory L. Possehl"
+  title: "The Indus Civilization: A Contemporary Perspective"
+  pub: "AltaMira Press"
+  year: 2002
+  isbn: "978-0-7591-0172-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "wright-2010"
+  kind: "book"
+  by: "Rita P. Wright"
+  title: "The Ancient Indus: Urbanism, Economy, and Society"
+  pub: "Cambridge University Press"
+  year: 2010
+  isbn: "978-0-521-57652-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "mcintosh-2008"
+  kind: "book"
+  by: "Jane McIntosh"
+  title: "The Ancient Indus Valley: New Perspectives"
+  pub: "ABC-CLIO"
+  year: 2008
+  isbn: "978-1-57607-907-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "kenoyer-1998"
+  kind: "book"
+  by: "Jonathan Mark Kenoyer"
+  title: "Ancient Cities of the Indus Valley Civilization"
+  pub: "Oxford University Press"
+  year: 1998
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "parpola-2015"
+  kind: "book"
+  by: "Asko Parpola"
+  title: "The Roots of Hinduism: The Early Aryans and the Indus Civilization"
+  pub: "Oxford University Press"
+  year: 2015
+  isbn: "978-0-19-022693-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "farmer-2004"
+  kind: "article"
+  by: "Steve Farmer, Richard Sproat and Michael Witzel"
+  title: "The Collapse of the Indus-Script Thesis: The Myth of a Literate Harappan Civilization"
+  in: "Electronic Journal of Vedic Studies 11 (2), 19–57"
+  year: 2004
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "giosan-2012"
+  kind: "article"
+  by: "Liviu Giosan, Peter D. Clift, Mark G. Macklin and others"
+  title: "Fluvial landscapes of the Harappan civilization"
+  in: "Proceedings of the National Academy of Sciences 109 (26), E1688–E1694"
+  year: 2012
+  doi: "10.1073/pnas.1112743109"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "singh-ajit-2017"
+  kind: "article"
+  by: "Ajit Singh, Kristina J. Thomsen, Rajiv Sinha and others"
+  title: "Counter-intuitive influence of Himalayan river morphodynamics on Indus Civilisation urban settlements"
+  in: "Nature Communications 8, 1617"
+  year: 2017
+  doi: "10.1038/s41467-017-01643-9"
+  checked: "Durham, Imperial College and PubMed Central records, 23 December 2026"
+- id: "narasimhan-2019"
+  kind: "article"
+  by: "Vagheesh M. Narasimhan, Nick Patterson, Priya Moorjani and others"
+  title: "The formation of human populations in South and Central Asia"
+  in: "Science 365 (6457), eaat7487"
+  year: 2019
+  doi: "10.1126/science.aat7487"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "shinde-2019"
+  kind: "article"
+  by: "Vasant Shinde, Vagheesh M. Narasimhan, Nadin Rohland and others"
+  title: "An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers"
+  in: "Cell 179 (3), 729–735"
+  year: 2019
+  doi: "10.1016/j.cell.2019.08.048"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "marshall-1931"
+  kind: "report"
+  by: "John Marshall (editor)"
+  title: "Mohenjo-daro and the Indus Civilization"
+  pub: "Arthur Probsthain"
+  year: 1931
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "lahiri-2005"
+  kind: "book"
+  by: "Nayanjot Lahiri"
+  title: "Finding Forgotten Cities: How the Indus Civilization Was Discovered"
+  pub: "Permanent Black"
+  year: 2005
+  note: "First published 2005."
+  checked: "Library catalogue of the German Archaeological Institute (zenon.dainst.org), 23 December 2026"
+- id: "rajan-2025"
+  kind: "report"
+  by: "K. Rajan and R. Sivanantham"
+  title: "Antiquity of Iron: Recent Radiometric Dates from Tamil Nadu"
+  pub: "Tamil Nadu State Department of Archaeology"
+  year: 2025
+  url: "https://www.tamildigitallibrary.in/admin/assets/book/TVA_BOK_0065866/TVA_BOK_0065866_Antiquity_of_iron.pdf"
+  note: "A state department report. Its earliest dates have not yet been widely tested by other laboratories."
+  checked: "Tamil Digital Library copy, 23 December 2026"
+- id: "keeladi-2019"
+  kind: "report"
+  by: "Tamil Nadu State Department of Archaeology"
+  title: "Keeladi: An Urban Settlement of Sangam Age on the Banks of the River Vaigai"
+  pub: "Government of Tamil Nadu"
+  year: 2019
+  url: "https://www.tamildigitallibrary.in/admin/assets/book/TVA_BOK_0065817/TVA_BOK_0065817_Keeladi.pdf"
+  checked: "Tamil Digital Library copy, 23 December 2026"
+- id: "witzel-2001"
+  kind: "article"
+  by: "Michael Witzel"
+  title: "Autochthonous Aryans? The Evidence from Old Indian and Iranian Texts"
+  in: "Electronic Journal of Vedic Studies 7 (3)"
+  year: 2001
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "bryant-2004"
+  kind: "book"
+  by: "Edwin Bryant"
+  title: "The Quest for the Origins of Vedic Culture: The Indo-Aryan Migration Debate"
+  pub: "Oxford University Press"
+  year: 2004
+  isbn: "978-0-19-516947-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "anthony-2007"
+  kind: "book"
+  by: "David W. Anthony"
+  title: "The Horse, the Wheel, and Language"
+  pub: "Princeton University Press"
+  year: 2007
+  checked: "Publisher’s page (press.princeton.edu), 23 December 2026"
+- id: "jamison-2014"
+  kind: "primary"
+  by: "Stephanie W. Jamison and Joel P. Brereton (translators)"
+  title: "The Rigveda: The Earliest Religious Poetry of India"
+  pub: "Oxford University Press"
+  year: 2014
+  isbn: "978-0-19-937018-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "olivelle-1998"
+  kind: "primary"
+  by: "Patrick Olivelle (editor and translator)"
+  title: "The Early Upaniṣads: Annotated Text and Translation"
+  pub: "Oxford University Press"
+  year: 1998
+  isbn: "978-0-19-512435-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "olivelle-1999"
+  kind: "primary"
+  by: "Patrick Olivelle (translator)"
+  title: "Dharmasūtras: The Law Codes of Ancient India"
+  pub: "Oxford University Press"
+  year: 1999
+  isbn: "978-0-19-283882-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "olivelle-2005"
+  kind: "primary"
+  by: "Patrick Olivelle (editor and translator)"
+  title: "Manu’s Code of Law: A Critical Edition and Translation of the Mānava-Dharmaśāstra"
+  pub: "Oxford University Press"
+  year: 2005
+  isbn: "978-0-19-517146-4"
+  checked: "WorldCat and CiNii records, 23 December 2026"
+- id: "olivelle-2006"
+  kind: "book"
+  by: "Patrick Olivelle (editor)"
+  title: "Between the Empires: Society in India 300 BCE to 400 CE"
+  pub: "Oxford University Press"
+  year: 2006
+  isbn: "978-0-19-977507-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "olivelle-2013"
+  kind: "primary"
+  by: "Patrick Olivelle (translator)"
+  title: "King, Governance, and Law in Ancient India: Kauṭilya’s Arthaśāstra"
+  pub: "Oxford University Press"
+  year: 2013
+  checked: "Publisher’s page (academic.oup.com), 23 December 2026"
+- id: "olivelle-2024"
+  kind: "book"
+  by: "Patrick Olivelle"
+  title: "Ashoka: Portrait of a Philosopher King"
+  pub: "Yale University Press"
+  year: 2024
+  isbn: "978-0-300-27000-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "trautmann-2012"
+  kind: "book"
+  by: "Thomas R. Trautmann"
+  title: "Arthashastra: The Science of Wealth"
+  pub: "Penguin"
+  year: 2012
+  isbn: "978-0-670-08527-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "allchin-1995"
+  kind: "book"
+  by: "F. R. Allchin and George Erdosy"
+  title: "The Archaeology of Early Historic South Asia: The Emergence of Cities and States"
+  pub: "Cambridge University Press"
+  year: 1995
+  isbn: "978-0-521-37695-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bronkhorst-2007"
+  kind: "book"
+  by: "Johannes Bronkhorst"
+  title: "Greater Magadha: Studies in the Culture of Early India"
+  pub: "Brill"
+  year: 2007
+  isbn: "978-90-474-1965-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "brockington-1998"
+  kind: "book"
+  by: "John Brockington"
+  title: "The Sanskrit Epics"
+  pub: "Brill"
+  year: 1998
+  isbn: "978-90-04-10260-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "thapar-2012"
+  kind: "book"
+  by: "Romila Thapar"
+  title: "Aśoka and the Decline of the Mauryas, 3rd edition"
+  pub: "Oxford University Press"
+  year: 2012
+  isbn: "978-0-19-807724-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "lahiri-2015"
+  kind: "book"
+  by: "Nayanjot Lahiri"
+  title: "Ashoka in Ancient India"
+  pub: "Harvard University Press"
+  year: 2015
+  isbn: "978-0-674-05777-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "hultzsch-1925"
+  kind: "primary"
+  by: "E. Hultzsch (editor and translator)"
+  title: "Inscriptions of Asoka"
+  in: "Corpus Inscriptionum Indicarum 1"
+  pub: "Clarendon Press"
+  year: 1925
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "dhammika-1993"
+  kind: "primary"
+  by: "Ven. S. Dhammika (translator)"
+  title: "The Edicts of King Asoka: An English Rendering"
+  in: "The Wheel 386/387"
+  pub: "Buddhist Publication Society"
+  year: 1993
+  url: "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html"
+  checked: "Online edition read at accesstoinsight.org, 23 December 2026"
+- id: "salomon-1998"
+  kind: "book"
+  by: "Richard Salomon"
+  title: "Indian Epigraphy: A Guide to the Study of Inscriptions in Sanskrit, Prakrit, and the Other Indo-Aryan Languages"
+  pub: "Oxford University Press"
+  year: 1998
+  isbn: "978-0-19-535666-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "mccrindle-1877"
+  kind: "primary"
+  by: "J. W. McCrindle (translator)"
+  title: "Ancient India as Described by Megasthenes and Arrian"
+  pub: "Trübner"
+  year: 1877
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "neelis-2010"
+  kind: "book"
+  by: "Jason Neelis"
+  title: "Early Buddhist Transmission and Trade Networks"
+  pub: "Brill"
+  year: 2010
+  isbn: "978-90-04-18159-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "singh-2017"
+  kind: "book"
+  by: "Upinder Singh"
+  title: "Political Violence in Ancient India"
+  pub: "Harvard University Press"
+  year: 2017
+  isbn: "978-0-674-97527-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "gethin-1998"
+  kind: "book"
+  by: "Rupert Gethin"
+  title: "The Foundations of Buddhism"
+  pub: "Oxford University Press"
+  year: 1998
+  isbn: "978-0-19-289223-2"
+  checked: "Open Library and Austrian Academy of Sciences records, 23 December 2026"
+- id: "harvey-2013"
+  kind: "book"
+  by: "Peter Harvey"
+  title: "An Introduction to Buddhism: Teachings, History and Practices, 2nd edition"
+  pub: "Cambridge University Press"
+  year: 2013
+  isbn: "978-0-521-85942-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "fogelin-2015"
+  kind: "book"
+  by: "Lars Fogelin"
+  title: "An Archaeological History of Indian Buddhism"
+  pub: "Oxford University Press"
+  year: 2015
+  isbn: "978-0-19-994823-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "dundas-2002"
+  kind: "book"
+  by: "Paul Dundas"
+  title: "The Jains, 2nd edition"
+  pub: "Routledge"
+  year: 2002
+  isbn: "978-0-415-26605-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "basham-1951"
+  kind: "book"
+  by: "A. L. Basham"
+  title: "History and Doctrines of the Ājīvikas"
+  pub: "Luzac; reprinted by Motilal Banarsidass"
+  year: 1951
+  isbn: "978-81-208-1204-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "flood-1996"
+  kind: "book"
+  by: "Gavin Flood"
+  title: "An Introduction to Hinduism"
+  pub: "Cambridge University Press"
+  year: 1996
+  isbn: "978-0-521-43878-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "flood-2003"
+  kind: "book"
+  by: "Gavin Flood (editor)"
+  title: "The Blackwell Companion to Hinduism"
+  pub: "Blackwell"
+  year: 2003
+  isbn: "978-0-631-21535-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "doniger-2009"
+  kind: "book"
+  by: "Wendy Doniger"
+  title: "The Hindus: An Alternative History"
+  pub: "Penguin Press"
+  year: 2009
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "falk-2001"
+  kind: "article"
+  by: "Harry Falk"
+  title: "The yuga of Sphujiddhvaja and the era of the Kuṣāṇas"
+  in: "Silk Road Art and Archaeology 7, 121–136"
+  year: 2001
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "sims-williams-1996"
+  kind: "article"
+  by: "Nicholas Sims-Williams and Joe Cribb"
+  title: "A New Bactrian Inscription of Kanishka the Great"
+  in: "Silk Road Art and Archaeology 4, 75–142"
+  year: 1996
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "casson-1989"
+  kind: "primary"
+  by: "Lionel Casson (editor and translator)"
+  title: "The Periplus Maris Erythraei: Text with Introduction, Translation, and Commentary"
+  pub: "Princeton University Press"
+  year: 1989
+  checked: "Publisher’s page (press.princeton.edu), 23 December 2026"
+- id: "tomber-2008"
+  kind: "book"
+  by: "Roberta Tomber"
+  title: "Indo-Roman Trade: From Pots to Pepper"
+  pub: "Duckworth"
+  year: 2008
+  isbn: "978-0-7156-3696-1"
+  checked: "Reviews in the Journal of Roman Archaeology and Antiquity, 23 December 2026"
+- id: "quintanilla-2007"
+  kind: "book"
+  by: "Sonya Rhie Quintanilla"
+  title: "History of Early Stone Sculpture at Mathura, ca. 150 BCE–100 CE"
+  pub: "Brill"
+  year: 2007
+  isbn: "978-90-04-15537-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "errington-1992"
+  kind: "book"
+  by: "Elizabeth Errington and Joe Cribb (editors)"
+  title: "The Crossroads of Asia: Transformation in Image and Symbol"
+  pub: "Ancient India and Iran Trust"
+  year: 1992
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "shimada-2012"
+  kind: "book"
+  by: "Akira Shimada"
+  title: "Early Buddhist Architecture in Context: The Great Stūpa at Amarāvatī"
+  pub: "Brill"
+  year: 2012
+  isbn: "978-90-04-23326-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "fleet-1888"
+  kind: "primary"
+  by: "John Faithfull Fleet (editor and translator)"
+  title: "Inscriptions of the Early Gupta Kings and Their Successors"
+  in: "Corpus Inscriptionum Indicarum 3"
+  pub: "Superintendent of Government Printing"
+  year: 1888
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "agrawal-1989"
+  kind: "book"
+  by: "Ashvini Agrawal"
+  title: "Rise and Fall of the Imperial Guptas"
+  pub: "Motilal Banarsidass"
+  year: 1989
+  isbn: "978-81-208-0592-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bakker-1997"
+  kind: "book"
+  by: "Hans Bakker"
+  title: "The Vākāṭakas: An Essay in Hindu Iconology"
+  pub: "Egbert Forsten"
+  year: 1997
+  isbn: "90-6980-100-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bakker-2020"
+  kind: "book"
+  by: "Hans T. Bakker"
+  title: "The Alkhan: A Hunnic People in South Asia"
+  pub: "Barkhuis"
+  year: 2020
+  isbn: "978-94-93194-00-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "spink-2005"
+  kind: "book"
+  by: "Walter M. Spink"
+  title: "Ajanta: History and Development, volume 1: The End of the Golden Age"
+  pub: "Brill"
+  year: 2005
+  isbn: "90-04-14832-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "legge-1886"
+  kind: "primary"
+  by: "James Legge (translator)"
+  title: "A Record of Buddhistic Kingdoms: Being an Account by the Chinese Monk Fa-hien"
+  pub: "Clarendon Press"
+  year: 1886
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "beal-1884"
+  kind: "primary"
+  by: "Samuel Beal (translator)"
+  title: "Si-Yu-Ki: Buddhist Records of the Western World"
+  pub: "Trübner; reprinted by Motilal Banarsidass"
+  year: 1884
+  isbn: "978-81-208-1107-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "hart-1999"
+  kind: "primary"
+  by: "George L. Hart and Hank Heifetz (translators)"
+  title: "The Four Hundred Songs of War and Wisdom: The Puṟanāṉūṟu"
+  pub: "Columbia University Press"
+  year: 1999
+  isbn: "978-0-231-11562-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "zvelebil-1973"
+  kind: "book"
+  by: "Kamil Zvelebil"
+  title: "The Smile of Murugan: On Tamil Literature of South India"
+  pub: "Brill"
+  year: 1973
+  isbn: "978-90-04-03591-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "plofker-2009"
+  kind: "book"
+  by: "Kim Plofker"
+  title: "Mathematics in India"
+  pub: "Princeton University Press"
+  year: 2009
+  isbn: "978-0-691-12067-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "plofker-2017"
+  kind: "article"
+  by: "Kim Plofker, Agathe Keller, Takao Hayashi, Clemency Montelle and Dominik Wujastyk"
+  title: "The Bakhshālī Manuscript: A Response to the Bodleian Library’s Radiocarbon Dating"
+  in: "History of Science in South Asia 5 (1), 134–150"
+  year: 2017
+  doi: "10.18732/H2XT07"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "joseph-2011"
+  kind: "book"
+  by: "George Gheverghese Joseph"
+  title: "The Crest of the Peacock: Non-European Roots of Mathematics, 3rd edition"
+  pub: "Princeton University Press"
+  year: 2010
+  isbn: "978-0-691-13526-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "selin-2008"
+  kind: "reference"
+  by: "Helaine Selin (editor)"
+  title: "Encyclopaedia of the History of Science, Technology, and Medicine in Non-Western Cultures, 2nd edition"
+  pub: "Springer"
+  year: 2008
+  isbn: "978-1-4020-4559-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "wujastyk-2003"
+  kind: "primary"
+  by: "Dominik Wujastyk (translator)"
+  title: "The Roots of Ayurveda: Selections from Sanskrit Medical Writings"
+  pub: "Penguin Books"
+  year: 2003
+  isbn: "978-0-14-044824-5"
+  checked: "WorldCat and CiNii records, 23 December 2026"
+- id: "balasubramaniam-2005"
+  kind: "book"
+  by: "R. Balasubramaniam"
+  title: "Story of the Delhi Iron Pillar"
+  pub: "Foundation Books"
+  year: 2005
+  isbn: "978-81-7596-278-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "livingston-2002"
+  kind: "book"
+  by: "Morna Livingston"
+  title: "Steps to Water: The Ancient Stepwells of India"
+  pub: "Princeton Architectural Press"
+  year: 2002
+  isbn: "1-56898-324-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "chattopadhyaya-1994"
+  kind: "book"
+  by: "Brajadulal Chattopadhyaya"
+  title: "The Making of Early Medieval India"
+  pub: "Oxford University Press"
+  year: 1994
+  isbn: "0-19-564076-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sharma-1965"
+  kind: "book"
+  by: "Ram Sharan Sharma"
+  title: "Indian Feudalism: c. 300–1200"
+  pub: "University of Calcutta"
+  year: 1965
+  checked: "Reviews in the Journal of Asian Studies and the Bulletin of SOAS, 23 December 2026"
+- id: "pollock-2006"
+  kind: "book"
+  by: "Sheldon Pollock"
+  title: "The Language of the Gods in the World of Men"
+  pub: "University of California Press"
+  year: 2006
+  isbn: "978-0-520-26003-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sastri-1976"
+  kind: "book"
+  by: "K. A. Nilakanta Sastri"
+  title: "A History of South India, 4th edition"
+  pub: "Oxford University Press"
+  year: 1976
+  isbn: "978-0-19-560686-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "karashima-2014"
+  kind: "book"
+  by: "Noboru Karashima (editor)"
+  title: "A Concise History of South India: Issues and Interpretations"
+  pub: "Oxford University Press"
+  year: 2014
+  isbn: "978-0-19-809977-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "kulke-2009"
+  kind: "book"
+  by: "Hermann Kulke, K. Kesavapany and Vijay Sakhuja (editors)"
+  title: "Nagapattinam to Suvarnadwipa: Reflections on the Chola Naval Expeditions to Southeast Asia"
+  pub: "Institute of Southeast Asian Studies"
+  year: 2009
+  isbn: "978-981-230-937-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "dehejia-1990"
+  kind: "book"
+  by: "Vidya Dehejia"
+  title: "Art of the Imperial Cholas"
+  pub: "Columbia University Press"
+  year: 1990
+  isbn: "978-0-231-51524-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "orr-2000"
+  kind: "book"
+  by: "Leslie C. Orr"
+  title: "Donors, Devotees, and Daughters of God: Temple Women in Medieval Tamilnadu"
+  pub: "Oxford University Press"
+  year: 2000
+  isbn: "978-0-19-509962-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "talbot-2001"
+  kind: "book"
+  by: "Cynthia Talbot"
+  title: "Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra"
+  pub: "Oxford University Press"
+  year: 2001
+  isbn: "978-0-19-803123-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "narayanan-2013"
+  kind: "book"
+  by: "M. G. S. Narayanan"
+  title: "Perumāḷs of Kerala, new edition"
+  pub: "CosmoBooks"
+  year: 2013
+  isbn: "978-81-88765-07-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "stein-rajatarangini"
+  kind: "primary"
+  by: "M. A. Stein (translator)"
+  title: "Kalhaṇa’s Rājataraṅgiṇī: A Chronicle of the Kings of Kaśmīr"
+  pub: "Constable, 1900; reprinted by Motilal Banarsidass"
+  year: 1989
+  isbn: "978-81-208-0370-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sachau-1888"
+  kind: "primary"
+  by: "Edward C. Sachau (translator)"
+  title: "Alberuni’s India"
+  pub: "Trübner"
+  year: 1888
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "wink-1991"
+  kind: "book"
+  by: "André Wink"
+  title: "Al-Hind: The Making of the Indo-Islamic World, volume 1"
+  pub: "Brill"
+  year: 1991
+  isbn: "978-90-04-09249-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "wink-1997"
+  kind: "book"
+  by: "André Wink"
+  title: "Al-Hind: The Making of the Indo-Islamic World, volume 2: The Slave Kings and the Islamic Conquest"
+  pub: "Brill"
+  year: 1997
+  isbn: "90-04-10236-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "maclean-1989"
+  kind: "book"
+  by: "Derryl N. MacLean"
+  title: "Religion and Society in Arab Sind"
+  pub: "Brill"
+  year: 1989
+  isbn: "978-90-04-08551-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "flood-2009"
+  kind: "book"
+  by: "Finbarr B. Flood"
+  title: "Objects of Translation: Material Culture and Medieval “Hindu–Muslim” Encounter"
+  pub: "Princeton University Press"
+  year: 2009
+  isbn: "978-0-691-18074-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "hooja-2006"
+  kind: "book"
+  by: "Rima Hooja"
+  title: "A History of Rajasthan"
+  pub: "Rupa"
+  year: 2006
+  isbn: "978-81-291-1501-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "verardi-2011"
+  kind: "book"
+  by: "Giovanni Verardi"
+  title: "Hardships and Downfall of Buddhism in India"
+  pub: "Manohar"
+  year: 2011
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "jackson-1999"
+  kind: "book"
+  by: "Peter Jackson"
+  title: "The Delhi Sultanate: A Political and Military History"
+  pub: "Cambridge University Press"
+  year: 1999
+  isbn: "978-0-521-54329-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "eaton-2019"
+  kind: "book"
+  by: "Richard M. Eaton"
+  title: "India in the Persianate Age, 1000–1765"
+  pub: "University of California Press"
+  year: 2019
+  isbn: "978-0-520-32512-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "eaton-2005"
+  kind: "book"
+  by: "Richard M. Eaton"
+  title: "A Social History of the Deccan, 1300–1761: Eight Indian Lives"
+  pub: "Cambridge University Press"
+  year: 2005
+  isbn: "978-0-521-25484-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "eaton-1993"
+  kind: "book"
+  by: "Richard M. Eaton"
+  title: "The Rise of Islam and the Bengal Frontier, 1204–1760"
+  pub: "University of California Press"
+  year: 1993
+  isbn: "978-0-520-20507-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "eaton-wagoner-2014"
+  kind: "book"
+  by: "Richard M. Eaton and Phillip B. Wagoner"
+  title: "Power, Memory, Architecture: Contested Sites on India’s Deccan Plateau, 1300–1600"
+  pub: "Oxford University Press"
+  year: 2014
+  isbn: "978-0-19-947769-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "wagoner-1996"
+  kind: "article"
+  by: "Phillip B. Wagoner"
+  title: "“Sultan among Hindu Kings”: Dress, Titles, and the Islamicization of Hindu Culture at Vijayanagara"
+  in: "Journal of Asian Studies 55 (4), 851–880"
+  year: 1996
+  doi: "10.2307/2646526"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "stein-1989"
+  kind: "book"
+  by: "Burton Stein"
+  title: "Vijayanagara"
+  in: "The New Cambridge History of India I.2"
+  pub: "Cambridge University Press"
+  year: 1989
+  isbn: "978-0-521-26693-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sewell-1900"
+  kind: "primary"
+  by: "Robert Sewell"
+  title: "A Forgotten Empire (Vijayanagar), with the chronicles of Domingo Paes and Fernão Nuniz"
+  pub: "Swan Sonnenschein"
+  year: 1900
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "habib-2011"
+  kind: "book"
+  by: "Irfan Habib"
+  title: "Economic History of Medieval India, 1200–1500"
+  pub: "Pearson Education"
+  year: 2011
+  isbn: "978-81-317-2791-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "malik-2008"
+  kind: "book"
+  by: "Jamal Malik"
+  title: "Islam in South Asia: A Short History"
+  pub: "Brill"
+  year: 2008
+  isbn: "978-90-04-16859-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "green-2012"
+  kind: "book"
+  by: "Nile Green"
+  title: "Sufism: A Global History"
+  pub: "Wiley-Blackwell"
+  year: 2012
+  isbn: "978-1-4051-5765-0"
+  checked: "Wiley and Cambridge review records, 23 December 2026"
+- id: "digby-2014"
+  kind: "chapter"
+  by: "Simon Digby"
+  title: "After Timur Left: North India in the Fifteenth Century"
+  in: "After Timur Left"
+  pub: "Oxford University Press"
+  year: 2014
+  isbn: "978-0-19-945066-4"
+  doi: "10.1093/acprof:oso/9780199450664.003.0002"
+  checked: "Author, title and DOI matched against published reference lists, 23 December 2026"
+- id: "gibb-ibn-battuta"
+  kind: "primary"
+  by: "H. A. R. Gibb (translator)"
+  title: "The Travels of Ibn Battuta, A.D. 1325–1354"
+  pub: "Hakluyt Society"
+  year: "1958–1971"
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "hawley-2015"
+  kind: "book"
+  by: "John Stratton Hawley"
+  title: "A Storm of Songs: India and the Idea of the Bhakti Movement"
+  pub: "Harvard University Press"
+  year: 2015
+  isbn: "978-0-674-18746-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "lorenzen-1995"
+  kind: "book"
+  by: "David N. Lorenzen (editor)"
+  title: "Bhakti Religion in North India: Community Identity and Political Action"
+  pub: "State University of New York Press"
+  year: 1995
+  isbn: "978-0-7914-2025-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "mann-2001"
+  kind: "book"
+  by: "Gurinder Singh Mann"
+  title: "The Making of Sikh Scripture"
+  pub: "Oxford University Press"
+  year: 2001
+  isbn: "978-0-19-513024-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "fenech-2014"
+  kind: "reference"
+  by: "Louis E. Fenech and W. H. McLeod"
+  title: "Historical Dictionary of Sikhism, 3rd edition"
+  pub: "Rowman & Littlefield"
+  year: 2014
+  isbn: "978-1-4422-3601-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "singh-fenech-2014"
+  kind: "reference"
+  by: "Pashaura Singh and Louis E. Fenech (editors)"
+  title: "The Oxford Handbook of Sikh Studies"
+  pub: "Oxford University Press"
+  year: 2014
+  isbn: "978-0-19-969930-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "grewal-1998"
+  kind: "book"
+  by: "J. S. Grewal"
+  title: "The Sikhs of the Punjab, revised edition"
+  in: "The New Cambridge History of India II.3"
+  pub: "Cambridge University Press"
+  year: 1998
+  isbn: "978-0-521-63764-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "oberoi-1994"
+  kind: "book"
+  by: "Harjot Oberoi"
+  title: "The Construction of Religious Boundaries: Culture, Identity, and Diversity in the Sikh Tradition"
+  pub: "University of Chicago Press"
+  year: 1994
+  isbn: "978-0-226-61593-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "richards-1993"
+  kind: "book"
+  by: "John F. Richards"
+  title: "The Mughal Empire"
+  in: "The New Cambridge History of India I.5"
+  pub: "Cambridge University Press"
+  year: 1993
+  isbn: "978-0-521-56603-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "habib-1963"
+  kind: "book"
+  by: "Irfan Habib"
+  title: "The Agrarian System of Mughal India, 1556–1707, 3rd edition"
+  pub: "Oxford University Press"
+  year: 2014
+  isbn: "978-0-19-807742-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "moosvi-2008"
+  kind: "book"
+  by: "Shireen Moosvi"
+  title: "People, Taxation, and Trade in Mughal India"
+  pub: "Oxford University Press"
+  year: 2008
+  isbn: "978-0-19-569315-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "dale-2004"
+  kind: "book"
+  by: "Stephen F. Dale"
+  title: "The Garden of the Eight Paradises: Bābur and the Culture of Empire"
+  pub: "Brill"
+  year: 2004
+  isbn: "90-04-13707-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "thackston-2002"
+  kind: "primary"
+  by: "Wheeler M. Thackston (translator)"
+  title: "The Baburnama: Memoirs of Babur, Prince and Emperor"
+  pub: "Modern Library"
+  year: 2002
+  isbn: "0-375-76137-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "akbarnama-beveridge"
+  kind: "primary"
+  by: "Abu’l-Fazl, translated by H. Beveridge"
+  title: "The Akbarnama of Abu’l-Fazl"
+  pub: "Asiatic Society of Bengal"
+  year: "1902–1939"
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "thackston-1999"
+  kind: "primary"
+  by: "Wheeler M. Thackston (translator)"
+  title: "The Jahangirnama: Memoirs of Jahangir, Emperor of India"
+  pub: "Oxford University Press"
+  year: 1999
+  isbn: "978-0-19-512718-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bernier"
+  kind: "primary"
+  by: "François Bernier"
+  title: "Travels in the Mogul Empire, AD 1656–1668"
+  pub: "reprinted by Asian Educational Services"
+  year: 1996
+  isbn: "81-206-1169-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "findly-1993"
+  kind: "book"
+  by: "Ellison Banks Findly"
+  title: "Nur Jahan: Empress of Mughal India"
+  pub: "Oxford University Press"
+  year: 1993
+  isbn: "978-0-19-507488-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "lal-2005"
+  kind: "book"
+  by: "Ruby Lal"
+  title: "Domesticity and Power in the Early Mughal World"
+  pub: "Cambridge University Press"
+  year: 2005
+  isbn: "978-0-521-85022-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "faruqui-2012"
+  kind: "book"
+  by: "Munis D. Faruqui"
+  title: "The Princes of the Mughal Empire, 1504–1719"
+  pub: "Cambridge University Press"
+  year: 2012
+  isbn: "978-1-107-02217-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "truschke-2017"
+  kind: "book"
+  by: "Audrey Truschke"
+  title: "Aurangzeb: The Life and Legacy of India’s Most Controversial King"
+  pub: "Stanford University Press"
+  year: 2017
+  isbn: "978-1-5036-0259-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "truschke-2016"
+  kind: "book"
+  by: "Audrey Truschke"
+  title: "Culture of Encounters: Sanskrit at the Mughal Court"
+  pub: "Columbia University Press"
+  year: 2016
+  isbn: "978-0-231-17362-9"
+  checked: "Review in the International Journal of Middle East Studies, 23 December 2026"
+- id: "moin-2012"
+  kind: "book"
+  by: "A. Azfar Moin"
+  title: "The Millennial Sovereign: Sacred Kingship and Sainthood in Islam"
+  pub: "Columbia University Press"
+  year: 2012
+  isbn: "978-0-231-16037-7"
+  checked: "Review in the International Journal of Middle East Studies, 23 December 2026"
+- id: "schimmel-2004"
+  kind: "book"
+  by: "Annemarie Schimmel"
+  title: "The Empire of the Great Mughals: History, Art and Culture"
+  pub: "Reaktion Books"
+  year: 2004
+  isbn: "978-1-86189-185-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "koch-2006"
+  kind: "book"
+  by: "Ebba Koch"
+  title: "The Complete Taj Mahal and the Riverfront Gardens of Agra"
+  pub: "Thames & Hudson"
+  year: 2006
+  isbn: "978-0-500-34209-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "asher-1992"
+  kind: "book"
+  by: "Catherine B. Asher"
+  title: "Architecture of Mughal India"
+  in: "The New Cambridge History of India I.4"
+  pub: "Cambridge University Press"
+  year: 1992
+  isbn: "978-0-521-26728-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "michell-1999"
+  kind: "book"
+  by: "George Michell and Mark Zebrowski"
+  title: "Architecture and Art of the Deccan Sultanates"
+  in: "The New Cambridge History of India I.7"
+  pub: "Cambridge University Press"
+  year: 1999
+  isbn: "0-521-56321-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "michell-1995"
+  kind: "book"
+  by: "George Michell"
+  title: "Architecture and Art of Southern India: Vijayanagara and the Successor States"
+  in: "The New Cambridge History of India I.6"
+  pub: "Cambridge University Press"
+  year: 1995
+  isbn: "0-521-44110-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "michell-1977"
+  kind: "book"
+  by: "George Michell"
+  title: "The Hindu Temple: An Introduction to Its Meaning and Forms"
+  pub: "University of Chicago Press"
+  year: 1977
+  isbn: "978-0-226-53230-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "hardy-2007"
+  kind: "book"
+  by: "Adam Hardy"
+  title: "The Temple Architecture of India"
+  pub: "Wiley"
+  year: 2007
+  isbn: "978-0-470-02827-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "harle-1994"
+  kind: "book"
+  by: "J. C. Harle"
+  title: "The Art and Architecture of the Indian Subcontinent, 2nd edition"
+  pub: "Yale University Press"
+  year: 1994
+  isbn: "978-0-300-06217-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "huntington-1985"
+  kind: "book"
+  by: "Susan L. Huntington, with John C. Huntington"
+  title: "The Art of Ancient India: Buddhist, Hindu, Jain"
+  pub: "Weatherhill"
+  year: 1985
+  isbn: "0-8348-0183-3"
+  checked: "CiNii and Princeton University Art Museum bibliography, 23 December 2026"
+- id: "beach-1992"
+  kind: "book"
+  by: "Milo Cleveland Beach"
+  title: "Mughal and Rajput Painting"
+  in: "The New Cambridge History of India I.3"
+  pub: "Cambridge University Press"
+  year: 1992
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "welch-1985"
+  kind: "book"
+  by: "Stuart Cary Welch"
+  title: "India: Art and Culture, 1300–1900"
+  pub: "The Metropolitan Museum of Art"
+  year: 1985
+  isbn: "978-0-03-006114-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "kossak-1997"
+  kind: "book"
+  by: "Steven Kossak"
+  title: "Indian Court Painting, 16th–19th Century"
+  pub: "The Metropolitan Museum of Art"
+  year: 1997
+  isbn: "978-1-58839-590-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "mitter-1994"
+  kind: "book"
+  by: "Partha Mitter"
+  title: "Art and Nationalism in Colonial India, 1850–1922"
+  pub: "Cambridge University Press"
+  year: 1994
+  isbn: "978-0-521-44354-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sreenivasan-2007"
+  kind: "book"
+  by: "Ramya Sreenivasan"
+  title: "The Many Lives of a Rajput Queen: Heroic Pasts in India, c. 1500–1900"
+  pub: "University of Washington Press"
+  year: 2007
+  isbn: "978-0-295-99785-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "kolff-1990"
+  kind: "book"
+  by: "Dirk H. A. Kolff"
+  title: "Naukar, Rajput and Sepoy: The Ethnohistory of the Military Labour Market in Hindustan, 1450–1850"
+  pub: "Cambridge University Press"
+  year: 1990
+  isbn: "978-0-521-52305-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "roy-2004"
+  kind: "book"
+  by: "Kaushik Roy"
+  title: "India’s Historic Battles: From Alexander the Great to Kargil"
+  pub: "Permanent Black"
+  year: 2004
+  isbn: "978-81-7824-109-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "gordon-1993"
+  kind: "book"
+  by: "Stewart Gordon"
+  title: "The Marathas 1600–1818"
+  in: "The New Cambridge History of India II.4"
+  pub: "Cambridge University Press"
+  year: 1993
+  isbn: "978-0-521-03316-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "laine-2003"
+  kind: "book"
+  by: "James W. Laine"
+  title: "Shivaji: Hindu King in Islamic India"
+  pub: "Oxford University Press"
+  year: 2003
+  isbn: "978-0-19-972643-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "axworthy-2006"
+  kind: "book"
+  by: "Michael Axworthy"
+  title: "The Sword of Persia: Nader Shah, from Tribal Warrior to Conquering Tyrant"
+  pub: "I. B. Tauris"
+  year: 2006
+  checked: "WorldCat and CiNii records, 23 December 2026"
+- id: "gommans-1995"
+  kind: "book"
+  by: "Jos J. L. Gommans"
+  title: "The Rise of the Indo-Afghan Empire, c. 1710–1780"
+  pub: "Brill"
+  year: 1995
+  isbn: "978-90-04-10109-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "lafont-2002"
+  kind: "book"
+  by: "Jean-Marie Lafont"
+  title: "Maharaja Ranjit Singh: Lord of the Five Rivers"
+  pub: "Oxford University Press"
+  year: 2002
+  isbn: "978-0-19-566111-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "atwal-2020"
+  kind: "book"
+  by: "Priya Atwal"
+  title: "Royals and Rebels: The Rise and Fall of the Sikh Empire"
+  pub: "Hurst; Oxford University Press"
+  year: 2020
+  isbn: "978-0-19-754831-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "brittlebank-2016"
+  kind: "book"
+  by: "Kate Brittlebank"
+  title: "Tiger: The Life of Tipu Sultan"
+  pub: "Claritas Books"
+  year: 2022
+  isbn: "978-1-905837-87-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "subrahmanyam-1997"
+  kind: "book"
+  by: "Sanjay Subrahmanyam"
+  title: "The Career and Legend of Vasco da Gama"
+  pub: "Cambridge University Press"
+  year: 1997
+  isbn: "978-0-521-47072-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "subrahmanyam-2012"
+  kind: "book"
+  by: "Sanjay Subrahmanyam"
+  title: "The Portuguese Empire in Asia, 1500–1700, 2nd edition"
+  pub: "Wiley-Blackwell"
+  year: 2012
+  isbn: "978-1-118-27402-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "pearson-1987"
+  kind: "book"
+  by: "M. N. Pearson"
+  title: "The Portuguese in India"
+  in: "The New Cambridge History of India I.1"
+  pub: "Cambridge University Press"
+  year: 1987
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "prakash-1998"
+  kind: "book"
+  by: "Om Prakash"
+  title: "European Commercial Enterprise in Pre-Colonial India"
+  in: "The New Cambridge History of India II.5"
+  pub: "Cambridge University Press"
+  year: 1998
+  isbn: "978-0-521-25758-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "chaudhuri-1985"
+  kind: "book"
+  by: "K. N. Chaudhuri"
+  title: "Trade and Civilisation in the Indian Ocean"
+  pub: "Cambridge University Press"
+  year: 1985
+  isbn: "978-0-521-28542-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "parthasarathi-2011"
+  kind: "book"
+  by: "Prasannan Parthasarathi"
+  title: "Why Europe Grew Rich and Asia Did Not: Global Economic Divergence, 1600–1850"
+  pub: "Cambridge University Press"
+  year: 2011
+  isbn: "978-1-139-49889-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "marshall-1987"
+  kind: "book"
+  by: "P. J. Marshall"
+  title: "Bengal: The British Bridgehead: Eastern India 1740–1828"
+  in: "The New Cambridge History of India II.2"
+  pub: "Cambridge University Press"
+  year: 1987
+  isbn: "978-0-521-02822-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bayly-1988"
+  kind: "book"
+  by: "C. A. Bayly"
+  title: "Indian Society and the Making of the British Empire"
+  in: "The New Cambridge History of India II.1"
+  pub: "Cambridge University Press"
+  year: 1988
+  isbn: "978-0-521-38650-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bayly-1983"
+  kind: "book"
+  by: "C. A. Bayly"
+  title: "Rulers, Townsmen and Bazaars: North Indian Society in the Age of British Expansion, 1770–1870"
+  pub: "Cambridge University Press"
+  year: 1983
+  isbn: "978-0-521-31054-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "bayly-1996"
+  kind: "book"
+  by: "C. A. Bayly"
+  title: "Empire and Information: Intelligence Gathering and Social Communication in India, 1780–1870"
+  pub: "Cambridge University Press"
+  year: 1996
+  isbn: "0-521-57085-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "alam-2013"
+  kind: "book"
+  by: "Muzaffar Alam"
+  title: "The Crisis of Empire in Mughal North India: Awadh and the Punjab, 1707–48, 2nd edition"
+  pub: "Oxford University Press"
+  year: 2013
+  isbn: "978-0-19-807741-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "dalrymple-2019"
+  kind: "book"
+  by: "William Dalrymple"
+  title: "The Anarchy: The Relentless Rise of the East India Company"
+  pub: "Bloomsbury"
+  year: 2019
+  isbn: "978-1-63557-395-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "dalrymple-2007"
+  kind: "book"
+  by: "William Dalrymple"
+  title: "The Last Mughal: The Fall of a Dynasty, Delhi, 1857"
+  pub: "Penguin Books"
+  year: 2007
+  isbn: "978-0-14-310243-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "cooper-2003"
+  kind: "book"
+  by: "Randolf G. S. Cooper"
+  title: "The Anglo-Maratha Campaigns and the Contest for India"
+  pub: "Cambridge University Press"
+  year: 2003
+  isbn: "0-521-82444-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "cohn-1996"
+  kind: "book"
+  by: "Bernard S. Cohn"
+  title: "Colonialism and Its Forms of Knowledge: The British in India"
+  pub: "Princeton University Press"
+  year: 1996
+  isbn: "978-1-4008-4432-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "edney-1997"
+  kind: "book"
+  by: "Matthew H. Edney"
+  title: "Mapping an Empire: The Geographical Construction of British India, 1765–1843"
+  pub: "University of Chicago Press"
+  year: 1997
+  isbn: "0-226-18487-0"
+  checked: "Publisher’s page (press.uchicago.edu), 23 December 2026"
+- id: "dirks-2001"
+  kind: "book"
+  by: "Nicholas B. Dirks"
+  title: "Castes of Mind: Colonialism and the Making of Modern India"
+  pub: "Princeton University Press"
+  year: 2001
+  isbn: "978-0-691-08895-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "guha-2013"
+  kind: "book"
+  by: "Sumit Guha"
+  title: "Beyond Caste: Identity and Power in South Asia, Past and Present"
+  pub: "Permanent Black"
+  year: 2016
+  isbn: "978-81-7824-513-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "wagner-2010"
+  kind: "book"
+  by: "Kim A. Wagner"
+  title: "The Great Fear of 1857: Rumours, Conspiracies and the Making of the Indian Uprising"
+  pub: "Peter Lang"
+  year: 2010
+  isbn: "978-1-906165-27-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "stokes-1986"
+  kind: "book"
+  by: "Eric Stokes, edited by C. A. Bayly"
+  title: "The Peasant Armed: The Indian Revolt of 1857"
+  pub: "Clarendon Press"
+  year: 1986
+  isbn: "978-0-19-821570-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "guha-1983"
+  kind: "book"
+  by: "Ranajit Guha"
+  title: "Elementary Aspects of Peasant Insurgency in Colonial India"
+  pub: "Oxford University Press"
+  year: 1983
+  checked: "Duke University Press and Open Library records, 23 December 2026"
+- id: "sarkar-1973"
+  kind: "book"
+  by: "Sumit Sarkar"
+  title: "The Swadeshi Movement in Bengal, 1903–1908"
+  pub: "People’s Publishing House"
+  year: 1973
+  checked: "CiNii record, 23 December 2026"
+- id: "davis-2001"
+  kind: "book"
+  by: "Mike Davis"
+  title: "Late Victorian Holocausts: El Niño Famines and the Making of the Third World"
+  pub: "Verso"
+  year: 2001
+  isbn: "1-85984-739-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sen-1981"
+  kind: "book"
+  by: "Amartya Sen"
+  title: "Poverty and Famines: An Essay on Entitlement and Deprivation"
+  pub: "Oxford University Press"
+  year: 1981
+  isbn: "978-0-19-828463-5"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "mukherjee-2015"
+  kind: "book"
+  by: "Janam Mukherjee"
+  title: "Hungry Bengal: War, Famine and the End of Empire"
+  pub: "Oxford University Press"
+  year: 2015
+  isbn: "978-0-19-020988-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "roy-2020"
+  kind: "book"
+  by: "Tirthankar Roy"
+  title: "The Economic History of India, 1857–2010, 4th edition"
+  pub: "Oxford University Press"
+  year: 2020
+  isbn: "978-0-19-012829-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "tinker-1974"
+  kind: "book"
+  by: "Hugh Tinker"
+  title: "A New System of Slavery: The Export of Indian Labour Overseas, 1830–1920"
+  pub: "Oxford University Press"
+  year: 1974
+  isbn: "978-0-19-560349-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "kerr-2007"
+  kind: "book"
+  by: "Ian J. Kerr"
+  title: "Engines of Change: The Railroads That Made India"
+  pub: "Praeger"
+  year: 2007
+  isbn: "978-0-275-98564-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "brown-1991"
+  kind: "book"
+  by: "Judith M. Brown"
+  title: "Gandhi: Prisoner of Hope"
+  pub: "Yale University Press"
+  year: 1991
+  isbn: "978-0-300-05125-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "brown-1974"
+  kind: "book"
+  by: "Judith M. Brown"
+  title: "Gandhi’s Rise to Power: Indian Politics 1915–1922"
+  pub: "Cambridge University Press"
+  year: 1974
+  isbn: "978-0-521-09873-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "guha-gandhi-2014"
+  kind: "book"
+  by: "Ramachandra Guha"
+  title: "Gandhi before India"
+  pub: "Alfred A. Knopf"
+  year: 2014
+  isbn: "978-0-385-53229-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "hardiman-2003"
+  kind: "book"
+  by: "David Hardiman"
+  title: "Gandhi in His Time and Ours"
+  pub: "Columbia University Press"
+  year: 2003
+  isbn: "978-0-231-13114-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "weber-1997"
+  kind: "book"
+  by: "Thomas Weber"
+  title: "On the Salt March: The Historiography of Gandhi’s March to Dandi"
+  pub: "HarperCollins India"
+  year: 1997
+  isbn: "978-81-7223-263-4"
+  checked: "CiNii and Open Library records, 23 December 2026"
+- id: "forbes-1996"
+  kind: "book"
+  by: "Geraldine Forbes"
+  title: "Women in Modern India"
+  in: "The New Cambridge History of India IV.2"
+  pub: "Cambridge University Press"
+  year: 1996
+  isbn: "978-0-521-61240-1"
+  checked: "CiNii, Open Library and Journal of Asian Studies records, 23 December 2026"
+- id: "kumar-1993"
+  kind: "book"
+  by: "Radha Kumar"
+  title: "The History of Doing: An Illustrated Account of Movements for Women’s Rights and Feminism in India, 1800–1990"
+  pub: "Kali for Women; Zubaan"
+  year: 1993
+  isbn: "978-81-85107-76-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "ohanlon-2002"
+  kind: "book"
+  by: "Rosalind O’Hanlon"
+  title: "Caste, Conflict and Ideology: Mahatma Jotirao Phule and Low Caste Protest in Nineteenth-Century Western India"
+  pub: "Cambridge University Press"
+  year: 2002
+  isbn: "978-0-521-52308-0"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "omvedt-1994"
+  kind: "book"
+  by: "Gail Omvedt"
+  title: "Dalits and the Democratic Revolution: Dr Ambedkar and the Dalit Movement in Colonial India"
+  pub: "SAGE"
+  year: 1994
+  isbn: "978-81-321-1983-8"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "jaffrelot-2005"
+  kind: "book"
+  by: "Christophe Jaffrelot"
+  title: "Dr Ambedkar and Untouchability: Analysing and Fighting Caste"
+  pub: "Hurst"
+  year: 2005
+  isbn: "1-85065-449-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "geetha-1998"
+  kind: "book"
+  by: "V. Geetha and S. V. Rajadurai"
+  title: "Towards a Non-Brahmin Millennium: From Iyothee Thass to Periyar"
+  pub: "Samya"
+  year: 1998
+  isbn: "978-81-85604-37-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "minault-1982"
+  kind: "book"
+  by: "Gail Minault"
+  title: "The Khilafat Movement: Religious Symbolism and Political Mobilization in India"
+  pub: "Columbia University Press"
+  year: 1982
+  isbn: "978-0-231-05072-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "wagner-2019"
+  kind: "book"
+  by: "Kim A. Wagner"
+  title: "Amritsar 1919: An Empire of Fear and the Making of a Massacre"
+  pub: "Yale University Press"
+  year: 2019
+  isbn: "978-0-300-20035-5"
+  checked: "Yale University Press and Journal of Asian Studies records, 23 December 2026"
+- id: "ramnath-2011"
+  kind: "book"
+  by: "Maia Ramnath"
+  title: "Haj to Utopia: How the Ghadar Movement Charted Global Radicalism"
+  pub: "University of California Press"
+  year: 2011
+  isbn: "978-0-520-26955-2"
+  checked: "Publisher’s page (ucpress.edu), 23 December 2026"
+- id: "maclean-2015"
+  kind: "book"
+  by: "Kama Maclean"
+  title: "A Revolutionary History of Interwar India: Violence, Image, Voice and Text"
+  pub: "Hurst"
+  year: 2015
+  checked: "Publisher’s page (hurstpublishers.com), 23 December 2026"
+- id: "gordon-1990"
+  kind: "book"
+  by: "Leonard A. Gordon"
+  title: "Brothers against the Raj: A Biography of Indian Nationalists Sarat and Subhas Chandra Bose"
+  pub: "Columbia University Press"
+  year: 1990
+  isbn: "0-231-07443-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "fay-1995"
+  kind: "book"
+  by: "Peter Ward Fay"
+  title: "The Forgotten Army: India’s Armed Struggle for Independence, 1942–1945"
+  pub: "University of Michigan Press"
+  year: 1995
+  isbn: "0-472-08342-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "raghavan-2016"
+  kind: "book"
+  by: "Srinath Raghavan"
+  title: "India’s War: The Making of Modern South Asia, 1939–1945"
+  pub: "Allen Lane"
+  year: 2016
+  isbn: "978-1-84614-541-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "wolpert-1984"
+  kind: "book"
+  by: "Stanley Wolpert"
+  title: "Jinnah of Pakistan"
+  pub: "Oxford University Press"
+  year: 1984
+  isbn: "978-0-19-503412-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "jalal-1985"
+  kind: "book"
+  by: "Ayesha Jalal"
+  title: "The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan"
+  pub: "Cambridge University Press"
+  year: 1985
+  isbn: "978-0-521-24462-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "khan-2007"
+  kind: "book"
+  by: "Yasmin Khan"
+  title: "The Great Partition: The Making of India and Pakistan"
+  pub: "Yale University Press"
+  year: 2007
+  isbn: "978-0-300-12078-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "talbot-singh-2009"
+  kind: "book"
+  by: "Ian Talbot and Gurharpal Singh"
+  title: "The Partition of India"
+  pub: "Cambridge University Press"
+  year: 2009
+  isbn: "978-0-521-67256-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "pandey-2001"
+  kind: "book"
+  by: "Gyanendra Pandey"
+  title: "Remembering Partition: Violence, Nationalism and History in India"
+  pub: "Cambridge University Press"
+  year: 2001
+  isbn: "978-0-521-00250-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "butalia-2000"
+  kind: "book"
+  by: "Urvashi Butalia"
+  title: "The Other Side of Silence: Voices from the Partition of India"
+  pub: "Duke University Press"
+  year: 2000
+  isbn: "0-8223-2494-6"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "menon-bhasin-1998"
+  kind: "book"
+  by: "Ritu Menon and Kamla Bhasin"
+  title: "Borders & Boundaries: How Women Experienced the Partition of India"
+  pub: "Rutgers University Press"
+  year: 1998
+  isbn: "978-0-8135-2552-5"
+  checked: "BiblioVault and UBC Press records, 23 December 2026"
+- id: "zamindar-2007"
+  kind: "book"
+  by: "Vazira Fazila-Yacoobali Zamindar"
+  title: "The Long Partition and the Making of Modern South Asia"
+  pub: "Columbia University Press"
+  year: 2007
+  isbn: "978-0-231-13847-5"
+  checked: "WorldCat and CiNii records, 23 December 2026"
+- id: "chatterji-2007"
+  kind: "book"
+  by: "Joya Chatterji"
+  title: "The Spoils of Partition: Bengal and India, 1947–1967"
+  pub: "Cambridge University Press"
+  year: 2007
+  isbn: "978-0-521-87536-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "marston-2014"
+  kind: "book"
+  by: "Daniel Marston"
+  title: "The Indian Army and the End of the Raj"
+  pub: "Cambridge University Press"
+  year: 2014
+  isbn: "978-1-139-91576-2"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "austin-1966"
+  kind: "book"
+  by: "Granville Austin"
+  title: "The Indian Constitution: Cornerstone of a Nation"
+  pub: "Clarendon Press"
+  year: 1966
+  isbn: "978-0-19-564959-8"
+  checked: "CiNii, Open Library and Journal of Asian Studies records, 23 December 2026"
+- id: "guha-2007"
+  kind: "book"
+  by: "Ramachandra Guha"
+  title: "India after Gandhi: The History of the World’s Largest Democracy"
+  pub: "Macmillan"
+  year: 2007
+  isbn: "978-0-330-54020-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "metcalf-1989"
+  kind: "book"
+  by: "Thomas R. Metcalf"
+  title: "An Imperial Vision: Indian Architecture and Britain’s Raj"
+  pub: "University of California Press"
+  year: 1989
+  isbn: "978-0-520-06235-1"
+  checked: "BnF and Open Library records, 23 December 2026"
+- id: "raza-2020"
+  kind: "book"
+  by: "Ali Raza"
+  title: "Revolutionary Pasts: Communist Internationalism in Colonial India"
+  pub: "Cambridge University Press"
+  year: 2020
+  isbn: "978-1-108-48184-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "krishnamurti-2003"
+  kind: "book"
+  by: "Bhadriraju Krishnamurti"
+  title: "The Dravidian Languages"
+  pub: "Cambridge University Press"
+  year: 2003
+  isbn: "978-0-521-77111-5"
+  checked: "Publisher’s page (cambridge.org), 23 December 2026"
+- id: "masica-1991"
+  kind: "book"
+  by: "Colin P. Masica"
+  title: "The Indo-Aryan Languages"
+  pub: "Cambridge University Press"
+  year: 1991
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "whelpton-2005"
+  kind: "book"
+  by: "John Whelpton"
+  title: "A History of Nepal"
+  pub: "Cambridge University Press"
+  year: 2005
+  isbn: "0-521-80026-9"
+  checked: "Publisher’s page (assets.cambridge.org), 23 December 2026"
+- id: "slusser-1982"
+  kind: "book"
+  by: "Mary Shepherd Slusser"
+  title: "Nepal Mandala: A Cultural Study of the Kathmandu Valley"
+  pub: "Princeton University Press"
+  year: 1982
+  checked: "Reviews in the Journal of Asian Studies and the Journal of the Royal Asiatic Society, 23 December 2026"
+- id: "pradhan-1991"
+  kind: "book"
+  by: "Kumar Pradhan"
+  title: "The Gorkha Conquests: The Process and Consequences of the Unification of Nepal"
+  pub: "Oxford University Press"
+  year: 1991
+  isbn: "978-0-19-562723-7"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "phuntsho-2013"
+  kind: "book"
+  by: "Karma Phuntsho"
+  title: "The History of Bhutan"
+  pub: "Random House India"
+  year: 2013
+  checked: "Publisher’s page (penguin.co.in) and WorldCat, 23 December 2026"
+- id: "de-silva-2005"
+  kind: "book"
+  by: "K. M. de Silva"
+  title: "A History of Sri Lanka, revised edition"
+  pub: "Penguin Books India; Vijitha Yapa"
+  year: 2005
+  isbn: "955-8095-92-3"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "van-schendel-2009"
+  kind: "book"
+  by: "Willem van Schendel"
+  title: "A History of Bangladesh"
+  pub: "Cambridge University Press"
+  year: 2009
+  isbn: "978-0-511-99741-9"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "sengupta-2011"
+  kind: "book"
+  by: "Nitish K. Sengupta"
+  title: "Land of Two Rivers: A History of Bengal from the Mahabharata to Mujib"
+  pub: "Penguin Books"
+  year: 2011
+  isbn: "978-0-14-341678-4"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "gait-1926"
+  kind: "book"
+  by: "Edward Gait"
+  title: "A History of Assam, 2nd edition"
+  pub: "Thacker, Spink & Co."
+  year: 1926
+  checked: "Author and title matched against published reference lists, 23 December 2026"
+- id: "lee-2019"
+  kind: "book"
+  by: "Jonathan L. Lee"
+  title: "Afghanistan: A History from 1260 to the Present"
+  pub: "Reaktion Books"
+  year: 2019
+  isbn: "978-1-78914-010-1"
+  checked: "Author, title and ISBN matched against published reference lists, 23 December 2026"
+- id: "unesco-list"
+  kind: "web"
+  by: "UNESCO World Heritage Centre"
+  title: "World Heritage List"
+  url: "https://whc.unesco.org/en/list/"
+  checked: "List read 23 December 2026, 23 December 2026"
+- id: "independence-act-1947"
+  kind: "primary"
+  by: "Parliament of the United Kingdom"
+  title: "Indian Independence Act 1947"
+  in: "10 & 11 Geo. 6 c. 30"
+  year: 1947
+  url: "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30"
+  checked: "Official text at legislation.gov.uk, 23 December 2026"
+- id: "cad-1947"
+  kind: "primary"
+  by: "Constituent Assembly of India"
+  title: "Constituent Assembly Debates, 14 August 1947"
+  pub: "Lok Sabha Secretariat"
+  year: 1947
+  url: "https://www.constitutionofindia.net/debates/14-aug-1947/"
+  checked: "Online edition at constitutionofindia.net, 23 December 2026"
+- id: "proclamation-1858"
+  kind: "primary"
+  by: "Queen Victoria"
+  title: "Proclamation by the Queen in Council to the Princes, Chiefs, and People of India"
+  pub: "Government of India"
+  year: 1858
+  url: "https://indianculture.gov.in/archives/proclamation-queen-council-princes-chiefs-and-people-india"
+  checked: "National Archives of India record at indianculture.gov.in, 23 December 2026"
+- id: "macaulay-1835"
+  kind: "primary"
+  by: "Thomas Babington Macaulay"
+  title: "Minute on Education, 2 February 1835"
+  in: "Minutes on Education in India"
+  year: 1835
+  url: "https://franpritchett.com/00generallinks/macaulay/txt_minute_education_1835.html"
+  checked: "Online text at franpritchett.com, 23 December 2026"
+- id: "famine-commission-1945"
+  kind: "report"
+  by: "Famine Inquiry Commission"
+  title: "Report on Bengal"
+  pub: "Government of India"
+  year: 1945
+  url: "https://dspace.gipe.ac.in/xmlui/handle/10973/52474"
+  checked: "Gokhale Institute repository record, 23 December 2026"
+- id: "cliopatria-2025"
+  kind: "data"
+  by: "James S. Bennett and others"
+  title: "Cliopatria: A geospatial database of world-wide political entities from 3400 BCE to 2024 CE"
+  in: "Scientific Data 12"
+  year: 2025
+  doi: "10.1038/s41597-025-04516-9"
+  checked: "Dataset record used for the atlas, 23 December 2026"
+
+# World Heritage listings
+- id: unesco-242
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Ajanta Caves"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/242/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-243
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Ellora Caves"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/243/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-244
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Elephanta Caves"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/244/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-524
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Buddhist Monuments at Sanchi"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/524/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-927
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Ancient Buddhist Site of Sarnath"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/927/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1056
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Mahabodhi Temple Complex at Bodh Gaya"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1056/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1502
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1502/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1101
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Champaner-Pavagadh Archaeological Park"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1101/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-945
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Chhatrapati Shivaji Terminus (formerly Victoria Terminus)"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/945/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-234
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Churches and Convents of Goa"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/234/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1645
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Dholavira: a Harappan City"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1645/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-255
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Fatehpur Sikri"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/255/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-250
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Great Living Chola Temples"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/250/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-241
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Group of Monuments at Hampi"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/241/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-249
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Group of Monuments at Mahabalipuram"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/249/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-239
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Group of Monuments at Pattadakal"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/239/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-247
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Hill Forts of Rajasthan"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/247/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1551
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Historic City of Ahmadabad"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1551/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-232
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Humayun's Tomb, Delhi"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/232/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1605
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Jaipur City, Rajasthan"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1605/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1570
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Kakatiya Rudreshwara (Ramappa) Temple, Telangana"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1570/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-240
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Khajuraho Group of Monuments"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/240/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1739
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Maratha Military Landscapes of India"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1739/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1711
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Moidams: the Mound-Burial System of the Ahom Dynasty"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1711/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-944
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Mountain Railways of India"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/944/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-233
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Qutb Minar and its Monuments, Delhi"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/233/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-922
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Rani-ki-Vav (the Queen's Stepwell) at Patan, Gujarat"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/922/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-231
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Red Fort Complex"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/231/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-925
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Rock Shelters of Bhimbetka"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/925/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1670
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Sacred Ensembles of the Hoysalas"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1670/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-246
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Sun Temple, Konârak"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/246/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-252
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Taj Mahal"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/252/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-251
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Agra Fort"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/251/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1338
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "The Jantar Mantar, Jaipur"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1338/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-1480
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Victorian Gothic and Art Deco Ensembles of Mumbai"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/1480/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-138
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Archaeological Ruins at Moenjodaro"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/138/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-139
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Taxila"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/139/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-140
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/140/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-143
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Historical Monuments at Makli, Thatta"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/143/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-171
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Fort and Shalamar Gardens in Lahore"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/171/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-586
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Rohtas Fort"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/586/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-321
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Historic Mosque City of Bagerhat"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/321/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-322
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Ruins of the Buddhist Vihara at Paharpur"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/322/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-121
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Kathmandu Valley"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/121/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-666
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Lumbini, the Birthplace of the Lord Buddha"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/666/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-200
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Sacred City of Anuradhapura"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/200/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-201
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Ancient City of Polonnaruwa"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/201/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-202
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Ancient City of Sigiriya"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/202/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-450
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Sacred City of Kandy"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/450/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-451
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Old Town of Galle and its Fortifications"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/451/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-208
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Cultural Landscape and Archaeological Remains of the Bamiyan Valley"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/208/
+  checked: Listing and number read on the World Heritage List, 23 December 2026
+- id: unesco-211
+  kind: web
+  by: UNESCO World Heritage Centre
+  title: "Minaret and Archaeological Remains of Jam"
+  in: World Heritage List
+  url: https://whc.unesco.org/en/list/211/
+  checked: Listing and number read on the World Heritage List, 23 December 2026

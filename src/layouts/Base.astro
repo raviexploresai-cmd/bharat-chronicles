@@ -1,0 +1,83 @@
+---
+import '@fontsource-variable/eczar/index.css';
+import '@fontsource/tiro-devanagari-sanskrit/400.css';
+import '@fontsource/tiro-devanagari-sanskrit/400-italic.css';
+import '@fontsource-variable/anek-latin/standard.css';
+import '@fontsource/noto-sans-brahmi/brahmi-400.css';
+import eczar from '@fontsource-variable/eczar/files/eczar-latin-wght-normal.woff2?url';
+import tiro from '@fontsource/tiro-devanagari-sanskrit/files/tiro-devanagari-sanskrit-latin-400-normal.woff2?url';
+import '../styles/tokens.css';
+import '../styles/base.css';
+import { SITE, LOCALES } from '../../site.config.mjs';
+import { t } from '../i18n/index.ts';
+import { link } from '../lib/routes.ts';
+import type { Locale } from '../lib/routes.ts';
+import { openingDefs } from '../lib/openings.ts';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  /** Site-relative path of the picture for link previews. */
+  image?: string;
+  imageAlt?: string;
+  type?: 'website' | 'article';
+  data?: Record<string, unknown> | Record<string, unknown>[];
+  age?: string;
+  /** The header sits on a midnight field. */
+  night?: boolean;
+  section?: string;
+  noindex?: boolean;
+  bare?: boolean;
+}
+const { locale, title, description, image, imageAlt, type = 'website', data, age, night, section, noindex, bare } = Astro.props;
+const w = t(locale);
+const full = title === SITE.name ? SITE.title : `${title} | ${SITE.name}`;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const preview = new URL(image ?? '/og.jpg', SITE.url).href;
+const json = data ? (Array.isArray(data) ? data : [data]).map((d) => JSON.stringify({ '@context': 'https://schema.org', ...d }).replace(/</g, '\\u003c')) : [];
+---
+<!doctype html>
+<html lang={LOCALES[locale].htmlLang} dir={LOCALES[locale].dir} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title === SITE.name ? SITE.title : title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={preview} />
+    <meta property="og:image:alt" content={imageAlt ?? SITE.tagline} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#121839" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href={eczar} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={tiro} as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      try { var s = localStorage.getItem('bc-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = s || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
+    {json.map((j) => <script type="application/ld+json" is:inline set:html={j} />)}
+    <slot name="head" />
+  </head>
+  <body data-age={age}>
+    <a class="skip" href="#content">{w.skip}</a>
+    <Fragment set:html={openingDefs()} />
+    <Header locale={locale} night={night} section={section} />
+    <main id="content"><slot /></main>
+    {!bare && <Footer locale={locale} />}
+    <script>
+      import '../scripts/chrome.ts';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+.viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; background: #0a0c18; color: #f1e9d9; display: none; grid-template-rows: 1fr auto; overflow: hidden; }
+.viewer[open] { display: grid; }
+.viewer::backdrop { background: #0a0c18; }
+.v-stage { min-height: 0; display: grid; place-items: center; overflow: hidden; touch-action: none; cursor: zoom-in; }
+.v-stage.is-zoomed { cursor: grab; }
+.v-stage.is-zoomed:active { cursor: grabbing; }
+.v-stage img { max-width: 100vw; max-height: calc(100dvh - 8.5rem); width: auto; height: auto; object-fit: contain; background: none; user-select: none; will-change: transform; }
+.v-bar { position: absolute; inset: 0.8rem 0.8rem auto; display: flex; gap: 0.4rem; align-items: center; pointer-events: none; font: 500 0.95rem var(--ui); }
+.v-bar > * { pointer-events: auto; }
+.v-bar button { width: 2.9rem; height: 2.9rem; border-radius: 50%; background: #0a0c18cc; border: 1px solid #ffffff40; color: #f1e9d9; font-size: 1.15rem; line-height: 1; }
+.v-bar button:hover { background: #dcbf7e; color: #1b1a24; }
+.v-gap { flex: 1; }
+.v-count { background: #0a0c18cc; padding: 0.2rem 0.6rem; border-radius: 1rem; }
+.v-count:empty { display: none; }
+.v-cap { padding: 0.9rem clamp(1rem, 4vw, 4rem) 1.2rem; font: 400 1rem/1.5 var(--ui); max-width: 62rem; margin-inline: auto; background: #0a0c18; position: relative; max-height: 11rem; overflow: auto; }
+.v-cap small { display: block; color: #b9b6cb; font-size: 0.8125rem; margin-top: 0.25rem; }
+.v-cap a { color: #cdd6ff; }

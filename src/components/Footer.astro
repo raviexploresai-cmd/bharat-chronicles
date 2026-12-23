@@ -1,0 +1,61 @@
+---
+import { t } from '../i18n/index.ts';
+import { ages, library } from '../lib/library.ts';
+import { link, kindPath } from '../lib/routes.ts';
+import type { Locale } from '../lib/routes.ts';
+import { KINDS } from '../lib/schema.ts';
+import type { Kind } from '../lib/schema.ts';
+import { openingIcon } from '../lib/openings.ts';
+import { SITE } from '../../site.config.mjs';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const w = t(locale);
+const lib = library(locale);
+const kinds: Kind[] = ['culture', 'polity', 'person', 'event', 'tradition', 'knowledge', 'art', 'life', 'trade', 'region'];
+---
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-doors" aria-label="Ages">
+      {ages(lib).map((a) => <a href={link(locale, a.path)} data-age={a.id} aria-label={a.title} title={a.title} set:html={openingIcon(a.id)} />)}
+    </nav>
+    <div class="foot-cols">
+      <div>
+        <a class="brand" href={link(locale, '/')}><i aria-hidden="true">𑀪</i><span>{SITE.name}</span></a>
+        <p style="margin-top:1rem;max-width:26rem">{SITE.tagline}</p>
+      </div>
+      <div>
+        <h2>{w.footer.explore}</h2>
+        <ul class="plain">{kinds.map((k) => <li><a href={link(locale, kindPath(k))}>{KINDS[k].many}</a></li>)}</ul>
+      </div>
+      <div>
+        <h2>{w.footer.collections}</h2>
+        <ul class="plain">
+          <li><a href={link(locale, '/places/')}>Sites and monuments</a></li>
+          <li><a href={link(locale, '/objects/')}>Objects and coins</a></li>
+          <li><a href={link(locale, '/works/')}>Documents and texts</a></li>
+          <li><a href={link(locale, '/archive/')}>Picture archive</a></li>
+          <li><a href={link(locale, '/families/')}>Dynasties and families</a></li>
+          <li><a href={link(locale, '/connections/')}>Web of connections</a></li>
+          <li><a href={link(locale, '/compare/')}>Compare civilisations</a></li>
+          <li><a href={link(locale, '/road-to-1947/')}>The road to 1947</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{w.footer.project}</h2>
+        <ul class="plain">
+          <li><a href={link(locale, '/about/')}>What this is</a></li>
+          <li><a href={link(locale, '/about/evidence/')}>How evidence is marked</a></li>
+          <li><a href={link(locale, '/debates/')}>Open questions</a></li>
+          <li><a href={link(locale, '/sources/')}>Sources and bibliography</a></li>
+          <li><a href={link(locale, '/about/pictures/')}>Picture credits</a></li>
+          <li><a href={link(locale, '/about/maps/')}>How the maps were made</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">{w.footer.note}</p>
+  </div>
+</footer>
+<style>
+  .plain { list-style: none; }
+  .foot .brand { color: var(--on-night); }
+</style>

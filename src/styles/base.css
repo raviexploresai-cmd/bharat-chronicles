@@ -123,3 +123,13 @@ figcaption a { color: inherit; }
   .top, .foot, .tools, .rail, .noprint { display: none !important; }
   body { background: #fff; color: #000; font-size: 11pt; }
 }
+
+/* hover card */
+.peek { position: fixed; z-index: 60; background: var(--card); color: var(--ink); border: 1px solid var(--line-2); border-top: 4px solid var(--age); box-shadow: 0 18px 44px rgb(var(--shade) / 0.26); display: grid; grid-template-columns: 6.4rem 1fr; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity 0.14s, transform 0.14s, visibility 0.14s; pointer-events: none; }
+.peek.is-on { opacity: 1; visibility: visible; transform: none; }
+.peek img { width: 100%; height: 100%; min-height: 7rem; object-fit: cover; }
+.peek > div { padding: 0.75rem 0.9rem 0.8rem; }
+.peek > div:first-child { grid-column: 1 / -1; }
+.peek small { display: block; font: 500 var(--s0)/1.3 var(--ui); color: var(--ink-3); }
+.peek strong { display: block; font: 600 1.1rem/1.2 var(--display); margin: 0.15rem 0 0.3rem; }
+.peek p { font: 400 0.92rem/1.45 var(--ui); color: var(--ink-2); }

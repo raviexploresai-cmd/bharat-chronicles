@@ -1,0 +1,26 @@
+---
+import Icon from './Icon.astro';
+import { t } from '../i18n/index.ts';
+import { link } from '../lib/routes.ts';
+import type { Locale } from '../lib/routes.ts';
+import { SITE } from '../../site.config.mjs';
+interface Props { locale: Locale; night?: boolean; section?: string }
+const { locale, night, section } = Astro.props;
+const w = t(locale);
+const items = [
+  ['ages', '/ages/'], ['atlas', '/atlas/'], ['timeline', '/timeline/'], ['explore', '/explore/'], ['collections', '/collections/'], ['discover', '/discover/'], ['about', '/about/'],
+] as const;
+---
+<header class:list={['top', night && 'on-night night']}>
+  <div class="wrap top-in">
+    <a class="brand" href={link(locale, '/')} aria-label={`${SITE.name}, home`}><i aria-hidden="true">𑀪</i><span>{SITE.name}</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      {items.map(([k, href]) => <a href={link(locale, href)} aria-current={section === k ? 'true' : undefined}>{w.nav[k]}</a>)}
+    </nav>
+    <div class="tools">
+      <a class="tool" href={link(locale, '/search/')} aria-label={w.search}><Icon name="search" /></a>
+      <button class="tool" type="button" data-theme-switch aria-label={w.theme}><span class="light-only"><Icon name="moon" /></span><span class="dark-only"><Icon name="sun" /></span></button>
+      <button class="tool menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label={w.menu} data-menu><Icon name="menu" /></button>
+    </div>
+  </div>
+</header>
