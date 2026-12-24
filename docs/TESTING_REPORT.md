@@ -61,6 +61,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - 1,122 files were fetched and compared with the local build: all 597 pages, the atlas data, the programs and styles, and the small size of every picture. All were identical.
 - 31 of 31 browser checks passed: the 28 checks of navigation and tools, and the 41 sample pages at 390, 820 and 1440 px. The accessibility and every-page checks were not repeated, because the files are the same.
 - The redirects, the "not found" page and the security headers work as intended.
+- After the 13 ages were extended the same day: 314 files were compared again, among them every age, person, place and state, and all were identical. 12 of 12 browser checks passed, and all 13 ages opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -68,6 +69,8 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Article (Ashoka) | 98 | 100 | 100 | 100 | 1.6 s |
 | Atlas | 96 | 100 | 100 | 100 | 2.8 s |
 | Objects | 100 | 100 | 100 | 100 | 1.7 s |
+| Age (Raj and Freedom), after the extension | 99 | 100 | 100 | 100 | 1.1 s |
+| Age (Stone Age), after the extension | 99 | 100 | 100 | 100 | 2.0 s |
 
 ## Outside links
 
