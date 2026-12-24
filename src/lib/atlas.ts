@@ -7,6 +7,8 @@ import momentsYaml from '../../data/atlas/moments.yaml?raw';
 import { ageOf, ages, get, heroIn, live, ofKind, relationsOf } from './library.ts';
 import type { Entry, Library } from './library.ts';
 import { pigment } from './atlasdata.ts';
+import { seatedYears } from './geometry.ts';
+import { extentFile } from './minimap.ts';
 import { imageUrl } from './img.ts';
 import { cap, certainty, datesOf, typeLabel } from './present.ts';
 import { project } from './projection.ts';
@@ -40,6 +42,12 @@ export function curve(points: [number, number][], ease: number): string {
     d += `C${[b[0] + (c[0] - a[0]) * ease, b[1] + (c[1] - a[1]) * ease, c[0] - (e[0] - b[0]) * ease, c[1] - (e[1] - b[1]) * ease, ...c].map(r1).join(' ')}`;
   }
   return d;
+}
+
+/** A capital shows while it lies inside the outline of its state. Where the outline never reaches it, the known dates win. */
+function seats(id: string, p: [number, number], a: number, b: number) {
+  const years = seatedYears(extentFile.extents.filter((x) => x.e === id), p, a, b);
+  return years.length ? years : [[a, b]];
 }
 
 function layerOf(e: Entry, faith: string[]): Layer | undefined {
@@ -78,7 +86,7 @@ export function atlasData(lib: Library, locale: Locale): AtlasData {
     const seat = Object.entries(e.facts).find(([k]) => /capital|centres|base/i.test(k));
     polities[e.id] = {
       t: e.title, d: cap(datesOf(e)), s: e.summary, u: href(e), g: ageOf(e), c: pigment(e.id), i: thumb(e), k: typeLabel(e),
-      capitals: (caps[e.id] ?? []).map(([n, lat, lon, a, b]) => [n, ...xy(lat, lon), a, b]), seat: seat && `${seat[0]}: ${seat[1]}`,
+      capitals: (caps[e.id] ?? []).flatMap(([n, lat, lon, a, b]) => seats(e.id, project(lon, lat), a, b).map(([from, to]): PolityInfo['capitals'][number] => [n, ...xy(lat, lon), from, to])), seat: seat && `${seat[0]}: ${seat[1]}`,
       rulers: [...of('ruler'), ...of('founder')].filter((x, i, l) => x.kind === 'person' && l.indexOf(x) === i).map((x) => ({ t: x.title, u: href(x), d: datesOf(x), a: x.start, b: x.end })),
       events: [...of('fought'), ...of('joined'), ...of('includes'), ...of('led-to'), ...of('see')].filter((x, i, l) => x.kind === 'event' && l.indexOf(x) === i).map((x) => ({ t: x.title, u: href(x), a: x.start, d: datesOf(x) })).sort((a, b) => (a.a ?? 0) - (b.a ?? 0)),
     };

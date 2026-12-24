@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/timeline.css';
+import { ageOf, ages, library } from '../../lib/library.ts';
+import { link, perLocale } from '../../lib/routes.ts';
+import { cap, crumbs, datesOf, typeLabel } from '../../lib/present.ts';
+import { STREAMS } from '../../lib/schema.ts';
+import type { Stream } from '../../lib/schema.ts';
+import { timelineEntries } from '../../lib/timeline.ts';
+import { toPos } from '../../lib/timescale.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), list = timelineEntries(lib), all = ages(lib);
+const streams = (Object.keys(STREAMS) as Stream[]).filter((s) => list.some((e) => e.stream === s));
+const ticks = [-7000, -5000, -3300, -2600, -1900, -1300, -1000, -600, -400, -200, 1, 200, 400, 600, 800, 1000, 1200, 1300, 1400, 1500, 1600, 1700, 1750, 1800, 1850, 1900, 1947];
+const w = (a: number, b: number) => `left:${toPos(a) / 10}%;width:${(toPos(b) - toPos(a)) / 10}%`;
+const start = (i: number) => (i ? all[i].start! : -10000), stop = (i: number) => all[i + 1]?.start ?? 1950;
+const description = 'Politics, religion, science, art, literature, trade, society and archaeology side by side, from the first farmers to 1947.';
+---
+<Base locale={locale} title="Timeline" description={description} section="timeline" data={crumbs([['Timeline', '/timeline/']], locale)}>
+  <header class="wrap tl-head"><div><h1>Timeline</h1><p class="lead">{description} Scroll or drag sideways. The scale is uneven: each age gets the room its events need.</p></div>
+    <ul class="tl-key" aria-label="Key"><li><i class="k1" />Lasted this long</li><li><i class="k2" />Dates uncertain</li><li><i class="k3" />Single date or short span</li></ul>
+  </header>
+  <section class="tl" data-timeline aria-label="Timeline in ten streams">
+    <div class="wrap tl-tools">
+      <div class="tl-zoom" role="group" aria-label="Detail"><button type="button" data-zoom="1" aria-pressed="true">Main events</button><button type="button" data-zoom="2" aria-pressed="false">More</button><button type="button" data-zoom="3" aria-pressed="false">Everything</button></div>
+      <details class="tl-streams"><summary>Choose streams</summary><div>{streams.map((s) => <label><input type="checkbox" data-toggle value={s} checked />{STREAMS[s]}</label>)}</div></details>
+      <p class="meta" data-status aria-live="polite">Loading…</p>
+    </div>
+    <div class="tl-scroll" tabindex="0" role="group" aria-label="Timeline, scrolls sideways">
+      <div class="tl-in">
+        <div class="tl-top"><span class="tl-corner" /><div class="tl-ages">
+          {all.map((a, i) => <button type="button" data-goto={start(i)} data-age={a.id} style={w(start(i), stop(i))}><span>{a.title}</span></button>)}
+          {ticks.map((y) => <span class="tl-tick" style={`left:${toPos(y) / 10}%`}>{y < 0 ? `${-y} BCE` : y === 1 ? '1 CE' : y}</span>)}
+        </div></div>
+        {streams.map((s) => <div class="tl-row" data-stream={s}><h2>{STREAMS[s]}</h2><div class="tl-track" /></div>)}
+        <div class="tl-bands" aria-hidden="true">{all.map((a, i) => <i data-age={a.id} style={w(start(i), stop(i))} />)}</div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap tl-list" aria-labelledby="as-list">
+    <h2 id="as-list">The same history as a list</h2>
+    <p class="lead">{list.length} dated entries in order of their first year.</p>
+    {all.map((a) => { const l = list.filter((e) => ageOf(e) === a.id); return l.length > 0 && (
+      <details data-age={a.id} open={a.id === 'indus-age'}>
+        <summary><strong>{a.title}</strong><span>{cap(datesOf(a))}</span><small>{l.length} entries</small></summary>
+        <ol>{l.map((e) => <li><span>{cap(datesOf(e))}</span><a href={link(locale, e.path)} data-k={e.id}>{e.title}</a><small>{typeLabel(e)}</small></li>)}</ol>
+      </details>
+    ); })}
+  </section>
+  <script>import '../../scripts/timeline.ts';</script>
+</Base>

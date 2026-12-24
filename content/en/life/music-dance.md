@@ -21,7 +21,7 @@ claims:
     is: traditional
     why: "Neither is mentioned in his time. The sitar developed from Persian long-necked lutes and appears by name in the eighteenth century, and so does the tabla."
     refs: [wade-1998]
-stream: art
+stream: culture
 weight: 1
 ---
 

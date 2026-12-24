@@ -16,7 +16,7 @@ facts:
   Christian: "Christmas, Easter"
 rel:
   see: [vaishnavism-shaivism, islam-in-south-asia, tilak, astronomy, puri-bhubaneswar, hampi, sikhism, buddhism]
-stream: religion
+stream: culture
 weight: 3
 ---
 

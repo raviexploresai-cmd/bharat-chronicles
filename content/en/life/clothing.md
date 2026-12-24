@@ -17,7 +17,7 @@ facts:
   Symbol of 1921: "Khadi, homespun cotton"
 rel:
   see: [textiles, gandhi, women, caste, kushan-empire, partition-bengal-swadeshi]
-stream: social
+stream: culture
 weight: 3
 ---
 

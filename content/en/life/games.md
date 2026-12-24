@@ -16,7 +16,7 @@ facts:
   Snakes and ladders: "Gyan chaupar, 18th century or earlier"
 rel:
   see: [indus-civilisation, rigveda, harsha, akbar, mahabharata]
-stream: social
+stream: culture
 weight: 3
 ---
 

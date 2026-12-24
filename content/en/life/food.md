@@ -19,7 +19,7 @@ claims:
     is: disputed
     why: "Bones with cut marks are found on nearly every site, and Vedic texts describe the offering and eating of cattle. Avoiding meat spread from ascetics to Brahmins and merchants over many centuries."
     refs: [achaya-2003, singh-2008]
-stream: social
+stream: culture
 weight: 2
 ---
 
