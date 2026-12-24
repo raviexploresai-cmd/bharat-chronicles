@@ -2,6 +2,7 @@ import type { Asset } from './schema.ts';
 
 export const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const imageUrl = (a: Asset, w?: number) => `/assets/${a.folder}/${a.id}-${w ? (a.sizes.find((s) => s >= w) ?? a.sizes.at(-1)) : a.sizes.at(-1)}.webp`;
+export const thumbUrl = (a: Asset) => `/assets/${a.folder}/${a.id}-thumb.webp`;
 export const srcset = (a: Asset) => a.sizes.map((w) => `/assets/${a.folder}/${a.id}-${w}.webp ${w}w`).join(', ');
 
 export interface ImgOptions { sizes: string; eager?: boolean; className?: string; alt?: string; focus?: string }

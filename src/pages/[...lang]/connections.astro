@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import Graph from '../../islands/Graph.tsx';
+import '../../styles/graph.css';
+import { library, live } from '../../lib/library.ts';
+import { GROUPS, groupOf } from '../../lib/graph.ts';
+import type { Group } from '../../lib/graph.ts';
+import { LOCALES, link, perLocale } from '../../lib/routes.ts';
+import { crumbs } from '../../lib/present.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale);
+const count = new Map<string, number>();
+for (const e of lib.edges) for (const x of [e.from, e.to]) count.set(x, (count.get(x) ?? 0) + 1);
+const list = [...lib.entries.values()].filter(live).sort((a, b) => (count.get(b.id) ?? 0) - (count.get(a.id) ?? 0));
+const groups = (Object.keys(GROUPS) as Group[]).map((g) => ({ g, top: list.filter((e) => groupOf(e.kind) === g).slice(0, 7) }));
+const description = `Explore ${lib.edges.length.toLocaleString('en-GB')} recorded links between the people, states, places, events, ideas and objects of South Asian history, or find the chain that joins any two.`;
+---
+<Base locale={locale} title="Web of connections" description={description} section="discover" data={crumbs([['Web of connections', '/connections/']], locale)}>
+  <header class="wrap sec-head"><h1>The web of connections</h1><p class="lead">Nothing in this history stands alone. Put any entry in the middle to see what it is tied to and how. Or choose two, however far apart, and see what joins them.</p></header>
+  <div class="g-shell"><Graph client:only="react" base={LOCALES[locale].prefix ? `/${LOCALES[locale].prefix}` : ''} start="rajaraja-i" pairs={[['mehrgarh', 'gandhi'], ['kabir', 'c-v-raman'], ['muziris', 'tipu-sultan'], ['ajanta', 'rabindranath-tagore']]} /></div>
+  <section class="wrap starts" aria-labelledby="starts">
+    <h2 id="starts">The best-connected entries</h2>
+    <p class="lead">Links are recorded by hand from the articles. A high number means that an entry is mentioned in many other stories. It does not measure importance.</p>
+    <div class="starts-grid">{groups.map(({ g, top }) => <div><h3>{GROUPS[g][0]}</h3><ul>{top.map((e) => <li><a href={link(locale, `/connections/?of=${e.id}`)}>{e.title}</a><span>{count.get(e.id)}</span></li>)}</ul></div>)}</div>
+  </section>
+</Base>
