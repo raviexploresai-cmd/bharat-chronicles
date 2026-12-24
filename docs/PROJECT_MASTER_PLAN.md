@@ -27,7 +27,7 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | 3. Main experiences | Front page, atlas with its time machine, timeline, search, articles, collections | Done |
 | 4. Connected tools | Web of connections, comparison, family charts, road to 1947, relief model, six activities | Done |
 | 5. Quality | Tests, accessibility, speed, documents | Done for this edition |
-| 6. Publication | GitHub repository, Cloudflare Pages | Prepared. [PROJECT_STATUS](PROJECT_STATUS.md) says how far it has got |
+| 6. Publication | GitHub repository, Cloudflare Pages | On GitHub. Cloudflare comes next; see [PROJECT_STATUS](PROJECT_STATUS.md) |
 | 7. Depth | Longer articles for the main subjects, more regions and communities, review by specialists | Next |
 | 8. Languages | Hindi first, then others | Structure is ready, no translation yet |
 

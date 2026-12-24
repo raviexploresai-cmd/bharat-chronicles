@@ -10,15 +10,14 @@ The first edition is built and tested. It has every section and tool in the plan
 | --- | --- |
 | Website | Built. `npm run build` writes it to `dist/` |
 | Tests | All pass. See [TESTING_REPORT](TESTING_REPORT.md) |
-| GitHub | Saved in a local repository, with a full copy in `bharat-chronicles.bundle`. Not on GitHub yet |
+| GitHub | [raviexploresai-cmd/bharat-chronicles](https://github.com/raviexploresai-cmd/bharat-chronicles), branch `main`, public |
 | Cloudflare Pages | Not connected. [DEPLOYMENT_GUIDE](DEPLOYMENT_GUIDE.md), step 3 onwards |
 | Live address | None yet |
 
 ## Next task
 
-1. Create the empty repository `bharat-chronicles` on GitHub and push the project to it: [DEPLOYMENT_GUIDE](DEPLOYMENT_GUIDE.md), steps 1 and 2.
-2. Connect it to Cloudflare Pages: steps 3 to 7. If the address is not `https://bharat-chronicles.pages.dev`, change it in `site.config.mjs`.
-3. Then deepen the 13 ages, the first item under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md).
+1. Connect the repository to Cloudflare Pages: [DEPLOYMENT_GUIDE](DEPLOYMENT_GUIDE.md), steps 3 to 7. If the address is not `https://bharat-chronicles.pages.dev`, change it in `site.config.mjs`.
+2. Then deepen the 13 ages, the first item under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md).
 
 ## Continue the work
 
