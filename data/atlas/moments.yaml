@@ -1,0 +1,17 @@
+# Moments offered in the atlas and on the opening page. "text" is one or two plain sentences about the map in that year.
+- { year: -2500, title: Cities of the Indus, text: "Mohenjo-daro, Harappa, Dholavira and Rakhigarhi share weights, seals and brick sizes over a wider area than Egypt or Mesopotamia." }
+- { year: -500, title: The great states, text: "Texts list sixteen great states across the north. Along the Ganga, towns grow and new teachers win followers." }
+- { year: -250, title: Ashoka’s edicts, text: "Ashoka’s words stand on rocks and pillars from Kandahar to Karnataka. The Tamil kings of the far south remain outside his rule." }
+- { year: 150, title: Kushans and Satavahanas, text: "Silk, pepper and glass move between Central Asia, the Deccan and the Red Sea. Three royal houses profit." }
+- { year: 400, title: The Gupta north, text: "Chandragupta II holds the plains from Bengal to Gujarat. The Vakatakas, his in-laws, hold the Deccan." }
+- { year: 640, title: Harsha and Pulakeshin, text: "The pilgrim Xuanzang crosses a land of many courts. The Narmada divides the spheres of Harsha and the Chalukyas." }
+- { year: 850, title: Three rivals, text: "Pratiharas, Palas and Rashtrakutas contend for Kannauj. In the Kaveri delta a small dynasty, the Cholas, takes Thanjavur." }
+- { year: 1030, title: The Chola sea, text: "Rajendra Chola’s fleet has raided Srivijaya, and his armies have reached the Ganga. Mahmud of Ghazni dies this year." }
+- { year: 1330, title: A sultanate at full stretch, text: "Muhammad bin Tughluq claims land from Punjab to Madurai. Within ten years much of it is gone." }
+- { year: 1525, title: On the eve of Panipat, text: "Vijayanagara is the richest court of the south. In the north, the Lodi sultan has one year left." }
+- { year: 1605, title: Akbar’s empire, text: "At Akbar’s death the empire has fifteen provinces with surveyed land taxes. The Deccan sultanates are next." }
+- { year: 1700, title: The empire at its widest, text: "Aurangzeb camps in the Deccan. His officers hold the forts by day, and Maratha horsemen the country round them." }
+- { year: 1760, title: After the empire, text: "Marathas, Nizam, Mysore, Awadh, Afghans and a trading company compete for the pieces." }
+- { year: 1805, title: The Company’s advance, text: "Delhi, Mysore and the lower Ganga are in the Company’s hands. Ranjit Singh rules at Lahore." }
+- { year: 1858, title: Under the Crown, text: "After the great revolt, Parliament ends Company rule. Princes who stayed loyal keep their thrones." }
+- { year: 1946, title: The last year of the Raj, text: "Provincial elections, a naval mutiny and killings in Calcutta. The boundary that will divide Punjab and Bengal has not yet been drawn." }

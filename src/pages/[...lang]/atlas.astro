@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import Atlas from '../../islands/Atlas.tsx';
+import '../../styles/atlas.css';
+import { LAYERS, moments } from '../../lib/atlas.ts';
+import { LOCALES, link, perLocale } from '../../lib/routes.ts';
+import { crumbs } from '../../lib/present.ts';
+import { year } from '../../lib/dates.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const description = 'An interactive historical atlas of the Indian subcontinent. Move through time to see states, capitals, cities, battles, trade routes and inscriptions, with the certainty of every outline marked.';
+---
+<Base locale={locale} title="Historical atlas: the time machine of the Indian subcontinent" description={description} section="atlas" data={crumbs([['Atlas', '/atlas/']], locale)}>
+  <h1 class="sr">Historical atlas: the time machine of the Indian subcontinent</h1>
+  <div class="atlas-shell"><Atlas client:only="react" base={LOCALES[locale].prefix ? `/${LOCALES[locale].prefix}` : ''} layers={LAYERS} mapsHref={link(locale, '/about/maps/')} /></div>
+  <section class="wrap a-below" aria-labelledby="moments">
+    <h2 id="moments">The same land, {moments.length} times over</h2>
+    <p class="lead">Each picture opens the atlas at that year. The outlines are approximate, and the further back they go the less they mean a border in the modern sense.</p>
+    <ol class="moments">{moments.map((m) => <li><a href={link(locale, `/atlas/?year=${m.year}`)}><img src={`/atlas/moment-${m.year}.svg`} alt={`Map of the states of the subcontinent about ${year(m.year)}`} loading="lazy" width="720" height="810" /><strong>{m.title}</strong><span>{year(m.year)}</span><p>{m.text}</p></a></li>)}</ol>
+  </section>
+</Base>

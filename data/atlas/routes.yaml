@@ -1,0 +1,192 @@
+# Trade routes in the atlas. Each line joins places named in the evidence, in order. The path between two stops is
+# schematic: it shows a connection, not a surveyed road. "basis" is shown to readers. Stops: [name, latitude, longitude];
+# a stop with no name only bends a sea lane round a coast.
+- id: northern-road
+  name: The northern road (Uttarapatha)
+  mode: land
+  from: -500
+  to: 1200
+  basis: Named in early Buddhist and Sanskrit texts. Greek writers describe a royal road to Pataliputra.
+  refs: [neelis-2010]
+  see: grand-trunk-road
+  stops: [[Tamralipti, 22.29, 87.92], [Champa, 25.24, 86.95], [Pataliputra, 25.61, 85.14], [Varanasi, 25.32, 83.02], [Kaushambi, 25.34, 81.39], [Mathura, 27.50, 77.67], [Indraprastha, 28.61, 77.24], [Sagala, 32.49, 74.53], [Taxila, 33.75, 72.82], [Pushkalavati, 34.17, 71.74], [Kapisa, 34.96, 69.31], [Bactra, 36.76, 66.90]]
+- id: southern-road
+  name: The southern road (Dakshinapatha)
+  mode: land
+  from: -400
+  to: 700
+  basis: Named in texts and in a Satavahana inscription at Naneghat, whose queen styles her husband lord of Dakshinapatha.
+  refs: [neelis-2010]
+  see: satavahanas
+  stops: [[Kaushambi, 25.34, 81.39], [Vidisha, 23.54, 77.82], [Ujjain, 23.18, 75.77], [Mahishmati, 22.18, 75.59], [Pratishthana, 19.48, 75.38], [Tagara, 18.32, 76.14]]
+- id: western-passes
+  name: Roads to the western ports
+  mode: land
+  from: -200
+  to: 700
+  basis: The Periplus says goods came down to Barygaza from Ujjain, Paithan and Ter on wagons. Cave monasteries with donors’ inscriptions line the passes.
+  refs: [casson-1989]
+  see: roman-trade
+  stops: [[Ujjain, 23.18, 75.77], [Barygaza, 21.71, 72.99], [Nashik, 19.99, 73.79], [Pratishthana, 19.48, 75.38], [Junnar, 19.21, 73.88], [Kalyan, 19.24, 73.13], [Sopara, 19.41, 72.80]]
+- id: karakoram
+  name: Over the Karakoram
+  mode: land
+  from: -100
+  to: 900
+  basis: Thousands of rock drawings and travellers’ inscriptions in Kharoshthi, Brahmi, Sogdian and Chinese along the upper Indus.
+  refs: [neelis-2010]
+  see: silk-road
+  stops: [[Taxila, 33.75, 72.82], [Chilas, 35.42, 74.10], [Gilgit, 35.92, 74.31], [Hunza, 36.32, 74.65], [Kashgar, 39.47, 75.99]]
+- id: ladakh
+  name: Kashmir, Leh and Yarkand
+  mode: land
+  from: 1300
+  to: 1947
+  basis: The road by which shawl wool came from Tibet and Ladakh to the looms of Kashmir. A source for the exact stages is still to be added.
+  refs: []
+  see: kashmir
+  stops: [[Srinagar, 34.09, 74.80], [Leh, 34.16, 77.58], [Karakoram Pass, 35.51, 77.82], [Yarkand, 38.42, 77.24]]
+- id: himalayan
+  name: Kathmandu to Lhasa
+  mode: land
+  from: 620
+  to: 1904
+  basis: Used by Nepali merchants and by Buddhist teachers. The Malla kings struck silver coins for Tibet.
+  refs: [slusser-1982]
+  see: licchavi-malla-nepal
+  stops: [[Kathmandu, 27.70, 85.31], [Nyalam, 28.16, 85.98], [Shigatse, 29.27, 88.88], [Lhasa, 29.65, 91.12]]
+- id: indus-gulf
+  name: Indus ports to the Gulf
+  mode: sea
+  from: -2500
+  to: -1900
+  basis: Indus seals, weights and beads found in Oman, Bahrain and Mesopotamia. Cuneiform texts name ships of Meluhha.
+  refs: [possehl-2002, wright-2010]
+  see: indus-civilisation
+  stops: [[Lothal, 22.52, 72.25], ["", 20.9, 71.2], ["", 21.9, 68.6], ["", 24.0, 66.6], [Sutkagen-dor, 25.28, 61.98], ["", 24.9, 59.4], ["", 25.4, 57.0], ["", 26.4, 56.3], [Towards Dilmun and Mesopotamia, 26.2, 53.0]]
+- id: lapis
+  name: Lapis lazuli from Badakhshan
+  mode: land
+  from: -2500
+  to: -1900
+  basis: An Indus settlement at Shortughai stood near the lapis mines of Badakhshan.
+  refs: [possehl-2002]
+  see: indus-civilisation
+  stops: [[Shortughai, 37.32, 69.52], ["", 34.8, 69.3], ["", 32.5, 70.2], [Harappa, 30.63, 72.86], [Mohenjo-daro, 27.33, 68.14]]
+- id: monsoon-west
+  name: Monsoon lanes from the Red Sea
+  mode: sea
+  from: -50
+  to: 600
+  basis: The Periplus lists harbours and cargoes. Roman jars and coins have been found at Pattanam and Arikamedu.
+  refs: [casson-1989, tomber-2008]
+  see: roman-trade
+  stops: [[From the Red Sea, 12.6, 54.0], ["", 13.2, 62.0], ["", 12.4, 70.0], [Muziris, 10.15, 76.21]]
+- id: monsoon-gujarat
+  name: Red Sea to Barygaza and the Indus
+  mode: sea
+  from: -50
+  to: 600
+  basis: Harbours described in the Periplus Maris Erythraei.
+  refs: [casson-1989]
+  see: roman-trade
+  stops: [[From the Red Sea, 14.6, 54.0], ["", 18.4, 61.0], ["", 19.9, 67.6], ["", 20.9, 72.0], [Barygaza, 21.71, 72.99]]
+- id: coromandel-coast
+  name: Round the south to the Coromandel coast
+  mode: sea
+  from: -200
+  to: 1300
+  basis: Ports named in the Periplus and in Tamil poems, with Roman and Southeast Asian finds.
+  refs: [casson-1989, tomber-2008]
+  see: indian-ocean-trade
+  stops: [[Muziris, 10.15, 76.21], ["", 8.0, 76.9], ["", 7.7, 78.2], [Mantai, 9.0, 79.9], ["", 9.35, 79.5], ["", 10.2, 80.2], [Kaveripattinam, 11.14, 79.87], [Arikamedu, 11.89, 79.84], ["", 14.0, 80.7], ["", 15.8, 81.8], ["", 18.6, 85.2], ["", 20.4, 87.4], [Tamralipti, 22.29, 87.92]]
+- id: bay-of-bengal
+  name: Across the Bay of Bengal
+  mode: sea
+  from: -100
+  to: 1500
+  basis: Indian beads, pottery and inscriptions in Thailand and Malaysia, and Tamil merchant guild inscriptions in Sumatra.
+  refs: [chaudhuri-1985]
+  see: indian-ocean-trade
+  stops: [[Nagapattinam, 10.77, 79.85], ["", 9.6, 85.0], ["", 7.6, 92.0], ["", 6.3, 97.0], [Kedah, 5.67, 100.4]]
+- id: bengal-burma
+  name: Along the Arakan coast
+  mode: sea
+  from: -100
+  to: 1500
+  basis: Coastal voyages from Tamralipti, taken by the pilgrims Faxian and Yijing on their way to and from Southeast Asia.
+  refs: [neelis-2010]
+  see: faxian
+  stops: [[Tamralipti, 22.29, 87.92], ["", 21.0, 88.5], ["", 20.6, 91.6], ["", 18.6, 93.4], ["", 15.8, 94.0], ["", 14.2, 95.6], [Thaton, 16.4, 97.1]]
+- id: gulf-malabar
+  name: Hormuz, Gujarat and Malabar
+  mode: sea
+  from: 800
+  to: 1650
+  basis: Arabic geographers, the letters of Cairo merchants, Ibn Battuta and Portuguese customs records.
+  refs: [chaudhuri-1985]
+  see: spice-trade
+  stops: [[Hormuz, 27.0, 56.5], ["", 25.3, 58.6], ["", 24.5, 63.0], [Debal, 24.6, 67.4], ["", 22.4, 68.2], ["", 20.6, 70.6], [Khambhat, 22.2, 72.5], ["", 19.4, 72.3], ["", 15.5, 73.3], [Calicut, 11.25, 75.75], [Kollam, 8.88, 76.56]]
+- id: malacca
+  name: Malabar to Malacca
+  mode: sea
+  from: 1000
+  to: 1650
+  basis: Chinese and Arabic accounts, and Portuguese reports of Gujarati ships at Malacca.
+  refs: [chaudhuri-1985]
+  see: indian-ocean-trade
+  stops: [[Kollam, 8.88, 76.56], ["", 7.2, 77.6], [Galle, 5.95, 80.2], ["", 5.4, 86.0], ["", 5.9, 95.0], [Towards Malacca, 4.6, 99.2]]
+- id: cape-route
+  name: The Cape route to Goa
+  mode: sea
+  from: 1498
+  to: 1869
+  basis: Portuguese, Dutch, English and French ships’ papers. After 1869 most steamers came through the Suez Canal.
+  refs: [subrahmanyam-2012]
+  see: portuguese-india
+  stops: [[From the Cape and Mozambique, 5.0, 56.0], ["", 9.0, 63.0], ["", 12.6, 70.0], [Goa, 15.45, 73.75]]
+- id: grand-trunk
+  name: The Grand Trunk Road
+  mode: land
+  from: 1540
+  to: 1947
+  basis: Sher Shah’s road with its inns, improved under the Mughals and rebuilt by the East India Company from the 1830s.
+  refs: [habib-1963, richards-1993]
+  see: grand-trunk-road
+  stops: [[Sonargaon, 23.65, 90.60], [Rajmahal, 25.05, 87.84], [Patna, 25.61, 85.14], [Sasaram, 24.95, 84.03], [Varanasi, 25.32, 83.02], [Agra, 27.18, 78.02], [Delhi, 28.65, 77.23], [Lahore, 31.58, 74.32], [Attock, 33.89, 72.24], [Peshawar, 34.01, 71.57], [Kabul, 34.53, 69.17]]
+- id: surat-road
+  name: Agra to Surat
+  mode: land
+  from: 1573
+  to: 1800
+  basis: Two roads, by Burhanpur and by Ajmer and Ahmedabad, described by European merchants at the Mughal court.
+  refs: [moosvi-2008]
+  see: mughal-economy
+  stops: [[Agra, 27.18, 78.02], [Gwalior, 26.23, 78.17], [Sironj, 24.10, 77.69], [Burhanpur, 21.31, 76.23], [Surat, 21.20, 72.83], [Ahmedabad, 23.02, 72.58], [Ajmer, 26.45, 74.64], [Agra, 27.18, 78.02]]
+- id: railway-1870
+  name: Trunk railways
+  mode: rail
+  from: 1870
+  to: 1947
+  basis: The Bombay and Calcutta lines met at Jabalpur in 1870. Only the first trunk lines are drawn, not the whole network.
+  refs: [kerr-2007]
+  see: railways
+  stops: [[Bombay, 18.94, 72.84], [Bhusawal, 21.05, 75.79], [Itarsi, 22.61, 77.76], [Jabalpur, 23.17, 79.95], [Allahabad, 25.44, 81.83], [Patna, 25.61, 85.14], [Calcutta, 22.58, 88.34]]
+- id: railway-north
+  name: Calcutta to Delhi and Lahore
+  mode: rail
+  from: 1870
+  to: 1947
+  basis: The East Indian Railway and the lines that continued it into Punjab.
+  refs: [kerr-2007]
+  see: railways
+  stops: [[Allahabad, 25.44, 81.83], [Kanpur, 26.45, 80.35], [Delhi, 28.66, 77.23], [Ambala, 30.34, 76.83], [Amritsar, 31.63, 74.87], [Lahore, 31.58, 74.34]]
+- id: railway-south
+  name: Bombay to Madras
+  mode: rail
+  from: 1871
+  to: 1947
+  basis: The Great Indian Peninsula and Madras railways met at Raichur in 1871.
+  refs: [kerr-2007]
+  see: railways
+  stops: [[Bombay, 18.94, 72.84], [Pune, 18.53, 73.87], [Solapur, 17.66, 75.90], [Raichur, 16.20, 77.36], [Guntakal, 15.17, 77.37], [Madras, 13.08, 80.27]]
