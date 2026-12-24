@@ -2,10 +2,12 @@
 
 This guide puts Bharat Chronicles on the internet for nothing. You need a web browser, an email address and about half an hour. No payment card is needed at any step. If a page asks for one, you are in the wrong place: go back.
 
+> **Already done.** The site was published on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>, as a Cloudflare **Worker** with static files. You need this guide only to update it (step 8), to move it, or to start again.
+
 Two free services do the work.
 
 - **GitHub** keeps the files and every earlier version of them.
-- **Cloudflare Pages** builds the site from those files and shows it to the world.
+- **Cloudflare** builds the site from those files and shows it to the world.
 
 The menus were checked against Cloudflare's and GitHub's own help pages in December 2026. Both companies move buttons now and then. If a name differs a little, choose the nearest one.
 
@@ -120,10 +122,10 @@ Go through this list once, on a computer and on a phone.
 
 ### If your address is different
 
-The project expects `https://bharat-chronicles.pages.dev`. If Cloudflare gave you another address, or if you later add a domain of your own, tell the project, or search engines will be sent to the wrong place:
+The project expects `https://bharat-chronicles.bharat-equity-intelligence.workers.dev`. If Cloudflare gave you another address, or if you later add a domain of your own, tell the project, or search engines will be sent to the wrong place:
 
 1. Open `site.config.mjs` in your repository on github.com and press the pencil.
-2. Change the line `url: 'https://bharat-chronicles.pages.dev',` to your address, without a slash at the end.
+2. Change the line that begins with `url:` to your address, without a slash at the end.
 3. Press **Commit changes**. Cloudflare rebuilds the site by itself.
 
 ## 8. Update the site later

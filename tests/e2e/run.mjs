@@ -1,6 +1,6 @@
 /**
  * Browser tests against dist/ (build first). `node tests/e2e/run.mjs` checks a sample of pages and every tool;
- * `--all` opens every page of the site as well. Uses CHROME, or Playwright's own Chromium.
+ * `--all` opens every page of the site as well. `--live=https://…` runs the same checks against the published site. Uses CHROME, or Playwright's own Chromium.
  */
 import { existsSync } from 'node:fs';
 import { AxeBuilder } from '@axe-core/playwright';
@@ -18,7 +18,8 @@ const yes = (a, what) => { if (!a) throw new Error(what); };
 const site = audit('dist');
 await test('every page: links, anchors, pictures, titles, metadata', () => { if (site.problems.length) throw new Error(site.problems.join('\n')); return `${site.pages} pages, ${site.links} links, ${site.pictures} pictures`; });
 
-const server = await serve('dist'), browser = await chromium.launch({ executablePath: chrome, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const live = process.argv.find((a) => a.startsWith('--live='))?.slice(7).replace(/\/$/, '');
+const server = live ? { url: live, close() {} } : await serve('dist'), browser = await chromium.launch({ executablePath: chrome, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const open = async (path, { width = 1280, height = 800, dark = false, wait = 'networkidle', js = true, motion = 'reduce' } = {}) => {
   const c = await browser.newContext({ viewport: { width, height }, colorScheme: dark ? 'dark' : 'light', reducedMotion: motion, javaScriptEnabled: js, hasTouch: width < 700 }), p = await c.newPage(); p.setDefaultTimeout(9000);
   p.trouble = [];

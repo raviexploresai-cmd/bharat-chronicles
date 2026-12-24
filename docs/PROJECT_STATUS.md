@@ -4,20 +4,19 @@
 
 ## Where it stands
 
-The first edition is built and tested. It has every section and tool in the plan, 558 articles, 482 licensed pictures and a tested production build. It is **not yet live**: that needs a Cloudflare account, which only the owner can open.
+The first edition is built and tested. It has every section and tool in the plan, 558 articles, 482 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
 
 | | |
 | --- | --- |
 | Website | Built. `npm run build` writes it to `dist/` |
 | Tests | All pass. See [TESTING_REPORT](TESTING_REPORT.md) |
 | GitHub | [raviexploresai-cmd/bharat-chronicles](https://github.com/raviexploresai-cmd/bharat-chronicles), branch `main`, public |
-| Cloudflare Pages | Not connected. [DEPLOYMENT_GUIDE](DEPLOYMENT_GUIDE.md), step 3 onwards |
-| Live address | None yet |
+| Cloudflare | Published as a Worker with static files, on the free plan. Every push to `main` is built and published by itself. `wrangler.jsonc` holds the settings |
+| Live address | <https://bharat-chronicles.bharat-equity-intelligence.workers.dev> |
 
 ## Next task
 
-1. Connect the repository to Cloudflare Pages: [DEPLOYMENT_GUIDE](DEPLOYMENT_GUIDE.md), steps 3 to 7. If the address is not `https://bharat-chronicles.pages.dev`, change it in `site.config.mjs`.
-2. Then deepen the 13 ages, the first item under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md).
+Deepen the 13 ages, the first item under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md).
 
 ## Continue the work
 

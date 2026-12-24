@@ -2,6 +2,8 @@
 
 **The living history of the Indian subcontinent.** A free encyclopaedia and historical atlas, from the first stone tools to August 1947, with a short epilogue.
 
+**Read it: <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>**
+
 The site is a folder of ordinary web pages. It needs no server, database, account, API key or paid service, now or later.
 
 ## What is in it
@@ -28,7 +30,7 @@ npm run preview   # look at the built site: http://localhost:4321
 
 ## Put it on the internet
 
-[docs/DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md) explains every step for someone who has not done it before. In short: connect this repository to Cloudflare Pages, build command `npm run build`, output folder `dist`.
+[docs/DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md) explains every step for someone who has not done it before. The live copy is published by Cloudflare as a Worker with static files: every push to `main` is built with `npm run build` and published with `npx wrangler deploy`.
 
 ## Change something
 

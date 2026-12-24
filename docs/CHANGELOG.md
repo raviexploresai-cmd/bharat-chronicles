@@ -16,6 +16,10 @@
 - Calicut was tied to the article on Muziris. It now leads to Kerala.
 - 26 picture descriptions did not match their pictures.
 
+## Published, 24 December 2026
+
+The site went online at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>. A settings file for Cloudflare Workers was added, and the address was set in `site.config.mjs`.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
