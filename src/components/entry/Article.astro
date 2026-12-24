@@ -74,7 +74,7 @@ const section = ['place', 'object', 'work'].includes(e.kind) ? 'collections' : '
         )}
       </aside>
       <div class="text">
-        {lead && <Fragment set:html={figure(lead, lead.h > lead.w * 1.05 ? 'right' : 'wide', { eager: true })} />}
+        {lead && <Fragment set:html={figure(lead, lead.h > lead.w * 0.95 ? 'right' : 'wide', { eager: true })} />}
         <div class="prose" set:html={html} />
         {claims.length > 0 && <Ledger claims={claims} heading={w.article.howWeKnow} note={w.article.howWeKnowNote} aboutHref={link(locale, '/about/evidence/')} />}
         {gallery.length > 0 && (

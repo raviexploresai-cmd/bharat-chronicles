@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { pigment } from '../../src/lib/atlasdata.ts';
 import type { ExtentFile } from '../../src/lib/atlasdata.ts';
 import { seatedYears } from '../../src/lib/geometry.ts';
+import { locator } from '../../src/lib/minimap.ts';
 import { MAP_H, MAP_W, project, unproject } from '../../src/lib/projection.ts';
 import { FIRST, LAST, step, toPos, toYear } from '../../src/lib/timescale.ts';
 
@@ -19,6 +20,16 @@ describe('map projection', () => {
 describe('time scale', () => {
   it('is monotonic and reversible', () => { let last = -Infinity; for (let y = FIRST; y <= LAST; y += 7) { if (!y) continue; const p = toPos(y); expect(p).toBeGreaterThan(last); last = p; expect(Math.abs(toYear(p) - y)).toBeLessThanOrEqual(1); } });
   it('has no year 0', () => { for (let t = 0; t <= 1000; t += 0.5) expect(toYear(t)).not.toBe(0); expect(step(-1, 1)).toBe(1); expect(step(1, -1)).toBe(-1); expect(step(-5, 5)).not.toBe(0); });
+});
+
+describe('maps inside articles', () => {
+  const title = (id: string) => ({ marathas: 'The Marathas' })[id] ?? id;
+  it('name a state drawn in several parts after its entry', () => {
+    const html = locator('1760 marathas hyderabad-state', title);
+    expect(html).toContain('</span>Marathas');
+    expect(html).not.toContain('Thanjavur Marathas');
+  });
+  it('refuse a state that is not drawn in that year', () => { expect(() => locator('1765 marathas mughal-empire', title)).toThrow('nothing is drawn for mughal-empire'); });
 });
 
 describe('outlines', () => {

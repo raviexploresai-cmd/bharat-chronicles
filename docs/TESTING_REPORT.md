@@ -1,29 +1,30 @@
 # Testing report
 
-*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses, and run again the same day after the 13 ages had been extended. The section "The live site" gives the results online.*
+*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses, and run again the same day after the 13 ages, and then ten large subjects, had been extended. The figures are those of the last run. The section "The live site" gives the results online.*
 
 ## Summary
 
 | Test | Result |
 | --- | --- |
-| Data check (`npm run check:data`) | 558 entries, 2,334 relationships, 492 sources, 485 pictures: no problems |
-| Unit tests (`npm test`) | 39 of 39 passed |
+| Data check (`npm run check:data`) | 558 entries, 2,334 relationships, 570 sources, 492 pictures: no problems |
+| Unit tests (`npm test`) | 41 of 41 passed |
 | TypeScript (`npm run check:types`) | 96 files, 0 errors, 0 warnings |
-| Production build (`npm run build`) | Succeeds: 598 pages, 3,121 files, 150.1 MB, largest file 1.2 MB |
+| Production build (`npm run build`) | Succeeds: 598 pages, 3,147 files, 152.5 MB, largest file 1.2 MB |
 | Browser tests (`npm run test:e2e -- --all`) | 35 of 35 passed |
 
 ## What the unit tests cover
 
-Dates in order and without a year 0. Unique titles. Summaries of a sensible length. A source for every published entry. Coordinates inside the area covered. Entries inside the age they are filed under. Relationships that point to real entries, do not repeat and have an inverse. No entry without a relationship. Free licences only, each picture with a source page and a description. Plausible ISBNs. The wording of years. Atlas outlines with sound years, shapes and colours, and capitals inside their states. The data behind the comparison, families, road to 1947, activities, relief model and web of connections.
+Dates in order and without a year 0. Unique titles. Summaries of a sensible length. A source for every published entry. Coordinates inside the area covered. Entries inside the age they are filed under. Relationships that point to real entries, do not repeat and have an inverse. No entry without a relationship. Free licences only, each picture with a source page and a description. Plausible ISBNs. The wording of years. Atlas outlines with sound years, shapes and colours, and capitals inside their states. The names in the key of a map inside an article. The data behind the comparison, families, road to 1947, activities, relief model and web of connections.
 
 ## What the browser tests cover
 
 | Area | Checked | Result |
 | --- | --- | --- |
-| Every built page, read as text | 598 pages, 59,182 links and their anchors, 4,388 pictures and their sizes and descriptions, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
+| Every built page, read as text | 598 pages, 59,872 links and their anchors, 4,434 pictures and their sizes and descriptions, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
 | Every page, in the browser | 597 pages at 390 px: console errors, script errors, pages wider than the window | None |
 | Sample of 41 pages | At 390, 820 and 1440 px, light and dark: errors, failed or outside requests, broken pictures, text running off the edge | None |
-| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, and all 13 ages, 1280 px light and 390 px dark | No violations |
+| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, all 13 ages and the ten extended subjects, 1280 px light and 390 px dark | No violations |
+| Blank strips beside pictures | The 48 pages with a picture beside the text, at 390, 700, 1024, 1280 and 1440 px | None |
 | Navigation | Phone menu, Escape, skip link, focus ring, theme remembered, 404 page, redirects | Pass |
 | Search | Finds, filters, opens, and says when nothing matches | Pass |
 | Filters | Objects 87 → 16 by material, places 89 → 1 by faith, people 110 → 6 by age; text filter; clear; address keeps the filter | Pass |
@@ -80,7 +81,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 
 ## Looked at by eye
 
-The front page, atlas, relief model, timeline, connections, comparison, families, road to 1947, all six activities, search, lists, and examples of every kind of article, on a wide screen and a phone, light and dark. All 482 pictures were compared with their descriptions; 26 descriptions were wrong and were rewritten.
+The front page, atlas, relief model, timeline, connections, comparison, families, road to 1947, all six activities, search, lists, and examples of every kind of article, on a wide screen and a phone, light and dark. All 492 pictures were compared with their descriptions; 26 descriptions of the first 482 were wrong and were rewritten.
 
 ## Not tested
 

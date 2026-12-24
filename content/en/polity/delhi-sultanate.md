@@ -8,7 +8,7 @@ period: [sultanates-vijayanagara]
 regions: [gangetic-plains, uttar-pradesh, punjab, deccan, gujarat, bihar]
 summary: "Five dynasties of sultans ruled from Delhi. They kept the Mongols out, carried Persian culture across the subcontinent and never fully controlled the countryside."
 hero: qutb-minar
-images: [alai-darwaza, coin-iltutmish, tughlaqabad, hauz-khas, sayyid-tomb, catalan-delhi-city]
+images: [tughlaqabad, coin-iltutmish, hauz-khas, rukn-e-alam, coin-tughluq-gold, talismanic-shirt, shahnama-sultanate]
 facts:
   Dynasties: "Mamluks 1206–90, Khaljis 1290–1320, Tughluqs 1320–1414, Sayyids 1414–51, Lodis 1451–1526"
   Capital: "Delhi, briefly Daulatabad"
@@ -40,26 +40,85 @@ claims:
     is: disputed
     why: "Eaton counts about eighty documented cases across several centuries, mostly in newly conquered or rebellious lands. Others regard this as too low."
     refs: [eaton-2019, flood-2009]
+  - text: Firuz Shah owned 180,000 slaves.
+    is: approximate
+    why: "The number comes from his admirer Afif, who wrote after the sultan's death. No register survives to check it against."
+    refs: [jackson-1999]
 stream: political
 weight: 1
+reviewed: 2026-12-24
 ---
 
-"Sultanate" suggests one state. It was closer to a military occupation that slowly put down roots, held together by the personal authority of whoever could keep the army loyal.
+"Sultanate" suggests one state. It was closer to a military occupation that slowly put down roots, held together by the personal authority of whoever could keep the army loyal. Five families held it in 320 years, and only in a few of those years did their orders run beyond the northern plains.
 
-::map 1330 delhi-sultanate vijayanagara polonnaruwa-kingdom
+| Family | Years | Who they were |
+|---|---|---|
+| Mamluks | 1206–1290 | Turkish commanders, most of them former slaves |
+| Khaljis | 1290–1320 | Turks who had long lived among Afghans; they reached the far south |
+| Tughluqs | 1320–1414 | Frontier officers; the widest extent, about 1330, and the sack by Timur |
+| Sayyids | 1414–1451 | Said to descend from the Prophet; ruled little more than Delhi |
+| Lodis | 1451–1526 | Afghans; founders of Agra |
 
-## Slave kings and Mongols
+## Witnesses with a grudge
 
-[[iltutmish|Iltutmish]] (1211–36), once a slave himself, was the real founder. He won recognition from the caliph, issued a standard silver coin and gave the state its assignment system, by which officers received the revenue of a district, an *iqta*, instead of pay. He preferred his daughter [[razia|Razia]] to his sons. While Iran was being devastated by the Mongols, scholars and craftsmen fled to Delhi. Balban (1266–87) kept the Mongol frontier with chains of forts [@jackson-1999].
+Much of what is told about the sultans comes from three or four men. Juzjani, a judge, stopped in 1260. Ziya al-Din Barani finished in 1357, poor, out of favour and largely from memory. He is a wonderful writer. He also thought that people of low birth should not be taught to read, and arranged his history to show that God punished sultans who employed them [@barani-zilli-2015]. Isami wrote for a rebel court in the Deccan. [[ibn-battuta|Ibn Battuta]] had been frightened for his life.
 
-## Into the south
+Coins, Sanskrit inscriptions, account books and the table talk of Sufis now help to correct them. Sunil Kumar has used these to show how slowly the state took shape. In its first fifty years there was a string of garrison towns whose commanders often fought each other, and Delhi had to win over [[bengal-sultanate|Bengal]], Multan and Lahore more than once [@kumar-2007].
 
-[[alauddin-khalji|Alauddin Khalji]] conquered Gujarat and Rajasthan and sent Malik Kafur, a former slave from Khambhat, to the far south for tribute. He took half the crop from the Doab and kept a large standing army on low, controlled prices. [[muhammad-bin-tughluq|Muhammad bin Tughluq]] tried to rule the Deccan directly and moved part of the elite to [[daulatabad]]. The empire was never larger than about 1330, and by 1350 Bengal, the Deccan and the south were gone.
+## Slaves who gave orders
 
-## The people under the sultans
+![[qutb-minar|right]]
 
-Most subjects seldom saw a Turk. Village headmen and Hindu chiefs collected the revenue, Hindu bankers lent to nobles, and Jain masters ran the mint for the Khaljis. The spinning wheel, paper and new kinds of arch and dome spread in this period [@habib-2011]. So did slavery on a large scale, fed by war. Firuz Shah (1351–88) is said to have owned 180,000 slaves. He also dug canals and moved two of [[ashoka]]'s pillars to Delhi, where nobody could read them.
+A boy bought on the steppe, taught to ride, shoot and pray, and freed as a grown man was thought to be more reliable than a cousin. [[iltutmish|Iltutmish]] (1211–36) had been one himself. He won recognition from the caliph and gave the state its system of pay, by which an officer received the revenue of a district, an *iqta*, instead of a salary. But slaves married, had sons, and formed households with interests of their own. After Iltutmish's death they made and unmade five rulers in thirty years, among them his daughter [[razia|Razia]] [@jackson-1999].
 
-## After Timur
+All this went on in the shadow of the Mongols, who had sacked Lahore in 1241. They reached the walls of Delhi in 1299 and again in 1303, and had to turn back. Thousands of others had changed sides, taken up Islam and settled near the city. In 1311, after a plot, the sultan had them massacred.
 
-[[timur-delhi|Timur's sack]] of December 1398 left Delhi the capital of little more than its own suburbs. The Afghan Lodis restored some of its power after 1451. Sikandar Lodi founded Agra. In 1526 his son Ibrahim fell at [[first-panipat|Panipat]].
+## The price of bread
+
+![[alai-darwaza]]
+
+[[alauddin-khalji|Alauddin Khalji]] (1296–1316) needed a larger army than he could pay. He took half the crop from the country around Delhi and stored it. In the city he fixed prices, so that a horseman could live on a low wage. Barani has preserved a list [@barani-zilli-2015; @habib-2011].
+
+| Goods | Price in Delhi about 1310 |
+|---|---|
+| Wheat, a measure of about twelve to fifteen kilograms | 7½ jitals |
+| Rice, the same measure | 5 jitals |
+| Barley, the same measure | 4 jitals |
+| A war horse of the first class | 100 to 120 tankas |
+| A slave woman for housework | 5 to 12 tankas |
+
+A silver tanka was worth about fifty jitals. By this list the price of one good horse would have bought ten women or more. The controls lapsed within months of the sultan's death, and the peasants who had paid for the cheap bread do not appear in the list at all.
+
+## A subject people?
+
+In August 1276 a merchant named Uddhara opened a well and a rest house for travellers at Palam, near Delhi. His family had come from the Indus. The Sanskrit verses on the stone praise the sultans one after another. Under the present one, they say, the land is so well looked after that the god Vishnu has stopped worrying about the world and sleeps in peace on his ocean of milk [@prasad-1990; @obrock-2022].
+
+That is flattery, but of an interesting kind. Uddhara describes a Turkish sultan as if he were any other Indian king. An easy day's walk away stands [[qutb-complex|the first mosque of Delhi]], and its inscription says that it was built from the spoils of twenty-seven temples. Both stones are good evidence. [[temple-desecration|The entry on temples]] sets out what can be counted and what cannot.
+
+Most people had less to do with Delhi than either stone suggests. Village headmen and Hindu chiefs collected the revenue. Hindu bankers lent to the nobles, and a Jain, Thakkura Pheru, worked at the Khalji mint and wrote a handbook on coins. Jurists demanded a poll tax from all who were not Muslims, and it was raised in some places, forgotten in others, and often mixed up with the tax on land. Firuz Shah was the first to ask it of Brahmins, who threatened to starve themselves at his gate [@jackson-1999].
+
+## People as goods
+
+![[catalan-delhi-city|right]]
+
+War fed a trade in human beings. Captives from Gujarat, Malwa and the Deccan were sold in Delhi or marched over the passes to Central Asia. Firuz Shah (1351–88) is said to have owned 180,000 slaves, of whom 12,000 were trained as craftsmen [@jackson-1999; @anooshahr-2021]. Slaves had been bought and sold in India [[cholas|long before]]. The scale was new. It fell again when the conquests stopped.
+
+## Weavers, poets and saints
+
+Not everything arrived with soldiers. By Irfan Habib's account the spinning wheel, paper, the true arch and lime mortar came with craftsmen, many of them in flight from the Mongols [@habib-2011]. Persian became the language of government. Outside the court people of all faiths told stories in the languages they spoke. In 1379 Maulana Daud, a Sufi of Dalmau on the Ganga, put the romance of a local hero into the Hindi of his district. His *Chandayan* is the first of a line of such poems that ends with [[padmavat|Padmavat]].
+
+![[chandayana|left]]
+
+[[nizamuddin-auliya|Nizamuddin Auliya]] is better known than most sultans under whom he lived. A disciple took down his conversations from 1308 to 1322. They have almost nothing to say about politics, and a great deal about quarrels, debts, bad dreams and the duty to feed people [@lawrence-1992]. They are the closest we come to the voices of the city.
+
+## Too large, then too small
+
+[[muhammad-bin-tughluq|Muhammad bin Tughluq]] tried to rule the Deccan directly, and moved part of the elite to [[daulatabad|Daulatabad]]. By 1350 Bengal, the Deccan and the south were gone. Firuz Shah gave up the wars, dug canals, made offices hereditary and brought two of [[ashoka|Ashoka]]'s pillars to Delhi, where nobody could read them. The army that met [[timur-delhi|Timur]] in 1398 was a remnant.
+
+::map 1450 delhi-sultanate malwa-jaunpur gujarat-sultanate bahmani-sultanate bengal-sultanate vijayanagara
+
+For fifty years a sultan of Delhi was a local ruler with a famous title. The Afghan Lodis restored some of its power after 1451. The first of them ruled as a cousin among cousins and shared a carpet with his chiefs. Ibrahim, the last, treated the chiefs as servants and lost them. In 1526 he fell at [[first-panipat|Panipat]].
+
+![[sayyid-tomb]]
+
+What outlived them was a set of habits. Revenue in cash, officers who were moved from post to post, Persian paperwork, and the idea that whoever held Delhi had a claim to all of Hindustan passed to the [[mughal-empire|Mughals]], and in the end to the British.

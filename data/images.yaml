@@ -7717,6 +7717,21 @@
   retrieved: 2026-12-23
   verification: museum-record
 
+- id: kolaba-chart
+  folder: historical-maps
+  period: mughal-age
+  title: "A plan of Angre’s fort at Kolaba"
+  alt: "An old drawing of a walled island fort with towers and rows of houses, a wide channel, the palm-lined coast behind it and ships at anchor"
+  caption: "A Draught of the Island Calaba belonging to Angria, drawn by an English officer who had attacked it. Letter M in his key is the place where he brought up the vessel that bombarded the island, half a mile off."
+  collection: "Bibliothèque nationale de France, Paris"
+  creator: "Unknown"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_draught_of_the_Isleand_Calaba_belonging_to_Angria,_being_8_leauges_from_Bombay_and_all_the_land_from_thence_to_Choul_and_the_North_point_of_Dunde_Rajapore_-_btv1b85931677.jpg"
+  file: "A draught of the Isleand Calaba belonging to Angria, being 8 leauges from Bombay and all the land from thence to Choul and the North point of Dunde Rajapore - btv1b85931677.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
 - id: tambura
   folder: artefacts
   period: company-age
@@ -7810,6 +7825,65 @@
   retrieved: 2026-12-23
   verification: museum-record
 
+- id: peshwa-council
+  folder: paintings
+  period: company-age
+  title: "The Peshwa and his minister, Pune, 1792"
+  alt: "Two seated men in white robes and jewelled turbans on a carpet, one young and one older, with two attendants standing behind them under a red curtain"
+  caption: "Madhavrao II, the young Peshwa, and on the right Nana Phadnavis, who governed for him. James Wales, a Scottish painter, was given the commission soon after he reached Pune in July 1792."
+  collection: "Royal Asiatic Society, London"
+  creator: "James Wales (1747–1795)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Madhav_Rao_Narayan,_the_Maratha_Peshwa_with_Nana_Fadnavis_and_Attendants.jpg"
+  file: "Madhav Rao Narayan, the Maratha Peshwa with Nana Fadnavis and Attendants.jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
+
+- id: east-riches
+  folder: paintings
+  period: company-age
+  title: "The East Offering its Riches to Britannia"
+  alt: "An oval painting in a gilded frame. A pale woman on a rock reaches for pearls held up by a kneeling dark-skinned woman, another brings a porcelain vase, and a river god and Mercury look on"
+  caption: "India holds up pearls and jewels, China brings porcelain, and Father Thames pours out his water at Britannia’s feet. Painted in 1778 for the Revenue Committee’s room at East India House."
+  collection: "British Library, London"
+  creator: "Spiridione Roma (1730–1786)"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:The_East_offering_its_riches_to_Britannia_-_Roma_Spiridone,_1778_-_BL_Foster_245.jpg"
+  file: "The East offering its riches to Britannia - Roma Spiridone, 1778 - BL Foster 245.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: sale-room
+  folder: illustrations
+  period: company-age
+  title: "The Sale Room at East India House"
+  alt: "A print of a high hall lit by a round skylight, full of bidders on benches, with clerks at a curved desk under a clock"
+  caption: "An auction of the Company’s goods in Leadenhall Street, from The Microcosm of London, 1809. Thomas Rowlandson drew the people and Augustus Pugin the room."
+  creator: "Thomas Rowlandson and Augustus Charles Pugin"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_045_-_India_House,_the_Sale_Room_(tone).jpg"
+  file: "Microcosm of London Plate 045 - India House, the Sale Room (tone).jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: opium-patna
+  folder: illustrations
+  period: company-age
+  title: "The stacking room of the opium factory, Patna"
+  alt: "A print of a huge store with shelves up to the roof holding thousands of round cakes, a tall ladder, and men in loincloths carrying cakes in both hands"
+  caption: "The stacking room of the government opium factory at Patna, about 1850. Each ball is a cake of opium. The print is after a drawing by W. S. Sherwill, an officer of the Company who had surveyed the district."
+  collection: "Wellcome Collection, London"
+  creator: "After W. S. Sherwill"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_busy_stacking_room_in_the_opium_factory_at_Patna,_India._L_Wellcome_V0019154.jpg"
+  file: "A busy stacking room in the opium factory at Patna, India. L Wellcome V0019154.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
 - id: elephanta-photo
   folder: historical-photographs
   period: raj-freedom
@@ -7828,3 +7902,33 @@
   source: "https://www.metmuseum.org/art/collection/search/264518"
   retrieved: 2026-12-23
   verification: museum-record
+
+- id: begum-durbar
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The Begum of Bhopal at the Delhi Durbar"
+  alt: "A veiled woman in a long brocade robe and a jewelled crown walks along a raised way beside a pierced railing, followed by a man in a turban"
+  caption: "Sultan Jahan, Begum of Bhopal, on her way to pay homage to George V at Delhi, 12 December 1911. Photograph by Ernest Brooks."
+  creator: "Ernest Brooks"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Begum_of_Bhopal_at_the_Delhi_Darbar_homage_ceremony,_1911.jpg"
+  file: "Begum of Bhopal at the Delhi Darbar homage ceremony, 1911.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: secretariat-delhi
+  folder: monuments
+  period: raj-freedom
+  title: "The Secretariat, New Delhi"
+  alt: "A long building of red and cream sandstone with an arched entrance and a tall dome behind lawns and a water channel"
+  caption: "One of the two Secretariat blocks in New Delhi, by Herbert Baker. The city was opened in February 1931."
+  creator: "Vyacheslav Argenberg"
+  photographed: "28 September 2007"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Delhi,_India,_Secretariat_Building_(Central_Secretariat).jpg"
+  file: "Delhi, India, Secretariat Building (Central Secretariat).jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+

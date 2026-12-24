@@ -32,7 +32,7 @@ export function renderEntry(lib: Library, e: Entry, locale: Locale) {
     link: anchor,
     cite: citeHtml,
     figure: (id, layout) => figure(lib.assets.get(id)!, layout),
-    map: (args) => locator(args),
+    map: (args) => locator(args, (id) => get(lib, id).title),
   });
   const claims = e.claims.map((c) => ({ ...c, cites: c.refs.length ? citeHtml(c.refs.map((r) => { const [id, ...at] = r.split(','); return { id, at: at.join(',').trim() || undefined }; })) : '' }));
   for (const r of e.refs) { const [id, ...at] = r.split(','); const x = cite(id, at.join(',').trim() || undefined); x.uses -= 1; }

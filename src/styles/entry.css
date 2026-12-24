@@ -79,7 +79,7 @@
 
 .prose > p + p, .prose > p + :is(.fig-right, .fig-left) + p { margin-top: 1.05em; }
 .prose > p:first-of-type { font-size: 1.22rem; line-height: 1.6; }
-.prose h2 { font-size: var(--s4); margin: 2.4rem 0 0.7rem; }
+.prose h2 { font-size: var(--s4); margin: 2.4rem 0 0.7rem; scroll-margin-top: 6rem; display: flow-root; } /* a heading beside a picture wraps inside its own column */
 .prose h3 { font-size: var(--s3); margin: 1.8rem 0 0.5rem; }
 .prose ul, .prose ol { padding-left: 1.3rem; margin: 1em 0; }
 .prose li { margin: 0.35em 0; }
@@ -96,6 +96,7 @@
 .fig-right, .fig-left { width: min(46%, 20rem); margin-block: 0.4rem 1.4rem; }
 .fig-right { float: right; margin-left: 2rem; margin-right: clamp(-5rem, -5vw, 0rem); }
 .fig-left { float: left; margin-right: 2rem; }
+.prose :is(.fig-wide, .table-scroll) { clear: both; }
 .fig-tall { max-width: 28rem; }
 .fig-wide img { max-height: 80vh; object-fit: cover; }
 .fig-map .mm { border: 1px solid var(--line-2); }

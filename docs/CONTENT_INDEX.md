@@ -1,6 +1,6 @@
 # Content index
 
-This file is written by `npm run docs`. It lists every entry on the site: 558 entries and 123,509 words, joined by 2,334 recorded relationships.
+This file is written by `npm run docs`. It lists every entry on the site: 558 entries and 132,767 words, joined by 2,334 recorded relationships.
 
 ## Ages (13)
 

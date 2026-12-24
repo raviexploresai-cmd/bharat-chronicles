@@ -91,7 +91,9 @@ Three of these ensembles joined the World Heritage List in 2023 [@unesco-1670].
 | --- | --- |
 | `[[ashoka]]` or `[[ashoka\|the emperor]]` | A link to an entry |
 | `[@thapar-2002]` or `[@a; @b]` | A numbered note |
-| `![[halebidu-frieze]]`, `![[id\|narrow]]` | A picture with its caption and credit |
+| `![[halebidu-frieze]]` alone on a line | A picture across the column, with its caption and credit. `![[id\|left]]` and `![[id\|right]]` put it beside the text, `![[id\|tall]]` makes an upright one smaller |
+| `::map 250BCE maurya-empire` alone on a line | A map of one or more states in that year, from the outlines of the atlas. The build stops if one of them is not drawn then. A state drawn in several parts goes by the title of its entry |
+| `\| King \| Reigned \|` and so on | A table, as usual in Markdown. Links inside a table are written `[[id]]`, without other words |
 
 ## Relationships
 
@@ -115,7 +117,7 @@ claims:
 
 ```yaml
 - id: "thapar-2002"
-  kind: "book"           # primary, book, chapter, article, report, reference, web, data
+  kind: "book"           # primary, book, chapter, article, report, museum, reference, web, data
   by: "Romila Thapar"
   title: "The Penguin History of Early India: From the Origins to AD 1300"
   pub: "Penguin Books"

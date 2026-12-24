@@ -8,7 +8,7 @@ period: [raj-freedom]
 regions: [gangetic-plains, bengal, punjab, tamil-region, maharashtra, gujarat, northeast-india, northwest-frontier]
 summary: "Crown rule over three-fifths of the subcontinent and supervision of the rest. It was a small, confident bureaucracy that depended on Indian taxpayers, soldiers and clerks."
 hero: empire-1909
-images: [proclamation-1858, rail-1909, cst, victoria-memorial, famine-1877, cellular-jail]
+images: [proclamation-1858, rail-1909, cst, victoria-memorial, cellular-jail, darjeeling-market]
 facts:
   Head: "The Viceroy, reporting to a Secretary of State in London"
   Capitals: "Calcutta, then Delhi from 1911"
@@ -34,28 +34,102 @@ claims:
     is: documented
     why: "Military returns. At least 60,000 and perhaps 74,000 died."
     refs: [metcalf-2012]
+  - text: Courts treated Britons who killed Indians leniently.
+    is: documented
+    why: "Case files and newspapers of more than a century, collected by Elizabeth Kolsky. The Viceroy Lord Curzon complained of it himself."
+    refs: [kolsky-2010, carrington-2013]
+  - text: Plague killed about twelve and a half million people in India between 1896 and 1938.
+    is: approximate
+    why: Added up from official returns, which missed many deaths.
+    refs: [harrison-plague, arnold-1993]
+  - text: British rule left India better off than it would otherwise have been.
+    is: disputed
+    why: "Railways, law and universities are set against drained revenue, famine, cheap government and slow growth. Nobody can observe the alternative."
+    refs: [roy-2020, bandyopadhyay-2004, parthasarathi-2011]
 stream: political
 weight: 1
+reviewed: 2026-12-24
 ---
 
-*Raj* simply means rule. The word is now used for the period when the British Crown governed India directly.
+*Raj* simply means rule. The word is now used for the period when the British Crown governed India directly, from 1858 to 1947. It ran about three-fifths of the subcontinent itself. The rest belonged to more than 560 [[princely-states|princes]], each with a treaty and a British Resident to remind him of it.
 
-## The structure
+From outside it looked like the most solid thing in the world. From inside it was a small staff with a large archive.
 
-A cabinet minister in London held final authority. The Viceroy ruled with a council, provincial governors and the district officer, or Collector, who was tax-gatherer, magistrate and head of police for a million people. More than 560 [[princely-states]] kept their rulers under British supervision.
+| Office | Where | What it did |
+|---|---|---|
+| Secretary of State | London | A cabinet minister with the last word on everything. Until 1919 Indian taxpayers paid his salary |
+| Viceroy | Calcutta, from 1912 Delhi; Shimla in the hot months | Governed with a council of five or six |
+| Governor | Madras, Bombay, later each province | Ran a province the size of a European state |
+| Collector | About 250 districts | Taxes, courts and police for a million people |
+| Indian officials | Every small town | Did most of the work, and knew the villages |
+| Headman, accountant, watchman | The village | Kept the land register, collected the money |
 
-India paid for all of this, including the India Office building in London and wars in Afghanistan, Burma, China and Africa. The Indian army stood at about 150,000 Indian and 75,000 British troops, recruited after 1880 from groups labelled "martial races" [@metcalf-2012].
+## The steel frame
 
-## Economy
+The top posts belonged to the Indian Civil Service, about 1,200 men. They were chosen by examination, open to all races, held only in London, on subjects taught at English schools. Satyendranath Tagore, the poet's elder brother, was the first Indian to pass, and served from 1864 [@open-university-tagore]. Before 1914 nineteen out of twenty were still Europeans [@potter-1973]. An examination in India began in 1922.
 
-[[railways]], canals, ports and telegraphs tied the country to world markets for wheat, cotton, jute and tea. Some regions prospered, above all the canal colonies of the Punjab. Tariffs were kept low to suit Lancashire. Even so Indian mills in Bombay and Ahmedabad, and J. N. Tata's steelworks at Jamshedpur (1907), grew. Farming output per head stagnated, and [[famines-raj|famines]] in the 1870s and 1890s exposed how little margin people had [@roy-2020].
+After that the change was quick. In 1922 all the senior services together, police and doctors included, had 3,110 Europeans and 807 Indians [@hansard-services-1942]. In 1940 Indians were for the first time a majority in the Civil Service itself, by 614 to 587 [@potter-1973]. Both new states kept the frame.
 
-## Society
+## Soldiers
 
-The state counted and classified. The first general census of 1871–72 asked about caste and religion, and separate electorates for Muslims from 1909 gave the answers political weight. Universities founded in 1857 produced lawyers and teachers who read Mill and Mazzini. Newspapers in a dozen languages created publics that had not existed before.
+One lesson was drawn from [[revolt-1857|1857]]: never again without British troops near by, and never again field guns in Indian hands. There were about 150,000 Indian soldiers and 75,000 British. From the 1880s recruiters looked for what they called martial races and stopped looking elsewhere. In 1914 half the Indian army came from the Punjab, about a sixth were Pathans and Gurkhas, and less than a third came from all the rest of the country [@omissi-2021].
 
-Racial exclusion was open. Clubs, railway carriages and courts treated Europeans and Indians differently. In 1883 a proposal to let Indian judges try Europeans in country districts, the Ilbert Bill, raised such a storm among settlers that educated Indians drew their own conclusions.
+It was the only large army Britain had that Parliament did not pay for, and it was used in Afghanistan, Burma, Egypt, China and Tibet, then in [[first-world-war-india|France and Iraq]].
 
-## Unmaking
+## Money
 
-Reforms in 1909, 1919 and [[government-act-1935|1935]] gave elected Indians a growing but limited share in government. Each came with new laws against sedition. The story of the movements that pushed for more is told in [the road to 1947](/road-to-1947/).
+The state was poor. It took in tax only five to seven per cent of national income [@roy-fiscal]. Land paid half of that in 1858 and a fifth by the 1920s, when customs and income tax had grown. Salt was taxed until 1947, and gave [[civil-disobedience|Gandhi]] his subject.
+
+A good part of the money went on the army, and a good part to England as *Home Charges*: interest, pensions, stores, the cost of the India Office. They came to £19.5 million in 1904–05 [@hansard-home-1906]. Whether this was payment for services or [[colonial-drain|a drain]] has been debated ever since.
+
+What was left for people was very little. British India spent less on schools per head than the princes did, and a small fraction of what other British colonies spent. In 1911 fewer than one woman in a hundred could read [@chaudhary-2009].
+
+The Second World War turned the account round. Britain bought its supplies in India on credit, and in 1945 was in debt to its own colony, for about a third of all it owed the world in sterling [@abreu-2017]. Indians had paid for that with inflation and, in Bengal, with [[bengal-famine-1943|famine]].
+
+## Iron, water, wood
+
+![[ganges-canal]]
+
+[[railways|Railways]] and canals were the things the Raj was proudest of. New canals turned the dry west of the Punjab into wheat country from 1885. The land there belonged to the state, which decided who got it, and it liked families that sent it soldiers and horses [@ali-1979].
+
+The forests it took. Acts of 1865 and 1878 turned woods that villagers had used for grazing and firewood into government property, with guards and fines. Teak and sal went into railway sleepers. By 1907 the reserves of India and Burma covered 241,000 square kilometres, about the size of the whole United Kingdom today [@milward-1949]. From then on, protest in the hills was often about wood [@guha-1990].
+
+## Plague
+
+![[famine-map|right]]
+
+[[famines-raj|Famine]] came in the 1870s and again in the 1890s, and in 1896 plague arrived in Bombay, probably from Hong Kong. Soldiers searched houses, burned bedding, and took the sick to hospital and their families to camps. There were riots, and in Pune the officer in charge was shot. After two years the government gave way, and turned to inoculation and to persuading local leaders [@arnold-1993]. By 1938 some twelve and a half million Indians had died of it. By the same count China, the next worst hit, lost about a quarter of a million [@harrison-plague].
+
+## Equal before the law
+
+The Raj was proud of its codes. The Indian Penal Code of 1860 was clear, short and the same for every religion, and India replaced it only in 2024.
+
+In practice a European could insist on a jury at least half of which was European. Planters and soldiers who had beaten a servant or a labourer to death were often let off with a fine, after a doctor had found that the victim had an enlarged spleen. Elizabeth Kolsky has collected such cases from more than a century [@kolsky-2010]. When in 1883 it was proposed that Indian judges might try Europeans in country districts, the settlers made such a noise that the plan was gutted. Educated Indians took note of how it had been done, and two years later [[congress-founding|founded a congress]].
+
+Other laws were made for Indians alone. An act of 1871 listed whole communities as criminal by birth. Another made it a crime to excite disaffection, and sent [[tilak]] and [[gandhi]] to prison.
+
+## The princes
+
+![[begum-durbar|left]]
+
+Princes were the other half of the show. In December 1911 George V came to Delhi, the only reigning king-emperor who ever did, and sat in a pavilion while they walked up one by one to bow. The figure in the veil is Sultan Jahan, the Begum of Bhopal, whose state had been ruled by women for most of the past hundred years. At the end he announced, to general surprise, that the capital would move to Delhi.
+
+New Delhi took twenty years to build and was opened in 1931. The Raj had the use of it for sixteen; see [[colonial-architecture]].
+
+![[secretariat-delhi]]
+
+## Reform by instalments
+
+| Act | What Indians gained | What was kept back |
+|---|---|---|
+| 1861 | A few nominated members in the law-making councils | They could only advise |
+| 1892 | More members, chosen by local bodies | No vote on the budget |
+| 1909 | Elected members; Muslims voted separately | Very few voters; officials kept the majority at the centre |
+| 1919 | Ministers for schools, health and farming in the provinces | Police, revenue and the centre |
+| 1935 | Self-government in the provinces; some 30 million voters | Defence, foreign affairs and emergency powers |
+
+Each came later than it had been asked for. The one of 1909 was followed within months by a new press law, and that of 1919 was preceded by [[rowlatt-amritsar|the Rowlatt Act]]. The [[government-act-1935|act of 1935]] gave the vote to 30 million people, over four million of them women [@hansard-electorate-1942]. How all this was overtaken by events is told in [the road to 1947](/road-to-1947/).
+
+## What it added up to
+
+Income per head was only a little higher in 1947 than in 1858 [@roy-2020; @broadberry-2015]. A newborn child could expect about thirty-two years of life in the 1940s, against twenty-five in the 1880s [@guha-demography]. The railways, the law codes, the universities, English, the census and the borders are still there. Defenders point to these. Critics ask who paid for them and what else ninety years might have brought, and that question has no agreed answer, because there was no second India to compare it with.

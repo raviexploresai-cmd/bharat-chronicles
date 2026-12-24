@@ -34,7 +34,7 @@ weight: 2
 
 Two seasonal streams run past the site and are dry for most of the year. The builders dammed both and led the water into a chain of tanks cut down into rock, the largest over seventy metres long. A tenth or more of the walled area was given to reservoirs.
 
-Inside the outer wall were a fortified "castle", a bailey, a middle town, a lower town and an open ground that could have been a stadium or a market. This division into three or more parts is found nowhere else in the Indus world. Dressed and polished stone was used where the towns of the river plain had only brick.
+Inside the outer wall were a fortified "castle", a bailey, a middle town, a lower town and an open ground that could have been a stadium or a market. This division into three or more parts is found nowhere else in the Indus world. Dressed and polished stone was used where the towns of the river plain had only brick [@bisht-2015].
 
 To the west lies a cemetery with round mounds of masonry on spoked foundations. Several contained no body, just pots and beads. They seem to have been memorials [@unesco-1645].
 

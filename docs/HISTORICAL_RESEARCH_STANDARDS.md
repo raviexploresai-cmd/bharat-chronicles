@@ -22,7 +22,7 @@
 | Approximate | A date, number or size is an estimate | The exact figure is in a source |
 | Unknown | The evidence does not answer | Nobody has looked yet; say that instead |
 
-452 statements are marked in this edition: 165 documented, 22 archaeological, 38 agreed, 48 traditional, 138 disputed, 34 approximate and 7 unknown.
+485 statements are marked in this edition: 169 documented, 25 archaeological, 41 agreed, 49 traditional, 154 disputed, 39 approximate and 8 unknown.
 
 ## Which sources come first
 

@@ -81,13 +81,17 @@ export function extentMap(id: string, title: string, year?: number, ratio = 1): 
   });
 }
 
-/** `::map 250BCE maurya-empire kushan-empire` inside an article */
-export function locator(args: string): string {
+/** `::map 250BCE maurya-empire kushan-empire` inside an article. A state drawn in several parts goes by the title of its entry. */
+export function locator(args: string, titleOf: (id: string) => string): string {
   const [when, ...ids] = args.trim().split(/\s+/);
   const y = parseYear(when);
   const list = at(extentFile.extents, y).filter((x) => ids.includes(x.e));
-  if (!list.length) throw new Error(`::map ${args}: nothing is drawn for ${ids.join(', ')} in ${when}`);
+  const missing = ids.filter((id) => !list.some((x) => x.e === id));
+  if (missing.length) throw new Error(`::map ${args}: nothing is drawn for ${missing.join(', ')} in ${when}`);
   const box = list.map((x) => bounds(x.d)).reduce((a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]);
-  const names = [...new Map(list.map((x) => [x.e, x.n])).entries()];
+  const names = ids.map((id) => {
+    const parts = new Set(list.filter((x) => x.e === id).map((x) => x.n));
+    return [id, parts.size === 1 ? [...parts][0] : titleOf(id).replace(/^The /, '')];
+  });
   return `<figure class="fig fig-map">${minimap({ view: frame(box, 0.12, 320, 1.35), extents: list.map((x) => ({ d: x.d, colour: pigment(x.e), strong: true, kind: x.k })), label: `Map of ${names.map(([, n]) => n).join(', ')} about ${fmt(y)}` })}<figcaption>${names.map(([id, n]) => `<span class="swatch" style="--c:${pigment(id)}"></span>${esc(n)}`).join(' &nbsp; ')} about ${fmt(y)}. Outlines are approximate. <a href="/atlas/?year=${y}">Open this year in the atlas</a></figcaption></figure>`;
 }

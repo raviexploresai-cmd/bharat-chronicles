@@ -4,8 +4,8 @@ In order of importance. "Planned" means that nothing about it is on the site as 
 
 ## 1. Review
 
-- [ ] Have a specialist read each of the 13 ages, and the nine open questions.
-- [ ] Compare the 138 statements marked "disputed" with recent literature.
+- [ ] Have a specialist read each of the 13 ages, the ten long articles on large subjects, and the nine open questions.
+- [ ] Compare the 154 statements marked "disputed" with recent literature.
 - [ ] Add page numbers to notes as sources are read again.
 - [ ] Have the articles on religious traditions and communities read by people who belong to them.
 
@@ -14,7 +14,7 @@ In order of importance. "Planned" means that nothing about it is on the site as 
 Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-headings and more pictures:
 
 - [x] The 13 ages (24 December 2026)
-- [ ] The Indus civilisation, the Mauryas, the Guptas, the Cholas, Vijayanagara, the Delhi Sultanate, the Mughals, the Marathas, the East India Company, the Raj
+- [x] The Indus civilisation, the Mauryas, the Guptas, the Cholas, Vijayanagara, the Delhi Sultanate, the Mughals, the Marathas, the East India Company, the Raj (24 December 2026)
 - [ ] Ashoka, the Buddha, Mahavira, Akbar, Shivaji, Ambedkar, Gandhi, Nehru, Jinnah, Tagore
 - [ ] The Revolt of 1857, the Bengal famine of 1943, Partition
 

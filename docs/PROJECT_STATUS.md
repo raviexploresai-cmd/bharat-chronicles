@@ -4,7 +4,7 @@
 
 ## Where it stands
 
-The first edition is built and tested. It has every section and tool in the plan, 558 articles, 485 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
+The first edition is built and tested. It has every section and tool in the plan, 558 articles, 492 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ The first edition is built and tested. It has every section and tool in the plan
 
 ## Next task
 
-Deepen the ten large subjects that come next under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md): the Indus civilisation, the Mauryas, the Guptas, the Cholas, Vijayanagara, the Delhi Sultanate, the Mughals, the Marathas, the East India Company and the Raj. The 13 ages were done on 24 December 2026.
+Deepen the ten people who come next under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md): Ashoka, the Buddha, Mahavira, Akbar, Shivaji, Ambedkar, Gandhi, Nehru, Jinnah and Tagore. The 13 ages and the ten largest subjects, from the Indus civilisation to the Raj, were done on 24 December 2026.
 
 ## Continue the work
 
@@ -34,7 +34,7 @@ Read first: [CONTENT_SCHEMA](CONTENT_SCHEMA.md) to write, [HISTORICAL_RESEARCH_S
 ## Unfinished and known limits
 
 - **No specialist has reviewed the text.** It was drafted by an AI system. The site says so.
-- **Most articles are short**, 100 to 300 words. The 13 ages have about 950 to 1,300 words each.
+- **Most articles are short**, 100 to 300 words. The 13 ages have about 950 to 1,300 words each, and ten large subjects have 1,150 to 1,450.
 - **Citations have no page numbers.**
 - **Only English.** The structure for other languages exists. Some templates still hold English sentences.
 - **Balance of the pictures.** Most museum objects come from two American museums that share their data openly.

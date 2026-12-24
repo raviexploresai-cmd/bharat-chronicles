@@ -27,6 +27,14 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - Three pictures were added: Robert Bruce Foote, a wall of animals at Bhimbetka, and the dolmens of Hirebenkal.
 - The page of an age now has its main facts and a list of its sections beside the text.
 
+## Ten large subjects in full, 24 December 2026
+
+- The Indus civilisation, the Mauryas, the Guptas, the Cholas, Vijayanagara, the Delhi Sultanate, the Mughals, the Marathas, the East India Company and the Raj grew from about 270 to 550 words each to between 1,150 and 1,450. Each has sections on how people lived and how we know, tables of rulers or offices, more pictures and maps, and four to six statements marked by the kind of evidence behind them.
+- 77 sources were added. Among them are the Damodarpur copper plates (Basak 1919), South Indian Inscriptions II (Hultzsch 1891), the *Tarikh-i Firuz Shahi* of Barani, Gangaram's *Maharashta Purana*, Mill's petition of 1858 and answers from Hansard.
+- Seven pictures were added, among them an English officer's plan of Angre's island fort, James Wales's portrait of Madhavrao II with Nana Phadnavis, and the stacking room of the Patna opium factory.
+- The key under a map inside an article names a state by its entry when the map draws it in several parts, and the build stops if a state in the list is not drawn in that year.
+- A table or a broad picture no longer slides beside another picture, on any page.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
@@ -34,3 +42,5 @@ Mistakes of fact found after publication are recorded here: date, page, what was
 | Date | Page | It said | Correct | Source |
 | --- | --- | --- | --- | --- |
 | 24 December 2026 | The Indus Civilisation | The discovery was announced in January 1924 | September 1924, in the *Illustrated London News* | Lahiri, *Finding Forgotten Cities* |
+| 24 December 2026 | The Maurya Empire | The Mauryas were the first in the region to use dressed stone on a large scale | Builders at Dholavira had dressed and polished stone two thousand years earlier. What was new under the Mauryas was the size: single blocks of up to fifty tonnes | Bisht, *Excavations at Dholavira 1989–2005* |
+| 24 December 2026 | Akbar, the Marathas, the East India Company, Vijayanagara | The keys of four maps named a state after one of its parts: "Bidar" for all the Deccan sultanates, "Thanjavur Marathas" for the Marathas in 1760, "Danish" for the Company in 1805, "Raichur Doab" for the Bahmani sultanate | The names of the states | The outlines of the atlas |
