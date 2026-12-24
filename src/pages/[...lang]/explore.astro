@@ -3,7 +3,7 @@
 import Base from '../../layouts/Base.astro';
 import '../../styles/pages.css';
 import { t } from '../../i18n/index.ts';
-import { heroIn, library, ofKind, get } from '../../lib/library.ts';
+import { heroIn, library, ofKind } from '../../lib/library.ts';
 import { kindPath, link, perLocale } from '../../lib/routes.ts';
 import { crumbs } from '../../lib/present.ts';
 import { img, imageUrl } from '../../lib/img.ts';
@@ -16,6 +16,7 @@ const kinds: [Kind, string][] = [['culture', 'mohenjo-daro'], ['polity', 'maurya
 const lead = (k: Kind, id: string) => { const e = lib.entries.get(id); const h = e && heroIn(lib, e); return h ?? ofKind(lib, k).filter((x) => heroIn(lib, x)).sort((a, b) => a.weight - b.weight).map((x) => heroIn(lib, x)!)[0]; };
 const tools: [string, string, string][] = [
   ['Historical atlas', '/atlas/', 'Move a slider through five thousand years of states, cities and routes.'],
+  ['The land in relief', '/atlas/land/', 'A model to turn: passes, plains and deltas.'],
   ['Timeline', '/timeline/', 'Ten streams of history side by side.'],
   ['Web of connections', '/connections/', 'Who ruled, built, taught, fought and wrote, drawn as a network.'],
   ['Compare civilisations', '/compare/', 'Two societies side by side, on fourteen points.'],

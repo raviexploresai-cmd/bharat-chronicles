@@ -24,11 +24,11 @@ faces: # portraits, and what each one is worth as a likeness
   - { id: ramanujan, note: "Photograph, about 1913" }
   - { id: mirabai, note: "Imagined. No portrait of her time is known" }
 trench: # youngest layer first
-  - { id: keeladi, pic: keeladi, dug: "2015", found: "A brick-built town on the Vaigai", age: "Early centuries BCE; the first date is debated", soil: "#8a6a44" }
-  - { id: didarganj, pic: didarganj, dug: "1917", found: "A polished stone woman, in the river bank at Patna", age: "3rd century BCE to 2nd century CE", soil: "#7a5636" }
-  - { id: decipherment-brahmi, pic: prinsep-brahmi, dug: "1837", found: "The key to Brahmi, and with it the voice of Ashoka", age: "About 250 BCE", soil: "#69472d" }
-  - { id: indus-discovery, pic: mohenjo-daro-1924, dug: "1921 to 1924", found: "Harappa and Mohenjo-daro, a civilisation nobody remembered", age: "2600 to 1900 BCE", soil: "#573a27" }
-  - { id: mehrgarh, pic: mehrgarh-site, dug: "1974", found: "Mud-brick villages below the Bolan Pass", age: "From about 7000 or 5200 BCE, by two sets of dates", soil: "#432d21" }
+  - { id: keeladi, pic: keeladi, dug: "2015", found: "A brick-built town on the Vaigai", age: "Early centuries BCE; the first date is debated", soil: "#755636" }
+  - { id: didarganj, pic: didarganj, dug: "1917", found: "A polished stone woman, in the river bank at Patna", age: "3rd century BCE to 2nd century CE", soil: "#694a2f" }
+  - { id: decipherment-brahmi, pic: prinsep-brahmi, dug: "1837", found: "The key to Brahmi, and with it the voice of Ashoka", age: "About 250 BCE", soil: "#5d3f2a" }
+  - { id: indus-discovery, pic: mohenjo-daro-1924, dug: "1921 to 1924", found: "Harappa and Mohenjo-daro, a civilisation nobody remembered", age: "2600 to 1900 BCE", soil: "#4f3525" }
+  - { id: mehrgarh, pic: mehrgarh-site, dug: "1974", found: "Mud-brick villages below the Bolan Pass", age: "From about 7000 or 5200 BCE, by two sets of dates", soil: "#3e2a1f" }
 scale: # objects at one scale; cm is the height, or the diameter of the coin, in the museum record
   - { id: hoysala-vishnu, cm: 143.5 }
   - { id: uma-sembiyan, cm: 107.3 }

@@ -24,8 +24,8 @@
 [data-theme='dark'] .fam-reign:not(.is-regent) { background: color-mix(in oklab, var(--age) 72%, #fff2dc); } [data-theme='dark'] .fam-reign.is-regent { border-color: color-mix(in oklab, var(--age) 72%, #fff2dc); }
 .fam-name { position: absolute; left: var(--a); top: 0.1rem; padding: 0 0.45rem; margin-left: 0.1rem; white-space: nowrap; font: 600 1.08rem/1.5 var(--display); background: color-mix(in srgb, var(--paper) 82%, transparent); }
 .fam-name small { font: 400 var(--s0)/1 var(--ui); color: var(--ink-3); margin-left: 0.5rem; }
-@media (min-width: 44.01rem) { .fam-chart li.is-late .fam-name { left: auto; right: var(--b); margin: 0; } }
-@media (max-width: 44rem) { .fam-chart li.is-tight .fam-name { left: auto; right: var(--b); margin: 0; } }
+@media (min-width: 62.01rem) { .fam-chart li.is-late .fam-name { left: auto; right: var(--b); margin: 0; } }
+@media (max-width: 62rem) { .fam-chart li.is-tight .fam-name { left: auto; right: var(--b); margin: 0; } }
 .fam-chart button:hover .fam-name { text-decoration: underline; text-decoration-thickness: 1px; }
 .fam-line { position: absolute; border-left: 2px solid var(--ink-3); pointer-events: none; }
 .fam-line::after { content: ''; position: absolute; left: -2px; bottom: 0; width: 0; }

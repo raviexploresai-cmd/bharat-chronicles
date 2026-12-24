@@ -1,0 +1,41 @@
+---
+/** A relief model of the subcontinent. The text stands on its own; the model is fetched only by browsers that can draw it. */
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/land.css';
+import { labels, views } from '../../../lib/land.ts';
+import { sourceLine } from '../../../lib/article.ts';
+import { esc } from '../../../lib/img.ts';
+import { render } from '../../../lib/markdown.ts';
+import { get, library } from '../../../lib/library.ts';
+import { link, perLocale } from '../../../lib/routes.ts';
+import { crumbs } from '../../../lib/present.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), refs = new Map<string, number>();
+const html = (s: string) => render(s, {
+  link: (id, words) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/land.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
+  figure: () => '', map: () => '',
+}).html;
+const parts = views.map((v) => ({ ...v, html: html(v.text) }));
+const data = { views: views.map(({ id, look, from, far, high, labels: l }) => ({ id, look, from, far, high, labels: l })), labels };
+const description = 'A relief model of the Indian subcontinent made from elevation data. See the passes, gaps, plains and deltas that decided where roads, cities and frontiers could be.';
+---
+<Base locale={locale} title="The land in relief" description={description} section="atlas" night data={crumbs([['Atlas', '/atlas/'], ['The land in relief', '/atlas/land/']], locale)}>
+  <script type="application/json" id="land-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script>import '../../../scripts/land.ts';</script>
+  <div class="night flush land3">
+    <div class="land3-stage" data-stage>
+      <div class="land3-flat" aria-hidden="true"><svg viewBox="0 0 1000 965"><use href="/atlas/base.svg#land" /></svg><img src="/atlas/relief-1300.webp" alt="" width="1300" height="1254" /></div>
+      <div class="land3-tags" data-tags aria-hidden="true"></div>
+      <p class="land3-tools"><button type="button" data-zoom="0.8" aria-label="Closer">+</button><button type="button" data-zoom="1.25" aria-label="Farther">−</button></p>
+      <p class="sr" data-says aria-live="polite"></p>
+    </div>
+    <div class="wrap land3-text">
+      <header><h1>The land in relief</h1></header>
+      {parts.map((v) => <section data-view-at={v.id} aria-labelledby={`l-${v.id}`}><h2 id={`l-${v.id}`}>{v.title}</h2><Fragment set:html={v.html} /></section>)}
+      <footer><h2>About the model</h2><p>Elevation: Terrain Tiles on AWS, from SRTM, GMTED2010 and ETOPO1 data. Coasts and rivers: Natural Earth. Rivers are shown where they run today. Many, the Indus and the Ganga among them, have moved. <a href={link(locale, '/about/maps/')}>How the maps were made</a></p>
+        <ol>{[...refs].map(([id, n]) => <li id={`ref-${n}`} set:html={sourceLine(lib.sources.get(id)!)} />)}</ol><p><a class="btn" href={link(locale, '/atlas/')}>Open the historical atlas</a></p></footer>
+    </div>
+  </div>
+</Base>

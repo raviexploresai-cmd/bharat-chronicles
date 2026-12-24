@@ -1,0 +1,127 @@
+# Views of the relief model at /atlas/land/. look: the point the camera turns to; from: compass bearing it stands on
+# (0 = north, 180 = south); far: distance in map units (one unit is 4.3 km); high: angle above the ground in degrees.
+views:
+  - id: overview
+    title: The land before the kingdoms
+    look: [80, 21.5]
+    from: 182
+    far: 1020
+    high: 50
+    text: |
+      This is the ground itself, without a single border. The model is made from satellite measurements. Heights are drawn sixteen times too tall, or most of the subcontinent would look flat. Turn it with a finger or the mouse. As you read, it turns by itself to the place in question.
+    labels: [himalaya, hindu-kush, thar, plain, deccan, arabian-sea, bay-of-bengal]
+  - id: himalaya
+    title: A wall with doors
+    look: [84.5, 28.2]
+    from: 195
+    far: 330
+    high: 20
+    text: |
+      The [[himalaya|Himalaya]] stops the clouds of the summer monsoon and turns them into rivers. Large armies hardly ever came across it. Monks, wool traders and salt carriers crossed all the time, on paths that close with the snow, and Tibet and Nepal grew up with Indian books and gods.
+    labels: [everest, kathmandu, tibet, plain]
+  - id: north-west
+    title: The gates of the north-west
+    look: [69.6, 32.4]
+    from: 112
+    far: 260
+    high: 24
+    text: |
+      Here the mountains are lower and broken by valleys. The Khyber leads to Kabul, the Gomal to Ghazni and the Bolan to Kandahar. Herders moved through them every spring and autumn, and so did the horses that every Indian army needed. [[gandhara|Gandhara]] and [[northwest-frontier|the frontier hills]] lay on this road and not at the end of the world [@gommans-1995].
+    labels: [khyber, gomal, bolan, kabul, indus, hindu-kush]
+  - id: indus
+    title: Rivers in a dry land
+    look: [70.6, 28.4]
+    from: 205
+    far: 320
+    high: 34
+    text: |
+      South of the hills hardly any rain falls. Everything depends on the Indus and its five tributaries, which bring melted snow. The [[indus-civilisation|first cities]] grew along them. East of the river the Thar is dry but not empty. Herders, traders and [[rajasthan|Rajput]] forts lived from the roads that crossed it.
+    labels: [indus, thar, harappa, mohenjo-daro, aravalli]
+  - id: plain
+    title: The great plain
+    look: [80.5, 26.6]
+    from: 178
+    far: 330
+    high: 30
+    text: |
+      From Delhi to the delta the land falls by little more than two hundred metres in some fifteen hundred kilometres. Nothing stands in the way of an army, a cart or a flood. Between the Aravalli hills and the mountains lies a gap that everyone from the west had to use. Panipat, where three battles decided who would rule the north, is in the middle of it [@schwartzberg-1978].
+    labels: [panipat, delhi, aravalli, ganga, pataliputra, plain]
+  - id: belt
+    title: The belt of hills
+    look: [77.6, 22.3]
+    from: 192
+    far: 230
+    high: 19
+    text: |
+      The Vindhyas and the Satpuras are not very high. But they are wooded, and they run right across the country in two rows with the Narmada between them. Sanskrit authors let the south begin here. Empires crossed at a few points, above all near Burhanpur, and few held both sides for long.
+    labels: [vindhya, satpura, narmada, burhanpur, deccan, ujjain]
+  - id: ghats
+    title: The step above the sea
+    look: [75.8, 13.6]
+    from: 258
+    far: 335
+    high: 24
+    text: |
+      The [[deccan|Deccan]] is a tilted table. In the west it breaks off in a steep edge, the Ghats, with a strip of wet green coast below. Goods for the ports had to go down through a handful of passes, and [[karla-bhaja|monasteries]] were cut into the rock beside them. In the south one broad gap at Palghat lets the road through between Kerala and the Tamil plain.
+    labels: [western-ghats, naneghat, palghat, deccan, goa, muziris]
+  - id: deltas
+    title: Rice and temples
+    look: [79.6, 12.6]
+    from: 118
+    far: 290
+    high: 30
+    text: |
+      The rivers of the south flow east, across the table to the Bay of Bengal. The Godavari, the Krishna and the Kaveri end in flat deltas of rice land. These are small by the measure of the Ganga. But they fed the [[satavahanas|Satavahanas]], the [[pallavas|Pallavas]] and the [[cholas|Cholas]], and their harbours face Sri Lanka and South-East Asia.
+    labels: [kaveri, krishna, godavari, thanjavur, kanchi, sri-lanka]
+  - id: east
+    title: The valley of the Brahmaputra
+    look: [92.6, 25.9]
+    from: 205
+    far: 270
+    high: 24
+    text: |
+      In the far east the plain narrows to a corridor between two mountain ranges. [[ahom-kingdom|Assam]] stopped Mughal armies here with mud, monsoon and boats. The hills on both sides belong to many peoples whose histories were told and not written down. South of them the Ganga and the Brahmaputra join in the largest delta on earth, [[bengal|Bengal]].
+    labels: [brahmaputra, assam, shillong, bengal-delta, tibet]
+labels:
+  himalaya: { name: Himalaya, at: [83.5, 28.8], kind: range }
+  hindu-kush: { name: Hindu Kush, at: [69.8, 35.6], kind: range }
+  thar: { name: Thar desert, at: [71.6, 27.2], kind: region }
+  plain: { name: Ganga plain, at: [81.4, 26.5], kind: region }
+  deccan: { name: Deccan, at: [77.2, 17.8], kind: region }
+  arabian-sea: { name: Arabian Sea, at: [68.5, 16.5], kind: sea }
+  bay-of-bengal: { name: Bay of Bengal, at: [87, 15.5], kind: sea }
+  tibet: { name: Tibet, at: [87.5, 31], kind: region }
+  everest: { name: Everest, at: [86.925, 27.988], kind: peak }
+  kathmandu: { name: Kathmandu, at: [85.32, 27.71], kind: town }
+  khyber: { name: Khyber, at: [71.14, 34.1], kind: pass }
+  gomal: { name: Gomal, at: [69.6, 32.1], kind: pass }
+  bolan: { name: Bolan, at: [67.45, 29.75], kind: pass }
+  kabul: { name: Kabul, at: [69.17, 34.53], kind: town }
+  indus: { name: Indus, at: [70.6, 30.2], kind: river }
+  harappa: { name: Harappa, at: [72.865, 30.628], kind: town }
+  mohenjo-daro: { name: Mohenjo-daro, at: [68.1386, 27.3292], kind: town }
+  aravalli: { name: Aravalli, at: [73.7, 25.3], kind: range }
+  panipat: { name: Panipat, at: [76.97, 29.39], kind: town }
+  delhi: { name: Delhi, at: [77.21, 28.61], kind: town }
+  ganga: { name: Ganga, at: [83, 25.4], kind: river }
+  pataliputra: { name: Pataliputra, at: [85.14, 25.61], kind: town }
+  vindhya: { name: Vindhya, at: [78, 23.4], kind: range }
+  satpura: { name: Satpura, at: [77.6, 21.8], kind: range }
+  narmada: { name: Narmada, at: [75.4, 22.1], kind: river }
+  burhanpur: { name: Burhanpur, at: [76.23, 21.31], kind: town }
+  ujjain: { name: Ujjain, at: [75.78, 23.18], kind: town }
+  western-ghats: { name: Western Ghats, at: [75.1, 13.9], kind: range }
+  naneghat: { name: Naneghat, at: [73.68, 19.29], kind: pass }
+  palghat: { name: Palghat gap, at: [76.75, 10.78], kind: pass }
+  goa: { name: Goa, at: [73.91, 15.5], kind: town }
+  muziris: { name: Muziris, at: [76.21, 10.16], kind: town }
+  kaveri: { name: Kaveri, at: [78.4, 10.9], kind: river }
+  krishna: { name: Krishna, at: [79.6, 16.6], kind: river }
+  godavari: { name: Godavari, at: [80.6, 18], kind: river }
+  thanjavur: { name: Thanjavur, at: [79.13, 10.78], kind: town }
+  kanchi: { name: Kanchipuram, at: [79.7, 12.83], kind: town }
+  sri-lanka: { name: Sri Lanka, at: [80.7, 7.6], kind: region }
+  brahmaputra: { name: Brahmaputra, at: [92.2, 26.4], kind: river }
+  assam: { name: Sivasagar, at: [94.64, 26.98], kind: town }
+  shillong: { name: Shillong plateau, at: [91.6, 25.5], kind: range }
+  bengal-delta: { name: Bengal delta, at: [89.8, 23], kind: region }

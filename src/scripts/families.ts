@@ -1,4 +1,5 @@
 /** Choosing a person in a family chart: shows the card and lights up the line of descent. */
+export {};
 for (const fam of document.querySelectorAll<HTMLElement>('[data-family]')) {
   const chart = fam.querySelector<HTMLElement>('.fam-chart')!, card = fam.querySelector<HTMLElement>('.fam-card')!, hint = card.innerHTML;
   const rows = new Map([...chart.querySelectorAll<HTMLElement>('li[data-p]')].map((li) => [li.dataset.p!, li])), lines = new Map([...chart.querySelectorAll<HTMLElement>('.fam-line')].map((l) => [l.dataset.to!, l]));

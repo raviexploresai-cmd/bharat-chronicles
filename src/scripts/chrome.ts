@@ -1,4 +1,5 @@
 /** Behaviour shared by every page: theme switch, menu, picture viewer and link previews. */
+export {};
 const root = document.documentElement;
 
 document.querySelector('[data-theme-switch]')?.addEventListener('click', () => {

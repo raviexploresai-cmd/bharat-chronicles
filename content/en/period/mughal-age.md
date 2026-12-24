@@ -4,7 +4,7 @@ type: historical-period
 start: 1526
 end: 1757
 dates: 1526 to 1757
-summary: "Babur's descendants ruled most of the subcontinent from Agra, Delhi and Lahore. Their empire drew in silver from across the world, built the Taj Mahal, and then gave way to Marathas, Sikhs, Afghans and regional courts while European companies watched from the coast."
+summary: "Babur's descendants ruled most of the subcontinent from Agra, Delhi and Lahore. Silver from across the world flowed into their empire. Later it gave way to Marathas, Sikhs, Afghans and regional courts, while European companies watched from the coast."
 hero: taj-mahal
 images: [akbarnama, jahangir-khurram, shivaji, golden-temple, gol-gumbaz]
 facts:

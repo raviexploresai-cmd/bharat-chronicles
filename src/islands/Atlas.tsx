@@ -318,7 +318,7 @@ export default function Atlas({ base: prefix, layers: names, mapsHref }: Props) 
           <button type="button" onClick={() => go(step(year, year < -600 ? 100 : 10))} aria-label="Later">›</button>
         </div>
         <div className="a-track">
-          <div className="a-ages">{data?.at.ages.map((a) => { const x0 = toPos(a.a), x1 = toPos(a.b); return <button key={a.id} type="button" data-age={a.id} aria-pressed={age?.id === a.id} style={{ left: `${x0 / 10}%`, width: `${(x1 - x0) / 10}%` }} onClick={() => go(a.a < -9000 ? -10000 : Math.round((a.a + a.b) / 2) || 1)} aria-label={a.t} title={a.t}><span>{a.n}</span></button>; })}</div>
+          <div className="a-ages">{data?.at.ages.map((a) => { const x0 = toPos(a.a), x1 = toPos(a.b); return <button key={a.id} type="button" data-age={a.id} aria-pressed={age?.id === a.id} style={{ left: `${x0 / 10}%`, width: `${(x1 - x0) / 10}%` }} onClick={() => go(a.a < -9000 ? -10000 : Math.round((a.a + a.b) / 2) || 1)} title={a.t}><span>{a.n}</span></button>; })}</div>
           <input id="a-slider" type="range" min="0" max="1000" step="0.5" value={toPos(year)} onChange={(e) => go(toYear(Number(e.target.value)))} onKeyDown={onSlide} aria-label="Year" aria-valuetext={`${fmt(year)}, ${age?.t ?? ''}`} />
           <div className="a-ticks" aria-hidden="true">{[-3300, -1900, -600, 1, 300, 600, 900, 1200, 1526, 1757, 1858, 1947].map((y) => <span key={y} style={{ left: `${toPos(y) / 10}%` }}>{y < 0 ? `${-y} BCE` : y === 1 ? '1 CE' : y}</span>)}</div>
         </div>

@@ -1,4 +1,5 @@
 /** Full-text search over an index built with the site (Pagefind). Nothing is sent to another server. */
+export {};
 interface Hit { url: string; excerpt: string; meta: { title: string; image?: string; kind?: string; dates?: string } }
 interface Found { results: { data: () => Promise<Hit> }[]; unfilteredResultCount: number; filters: Record<string, Record<string, number>>; totalFilters: Record<string, Record<string, number>> }
 interface Pagefind { init: () => Promise<void>; options: (o: object) => Promise<void>; filters: () => Promise<object>; debouncedSearch: (q: string | null, o: { filters: Record<string, string> }, ms?: number) => Promise<Found | null> }

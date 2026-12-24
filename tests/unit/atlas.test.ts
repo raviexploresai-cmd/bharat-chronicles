@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
-import { at, pigment } from '../../src/lib/atlasdata.ts';
+import { pigment } from '../../src/lib/atlasdata.ts';
 import type { ExtentFile } from '../../src/lib/atlasdata.ts';
 import { seatedYears } from '../../src/lib/geometry.ts';
 import { MAP_H, MAP_W, project, unproject } from '../../src/lib/projection.ts';

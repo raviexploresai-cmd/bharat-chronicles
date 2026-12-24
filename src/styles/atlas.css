@@ -133,9 +133,9 @@
 .a-year strong { font: 650 2.1rem/1 var(--display); font-variant-numeric: tabular-nums; } .a-year span { font-weight: 560; color: var(--gold-hi); }
 .a-track { position: relative; height: 4.1rem; }
 .a-ages { position: absolute; inset: 0 0 auto; height: 1.65rem; }
-.a-ages button { position: absolute; top: 0; height: 100%; background: var(--age-field); color: #fbf5e8; overflow: hidden; border-right: 2px solid var(--night); padding: 0 0.45rem; text-align: left; opacity: 0.78; }
+.a-ages button { position: absolute; top: 0; height: 100%; background: var(--age-field); color: #fbf5e8; overflow: hidden; border-right: 2px solid var(--night); padding: 0 0.45rem; text-align: left; } @media (min-width: 56.01rem) { .a-ages button:last-child { min-width: 24px; left: auto !important; right: 0; border: 0; } }
 .a-ages button span { font-size: 0.8rem; font-weight: 560; white-space: nowrap; line-height: 1.75rem; }
-.a-ages button[aria-pressed='true'], .a-ages button:hover { opacity: 1; background: var(--age); }
+.a-ages button:hover { text-decoration: underline; } .a-ages button[aria-pressed='true'] { box-shadow: inset 0 3px 0 var(--gold-hi); }
 .a-track input { position: absolute; left: -0.5rem; width: calc(100% + 1rem); top: 1.55rem; margin: 0; height: 1.5rem; appearance: none; background: none; cursor: ew-resize; }
 .a-track input::-webkit-slider-runnable-track { height: 3px; background: #ffffff55; }
 .a-track input::-moz-range-track { height: 3px; background: #ffffff55; }
@@ -158,7 +158,8 @@
   .show-panel .a-moment, .show-layers .a-moment { display: none; }
   .a-moment { left: 0.9rem; max-width: min(21rem, calc(100% - 1.8rem)); padding: 0.5rem 0.8rem; } .a-moment p { font-size: 0.92rem; }
   .a-time { grid-template: auto auto / auto 1fr; gap: 0.5rem 0.8rem; padding: 0.6rem 0.9rem 0.7rem; } .a-track { grid-column: 1 / -1; margin-inline: 0.4rem; } .a-year { justify-content: center; }
-  .a-ages button span { display: none; } .a-ages { height: 1.2rem; } .a-ages button { height: 1.2rem; } .a-track { height: 3.5rem; } .a-track input { top: 1.05rem; }
+  /* On a phone the ages are too narrow to press one by one, so the whole strip belongs to the slider. */
+  .a-ages button span { display: none; } .a-ages { height: 1.2rem; } .a-ages button { height: 1.2rem; pointer-events: none; visibility: hidden; } .a-ages button::before { content: ''; position: absolute; inset: 0; visibility: visible; background: inherit; } .a-track { height: 3.5rem; } .a-track input { top: 0; height: 2.55rem; } .a-track input::-webkit-slider-runnable-track { margin-top: 1.05rem; }
   .a-ticks span:nth-child(2n + 1):not(:last-child) { display: none; } .a-ticks span:nth-child(4) { display: none; }
 }
 .a-below { padding-top: clamp(2.6rem, 6vw, 5rem); }
@@ -168,3 +169,4 @@
 .moments img { width: 100%; aspect-ratio: 1; background: #0f1430; }
 .moments strong { font: 600 1.3rem/1.2 var(--display); display: block; margin-top: 0.7rem; } .moments a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; }
 .moments span { font: 560 1rem/1.4 var(--ui); color: var(--gold); } .moments p { font: 400 1.02rem/1.5 var(--ui); color: var(--ink-2); }
+.a-land { padding-bottom: var(--band); } .a-land a { color: var(--ink); text-decoration: none; display: block; } .a-land img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; background: var(--night); } .a-land h2 { font-size: var(--s5); margin-top: 1.1rem; } .a-land a:hover h2 { text-decoration: underline; text-decoration-thickness: 2px; } .a-land p { color: var(--ink-2); font-size: var(--s3); }

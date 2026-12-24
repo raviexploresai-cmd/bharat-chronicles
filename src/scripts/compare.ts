@@ -1,4 +1,5 @@
 /** Two columns of the comparison table at a time. Without this script the whole table shows. */
+export {};
 const root = document.querySelector<HTMLElement>('[data-compare]')!, [left, right] = [...root.querySelectorAll<HTMLSelectElement>('select')];
 const cells = [...root.querySelectorAll<HTMLElement>('[data-s]')], known = new Set([...left.options].map((o) => o.value));
 const show = (push = true) => {
