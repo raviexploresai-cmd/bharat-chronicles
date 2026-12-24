@@ -6,3 +6,4 @@ originals/
 .DS_Store
 tests/e2e/output/
 __pycache__/
+.wrangler/

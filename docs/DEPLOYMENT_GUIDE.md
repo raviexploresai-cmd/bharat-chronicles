@@ -91,6 +91,21 @@ site: 3,112 files, 149.0 MB
 
 When it says **Success**, press **Continue to project**, then the link that ends in `.pages.dev`.
 
+### If the build fails
+
+Open the failed build and read the last lines of its log.
+
+| The log says | What to do |
+| --- | --- |
+| `Missing entry-point` | Cloudflare made a **Worker** instead of a Pages project, and the file `wrangler.jsonc` is missing. It is in the repository since 24 December 2026, so start the build again. |
+| `Output directory "dist" not found` | The build command is empty. Set it to `npm run build` under **Settings → Build**. |
+| `The name in your Wrangler configuration file must match the name of your Worker` | Write the name of your Worker after `"name":` in `wrangler.jsonc`. |
+| A list of `problem(s)` with file names | An article has a mistake. The line names it. |
+
+### A Worker instead of Pages
+
+Cloudflare now leads new visitors to **Workers**. That works for this site too, and it is just as free: requests for ordinary files are free and unlimited, and `wrangler.jsonc` holds the settings. Use the build command `npm run build` and the deploy command `npx wrangler deploy`. The address then ends in `.workers.dev`, and it has to be entered in `site.config.mjs` as described below.
+
 ## 7. Check the live site
 
 Go through this list once, on a computer and on a phone.

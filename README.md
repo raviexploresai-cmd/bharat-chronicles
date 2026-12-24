@@ -41,6 +41,7 @@ npm run preview   # look at the built site: http://localhost:4321
 | What the atlas draws | `data/atlas/` |
 | Words on buttons and labels | `src/i18n/en.ts` |
 | The address or name of the site | `site.config.mjs` |
+| How Cloudflare Workers serves the files | `wrangler.jsonc` (Cloudflare Pages does not need it) |
 
 `npm run build` refuses to finish if an article names a missing source, picture or entry, so a mistake does not reach readers.
 

@@ -1,0 +1,10 @@
+{
+  // Tells Cloudflare Workers that this site is only a folder of files. Cloudflare Pages does not need it.
+  "name": "bharat-chronicles",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
