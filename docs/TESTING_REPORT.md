@@ -1,30 +1,30 @@
 # Testing report
 
-*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses, and run again the same day after the 13 ages, then ten large subjects, and then ten biographies, had been extended. The figures are those of the last run. The section "The live site" gives the results online.*
+*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses, and run again the same day after the 13 ages, then ten large subjects, then ten biographies, and then three events, had been extended. The figures are those of the last run. The section "The live site" gives the results online.*
 
 ## Summary
 
 | Test | Result |
 | --- | --- |
-| Data check (`npm run check:data`) | 558 entries, 2,341 relationships, 673 sources, 515 pictures: no problems |
-| Unit tests (`npm test`) | 44 of 44 passed |
+| Data check (`npm run check:data`) | 558 entries, 2,341 relationships, 736 sources, 531 pictures: no problems |
+| Unit tests (`npm test`) | 47 of 47 passed |
 | TypeScript (`npm run check:types`) | 96 files, 0 errors, 0 warnings |
-| Production build (`npm run build`) | Succeeds: 598 pages, 3,223 files, 158.3 MB, largest file 1.2 MB |
+| Production build (`npm run build`) | Succeeds: 598 pages, 3,279 files, 161.5 MB, largest file 1.2 MB |
 | Browser tests (`npm run test:e2e -- --all`) | 35 of 35 passed |
 
 ## What the unit tests cover
 
-Dates in order and without a year 0. Unique titles. Summaries of a sensible length. A source for every published entry. Coordinates inside the area covered. Entries inside the age they are filed under. Relationships that point to real entries, do not repeat and have an inverse. No entry without a relationship. Free licences only, each picture with a source page and a description. Plausible ISBNs. The wording of years. Titles that fit into the sentence they stand in, words for a link inside a table, and rows that say what they are about. Main facts that keep to one fact each. Atlas outlines with sound years, shapes and colours, and capitals inside their states. The names in the key of a map inside an article. The data behind the comparison, families, road to 1947, activities, relief model and web of connections.
+Dates in order and without a year 0. Unique titles. Summaries of a sensible length. A source for every published entry. Coordinates inside the area covered. Entries inside the age they are filed under. Relationships that point to real entries, do not repeat and have an inverse. No entry without a relationship. Free licences only, each picture with a source page and a description. Plausible ISBNs. The wording of years. Titles that fit into the sentence they stand in, words for a link inside a table, and rows that say what they are about. Main facts that keep to one fact each. Atlas outlines with sound years, shapes and colours, an article for every state that is drawn, and capitals inside their states. Ceylon, and Burma from 1937, outside British India; Goa, Kashmir, Hyderabad, Mysore and Awadh on the map without a break. The names in the key of a map inside an article. The data behind the comparison, families, road to 1947, activities, relief model and web of connections.
 
 ## What the browser tests cover
 
 | Area | Checked | Result |
 | --- | --- | --- |
-| Every built page, read as text | 598 pages, 60,646 links and their anchors, 4,481 pictures and their sizes and descriptions, doubled words, leftover marks of the text format, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
+| Every built page, read as text | 598 pages, 61,087 links and their anchors, 4,514 pictures and their sizes and descriptions, doubled words, leftover marks of the text format, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
 | Every page, in the browser | 597 pages at 390 px: console errors, script errors, pages wider than the window | None |
 | Sample of 41 pages | At 390, 820 and 1440 px, light and dark: errors, failed or outside requests, broken pictures, text running off the edge | None |
-| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, all 13 ages, the ten extended subjects and the ten extended biographies, 1280 px light and 390 px dark | No violations |
-| Blank strips beside pictures | The 58 pages with a picture beside the text, at 390, 700, 1024, 1280 and 1440 px | One of 83 pixels, in the article on Shivaji at 1440 px. No other above 80 |
+| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, all 13 ages, the ten extended subjects, the ten extended biographies and the three extended events, 1280 px light and 390 px dark | No violations |
+| Blank strips beside pictures | The 61 pages with a picture beside the text, at 390, 700, 1024, 1280 and 1440 px | One of 83 pixels, in the article on Shivaji at 1440 px. No other above 80 |
 | Navigation | Phone menu, Escape, skip link, focus ring, theme remembered, 404 page, redirects | Pass |
 | Search | Finds, filters, opens, and says when nothing matches | Pass |
 | Filters | Objects 87 → 16 by material, places 89 → 1 by faith, people 110 → 6 by age; text filter; clear; address keeps the filter | Pass |
@@ -88,7 +88,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 
 ## Looked at by eye
 
-The front page, atlas, relief model, timeline, connections, comparison, families, road to 1947, all six activities, search, lists, and examples of every kind of article, on a wide screen and a phone, light and dark. All 515 pictures were compared with their descriptions. 26 descriptions of the first 482 were wrong, and 8 of the 23 added last. They were rewritten.
+The front page, atlas, relief model, timeline, connections, comparison, families, road to 1947, all six activities, search, lists, and examples of every kind of article, on a wide screen and a phone, light and dark. All 531 pictures were compared with their descriptions. 26 descriptions of the first 482 were wrong, 8 of the next 23, and 2 of the 16 added last. They were rewritten.
 
 ## Not tested
 

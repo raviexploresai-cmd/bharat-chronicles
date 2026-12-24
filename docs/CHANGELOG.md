@@ -43,6 +43,15 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - The title of an entry now fits into the sentence that links to it. "The The Chola Empire" and slips like it stood on 56 pages. The test that reads every page now looks for doubled words and for marks of the text format that were never turned into HTML; it found two of those as well.
 - Links inside a table can have words of their own. In a table whose first column has no heading, screen readers now hear the first cell as the name of the row.
 
+## Three events in full, 24 December 2026
+
+- The Revolt of 1857, the Bengal famine of 1943 and Partition grew from between 370 and 650 words each to between 1,060 and 1,470. Each now has sections, tables of dates or figures, pictures of the time, and six or seven statements marked by the kind of evidence behind them. With these the list of main subjects that deserved full articles is finished.
+- 62 sources were added. Among them are Kaye and Malleson on the parade at Meerut, the proclamation issued in the emperor's name in August 1857, the study of the bones in the well at Ajnala (2022), debates in Parliament of 1857, 1930 and 1943, American papers of 1943 and 1944 about wheat for Bengal, newspapers of September and October 1947, Lucy Chester on the boundary commission, and the count of missing migrants by Bharadwaj, Khwaja and Mian.
+- 16 pictures were added, among them the river bank at Kanpur photographed the year after the killings, a British officer's drawing of Tatya Tope before he was hanged, two pages of *Bengal Speaks* (1944), refugees on the road at Balloki, and a trunk in the Partition Museum.
+- **The atlas for the years 1500 to 1947 was corrected.** The rows are in the table below. New on the map are Hyderabad after 1798, Mysore after 1799, Awadh until it was annexed in 1856, the kingdom of Kandy to its full extent, Jaffna until 1618, British Ceylon, and Burma apart from India from 1937.
+- The list beside the atlas now names every state that is drawn. British Ceylon and Calicut had been missing. The largest state comes first, also when it has small possessions elsewhere.
+- States that share the key of a map inside an article now have colours that can be told apart. On the map of 1450 in the article on the Delhi Sultanate, Jaunpur and Vijayanagara had had the same one.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
@@ -55,3 +64,15 @@ Mistakes of fact found after publication are recorded here: date, page, what was
 | 24 December 2026 | Gautama Buddha | Early texts say only that his family was well off | One early discourse has him speak of lotus ponds, cloth from Varanasi and a house for each of the three seasons | Anguttara Nikaya 3.38 |
 | 24 December 2026 | The Constitution of India | The notes to two remarks by Ambedkar led to the debate of 14 August 1947 | He spoke about borrowing from the Act of 1935 on 4 November 1948, and about a "life of contradictions" on 25 November 1949 | *Constituent Assembly Debates*, vols. VII and XI |
 | 24 December 2026 | 26 articles, among them the Kalinga War, Coinage, Sufism and the Rigveda | In the box of main facts, two facts had run together on one line, the second under the name of the first | One line for each. The build now stops at such a line | The records of the entries |
+| 24 December 2026 | The Revolt of 1857 | Declared over on 8 July 1858 | Peace was proclaimed on 8 July 1859 | *Encyclopædia Britannica*, 1911, vol. 14, p. 415 |
+| 24 December 2026 | The Revolt of 1857 | The troopers at Meerut refused the new cartridges | They were cartridges of the old kind, without grease, said their colonel | Kaye and Malleson, *History of the Indian Mutiny* |
+| 24 December 2026 | The Revolt of 1857 | The Bengal Army had 139,000 Indian soldiers | About 135,000, beside 24,000 Europeans | National Army Museum, London |
+| 24 December 2026 | The Revolt of 1857 | A regiment was named after the Rani of Jhansi in 1942 | 1943 | Chand, *BiblioAsia* 14/1 |
+| 24 December 2026 | The Bengal Famine of 1943 | The government took away or smashed some 45,000 country boats | Of 66,563 boats on its register, 20,417 were left in the area in November 1942. 3,373 had been destroyed | Famine Inquiry Commission, *Report on Bengal*, 1945 |
+| 24 December 2026 | Partition | Columns of carts were seventy kilometres long | A convoy reported in October 1947 was seventy-five miles long, about 120 kilometres | *The Press*, Christchurch, 8 October 1947 |
+| 24 December 2026 | Partition | Mountbatten had the boundary award in his hands on 13 August. Radcliffe asked for no fee | The award was ready on 12 August, was shown to the leaders on the 16th and printed on the 17th. The remark about the fee is withdrawn, as no source that was checked supports it | Chester 2002 |
+| 24 December 2026 | The atlas, the East India Company, the British Raj | Ceylon was drawn as land of the Company and of the Raj, and Burma as land of the Raj until 1947 | Ceylon was a colony of its own from 1802. Burma had its own government from April 1937 | De Silva, *A History of Sri Lanka*; Government of Burma Act 1935 |
+| 24 December 2026 | The atlas and the article on Partition | The map for 1947 showed nothing in India | British India in its last months | The outlines of the atlas |
+| 24 December 2026 | The atlas | The interior of Ceylon was named Portuguese, Dutch and British Ceylon between 1507 and 1814 | The kingdom of Kandy, from 1595. Before that, the kingdoms of Kotte, Sitawaka, Kandy and Jaffna | De Silva, *A History of Sri Lanka* |
+| 24 December 2026 | The atlas | Goa was missing from 1582 to 1639, and ten times too large from 1706 to 1708 | Portuguese throughout, in its real size | The outlines of the atlas |
+| 24 December 2026 | The atlas | Hyderabad, Mysore and Awadh disappeared about 1800, and Kashmir between 1885 and 1946 | They went on as states under British protection, Awadh until 1856 | *Imperial Gazetteer of India* |

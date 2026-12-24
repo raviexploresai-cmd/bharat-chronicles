@@ -64,4 +64,4 @@ Next.js with static export was considered. It would have sent React to every pag
 
 `data/assets.json`, `docs/ASSET_ATTRIBUTION.md` and `public/assets/` come from `npm run images`. `docs/SOURCES_AND_BIBLIOGRAPHY.md` and `docs/CONTENT_INDEX.md` come from `npm run docs`. `public/atlas/*.json`, `base.svg` and the relief pictures come from `tools/map/`. Change their sources, not these files.
 
-One correction was made directly in `public/atlas/extents.json` on 24 December 2026: Calicut now belongs to the entry `kerala`. The source file `data/atlas/editorial-zones.yaml` says the same, so a new run gives the same result.
+After a change to the outlines, `node tools/map/pigments.mjs` chooses the colours of the states again and writes `data/atlas/pigments.json`. Run it as well after adding a map to an article, so that the states in its key can be told apart.

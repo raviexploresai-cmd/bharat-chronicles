@@ -42,7 +42,7 @@ In Bengal a few chose another way. Bina Das shot at the governor during a degree
 
 In August 1942, when the men had been arrested, Aruna Asaf Ali ran up the flag in Bombay and disappeared for three and a half years. Usha Mehta, a student, broadcast as Congress Radio "from somewhere in India", from a different flat every night. Matangini Hazra, a widow of over seventy, was shot at Tamluk with the flag in her hand. Kanaklata Barua, seventeen, was shot at Gohpur in Assam.
 
-In Singapore Dr Lakshmi Swaminathan (later Sahgal) commanded the [[ina|Rani of Jhansi Regiment]].
+In Singapore Dr Lakshmi Swaminathan (later Sahgal) commanded the [[ina|Rani of Jhansi Regiment]] [@chand-2018].
 
 ## Votes
 

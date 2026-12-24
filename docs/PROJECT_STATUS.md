@@ -4,7 +4,7 @@
 
 ## Where it stands
 
-The first edition is built and tested. It has every section and tool in the plan, 558 articles, 515 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
+The first edition is built and tested. It has every section and tool in the plan, 558 articles, 531 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ The first edition is built and tested. It has every section and tool in the plan
 
 ## Next task
 
-Deepen the three events that come next under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md): the Revolt of 1857, the Bengal famine of 1943 and Partition. The 13 ages, the ten largest subjects, from the Indus civilisation to the Raj, and ten people, from Ashoka to Ambedkar, were done on 24 December 2026.
+Fill the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md), beginning with people: women, artisans, Dalit and Adivasi leaders. The list of main subjects that deserved full articles was finished on 24 December 2026: the 13 ages, ten large subjects, ten people and three events.
 
 ## Continue the work
 
@@ -34,7 +34,7 @@ Read first: [CONTENT_SCHEMA](CONTENT_SCHEMA.md) to write, [HISTORICAL_RESEARCH_S
 ## Unfinished and known limits
 
 - **No specialist has reviewed the text.** It was drafted by an AI system. The site says so.
-- **Most articles are short**, 100 to 300 words. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, and ten biographies 1,080 to 1,480.
+- **Most articles are short**, 100 to 300 words. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, ten biographies 1,080 to 1,480, and three events 1,060 to 1,470.
 - **Citations have no page numbers.**
 - **Only English.** The structure for other languages exists. Some templates still hold English sentences.
 - **Balance of the pictures.** Most museum objects come from two American museums that share their data openly.

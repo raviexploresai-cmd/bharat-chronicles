@@ -10,11 +10,11 @@ The site is a folder of ordinary web pages. It needs no server, database, accoun
 
 | | |
 | --- | --- |
-| Articles | 558 entries, about 142,000 words, in 15 sections |
+| Articles | 558 entries, about 144,000 words, in 15 sections |
 | Links between them | 2,341 recorded relationships |
-| Pictures | 515, all openly licensed or in the public domain, each with its source and licence |
-| Sources | 575 cited, from a register of 673 |
-| Atlas | 1,348 dated outlines of states, 21 routes, capitals, sites, inscriptions and events, 10,000 BCE to 1947 |
+| Pictures | 531, all openly licensed or in the public domain, each with its source and licence |
+| Sources | 635 cited, from a register of 736 |
+| Atlas | 1,364 dated outlines of states, 21 routes, capitals, sites, inscriptions and events, 10,000 BCE to 1947 |
 | Tools | Timeline, web of connections, comparison, family charts, road to 1947, relief model, six activities, search |
 
 ## Run it on your computer
@@ -77,6 +77,6 @@ npm run test:e2e -- --all   # the same, and every page of the site
 
 ## Licences
 
-Every picture keeps its own licence; see [ASSET_ATTRIBUTION](docs/ASSET_ATTRIBUTION.md). Of the 515 pictures, 298 are free of conditions (public domain or CC0). The other 217 ask you to name the photographer, and 181 of those also ask you to share changes under the same licence. State outlines derive from Cliopatria (Bennett et al. 2025) under CC BY 4.0. Base geography is Natural Earth, in the public domain. The fonts are under the SIL Open Font License, and the libraries under permissive open-source licences.
+Every picture keeps its own licence; see [ASSET_ATTRIBUTION](docs/ASSET_ATTRIBUTION.md). Of the 531 pictures, 311 are free of conditions (public domain or CC0). The other 220 ask you to name the photographer, and 181 of those also ask you to share changes under the same licence. State outlines derive from Cliopatria (Bennett et al. 2025) under CC BY 4.0. Base geography is Natural Earth, in the public domain. The fonts are under the SIL Open Font License, and the libraries under permissive open-source licences.
 
 No licence has been chosen yet for the text and code of this site. Until its owner chooses one, the usual copyright applies to them.

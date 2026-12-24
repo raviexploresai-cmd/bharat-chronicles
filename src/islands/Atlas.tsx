@@ -184,8 +184,8 @@ export default function Atlas({ base: prefix, layers: names, mapsHref }: Props) 
   const age = data?.at.ages.find((a) => year >= a.a && year < a.b) ?? data?.at.ages.at(-1);
   const moment = data?.at.moments.find((m) => m.year === year);
   /** The names on the map in this year. An article often covers more than one state, or more than one age of it. */
-  const shownAs = useMemo(() => { const by: Record<string, Set<string>> = {}; for (const x of drawn) if (x.e) (by[x.e] ??= new Set()).add(x.n); return Object.fromEntries(Object.entries(by).filter(([, n]) => n.size < 4).map(([e, n]) => [e, [...n].sort().join(', ')])); }, [drawn]);
-  const states = useMemo(() => [...new Map([...drawn].reverse().filter((x) => x.e && data?.at.polities[x.e]).map((x) => [x.e, x])).values()].reverse(), [drawn, data]);
+  const shownAs = useMemo(() => { const by: Record<string, Set<string>> = {}; for (const x of drawn) if (x.e) (by[x.e] ??= new Set()).add(x.n); return Object.fromEntries(Object.entries(by).filter(([, n]) => n.size < 4).map(([e, n]) => [e, [...n].join(', ')])); }, [drawn]);
+  const states = useMemo(() => drawn.filter((x, i) => data?.at.polities[x.e] && drawn.findIndex((y) => y.e === x.e) === i), [drawn, data]);
 
   // names: states by the size of their land, then capitals, then the rest by weight
   const type = (x: Extent) => Math.min(Math.max(x.w * scale * 0.085, 11.5), size[0] < 700 ? 19 : 27);

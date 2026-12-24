@@ -1,10 +1,15 @@
 # Which Cliopatria records the atlas draws, how they are named here, and how firmly each extent is known.
-# Fields: clio (name in the dataset), entry (our article), name (map label), from/to (years kept), as (drawing class), note.
+# Fields: clio (name in the dataset), entry (our article), name (map label), from/to (years kept), as (drawing class), note,
+#   within/without (keep only, or cut out, some of the areas below), year (the outline of this one year stands for all the years from-to).
 # Drawing classes: documented | approximate | reconstruction | influence | subordinate | contested | core
 # Records not listed are not drawn. Reasons for exclusions are in docs/MAP_DATA_METHODOLOGY.md.
+areas: # a box: west, south, east, north; or the part of a record that lies in such a box
+  ceylon: { box: [79.55, 5.5, 82.2, 9.95] }
+  jaffna: { box: [79.55, 5.5, 82.2, 9.95], clio: Jaffna kingdom, year: 1590 }
+  burma: { box: [92, 9.5, 101.5, 28.7], clio: British Raj, year: 1947 }
 states:
-  - { clio: Magadha - Haryanka Dynasty, entry: magadha, name: Magadha, as: reconstruction, note: "Extent inferred from later Buddhist and Jain texts; no contemporary record gives a boundary." }
-  - { clio: Magadha - Shaishunaga Dynasty, entry: magadha, name: Magadha, as: reconstruction, note: "Extent inferred from later texts, chiefly the Puranas and the Pali chronicles." }
+  - { clio: Magadha - Haryanka Dynasty, entry: magadha, name: Magadha, as: reconstruction, note: "Extent inferred from later texts, chiefly the Puranas and the Buddhist and Jain chronicles; no contemporary record gives a boundary." }
+  - { clio: Magadha - Shaishunaga Dynasty, entry: magadha, name: Magadha, as: reconstruction }
   - { clio: Nanda Empire, entry: nanda-empire, as: reconstruction, note: "Greek writers report a large state on the Ganga; its limits are inferred from Puranic and Kalinga evidence." }
   - { clio: Maurya Empire, entry: maurya-empire, from: -321, to: -185, as: reconstruction, note: "The outline follows the spread of Ashoka's edicts. Many historians think control was a network of cities and roads with loosely held country between them." }
   - { clio: Kalinga, entry: kalinga-war, name: Kalinga, from: -318, to: -262, as: reconstruction, note: "Known from Ashoka's Rock Edict XIII, which records its conquest." }
@@ -66,9 +71,13 @@ states:
   - { clio: (Delhi Sultanate), entry: delhi-sultanate, name: Delhi Sultanate, as: approximate, note: "Garrison towns and their revenue districts, with much independent country between them." }
   - { clio: Pandya Empire, entry: pandyas, name: Pandyas, as: approximate }
   - { clio: Ceylon kingdoms, entry: polonnaruwa-kingdom, name: Sinhala kingdoms, as: approximate }
-  - { clio: Jaffna kingdom, entry: polonnaruwa-kingdom, name: Jaffna, as: approximate }
+  - { clio: Jaffna kingdom, entry: polonnaruwa-kingdom, name: Jaffna, as: approximate, note: "A Tamil kingdom in the north of Ceylon. Its last kings were Portuguese clients, and Portugal annexed it in 1619." }
+  - { clio: Jaffna kingdom, entry: polonnaruwa-kingdom, name: Jaffna, year: 1594, from: 1595, to: 1618, as: approximate }
   - { clio: Kingdom of Gampola, entry: polonnaruwa-kingdom, name: Gampola, as: approximate }
-  - { clio: Kingdom of Kotte, entry: kandy, name: Kotte, as: approximate }
+  - { clio: Kingdom of Kotte, entry: polonnaruwa-kingdom, name: Kotte, as: approximate }
+  # The dataset gives the whole island to the Portuguese from 1507. They had a fort and an ally there, and ruled the lowlands from the 1590s.
+  - { clio: Kingdom of Kotte, entry: polonnaruwa-kingdom, name: Kotte, year: 1506, from: 1507, to: 1520, as: approximate }
+  - { clio: Kingdom of Kotte, entry: polonnaruwa-kingdom, name: "Kotte, Sitawaka, Kandy", year: 1506, from: 1521, to: 1594, as: approximate, note: "The kingdom of Kotte was divided among rival heirs in 1521. The Portuguese had a fort at Colombo and protected the kings of Kotte." }
   - { clio: Kashmiri Sultanate, entry: kashmir-sultanate, name: Kashmir Sultanate, as: approximate }
   - { clio: Sultanate of Bengal, entry: bengal-sultanate, name: Bengal Sultanate, as: approximate }
   - { clio: Hussain Shahi Dynasty, entry: bengal-sultanate, name: Bengal Sultanate, as: approximate }
@@ -85,14 +94,24 @@ states:
   - { clio: Nayaks of Thanjavur, entry: nayakas, name: Thanjavur Nayakas, as: approximate }
   - { clio: Mughal Empire, entry: mughal-empire, name: Mughal Empire, to: 1757, as: documented, note: "Provinces are documented from Akbar's reign onward, but control in hills, forests and the far Deccan was uneven. After about 1720 provincial governors were largely independent." }
   - { clio: Sur Empire, entry: sur-empire, name: Sur Empire, as: approximate }
-  - { clio: Portuguese Empire, entry: portuguese-india, name: Portuguese, as: documented, small: true }
-  - { clio: Portuguese Colonies, entry: portuguese-india, name: Portuguese, as: documented, small: true }
+  - { clio: Portuguese Empire, entry: portuguese-india, name: Portuguese, without: [ceylon], as: documented, small: true }
+  - { clio: Portuguese Colonies, entry: portuguese-india, name: Portuguese, to: 1594, without: [ceylon], as: documented, small: true }
+  - { clio: Portuguese Colonies, entry: portuguese-india, name: Portuguese, from: 1595, to: 1705, as: documented, small: true }
+  # For 1706 to 1708 the dataset draws Goa ten times too large.
+  - { clio: Portuguese Colonies, entry: portuguese-india, name: Portuguese, year: 1705, from: 1706, to: 1708, as: documented, small: true }
+  - { clio: Portuguese Colonies, entry: portuguese-india, name: Portuguese, from: 1709, as: documented, small: true }
+  # One king ruled Spain and Portugal from 1580 to 1640, and the dataset files Goa under Spain. The government in Goa stayed Portuguese.
+  - { clio: Spanish Empire, entry: portuguese-india, name: Portuguese, from: 1582, to: 1594, without: [ceylon], as: documented, small: true }
+  - { clio: Spanish Empire, entry: portuguese-india, name: Portuguese, from: 1595, to: 1639, as: documented, small: true }
   - { clio: Portuguese Republic, entry: portuguese-india, name: Portuguese, as: documented, small: true }
   - { clio: Estado Novo, entry: portuguese-india, name: Portuguese, as: documented, small: true }
-  - { clio: Portuguese Ceylon, entry: portuguese-india, name: Portuguese Ceylon, as: approximate }
+  # The records called Portuguese, Dutch and British Ceylon outline the interior, which was the kingdom of Kandy.
+  - { clio: Portuguese Ceylon, entry: kandy, name: Kandy, from: 1595, to: 1618, without: [jaffna], as: approximate, note: "The hills and the dry plains below them. Portuguese, Dutch and British invasions all failed to hold the country until 1815." }
+  - { clio: Portuguese Ceylon, entry: kandy, name: Kandy, from: 1619, as: approximate }
+  - { clio: Dutch Ceylon, entry: kandy, name: Kandy, as: approximate }
+  - { clio: British Ceylon, entry: kandy, name: Kandy, as: approximate }
   - { clio: Kingdom of Mysore, entry: mysore, name: Mysore, as: approximate }
   - { clio: Gorkha Kingdom, entry: gorkha-nepal, name: Gorkha and the hill states, as: approximate, note: "Before 1743 this area held dozens of small hill kingdoms, of which Gorkha was one." }
-  - { clio: Dutch Ceylon, entry: dutch-in-south-asia, name: Dutch Ceylon, as: approximate }
   - { clio: Dutch East India Company, entry: dutch-in-south-asia, name: Dutch, as: documented, small: true }
   - { clio: Kingdom of Bhutan, entry: bhutan-state, name: Bhutan, as: approximate }
   - { clio: English Colonial Empire, entry: east-india-company, name: English Company, as: documented, small: true }
@@ -103,19 +122,27 @@ states:
   - { clio: Sikhs, entry: sikh-misls, name: Sikhs under Banda, as: approximate }
   - { clio: Carnatic Sultanate, entry: arcot-carnatic, name: Arcot, as: approximate }
   - { clio: Nawabs of Bengal, entry: bengal-nawabs, name: Bengal, as: approximate }
-  - { clio: Nawab of Awadh, entry: awadh, name: Awadh, as: approximate }
+  - { clio: Nawab of Awadh, entry: awadh, name: Awadh, to: 1801, as: approximate }
   - { clio: Hyderabad State, entry: hyderabad-state, name: Hyderabad, to: 1798, as: approximate }
-  - { clio: Hyderabad State, entry: hyderabad-state, name: Hyderabad, from: 1799, as: subordinate, note: "An internally governed state under British paramountcy by treaty from 1798." }
   - { clio: Afsharid Iran, entry: nadir-shah-delhi, name: Nadir Shah, as: approximate }
   - { clio: Durrani Empire, entry: durranis, name: Durranis, as: approximate }
-  - { clio: British East India Company, entry: east-india-company, name: East India Company, as: documented, note: "Includes territory held by treaty allies. Company maps drew firmer lines than its officials could enforce." }
+  - { clio: British East India Company, entry: east-india-company, name: East India Company, without: [ceylon], as: documented, note: "Includes territory held by treaty allies. Company maps drew firmer lines than its officials could enforce." }
   - { clio: Sikh Confederacy, entry: sikh-misls, name: Sikh misls, as: approximate }
   - { clio: Kingdom of Nepal, entry: gorkha-nepal, name: Nepal, as: approximate }
-  - { clio: British Ceylon, entry: british-raj, name: British Ceylon, as: documented }
+  # The dataset counts Ceylon as land of the Company and then of the Raj. It was neither after 1801.
+  - { clio: British East India Company, entry: ceylon-independence, name: British Ceylon, within: [ceylon], as: documented, note: "Taken from the Dutch in 1796 and a Crown colony from 1802, governed apart from India. The kingdom of Kandy in the hills fell in 1815." }
+  - { clio: British Raj, entry: ceylon-independence, name: British Ceylon, within: [ceylon], as: documented }
   - { clio: Sikh Empire, entry: sikh-empire, name: Sikh Empire, as: approximate }
   - { clio: Kashmir and Jammu, entry: princely-states, name: Jammu and Kashmir, as: subordinate, note: "A princely state created by the Treaty of Amritsar in 1846." }
-  - { clio: British Raj, entry: british-raj, name: British Raj, to: 1947, as: documented, note: "Some 565 princely states, not drawn separately here, covered about two-fifths of the area." }
+  - { clio: Kashmir and Jammu, entry: princely-states, name: Jammu and Kashmir, year: 1947, from: 1885, to: 1946, as: subordinate }
+  - { clio: British Raj, entry: british-raj, name: British Raj, to: 1936, without: [ceylon], as: documented, note: "Some 565 princely states covered about two-fifths of the area. Four of the largest are drawn. British rule ended on 14 and 15 August 1947." }
+  # Burma was governed apart from India from April 1937. For 1947 the dataset has India and Pakistan; this map keeps the outline of the last year of British rule.
+  - { clio: British Raj, entry: british-raj, name: British Raj, from: 1937, to: 1946, without: [ceylon, burma], as: documented }
+  - { clio: British Raj, entry: british-raj, name: British Raj, year: 1946, from: 1947, to: 1947, without: [ceylon, burma], as: documented }
 neighbours:
+  - { clio: British Raj, name: British Burma, from: 1937, to: 1942, within: [burma] }
+  - { clio: Empire of Japan, name: Burma under Japan, from: 1943, to: 1944, within: [burma] }
+  - { clio: British Raj, name: British Burma, from: 1945, to: 1947, within: [burma] }
   - { clio: Achaemenid Empire, name: Achaemenid Persia }
   - { clio: Macedonian Empire, name: Alexander and successors }
   - { clio: Seleucid Empire, name: Seleucids }

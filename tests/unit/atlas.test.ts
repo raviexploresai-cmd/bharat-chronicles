@@ -35,6 +35,22 @@ describe('maps inside articles', () => {
 describe('outlines', () => {
   it('have sound years and shapes', () => { for (const x of file.extents) { expect(x.a, x.n).toBeLessThanOrEqual(x.b); expect(x.a).not.toBe(0); expect(x.d.startsWith('M')).toBe(true); } });
   it('has a colour for every state', () => { for (const id of new Set(file.extents.map((x) => x.e))) expect(pigment(id)).toMatch(/^#[0-9A-F]{6}$/i); });
+  const held = (id: string, at: [number, number]) => seatedYears(file.extents.filter((x) => x.e === id), project(...at), 1500, 1947);
+  it('keep Ceylon, and Burma from 1937, out of British India', () => {
+    const hills: [number, number] = [81.05, 6.99], colombo: [number, number] = [79.95, 6.93];
+    for (const at of [hills, colombo]) { expect(held('east-india-company', at)).toEqual([]); expect(held('british-raj', at)).toEqual([]); }
+    expect(held('ceylon-independence', colombo)).toEqual([[1796, 1947]]);
+    expect(held('kandy', hills)).toEqual([[1595, 1814]]); expect(held('ceylon-independence', hills)).toEqual([[1815, 1947]]);
+    expect(held('british-raj', [96.15, 16.9])).toEqual([[1859, 1936]]);
+    expect(held('british-raj', [77.21, 28.61])).toEqual([[1859, 1947]]);
+  });
+  it('keep Goa and the large princely states on the map without a break', () => {
+    expect(held('portuguese-india', [73.9, 15.5])).toEqual([[1512, 1947]]);
+    expect(held('princely-states', [74.8, 34.09])).toEqual([[1846, 1947]]);
+    expect(held('hyderabad-state', [78.47, 17.36])).toEqual([[1727, 1947]]);
+    expect(held('mysore', [76.65, 12.31])).toEqual([[1572, 1947]]);
+    expect(held('awadh', [80.95, 26.85])).toEqual([[1727, 1856]]);
+  });
   it('contain each capital for at least part of its time', () => {
     const lost = Object.entries(capitals).flatMap(([id, list]) => list.filter(([, lat, lon, a, b]) => { const mine = file.extents.filter((e) => e.e === id); return mine.length && !seatedYears(mine, project(lon, lat), a, b).length; }).map(([n]) => `${id}: ${n}`));
     // seats that the coarse outlines of the source dataset miss; listed in docs/MAP_DATA_METHODOLOGY.md

@@ -7391,6 +7391,70 @@
   retrieved: 2026-12-24
   verification: photographer-record
 
+- id: kurukshetra-nehru
+  folder: historical-photographs
+  period: epilogue
+  title: "Kurukshetra refugee camp, April 1948"
+  alt: "A man in a white cap and waistcoat bends to listen to a thin woman with a scarf over her head who holds a folded paper, a child between them and other people around"
+  caption: "Jawaharlal Nehru listens to a woman in the camp at Kurukshetra, the largest in India."
+  place: "Kurukshetra, Haryana"
+  creator: "Photo Division, Government of India"
+  photographed: "8 April 1948"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Prime_Minister_Jawaharlal_Nehru_speaking_with_an_inmate_of_the_Kurukshetra_Refugees_camp.jpg"
+  file: "Prime Minister Jawaharlal Nehru speaking with an inmate of the Kurukshetra Refugees camp.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: ranaghat-kitchen
+  folder: historical-photographs
+  period: epilogue
+  title: "Ranaghat, April 1950"
+  alt: "A press photograph of rows of men and boys squatting on the ground under an awning, eating rice with their hands from metal bowls, with a typed caption below"
+  caption: "Hindu refugees from East Pakistan at a kitchen near the border. The typed slip says that some two thousand passed through every day."
+  place: "Ranaghat, West Bengal"
+  creator: "Acme Newspictures"
+  photographed: "April 1950"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Refugees_being_fed_at_a_camp_in_India.jpg"
+  file: "Refugees being fed at a camp in India.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: partition-trunk
+  folder: artefacts
+  period: epilogue
+  title: "A trunk from Lahore"
+  alt: "A grey metal trunk stands open on a table with a red cloth embroidered in yellow hanging out of it, some white linen, a string of beads and a typed label inside the lid"
+  caption: "The family of Wininder Singh Chona, who was ten, brought this trunk from Lahore to Jalandhar in 1947, says its label. Shown with other objects of the Partition Museum in 2018."
+  collection: "Partition Museum, Amritsar"
+  creator: "Ramesh Lalwani"
+  photographed: "12 November 2018"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Phukari_Shawl.jpg"
+  file: "Phukari Shawl.jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
+- id: netaji-nagar
+  folder: historical-photographs
+  period: epilogue
+  title: "Netaji Nagar, Kolkata"
+  alt: "A crossroads hung with small flags, with a golden statue on a red plinth of a man with a child on his shoulder and a woman carrying another, banners in Bengali behind and a cycle cart passing"
+  caption: "A statue of a refugee family at the main crossroads of Netaji Nagar, which began as a squatters’ colony. The banners announce the colony’s foundation day in January 2016."
+  place: "Kolkata, West Bengal"
+  creator: "Edeyrn87"
+  photographed: "2016"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Netaji_Nagar_Narkelbagan.jpg"
+  file: "Netaji Nagar Narkelbagan.jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
 - id: ramanujan
   folder: historical-photographs
   period: raj-freedom
@@ -8039,6 +8103,92 @@
   retrieved: 2026-12-24
   verification: archive-record
 
+- id: kunwar-singh
+  folder: illustrations
+  period: company-age
+  title: "Kunwar Singh and his attendants"
+  alt: "An engraving of an old man in a turban and shawl sitting in a wooden chair under a huge parasol, with ten men in turbans standing beside him, some with spears, one with a drawn sword"
+  caption: "Kunwar Singh, landlord of Jagdishpur in Bihar, in the Illustrated London News of October 1857. The paper calls him the rebel of Arrah and says that the engraving follows a photograph."
+  made: "October 1857"
+  creator: "Illustrated London News"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Koor_Sing,_%27The_Rebel_of_Arrah,%27_and_his_attendants.jpg"
+  file: "Koor Sing, 'The Rebel of Arrah,' and his attendants.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: sikandar-bagh
+  folder: historical-photographs
+  period: company-age
+  title: "The Sikandar Bagh, Lucknow, 1858"
+  alt: "A sepia photograph of a long curved garden wall full of shot holes, with a large breach at the right, a ruined gatehouse and a palm behind, and a few people on the bare ground in front"
+  caption: "The wall of a royal garden at Lucknow and the breach through which British troops broke in on 16 November 1857. More than two thousand rebels died inside."
+  made: "1858"
+  place: "Lucknow, Uttar Pradesh"
+  collection: "The Cleveland Museum of Art"
+  accession: "2019.170.37"
+  material: "Albumen print"
+  dimensions: "Image: 25.4 x 30.5 cm"
+  creator: "Felice Beato (1832–1909)"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  credit: "Severance and Greta Millikin Purchase Fund"
+  source: "https://www.clevelandart.org/art/2019.170.37"
+  file: "Felice A. Beato (British, 1830-1906) - The Secundra Bagh, Showing the Breach and Gateway - 2019.170.37 - Cleveland Museum of Art.jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
+
+- id: kashmiri-gate
+  folder: historical-photographs
+  period: company-age
+  title: "The Kashmiri Gate, Delhi, in the 1860s"
+  alt: "A sepia photograph of a city wall broken by gunfire with a double pointed arch in it and a small wooden bridge over a deep dry ditch"
+  caption: "The gate through which British and Indian troops of the Company broke into Delhi on 14 September 1857. It was left as the guns had made it."
+  made: "1860s"
+  place: "Delhi"
+  creator: "Samuel Bourne (1834–1912)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:1857_cashmeri_gate_delhi.jpg"
+  file: "1857 cashmeri gate delhi.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: tatya-tope
+  folder: illustrations
+  period: company-age
+  title: "Tatya Tope before his execution"
+  alt: "An unfinished pencil and wash drawing of a bearded man with long hair sitting cross-legged on the ground with his hands folded in his lap"
+  caption: "Drawn by a British officer, Captain C. R. Baugh, at Sipri in April 1859. Tatya Tope, the last general of the rising, was hanged there on 18 April."
+  made: "April 1859"
+  place: "Sipri, now Shivpuri, Madhya Pradesh"
+  collection: "National Army Museum, London"
+  accession: "NAM. 1963-10-247-1"
+  creator: "Captain C. R. Baugh"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Tantia-Topi-April-1859.jpg"
+  file: "Tantia-Topi-April-1859.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: ajitgarh
+  folder: monuments
+  period: company-age
+  title: "The Mutiny Memorial, now Ajitgarh, Delhi"
+  alt: "A tall red sandstone tower in the Gothic style, seen from below, with pointed arches, pinnacles, a cross on top and a white marble slab full of names"
+  caption: "The British put up this tower in 1863 for the soldiers who died taking Delhi. In 1972 a plaque was added for those whom its inscriptions call the enemy."
+  place: "Delhi Ridge"
+  creator: "Pankaj Purohit"
+  photographed: "31 March 2016"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Mutiny_memorial_-_A_sad_reminder.jpg"
+  file: "Mutiny memorial - A sad reminder.jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
 - id: elephanta-photo
   folder: historical-photographs
   period: raj-freedom
@@ -8301,6 +8451,116 @@
   licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
   source: "https://commons.wikimedia.org/wiki/File:Flyer_published_before_Mahad_Satyagraha_in_1927.jpg"
   file: "Flyer published before Mahad Satyagraha in 1927.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: hooghly-fishermen
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Fishermen on the Hooghly, 1944"
+  alt: "A sepia photograph of a wide calm river with a long narrow boat on it, a man standing with a pole at one end, another sitting with a paddle, and a cone-shaped net between them"
+  caption: "Fishermen with scoop nets near Calcutta, photographed by an American soldier the year after the famine."
+  place: "Hooghly River, West Bengal"
+  creator: "Frank Bond (1917–2007), U.S. Army"
+  photographed: "1944"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Fishermen_on_the_Hooghly_River_(BOND_0180).jpeg"
+  file: "Fishermen on the Hooghly River (BOND 0180).jpeg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: hooghly-boat
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A country boat on the Hooghly, 1944"
+  alt: "A sepia photograph of a broad wooden boat with a high stern, a short mast and a deck of poles on calm water, with two people sitting near the bow"
+  caption: "A freight boat near Calcutta in 1944. In 1942 the government had taken tens of thousands of country boats out of the delta."
+  place: "Hooghly River, West Bengal"
+  creator: "Frank Bond (1917–2007), U.S. Army"
+  photographed: "1944"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_Freight_Boat_on_the_Hooghly_River_(BOND_0183).jpeg"
+  file: "A Freight Boat on the Hooghly River (BOND 0183).jpeg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: firpos
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Firpo's restaurant, Calcutta, 1945"
+  alt: "A long two-storeyed building with a wide veranda upstairs and the name FIRPO'S over an arcade, with rickshaws waiting in the street"
+  caption: "Firpo's on Chowringhee, a favourite of officers and off-duty American soldiers during the war."
+  place: "Calcutta"
+  creator: "Frank Bond (1917–2007), U.S. Army"
+  photographed: "1945"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Firpo%27s_Restaurant_(BOND_0051).jpeg"
+  file: "Firpo's Restaurant (BOND 0051).jpeg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: bengal-speaks
+  folder: documents
+  period: raj-freedom
+  title: "A page of Bengal Speaks, 1944"
+  alt: "A page of brown card with a small red drawing of a palace, a printed note, and a photograph of a thin man and woman sitting on a pavement with tins and a bowl, two children behind them"
+  caption: "The note says that on Chowringhee, where two restaurants serve in the open air, \"these destitutes ‘picnic’ on the pavement\" and pour gruel into tins picked from dustbins."
+  made: "1944"
+  creator: "Kalyani Bhattacharyee (editor), Servants of Bengal Society, Calcutta"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:BengalSpeaksEatingOnTheStreet1943.jpg"
+  file: "BengalSpeaksEatingOnTheStreet1943.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: bengal-speaks-cover
+  folder: documents
+  period: raj-freedom
+  title: "Bengal Speaks, 1944"
+  alt: "The cover of a book, grey cloth with a red label on which white lines draw a veiled figure crouching with its head in its hands, and below it the printed page with the date"
+  caption: "A book of photographs of the famine, published in Calcutta in November 1944. The editor wrote that of three hundred pictures only fifty were fit to be shown."
+  made: "1944"
+  creator: "Kalyani Bhattacharyee (editor), Servants of Bengal Society, Calcutta"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:BengalSpeaksTitlePageAndCopyright.jpg"
+  file: "BengalSpeaksTitlePageAndCopyright.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: balloki-road
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The road at Balloki, 1947"
+  alt: "People on foot and a loaded ox-cart with men on top move along a wide dusty road between trees, a child alone in the middle of it"
+  caption: "Refugees near the Balloki headworks in West Punjab. The official caption lists carts, cattle, donkeys, dogs, men, women, boys, girls, babies, bicycles and baggage, \"in constant move under pall of dust\"."
+  place: "Balloki, Punjab, Pakistan"
+  creator: "Photo Division, Government of India"
+  photographed: "1947"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Refugee_at_Balloki,_Kasur_during_partition_of_India.jpg"
+  file: "Refugee at Balloki, Kasur during partition of India.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: nankana-1947
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Nankana Sahib, October 1947"
+  alt: "Two men in turbans with long spears stand on either side of a high gateway with an inscription in Gurmukhi, through which a domed shrine can be seen"
+  caption: "\"The Last Sikhs of Nankana Sahib\": two volunteers guard the shrine at the birthplace of Guru Nanak after the other Sikhs had left. From a report printed in 1948."
+  place: "Nankana Sahib, Punjab, Pakistan"
+  creator: "Unknown"
+  photographed: "October 1947"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Photograph_captioned_%27The_Last_Sikhs_of_Nankana_Sahib,_October_1947%27,_showing_two_Sikhs_guarding_the_entrance_gateway_(Darshani_Deori)_of_Gurdwara_Janam_Asthan,_Nankana_Sahib.jpg"
+  file: "Photograph captioned 'The Last Sikhs of Nankana Sahib, October 1947', showing two Sikhs guarding the entrance gateway (Darshani Deori) of Gurdwara Janam Asthan, Nankana Sahib.jpg"
   retrieved: 2026-12-24
   verification: archive-record
 

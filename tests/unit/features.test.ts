@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { atlasData } from '../../src/lib/atlas.ts';
 import { library, get } from '../../src/lib/library.ts';
 import { citedIds, fit, linkedIds, parseCite, render } from '../../src/lib/markdown.ts';
 import { charts } from '../../src/lib/families.ts';
@@ -9,6 +10,7 @@ import { labels, views } from '../../src/lib/land.ts';
 import { route, ties } from '../../src/lib/graph.ts';
 import type { GraphData } from '../../src/lib/graph.ts';
 import { RELATION_IDS } from '../../src/lib/schema.ts';
+import { extentFile } from '../../src/lib/minimap.ts';
 import { link, locales } from '../../src/lib/routes.ts';
 
 const lib = library('en');
@@ -35,6 +37,11 @@ describe('the network', () => {
   it('ties Rajaraja I to his dynasty, son and temple', () => { const near = web[n('rajaraja-i')].map((t) => ids[t.to]); for (const id of ['cholas', 'rajendra-i', 'thanjavur-temple']) expect(near).toContain(id); });
   it('is seen the same way from both ends', () => { for (const id of ['cholas', 'thanjavur-temple']) expect(web[n(id)].map((t) => ids[t.to])).toContain('rajaraja-i'); });
   it('finds a way from Mehrgarh to Gandhi, each step a real tie', () => { const way = route(web, n('mehrgarh'), n('gandhi'))!; expect(way.length).toBeGreaterThan(2); for (let i = 1; i < way.length; i++) expect(web[way[i - 1].node].some((t) => t.to === way[i].node)).toBe(true); });
+});
+
+describe('the atlas', () => {
+  const { polities } = atlasData(lib, 'en');
+  it('has an article for every state that it draws', () => { for (const x of extentFile.extents) if (x.e) expect(polities[x.e], `${x.n} ${x.a}`).toBeDefined(); });
 });
 
 describe('family trees', () => {

@@ -86,15 +86,32 @@ else:
     feats = [f for f in json.load(open(clio))['features'] if f['geometry'] and f['geometry']['coordinates'] and f['properties']['Type'] == 'POLITY']
     feats = [f for f in feats if shape(f['geometry']).intersects(GEO)]
     pickle.dump(feats, open(cache, 'wb'))
+AREA = {}
+for k, v in C.get('areas', {}).items():
+    AREA[k] = box(*v['box'])
+    if 'clio' in v: AREA[k] = unary_union([make_valid(shape(f['geometry'])) for f in feats if f['properties']['Name'] == v['clio'] and f['properties']['FromYear'] <= v['year'] <= f['properties']['ToYear']]).intersection(AREA[k])
+
+
+def keep_areas(g, r):
+    """Keep only, or leave out, the areas named in a rule. Slivers along a cut go; polygons that are not cut stay as they are."""
+    if 'within' in r: g = g.intersection(unary_union([AREA[k] for k in r['within']])).normalize()
+    for k in r.get('without', []):
+        cut = lambda q: polys(q.difference(AREA[k]).buffer(-.03, join_style='mitre').buffer(.03, join_style='mitre')) if q.intersects(AREA[k]) else [q]
+        g = MultiPolygon([c for q in polys(g) for c in cut(q)])
+    return g
+
+
 found = set(); recs = []
 land_clip = land_m.buffer(1.2)
 for f in feats:
     p = f['properties']
     for group, r in want.get(p['Name'], []):
         found.add(p['Name'])
-        a, b = max(p['FromYear'], r.get('from', -9999)), min(p['ToYear'], r.get('to', 1947))
+        if 'year' not in r: a, b = max(p['FromYear'], r.get('from', -9999)), min(p['ToYear'], r.get('to', 1947))
+        elif p['FromYear'] <= r['year'] <= p['ToYear']: a, b = r['from'], r['to']
+        else: continue
         if a > b: continue
-        g = to_map(densify(make_valid(shape(f['geometry'])).intersection(GEO)))
+        g = to_map(densify(keep_areas(make_valid(shape(f['geometry'])).intersection(GEO), r)))
         g = make_valid(g).intersection(FRAME)
         g = make_valid(g.simplify(.45 if group == 'states' else .9))
         ps = [q for q in polys(g) if q.area > (.15 if r.get('small') else 1.2)]
@@ -112,16 +129,16 @@ for z in Z:
     recs.append({'e': z['entry'], 'n': z['name'], 'a': z['from'], 'b': z['to'], 'k': z['as'], 'd': path(g), 'c': [round(c.x, 1), round(c.y, 1)],
                  'w': round(g.bounds[2] - g.bounds[0]), 's': round(g.area), 'note': z['note'], 'own': 1})
 # merge consecutive records whose shape is identical, then store notes once
-recs.sort(key=lambda r: (r['e'], r['n'], r['a']))
+recs.sort(key=lambda r: (r['e'], r['n'], r['k'], r['d'], r['a']))
 m = []
 for r in recs:
-    if m and m[-1]['n'] == r['n'] and m[-1]['d'] == r['d'] and m[-1]['b'] + 1 >= r['a'] and m[-1]['k'] == r['k']: m[-1]['b'] = max(m[-1]['b'], r['b'])
+    if m and all(m[-1][k] == r[k] for k in 'enkd') and m[-1]['b'] + 1 >= r['a']: m[-1]['b'] = max(m[-1]['b'], r['b'])
     else: m.append(r)
 notes = {}
 for r in m:
     n = r.pop('note')
-    if n: notes[r['e'] + '|' + r['n']] = n
-m.sort(key=lambda r: (r['k'] != 'neighbour', -r['s']))
+    if n and notes.setdefault(r['e'] + '|' + r['n'], n) != n: sys.exit(f"two different notes for {r['e']}, {r['n']}")
+m.sort(key=lambda r: (r['k'] != 'neighbour', -r['s'], r['e'], r['n'], r['a']))
 json.dump({'source': 'Cliopatria (Bennett et al. 2025), CC BY 4.0, simplified and selected; schematic cores by Bharat Chronicles', 'notes': notes, 'extents': m},
           open(f'{out}/extents.json', 'w'), separators=(',', ':'), ensure_ascii=False)
 print('extents', len(m), os.path.getsize(f'{out}/extents.json') // 1024, 'KB; not found:', sorted(set(want) - found))

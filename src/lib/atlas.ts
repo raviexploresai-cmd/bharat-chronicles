@@ -80,8 +80,8 @@ export function atlasData(lib: Library, locale: Locale): AtlasData {
 
   const caps: Record<string, [string, number, number, number, number][]> = parse(capitalsYaml);
   const polities: AtlasData['polities'] = {};
-  for (const e of [...ofKind(lib, 'polity'), ...ofKind(lib, 'culture'), ...ofKind(lib, 'work'), ...ofKind(lib, 'event'), ...ofKind(lib, 'place')]) {
-    if (!['polity', 'culture'].includes(e.kind) && !DRAWN.has(e.id)) continue;
+  const states = [...ofKind(lib, 'polity'), ...ofKind(lib, 'culture')], others = [...lib.entries.values()].filter((e) => live(e) && DRAWN.has(e.id) && !states.includes(e));
+  for (const e of [...states, ...others]) {
     const rel = relationsOf(lib, e.id), of = (r: string) => rel.filter((g) => g.rel === r).flatMap((g) => g.ids).map((x) => get(lib, x)).filter(live);
     const seat = Object.entries(e.facts).find(([k]) => /capital|centres|base/i.test(k));
     polities[e.id] = {
@@ -110,5 +110,5 @@ export function atlasData(lib: Library, locale: Locale): AtlasData {
 }
 /** One word for each age, for narrow places. */
 export const AGE_SHORT: Record<string, string> = { 'stone-age': 'Stone', 'first-farmers': 'Farmers', 'indus-age': 'Indus', 'vedic-iron-age': 'Vedic', 'magadha-maurya': 'Maurya', 'kushan-satavahana': 'Kushan', 'gupta-age': 'Gupta', 'regional-kingdoms': 'Kingdoms', 'sultanates-vijayanagara': 'Sultanates', 'mughal-age': 'Mughal', 'company-age': 'Company', 'raj-freedom': 'Raj', epilogue: '' };
-/** Entries that are not states but have an outline in the atlas. */
-const DRAWN = new Set(['hathigumpha', 'kalinga-war', 'kerala', 'nadir-shah-delhi']);
+/** Every entry with an outline in the atlas. Some of them are not states, such as the war that is the article on Kalinga. */
+const DRAWN = new Set(extentFile.extents.map((x) => x.e));

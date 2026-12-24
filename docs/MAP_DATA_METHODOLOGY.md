@@ -21,19 +21,19 @@ Lambert conformal conic, standard parallels 12° N and 32° N, centred on 22° N
 
 ## Outlines
 
-The file `public/atlas/extents.json` has 1,348 outlines. Each has a name, first and last year, a class and a shape. Several outlines in a row show one state as it grew and shrank.
+The file `public/atlas/extents.json` has 1,364 outlines. Each has a name, first and last year, a class and a shape. Several outlines in a row show one state as it grew and shrank.
 
 | Class | Outlines | Meaning |
 | --- | ---: | --- |
-| Documented | 198 | Borders fixed by treaties, surveys or administrative records, such as the provinces listed for the Mughal empire |
+| Documented | 208 | Borders fixed by treaties, surveys or administrative records, such as the provinces listed for the Mughal empire |
 | Approximate | 619 | Core known from inscriptions, coins or chronicles; the edge is an estimate |
 | Scholarly reconstruction | 134 | Inferred from later texts, finds or the spread of inscriptions |
-| Core area only | 18 | A sketch of the heartland, made for this site from published descriptions |
-| Tributary or dependent | 11 | Rulers who kept their thrones under another power |
+| Core area only | 17 | A sketch of the heartland, made for this site from published descriptions |
+| Tributary or dependent | 13 | Rulers who kept their thrones under another power |
 | Contested ground | 2 | Changed hands, or was claimed by more than one state |
-| Neighbouring state | 366 | States outside the subcontinent, drawn pale for orientation |
+| Neighbouring state | 371 | States outside the subcontinent, drawn pale for orientation |
 
-`data/atlas/polity-map.yaml` lists every record that is used, with its class and the reason. `data/atlas/editorial-zones.yaml` holds the sketches made for this site.
+`data/atlas/polity-map.yaml` lists every record that is used, with its class and the reason. Its first lines explain how part of a record can be cut out, and how the outline of one year can stand for others. `data/atlas/editorial-zones.yaml` holds the 23 sketches made for this site.
 
 ## What was changed
 
@@ -42,11 +42,19 @@ The file `public/atlas/extents.json` has 1,348 outlines. Each has a name, first 
 - **Kashmir.** The shapes of the Karkota, Utpala and Lohara dynasties reached the Pamirs, on the word of a chronicle written centuries later. They are replaced by one outline of the valley and its surroundings.
 - **Delhi.** The five dynasties share the dataset's outline for the Sultanate and one article.
 - **The Huns.** Hephthalites and Alchon Huns are one record in the dataset and are shown as one.
-- **Princely states.** About 565 existed in 1947. The large ones have outlines. The rest lie inside British India, and the notes say so.
+- **Princely states.** About 565 existed in 1947. Four of the largest have outlines: Hyderabad, Kashmir, Mysore and Travancore. The rest lie inside British India, and the notes say so. In the dataset Hyderabad, Mysore and Awadh vanish into the Company's land about 1800, and Kashmir into the Raj from 1885 to 1946. Here Kashmir keeps the outline of 1947. The other three, and Travancore, are sketches.
+- **Sketches of Awadh (1802 to 1856), Hyderabad (1799 to 1947) and Mysore (1800 to 1947)** follow the boundaries, limits and areas in the *Imperial Gazetteer of India* and the *Encyclopaedia Britannica*. Their areas come within 3 per cent of the printed ones, and all 84 towns tested, 44 inside and 40 outside, lie on the right side of the line. Berar, which was under the Nizam until 1853, is left out.
+- **Ceylon** is cut out of the Company's land and of the Raj. It was a colony of its own from 1802. The records named Portuguese, Dutch and British Ceylon show the interior, which was the kingdom of Kandy until 1815, and bear its name here. Before 1595 the island is shown under its own kings, since the Portuguese had a fort and an ally there, not a province. Jaffna is drawn until Portugal annexed it in 1619.
+- **Burma** is cut out of the Raj from 1937, when it was given a government of its own.
+- **1947.** The dataset already has India and Pakistan in that year. The atlas keeps the outline of 1946, so that no border of today appears.
+- **Goa.** From 1582 to 1639 the dataset files it under Spain, whose king also ruled Portugal. It stays Portuguese here. For 1706 to 1708 it is ten times too large in the dataset; the outline of 1705 is used.
 - **Left out:** Sindh under the Talpurs (1820 to 1894 in the dataset, which conflicts with its conquest in 1843) and records of European home countries.
 - **Modern reservoirs** were removed from the lakes.
 
 ## Known weaknesses
+
+- **1857 and 1858.** The dataset leaves out the districts in revolt, and so they are blank on the map. Their edge is a guess, like every line drawn through a war.
+- Awadh, Mysore, Hyderabad and Travancore are sketches with a few dozen corners. They leave out scattered pieces of land that belonged to them.
 
 - The outlines were made for the whole world and are coarse. Small states and hill peoples are missing, and an empty area on the map is not empty land.
 - Nine capitals fall outside their own state's outline and are therefore not drawn: Belur, Aurangabad, Raigad, Senji, Keladi, Thanesar, Jaipur, Dhanyakataka and Chandragiri. A test keeps this list honest.

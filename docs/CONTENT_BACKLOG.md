@@ -4,8 +4,8 @@ In order of importance. "Planned" means that nothing about it is on the site as 
 
 ## 1. Review
 
-- [ ] Have a specialist read each of the 13 ages, the ten long articles on large subjects, the ten long biographies, and the nine open questions.
-- [ ] Compare the 165 statements marked "disputed" with recent literature.
+- [ ] Have a specialist read each of the 13 ages, the ten long articles on large subjects, the ten long biographies, the three long articles on events, and the nine open questions.
+- [ ] Compare the 169 statements marked "disputed" with recent literature.
 - [ ] Add page numbers to notes as sources are read again.
 - [ ] Have the articles on religious traditions and communities read by people who belong to them.
 
@@ -16,7 +16,7 @@ Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-
 - [x] The 13 ages (24 December 2026)
 - [x] The Indus civilisation, the Mauryas, the Guptas, the Cholas, Vijayanagara, the Delhi Sultanate, the Mughals, the Marathas, the East India Company, the Raj (24 December 2026)
 - [x] Ashoka, the Buddha, Mahavira, Akbar, Shivaji, Tagore, Gandhi, Jinnah, Nehru, Ambedkar (24 December 2026)
-- [ ] The Revolt of 1857, the Bengal famine of 1943, Partition
+- [x] The Revolt of 1857, the Bengal famine of 1943, Partition (24 December 2026)
 
 ## 3. Gaps in coverage
 
@@ -30,7 +30,8 @@ Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-
 
 ## 4. Maps
 
-- [ ] Princely states as separate outlines for 1858 to 1947
+- [ ] More princely states as separate outlines for 1858 to 1947. Drawn so far: Hyderabad, Kashmir, Mysore and Travancore
+- [ ] Awadh, Hyderabad, Mysore and Travancore from surveyed maps instead of sketches
 - [ ] Old river courses for Bengal, Sindh and the Ghaggar-Hakra
 - [ ] Railways by decade, famine districts, the Radcliffe line as announced
 - [ ] More battle and march routes
