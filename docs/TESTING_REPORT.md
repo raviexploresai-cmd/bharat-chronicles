@@ -1,6 +1,6 @@
 # Testing report
 
-*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare will use.*
+*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses. The section "The live site" gives the results online.*
 
 ## Summary
 
@@ -54,6 +54,21 @@ Lighthouse 13.9.1, Chrome 159, one run per page, on the build machine. "Phone" i
 
 **The relief model scored 70 for performance on the phone setting.** The machine has no graphics chip, so the processor drew every frame, which blocks the page for seconds. A phone or computer with a graphics chip will do better, but that has not been measured.
 
+## The live site
+
+Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>, after the address was set.
+
+- 1,122 files were fetched and compared with the local build: all 597 pages, the atlas data, the programs and styles, and the small size of every picture. All were identical.
+- 31 of 31 browser checks passed: the 28 checks of navigation and tools, and the 41 sample pages at 390, 820 and 1440 px. The accessibility and every-page checks were not repeated, because the files are the same.
+- The redirects, the "not found" page and the security headers work as intended.
+
+| Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Front page | 96 | 100 | 100 | 100 | 1.2 s |
+| Article (Ashoka) | 98 | 100 | 100 | 100 | 1.6 s |
+| Atlas | 96 | 100 | 100 | 100 | 2.8 s |
+| Objects | 100 | 100 | 100 | 100 | 1.7 s |
+
 ## Outside links
 
 - All **344** Wikimedia Commons file pages exist (asked of Commons' own interface).
@@ -69,7 +84,6 @@ The front page, atlas, relief model, timeline, connections, comparison, families
 - Firefox and Safari. Only Chrome was available.
 - Real phones and tablets. Their sizes were simulated.
 - Screen readers. The automatic checks and the keyboard were used instead.
-- The live site, because it is not live yet.
 - Whether each statement in the articles is right. See [HISTORICAL_RESEARCH_STANDARDS](HISTORICAL_RESEARCH_STANDARDS.md).
 
 ## Run the tests again
@@ -79,6 +93,7 @@ npm run check:data && npm test && npm run check:types
 npm run build
 npm run test:e2e -- --all            # everything, about three minutes
 npm run test:e2e -- "--only=atlas"   # one part
+npm run test:e2e -- --live=https://…  # the published site
 ```
 
 The browser tests use Chrome at `/usr/bin/google-chrome`, the program named in the variable `CHROME`, or Playwright's own browser after `npx playwright install chromium`.

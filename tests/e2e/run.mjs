@@ -19,7 +19,7 @@ const site = audit('dist');
 await test('every page: links, anchors, pictures, titles, metadata', () => { if (site.problems.length) throw new Error(site.problems.join('\n')); return `${site.pages} pages, ${site.links} links, ${site.pictures} pictures`; });
 
 const live = process.argv.find((a) => a.startsWith('--live='))?.slice(7).replace(/\/$/, '');
-const server = live ? { url: live, close() {} } : await serve('dist'), browser = await chromium.launch({ executablePath: chrome, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const server = live ? { url: live, close() {} } : await serve('dist'), browser = await chromium.launch({ executablePath: chrome, ...(live && process.env.HTTPS_PROXY ? { proxy: { server: process.env.HTTPS_PROXY } } : {}), args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const open = async (path, { width = 1280, height = 800, dark = false, wait = 'networkidle', js = true, motion = 'reduce' } = {}) => {
   const c = await browser.newContext({ viewport: { width, height }, colorScheme: dark ? 'dark' : 'light', reducedMotion: motion, javaScriptEnabled: js, hasTouch: width < 700 }), p = await c.newPage(); p.setDefaultTimeout(9000);
   p.trouble = [];
