@@ -65,7 +65,7 @@
   folder: artefacts
   period: first-farmers
   title: "Pot with a horned figure, Burzahom"
-  alt: "A round red pot painted with a black band showing a horned animal head"
+  alt: "A round reddish pot with ridged sides, painted with dark curved horns above a wavy band"
   caption: "A wheel-made pot from Burzahom in Kashmir, painted with a horned figure. Its style matches pottery of the early Indus region and points to contact between the two."
   collection: "National Museum, New Delhi (photographed on display)"
   creator: "Ismoon"
@@ -360,7 +360,7 @@
   folder: artefacts
   period: vedic-iron-age
   title: "Copper harpoon"
-  alt: "A long barbed copper harpoon head"
+  alt: "Four long barbed copper harpoon heads in a row"
   caption: "A harpoon of the kind buried in copper hoards across the Ganga plain in the second and early first millennium BCE."
   made: "1500–500 BCE"
   place: "India"
@@ -420,7 +420,7 @@
   folder: sculptures
   period: vedic-iron-age
   title: "Vessel in the form of a woman"
-  alt: "A terracotta vessel shaped as a simplified female figure"
+  alt: "A slim red terracotta vessel in the shape of a woman, with stub arms and joined legs"
   caption: "A terracotta vessel in female form from the north-west, about 1000–500 BCE."
   made: "ca. 1000–500 BCE"
   place: "Pakistan (Northwest Frontier Province)"
@@ -516,7 +516,7 @@
   folder: sculptures
   period: magadha-maurya
   title: "Woman with an elaborate headdress"
-  alt: "A dark terracotta bust of a woman wearing a broad patterned headdress and large ear ornaments"
+  alt: "A grey terracotta figure of a woman with large rosettes in her hair, a wide skirt and both arms held out"
   caption: "A terracotta of the third or second century BCE from the Ganga plain, where potters made such figures in large numbers."
   made: "3rd–2nd century BCE"
   place: "North India"
@@ -657,7 +657,7 @@
   folder: sculptures
   period: kushan-satavahana
   title: "Ashoka at the Ramagrama stupa"
-  alt: "A stone relief of a ruler in a two-horse chariot among attendants"
+  alt: "A crowded stone relief of a ruler in a horse-drawn chariot among attendants"
   caption: "A relief on the southern gateway at Sanchi, first century BCE or CE, usually identified as Ashoka travelling to the stupa of Ramagrama. It was carved some two centuries after his death."
   creator: "Photo Dharma"
   photographed: "19 August 2017"
@@ -672,7 +672,7 @@
   folder: manuscripts
   period: magadha-maurya
   title: "Palm-leaf manuscript of the Arthashastra"
-  alt: "A long stack of palm leaves with small dark script"
+  alt: "A long narrow palm leaf covered in small dark script"
   caption: "A palm-leaf copy of the Arthashastra in Grantha script, about the sixteenth century. The text was known only by reputation until R. Shamasastry published it from a manuscript in Mysore in 1909."
   collection: "Oriental Research Institute, Mysuru"
   creator: "Unknown scribe"
@@ -843,7 +843,7 @@
   folder: sculptures
   period: kushan-satavahana
   title: "The wheel on a throne"
-  alt: "A limestone relief with a wheel raised on a pillar above an empty throne"
+  alt: "A limestone relief of a large spoked wheel above an empty stepped throne between small lions"
   caption: "The wheel of the law raised above an empty throne, from the Krishna delta, late third century."
   made: "late 3rd century CE"
   place: "India, probably Ghantasala, Krishna District, Andhra Pradesh"
@@ -927,7 +927,7 @@
   folder: sculptures
   period: kushan-satavahana
   title: "Plaque from Chandraketugarh"
-  alt: "A moulded terracotta plaque of a richly dressed standing woman"
+  alt: "A pale terracotta plaque of a man in a huge turban reaching for a woman, with a seated figure and an animal below"
   caption: "A mould-made plaque from the port town of Chandraketugarh in Bengal, first century BCE."
   made: "1st century BCE"
   place: "India (West Bengal, Chandraketugarh)"
@@ -987,7 +987,7 @@
   folder: artefacts
   period: kushan-satavahana
   title: "Carved ivory from Bengal"
-  alt: "A small ivory fragment carved with figures"
+  alt: "A small curved ivory fragment carved with a chariot full of people drawn past trees"
   caption: "An ivory fragment from West Bengal. Indian ivory carvings of this age have also been found at Begram in Afghanistan and at Pompeii."
   made: "2nd–1st century BCE"
   place: "India (West Bengal)"
@@ -1047,7 +1047,7 @@
   folder: sculptures
   period: kushan-satavahana
   title: "Hercules and the lion"
-  alt: "A stone relief of a muscular man wrestling a lion"
+  alt: "A stone block carved with a naked bearded man facing a lion"
   caption: "A weight for a wrestler or athlete from Gandhara, carved with Hercules and the Nemean lion, about the first century."
   made: "ca. 1st century"
   place: "Pakistan (ancient region of Gandhara)"
@@ -1825,7 +1825,7 @@
   folder: paintings
   period: gupta-age
   title: "The painted women of Sigiriya"
-  alt: "Two painted women with flowers on a plastered rock face"
+  alt: "Painted women with flowers on a plastered rock face"
   caption: "Late fifth-century paintings on the western face of Sigiriya."
   creator: "Schnobby"
   photographed: "28 February 2014"
@@ -2313,7 +2313,7 @@
   folder: manuscripts
   period: regional-kingdoms
   title: "Palm-leaf folio of the Perfection of Wisdom"
-  alt: "A long narrow palm leaf with lines of script on both sides of a small painted deity"
+  alt: "A small painted figure seated on a blue and red ground, with the edges of the script on either side"
   caption: "A palm-leaf folio of about 1090 from a manuscript of the Ashtasahasrika Prajnaparamita, painted in Bengal or Bihar in the Pala period."
   made: "ca. 1090"
   place: "India (Bengal) or Bangladesh"
@@ -2333,7 +2333,7 @@
   folder: manuscripts
   period: regional-kingdoms
   title: "Painted palm leaf, Pala period"
-  alt: "A detail of a palm leaf with a haloed figure painted between blocks of black script"
+  alt: "A long palm leaf with a haloed figure painted between blocks of script"
   caption: "A painted leaf from a Buddhist manuscript of eastern India."
   made: "early 12th century"
   place: "Northeast India"
@@ -2353,7 +2353,7 @@
   folder: sculptures
   period: regional-kingdoms
   title: "Bodhisattva from eastern India"
-  alt: "A stone stele of a graceful seated bodhisattva with small figures around him"
+  alt: "A stone stele of a graceful standing bodhisattva with small figures at his side"
   caption: "A stele probably from Nalanda, seventh or early eighth century."
   made: "7th–early 8th century"
   place: "Eastern India (Bihar, probably Nalanda)"
@@ -2373,7 +2373,7 @@
   folder: sculptures
   period: regional-kingdoms
   title: "Buddha from the Comilla region"
-  alt: "A bronze Buddha seated on a lion throne under an arch"
+  alt: "A bronze Buddha seated cross-legged on a tall openwork throne"
   caption: "A small bronze from south-eastern Bangladesh, eighth or early ninth century."
   made: "8th–early 9th century"
   place: "Bangladesh (probably Comilla District)"
@@ -3490,7 +3490,7 @@
   folder: manuscripts
   period: sultanates-vijayanagara
   title: "Kalpasutra folio with procession"
-  alt: "A page with figures in profile on a red ground beside lines of text"
+  alt: "A page with small figures painted on a bright blue ground beside lines of text"
   caption: "Jain merchants paid for manuscripts like this one as acts of merit."
   made: "15th century"
   place: "India (Gujarat)"
@@ -3530,7 +3530,7 @@
   folder: artefacts
   period: sultanates-vijayanagara
   title: "Block-printed cotton found in Egypt"
-  alt: "A fragment of blue and white cotton with a repeating pattern"
+  alt: "An L-shaped scrap of red and cream cotton with vines above a row of pointed shapes"
   caption: "Cotton printed in western India in the thirteenth or fourteenth century and excavated in Egypt, evidence of the medieval cloth trade."
   made: "13th–14th century"
   collection: "The Metropolitan Museum of Art, New York"
@@ -3615,7 +3615,7 @@
   period: sultanates-vijayanagara
   title: "The stepwell at Adalaj"
   alt: "A receding row of carved stone frames above a stepped passage"
-  caption: "The stepwell at Adalaj near Ahmedabad, 1498. Its inscription names Queen Rudabai as the patron."
+  caption: "The stepwell at Adalaj near Ahmedabad, 1498–99. Its inscription names Queen Rudabai as the patron."
   creator: "Bhajish Bharathan"
   photographed: "28 May 2017"
   licence: CC BY-SA 4.0
@@ -4022,7 +4022,7 @@
   folder: paintings
   period: mughal-age
   title: "Akbar hunting"
-  alt: "An emperor on horseback in a landscape with courtiers and a man on a donkey"
+  alt: "A rider gallops among fleeing and fallen deer before a red tent enclosure"
   caption: "A page of the Akbarnama, about 1604: Akbar punishes an officer during a hunt."
   made: "ca. 1604"
   collection: "The Metropolitan Museum of Art, New York"
@@ -4041,7 +4041,7 @@
   folder: paintings
   period: mughal-age
   title: "A page of the Hamzanama"
-  alt: "A large painting of figures entering a tiled city at night"
+  alt: "A large painting of riders and people on foot among houses with tiled walls and courtyards"
   caption: "One of about 1,400 large paintings on cloth made for the young Akbar between about 1562 and 1577."
   made: "ca. 1570"
   collection: "The Metropolitan Museum of Art, New York"
@@ -4201,7 +4201,7 @@
   folder: paintings
   period: mughal-age
   title: "Jahangir and Akbar"
-  alt: "Two emperors facing each other beneath a canopy with a falcon"
+  alt: "Two emperors stand facing each other on green ground, the older one holding a falcon"
   caption: "Jahangir with his father Akbar, an album painting of about 1630."
   made: "verso: ca. 1630; recto: ca.1540–50"
   collection: "The Metropolitan Museum of Art, New York"
@@ -4666,7 +4666,7 @@
   folder: documents
   period: mughal-age
   title: "An order of Dara Shikoh, 1649–50"
-  alt: "A tall document with a seal, a gold heading and flowing script"
+  alt: "The back of a tall paper document with a black drop-shaped seal and notes in red and black"
   caption: "A firman issued by Prince Dara Shikoh, with his seal."
   made: "dated A.H. 1059/1649–50 CE"
   collection: "The Metropolitan Museum of Art, New York"
@@ -5008,7 +5008,7 @@
   folder: artefacts
   period: mughal-age
   title: "Embroidered hanging"
-  alt: "A large silk panel covered with embroidered figures and animals"
+  alt: "A yellow silk hanging covered with embroidered flowers round a central medallion"
   caption: "A silk hanging of the sixteenth or seventeenth century. Embroidery from Bengal and Gujarat was prized in Portugal."
   made: "16th–17th century"
   collection: "The Metropolitan Museum of Art, New York"
@@ -5418,7 +5418,7 @@
   folder: sculptures
   period: mughal-age
   title: "A hunt in terracotta, Kantajew temple"
-  alt: "A terracotta panel of riders on an elephant"
+  alt: "A terracotta panel of two riders on a galloping horse with animals beneath its feet"
   caption: "A panel from the Kantajew temple that shows contemporary dress and weapons."
   creator: "Shuvajit BD"
   photographed: "5 August 2016"
@@ -5586,7 +5586,7 @@
   folder: paintings
   period: mughal-age
   title: "Muhammad Shah"
-  alt: "A stout emperor in white seated against a cushion"
+  alt: "An emperor in white seated in profile on a high gold chair"
   caption: "The Mughal emperor Muhammad Shah (1719–1748), in a later copy."
   made: "early 19th century"
   collection: "The Metropolitan Museum of Art, New York"
@@ -6135,7 +6135,7 @@
   folder: coins
   period: company-age
   title: "China Medal, 1842"
-  alt: "A bronze medal with a trophy of arms beneath a palm"
+  alt: "A bronze medal with the head of the young Queen Victoria in profile"
   caption: "A medal for the First Opium War, a war fought to protect trade in Indian opium. It was granted by the government of India."
   made: "1842"
   place: "British"
@@ -6269,7 +6269,7 @@
   folder: paintings
   period: company-age
   title: "The Red Fort baths furnished for a British resident"
-  alt: "A watercolour of a Mughal bath hall filled with European chairs and pictures"
+  alt: "A watercolour of a white vaulted hall with an inlaid floor and a few pieces of furniture"
   caption: "A room of the Red Fort fitted out in English taste, about 1830–40."
   made: "ca. 1830–40"
   collection: "The Metropolitan Museum of Art, New York"

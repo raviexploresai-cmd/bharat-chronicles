@@ -10,7 +10,7 @@ import { t } from '../../i18n/index.ts';
 import { ages, byDate, heroIn, library, live, pic } from '../../lib/library.ts';
 import type { Entry } from '../../lib/library.ts';
 import { renderEntry } from '../../lib/article.ts';
-import { creditLine, img, imageUrl, figure } from '../../lib/img.ts';
+import { creditLine, img, imageUrl, figure, thumbUrl } from '../../lib/img.ts';
 import { cap, datesOf, structured, typeLabel } from '../../lib/present.ts';
 import { minimap, extentFile } from '../../lib/minimap.ts';
 import { at, pigment } from '../../lib/atlasdata.ts';
@@ -58,7 +58,7 @@ const extra = e.images.filter((x) => !inBody.has(x)).map((x) => pic(lib, x)!);
           <figcaption>{hero.caption} The frame follows {OPENINGS[e.id].after}.<small set:html={creditLine(hero)} /></figcaption>
         </figure>
       </div>
-      <span hidden data-pagefind-filter="Kind">{KINDS.period.many}</span><span hidden data-pagefind-filter="Age">{e.title}</span>
+      <span hidden data-pagefind-filter="Kind">{KINDS.period.many}</span><span hidden data-pagefind-filter="Age">{e.title}</span><span hidden data-pagefind-meta="kind">{typeLabel(e)}</span><span hidden data-pagefind-meta="dates">{datesOf(e)}</span>{heroIn(lib, e) && <span hidden data-pagefind-meta="image">{thumbUrl(heroIn(lib, e)!)}</span>}
     </header>
     <div class="wrap age-body">
       <div class="prose" set:html={html} />

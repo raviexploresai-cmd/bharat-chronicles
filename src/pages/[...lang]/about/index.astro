@@ -3,12 +3,14 @@ import Base from '../../../layouts/Base.astro';
 import AboutNav from '../../../components/AboutNav.astro';
 import '../../../styles/pages.css';
 import { library, live } from '../../../lib/library.ts';
+import { citedIn } from '../../../lib/archive.ts';
 import { link, perLocale } from '../../../lib/routes.ts';
 import { crumbs } from '../../../lib/present.ts';
 export const getStaticPaths = perLocale;
 const { locale } = Astro.props;
 const lib = library(locale), entries = [...lib.entries.values()].filter(live);
 const words = Math.round(entries.reduce((n, e) => n + e.words, 0) / 1000) * 1000;
+const cited = citedIn(lib).size;
 const L = (p: string) => link(locale, p);
 const description = 'What Bharat Chronicles covers, how it was written, what it leaves out, and how to report a mistake.';
 ---
@@ -19,7 +21,7 @@ const description = 'What Bharat Chronicles covers, how it was written, what it 
       <h1>About Bharat Chronicles</h1>
       <p>This is a free encyclopaedia and atlas of the history of the Indian subcontinent, from the first stone tools to August 1947, with a short epilogue. It covers the land that is now India, Pakistan, Bangladesh, Nepal, Bhutan and Sri Lanka, and Afghanistan where its history joins theirs. Today’s borders are recent. The articles use them only to say where a place can be found now.</p>
       <h2>What is here</h2>
-      <p>The first edition has {entries.length} entries and about {words.toLocaleString('en-GB')} words, {lib.assets.size} pictures and {lib.sources.size} listed sources. That is a beginning. Large subjects are treated briefly, and many people, places and communities do not have an entry yet. The gaps are uneven too: states that left inscriptions and archives are easier to write about than people who left none.</p>
+      <p>The first edition has {entries.length} entries and about {words.toLocaleString('en-GB')} words, {lib.assets.size} pictures and {cited} cited sources. That is a beginning. Large subjects are treated briefly, and many people, places and communities do not have an entry yet. The gaps are uneven too: states that left inscriptions and archives are easier to write about than people who left none.</p>
       <h2>How it was written</h2>
       <p>The text was drafted with the help of an AI system, working from published scholarship and museum records, and checked for consistency by software. It has not been reviewed by outside specialists. Every article lists its sources, and its main statements are marked to show <a href={L('/about/evidence/')}>what kind of evidence they rest on</a>. Please treat an article as a starting point, and go to the sources for anything you plan to cite.</p>
       <h2>How it tries to be fair</h2>

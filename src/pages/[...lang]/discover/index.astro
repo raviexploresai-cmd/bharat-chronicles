@@ -1,0 +1,32 @@
+---
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/discover.css';
+import { discover, GAMES } from '../../../lib/discover.ts';
+import type { Game } from '../../../lib/discover.ts';
+import { imageUrl, img } from '../../../lib/img.ts';
+import { library, pic } from '../../../lib/library.ts';
+import { link, perLocale } from '../../../lib/routes.ts';
+import { crumbs } from '../../../lib/present.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), P = (id: string) => pic(lib, id)!;
+const face: Record<Game, string> = { dates: 'fasting-buddha', buildings: 'jantar-mantar', details: 'catalan-delhi-city', rulers: 'coin-samudragupta-veena', cases: 'mohenjo-daro-1924', maps: 'joppen-1751' };
+const tools: [string, string, string][] = [
+  ['Compare civilisations', '/compare/', 'Nine societies, two at a time, on fourteen points.'],
+  ['Web of connections', '/connections/', 'Who ruled, built, taught and fought, drawn as a network.'],
+  ['Dynasties and families', '/families/', 'Eight ruling families along time, with the doubtful parents marked.'],
+  ['The Time Machine', '/atlas/', 'Every state on one map, for any year you choose.'],
+  ['The road to 1947', '/road-to-1947/', 'Five tracks from the uprising to two new countries.'],
+];
+const description = 'Date an object, name a building, step back from a detail, match rulers to dynasties, read the evidence of an excavation and lay old maps on each other.';
+---
+<Base locale={locale} title="Discover" description={description} section="discover" image={imageUrl(P('jantar-mantar'), 1600)} data={crumbs([['Discover', '/discover/']], locale)}>
+  <header class="wrap sec-head"><h1>Test your eye</h1><p class="lead">Historians look first and decide afterwards. Here you can try it. Nothing is timed, and nothing is kept.</p></header>
+  <div class="wrap games">
+    {GAMES.map((g) => <a class={`game game-${g}`} href={link(locale, `/discover/${g}/`)}><Fragment set:html={img(P(face[g]), { sizes: '(min-width: 60rem) 40rem, 100vw', alt: '' })} /><strong>{discover[g].title}</strong><span>{discover[g].deck}</span></a>)}
+  </div>
+  <section class="night flush games-more" aria-labelledby="more"><div class="wrap">
+    <h2 id="more">See many things at once</h2>
+    <ul class="games-tools">{tools.map(([n, h, d]) => <li><a href={link(locale, h)}><strong>{n}</strong><span>{d}</span></a></li>)}</ul>
+  </div></section>
+</Base>

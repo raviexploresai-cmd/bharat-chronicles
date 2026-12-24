@@ -17,8 +17,8 @@ chapters:
     events:
       - { y: 1857, track: arms, id: revolt-1857, say: "Sepoys at Meerut march to Delhi and restore an emperor. It takes the British over a year to regain the north." }
       - { y: 1858, track: law, id: queens-proclamation, say: "The Queen's promises are read aloud in every large town. Indians will quote them for sixty years." }
-      - { y: 1859, track: land, id: indigo-revolt, pic: indigo-factory, say: "Bengal's peasants refuse to sow indigo for the planters, and win." }
-      - { y: 1873, track: equal, id: jyotirao-savitribai-phule, pic: phule, say: "Jyotirao Phule founds the Society of Truth Seekers, against Brahmin priests and for the education of the low castes." }
+      - { y: 1859, track: land, id: indigo-revolt, name: "The Indigo Revolt", pic: indigo-factory, say: "Bengal's peasants refuse to sow indigo for the planters, and win." }
+      - { y: 1873, track: equal, id: jyotirao-savitribai-phule, name: "The Truth Seekers", pic: phule, say: "Jyotirao Phule founds the Society of Truth Seekers, against Brahmin priests and for the education of the low castes." }
       - { y: 1876, track: land, id: famines-raj, pic: famine-1877, say: "Famine in the south and west. Millions die in two years, and grain goes on being exported." }
   - id: the-politics-of-asking
     years: 1885 to 1904
@@ -30,9 +30,9 @@ chapters:
       Few outside the English-speaking towns heard of it. In the forests of Chota Nagpur and the plague-ridden streets of Pune other people were losing patience in other ways [@sarkar-1989].
     events:
       - { y: 1885, track: law, id: congress-founding, say: "Seventy-two delegates meet in Bombay for three days." }
-      - { y: 1889, track: equal, id: pandita-ramabai, pic: ramabai, say: "Pandita Ramabai opens a home and school for widows in Bombay." }
-      - { y: 1892, track: law, id: dadabhai-naoroji, pic: naoroji, say: "Naoroji is elected to the House of Commons for a London seat." }
-      - { y: 1897, track: arms, id: revolutionary-nationalists, say: "During the plague in Pune two brothers shoot the officer in charge of house searches." }
+      - { y: 1889, track: equal, id: pandita-ramabai, name: "A home for widows", pic: ramabai, say: "Pandita Ramabai opens a home and school for widows in Bombay." }
+      - { y: 1892, track: law, id: dadabhai-naoroji, name: "Naoroji in Parliament", pic: naoroji, say: "Naoroji is elected to the House of Commons for a London seat." }
+      - { y: 1897, track: arms, id: revolutionary-nationalists, name: "Shots in Pune", say: "During the plague in Pune two brothers shoot the officer in charge of house searches." }
       - { y: 1899, track: land, id: birsa-munda, pic: birsa, say: "Birsa Munda's followers rise for their land and forests. He dies in jail at about twenty-five." }
   - id: swadeshi-and-war
     years: 1905 to 1918
@@ -45,13 +45,13 @@ chapters:
     events:
       - { y: 1905, track: street, id: partition-bengal-swadeshi, pic: bharat-mata, say: "Boycott of British goods. Tagore writes songs for it. The division of Bengal is reversed in 1911." }
       - { y: 1906, track: law, id: muslim-league, pic: muslim-league-1906, say: "The All-India Muslim League is founded at Dhaka." }
-      - { y: 1909, track: law, id: british-raj, say: "Elected Indians join the councils. Muslims get separate electorates, which last until 1947." }
+      - { y: 1909, track: law, id: british-raj, name: "The councils of 1909", say: "More elected Indians join the councils. Muslims get separate electorates, which last until 1947." }
       - { y: 1909, track: street, id: hind-swaraj, say: "On a ship from London Gandhi writes a short book about what freedom should mean." }
-      - { y: 1911, track: equal, id: begum-rokeya, pic: rokeya, say: "Begum Rokeya opens a school for Muslim girls in Calcutta with eight pupils." }
+      - { y: 1911, track: equal, id: begum-rokeya, name: "A school for Muslim girls", pic: rokeya, say: "Begum Rokeya opens a school for Muslim girls in Calcutta with eight pupils." }
       - { y: 1913, track: arms, id: ghadar, say: "Punjabi workers in California start a paper called Mutiny. In 1915 thousands sail home to begin one, and are betrayed." }
       - { y: 1914, track: arms, id: first-world-war-india, say: "Indian troops land in France in September. Most will serve in Iraq." }
       - { y: 1916, track: street, id: home-rule, pic: tilak-madras, say: "Tilak and Annie Besant start Home Rule Leagues. Congress and the League agree on a joint programme at Lucknow." }
-      - { y: 1917, track: land, id: champaran-kheda, say: "Gandhi listens to the indigo tenants of Champaran and will not leave when ordered to." }
+      - { y: 1917, track: land, id: champaran-kheda, name: "Champaran", say: "Gandhi listens to the indigo tenants of Champaran and will not leave when ordered to." }
   - id: the-crowd
     years: 1919 to 1934
     title: The crowd enters
@@ -62,16 +62,16 @@ chapters:
       The movement was wider than its leader. Peasants heard in his name what they needed to hear. Communists organised mills. [[bhagat-singh|Bhagat Singh]] wanted revolution. [[ambedkar|Ambedkar]] asked what freedom from the British would be worth to people who might not drink from the village tank [@omvedt-1994].
     events:
       - { y: 1919, track: street, id: rowlatt-amritsar, pic: jallianwala-wall, say: "Troops kill hundreds in a walled garden at Amritsar in about ten minutes." }
-      - { y: 1919, track: law, id: british-raj, say: "New reforms give elected ministers charge of schools and health, but not of police or money." }
+      - { y: 1919, track: law, id: british-raj, name: "The reforms of 1919", say: "New reforms give elected ministers charge of schools and health, but not of police or money." }
       - { y: 1920, track: street, id: khilafat-noncooperation, pic: gandhi-besant, say: "Non-cooperation. Tens of thousands are jailed. Gandhi stops it in 1922 after a crowd burns a police station." }
       - { y: 1920, track: land, id: workers-peasants, pic: strike-1930, say: "The first all-India federation of trade unions meets in Bombay." }
       - { y: 1924, track: equal, id: temple-entry-vaikom, pic: vaikom, say: "At Vaikom people of all castes sit down for the right to use a public road beside a temple." }
-      - { y: 1928, track: land, id: champaran-kheda, pic: bardoli, say: "The peasants of Bardoli refuse a tax increase under Vallabhbhai Patel. The government backs down." }
+      - { y: 1928, track: land, id: champaran-kheda, name: "Bardoli", pic: bardoli, say: "The peasants of Bardoli refuse a tax increase under Vallabhbhai Patel. The government backs down." }
       - { y: 1929, track: arms, id: bhagat-singh, pic: hunger-strike, say: "Bhagat Singh throws a harmless bomb in the assembly, and turns his trial into a platform. He is hanged in 1931." }
       - { y: 1930, track: street, id: civil-disobedience, pic: gandhi-dandi, say: "A walk of twenty-four days to the sea to make salt. Some sixty thousand people go to prison." }
       - { y: 1930, track: equal, id: women-freedom-movement, pic: gandhi-naidu, say: "Women picket shops and march on the salt works. Sarojini Naidu leads them after Gandhi's arrest." }
-      - { y: 1930, track: street, id: abdul-ghaffar-khan, say: "In Peshawar troops fire on Ghaffar Khan's unarmed Red Shirts. Some Garhwali soldiers refuse the order." }
-      - { y: 1932, track: equal, id: poona-pact, say: "Gandhi fasts in prison against separate electorates for Dalits. Ambedkar settles for reserved seats." }
+      - { y: 1930, track: street, id: abdul-ghaffar-khan, name: "Red Shirts at Peshawar", say: "In Peshawar troops fire on Ghaffar Khan's unarmed Red Shirts. Some Garhwali soldiers refuse the order." }
+      - { y: 1932, track: equal, id: poona-pact, name: "The Poona Pact", say: "Gandhi fasts in prison against separate electorates for Dalits. Ambedkar settles for reserved seats." }
   - id: ministries-and-another-war
     years: 1935 to 1945
     title: Ministries, and another war
@@ -98,12 +98,12 @@ chapters:
     events:
       - { y: 1946, track: arms, id: naval-mutiny-1946, say: "Sailors in Bombay strike over food and insults. Seventy-eight ships join in four days." }
       - { y: 1946, track: law, id: cabinet-mission, pic: cabinet-mission, say: "Three British ministers propose a union of three groups of provinces. Both parties accept, and then do not." }
-      - { y: 1946, track: land, id: tebhaga-telangana, say: "Sharecroppers in Bengal demand two thirds of the crop. In Telangana peasants fight the Nizam's landlords." }
-      - { y: 1947, track: law, id: partition-1947, pic: split-map, say: "Two provinces, the army, the railways and the office furniture are divided in ten weeks." }
+      - { y: 1946, track: land, id: tebhaga-telangana, name: "Tebhaga and Telangana", say: "Sharecroppers in Bengal demand two thirds of the crop. In Telangana peasants fight the Nizam's landlords." }
+      - { y: 1947, track: law, id: partition-1947, name: "The division", pic: split-map, say: "Two provinces, the army, the railways and the office furniture are divided in ten weeks." }
       - { y: 1947, track: law, id: independence-1947, pic: nehru-tryst, say: "Pakistan on 14 August. India at midnight." }
-      - { y: 1947, track: street, id: partition-1947, pic: refugee-train, say: "Trains of refugees are attacked on both sides of the new line in the Punjab. Hundreds of thousands are killed." }
-      - { y: 1947, track: equal, id: partition-1947, say: "Women are abducted in tens of thousands. When the states later bring them back, many are not asked whether they wish to go." }
-      - { y: 1947, track: law, id: princely-states-1947, pic: patel, say: "More than 560 princes sign their states away. Kashmir becomes a war." }
-      - { y: 1948, track: street, id: gandhi, say: "Gandhi walks through the villages of Bengal and fasts in Delhi to stop the killing. On 30 January a Hindu nationalist shoots him." }
-      - { y: 1950, track: equal, id: ambedkar, pic: ambedkar, say: "The constitution that Ambedkar steered through the assembly abolishes untouchability and gives every adult a vote." }
+      - { y: 1947, track: street, id: partition-1947, name: "The killing", pic: refugee-train, say: "Trains of refugees are attacked on both sides of the new line in the Punjab. Hundreds of thousands are killed." }
+      - { y: 1947, track: equal, id: partition-1947, name: "The abducted women", say: "Women are abducted in tens of thousands. When the states later bring them back, many are not asked whether they wish to go." }
+      - { y: 1947, track: law, id: princely-states-1947, name: "The princes", pic: patel, say: "More than 560 princes sign their states away. Kashmir becomes a war." }
+      - { y: 1948, track: street, id: gandhi, name: "The murder of Gandhi", say: "Gandhi walks through the villages of Bengal and fasts in Delhi to stop the killing. On 30 January a Hindu nationalist shoots him." }
+      - { y: 1950, track: equal, id: ambedkar, name: "Untouchability abolished", pic: ambedkar, say: "The constitution that Ambedkar steered through the assembly abolishes untouchability and gives every adult a vote." }
       - { y: 1950, track: law, id: indian-constitution, say: "India becomes a republic on 26 January." }

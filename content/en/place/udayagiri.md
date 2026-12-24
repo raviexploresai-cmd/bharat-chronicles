@@ -32,4 +32,4 @@ In Cave 5, open to the sky, a man with a boar's head plants his foot on the coil
 
 The relief can be read as myth and as politics, for [[chandragupta-ii|Chandragupta]] too had lifted up the earth. A smaller kneeling man may be the king or his minister.
 
-The other caves are plain rooms with carved doors. Ganga and Yamuna stand at the entrances and Ganesha sits in a niche, among the earliest examples of features that no later temple is without. Channels in the rock show that water ran through the site in the rains. Michael Willis has suggested that the hill was used to watch the midsummer sun.
+The other caves are plain rooms with carved doors. Ganga and Yamuna stand at the entrances and Ganesha sits in a niche, among the earliest examples of features that no later temple is without. Channels in the rock show that water ran through the site in the rains. Michael Willis has suggested that the hill was used to watch the midsummer sun [@willis-2009].

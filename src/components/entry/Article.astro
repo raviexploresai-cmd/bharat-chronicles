@@ -11,8 +11,8 @@ import { t } from '../../i18n/index.ts';
 import { ageOf, get, heroIn, library, mentionsOf, pic } from '../../lib/library.ts';
 import type { Entry } from '../../lib/library.ts';
 import { renderEntry } from '../../lib/article.ts';
-import { figure, imageUrl } from '../../lib/img.ts';
-import { ageTitle, certainty, factsOf, structured } from '../../lib/present.ts';
+import { figure, imageUrl, thumbUrl } from '../../lib/img.ts';
+import { ageTitle, certainty, datesOf, factsOf, structured, typeLabel } from '../../lib/present.ts';
 import { minimap, frame } from '../../lib/minimap.ts';
 import { project } from '../../lib/projection.ts';
 import { link } from '../../lib/routes.ts';
@@ -47,7 +47,8 @@ const section = ['place', 'object', 'work'].includes(e.kind) ? 'collections' : '
     <span hidden data-pagefind-filter="Kind">{KINDS[e.kind].many}</span>
     {ageOf(e) && <span hidden data-pagefind-filter="Age">{ageTitle(lib, e)}</span>}
     {e.regions.map((r) => <span hidden data-pagefind-filter="Region">{get(lib, r).title}</span>)}
-    {hero && <span hidden data-pagefind-meta="image">{imageUrl(hero, 480)}</span>}
+    {hero && <span hidden data-pagefind-meta="image">{thumbUrl(hero)}</span>}
+    <span hidden data-pagefind-meta="kind">{typeLabel(e)}</span><span hidden data-pagefind-meta="dates">{datesOf(e)}</span>
     <div class="wrap body">
       <aside class="rail" data-pagefind-ignore>
         <section aria-labelledby="facts">

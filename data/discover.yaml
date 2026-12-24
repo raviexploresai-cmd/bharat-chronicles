@@ -1,0 +1,204 @@
+# The activities under /discover/. Ids are entries; "pic" is a picture id from data/images.yaml. Answers are drawn from
+# the entries themselves wherever possible (dates, dynasties), so a corrected entry corrects the question.
+dates:
+  title: When was it made?
+  lead: "Slide the marker to the date you think is right. Eight objects, chosen at random from {n}."
+  deck: "Put an object in its century and see how far out you were."
+  items:
+    - { id: dancing-girl, how: "The place dates her. People lived in these streets of Mohenjo-daro between about 2600 and 1900 BCE." }
+    - { id: coin-punch, how: "There is no king's name. The order was worked out by weighing thousands of coins, which grow lighter with use." }
+    - { id: black-headdress-woman, how: "A face from a mould on a body modelled by hand. Towns of the Ganga plain made them like this from about 300 BCE." }
+    - { id: coin-menander, how: "The king's name runs round his head in Greek letters. On the back it is repeated in Prakrit." }
+    - { id: fasting-buddha, how: "Nothing is written on it. Style alone dates it, and only to within two or three centuries." }
+    - { id: harwan-tile, how: "The numbers on the tiles, in the Kharosthi script, and the riders on their edges help to place them. The date is an estimate." }
+    - { id: gilgit-buddha, how: "The kings of Gilgit had names and years written on their gifts. Bronzes like this one date the others." }
+    - { id: nataraja, how: "The ring of fire and the flying locks took this form in Chola workshops of the tenth and eleventh centuries." }
+    - { id: trade-cotton, how: "Dyed in Gujarat, thrown away in Egypt. Radiocarbon can date the cotton itself." }
+    - { id: vasanta-vilasa, how: "A note at the end gives the place and the year: Ahmedabad, 1451." }
+    - { id: zoomorphic-dagger, how: "The same dagger is in the sash of a sultan of Bijapur in his portrait. He died in 1580." }
+    - { id: bidri-huqqa, how: "It is a water-pipe, so it cannot be older than tobacco in India, which reached the Mughal court about 1604." }
+    - { id: thrush-moth, how: "The painter's name is on the sheet. Zain al-Din worked for Mary Impey, who kept her animals at Calcutta from 1777 to 1783." }
+    - { id: shakuntala, how: "Oil paint, shadows and depth in a story from Sanskrit. This is the work of Raja Ravi Varma." }
+    - { id: ina-transmitter, how: "A telegraph key and valves. It belonged to agents of the Indian National Army." }
+buildings:
+  title: Name the building
+  lead: "Twelve photographs. The answer comes with the detail that gives it away."
+  deck: "Twelve photographs, and the detail that gives each one away."
+  ask: Which building is this?
+  items:
+    - { id: ellora, pic: kailasa-ellora, name: "The Kailasa temple, Ellora", not: ["The Shore Temple, Mamallapuram", "The Virupaksha temple, Pattadakal", "The Lingaraja temple, Bhubaneswar"], how: "The cliff behind it. This is not a building but a carving, cut from the top down out of the hill." }
+    - { id: gol-gumbaz, pic: gol-gumbaz, name: "The Gol Gumbaz, Bijapur", not: ["The Taj Mahal, Agra", "The tomb of Safdar Jang, Delhi", "The Charminar, Hyderabad"], how: "One huge dome on a plain cube, with a slim tower at each corner. In the gallery under the dome a whisper crosses thirty-eight metres." }
+    - { id: modhera, pic: modhera-tank, name: "The sun temple at Modhera", not: ["The sun temple at Konark", "The bathing tank at Hampi", "Chand Baori, Abhaneri"], how: "Hundreds of small flights of steps with shrines between them, and the temple on the same axis as the tank." }
+    - { id: multan-thatta, pic: rukn-e-alam, name: "The tomb of Rukn-e-Alam, Multan", not: ["The tomb of Ghiyasuddin Tughluq, Delhi", "Itimad-ud-Daula's tomb, Agra", "The Rumi Darwaza, Lucknow"], how: "Eight sides of brick with bands of wood and blue tile. The walls lean inwards under a white dome." }
+    - { id: sivasagar, pic: rang-ghar, name: "The Rang Ghar, Sivasagar", not: ["The Adina mosque, Pandua", "The Kantajew temple, Dinajpur", "The Buland Darwaza, Fatehpur Sikri"], how: "The roof is the shape of an upturned boat. Ahom kings watched buffalo fights from here." }
+    - { id: rani-ki-vav, pic: rani-ki-vav, name: "Rani-ki-Vav, Patan", not: ["Chand Baori, Abhaneri", "The great bath, Mohenjo-daro", "The Dilwara temples, Mount Abu"], how: "It goes down, not up. This is a well, and its steps are lined with sculpture on every side." }
+    - { id: ramappa-temple, pic: ramappa, name: "The Ramappa temple, Palampet", not: ["The Hoysaleswara temple, Halebidu", "The Brihadisvara temple, Thanjavur", "The sun temple at Martand"], how: "Slender women in black stone lean from brackets under the eaves. The tower above is of bricks light enough to float." }
+    - { id: polonnaruwa, pic: vatadage, name: "The circular relic house, Polonnaruwa", not: ["The Great Stupa, Sanchi", "The Dhamek stupa, Sarnath", "The great chaitya hall, Karla"], how: "Stone pillars in rings, which once held up a roof over a stupa, and a half-moon stone at the foot of the stairs." }
+    - { id: jantar-mantar, pic: jantar-mantar, name: "The Jantar Mantar, Jaipur", not: ["The fort at Daulatabad", "The citadel of Fatehpur Sikri", "The Kumbhalgarh fort"], how: "The staircase leads nowhere. Its edge is parallel to the axis of the earth, and throws a shadow on a scale." }
+    - { id: karla-bhaja, pic: karla-chaitya, name: "The great hall at Karla", not: ["The Barabar caves", "The Badami caves", "The Mahabodhi temple, Bodh Gaya"], how: "Couples on elephants above the pillars, and curved ribs of real teak in the vault, some two thousand years old." }
+    - { id: paro-taktsang, pic: taktsang, name: "Taktsang, Bhutan", not: ["Key monastery, Spiti", "The Patan Durbar, Nepal", "The rock palace at Sigiriya"], how: "It hangs on the cliff above the Paro valley, over the cave where Padmasambhava is said to have meditated." }
+    - { id: paharpur, pic: paharpur, name: "The monastery at Paharpur", not: ["The monastery at Takht-i-Bahi", "The citadel at Mohenjo-daro", "The stupa at Amaravati"], how: "A brick cross with rising terraces, in the middle of its court. Buildings in Burma and Java follow the same idea." }
+details:
+  title: Step back
+  lead: "Each picture begins much too close. Step back if you need to, then say what you are looking at."
+  deck: "A detail, much too close. How far must you step back to know what it is?"
+  ask: What is this?
+  items:
+    - { id: hornbill, x: 38, y: 34, z: 5, name: "A bird from an emperor's album", not: ["A god from a temple wall", "A toy from an Indus city", "A beast on a carpet"], how: "The eye and yellow casque of a hornbill, painted by Mansur for Jahangir about 1615–20." }
+    - { id: kalamkari, x: 50, y: 50, z: 4.2, name: "A lotus on a painted cloth", not: ["The ceiling of a Jain temple", "A plan of an observatory", "The spokes of a stone wheel"], how: "The centre of a temple hanging. The ten forms of Vishnu stand around the flower." }
+    - { id: pashupati-seal, x: 50, y: 33, z: 3.6, name: "The horned figure on an Indus seal", not: ["A mask from a village shrine", "The hilt of a dagger", "A Buddhist guardian in clay"], how: "The headdress of the figure that John Marshall called an early Shiva. The seal is about 3.5 centimetres wide." }
+    - { id: harwan-tile, x: 50, y: 21, z: 3.2, name: "Faces on a floor tile", not: ["Players on a game board", "Portraits on a coin", "Monks on a palm leaf"], how: "People talk on balconies along the edge of a clay tile from Harwan in Kashmir. Visitors walked on them." }
+    - { id: catalan-atlas, x: 26, y: 16, z: 3.8, name: "A sultan on a European map", not: ["A king from a Mughal history", "A saint in a church window", "A playing card"], how: "The sultan of Delhi as imagined in Majorca in 1375. The writing beside him gives him seven hundred elephants." }
+    - { id: wheel-throne, x: 49, y: 41, z: 4, name: "A wheel that stands for the Buddha", not: ["A cartwheel from Konark", "A millstone from an Indus town", "The boss of a shield"], how: "The wheel of the teaching above an empty throne. Beside it stood other slabs that did show the Buddha." }
+    - { id: gold-earring, x: 31, y: 56, z: 4, name: "Gold grains on an earring", not: ["Embroidery on a robe", "Inlay on a water-pipe", "Decoration on a coin"], how: "Thousands of tiny balls fused to sheet gold. The earring is so heavy that it rested on the shoulder." }
+    - { id: crystal-reliquary, x: 50, y: 66, z: 4, name: "A small stupa of rock crystal", not: ["A bottle from Roman Egypt", "A chess piece", "A lens from an observatory"], how: "The dome of a casket for relics, hollowed out with sand. It has the form of the great stupas, two thousand times smaller." }
+rulers:
+  title: Whose dynasty?
+  lead: "Match each ruler to the state or family they ruled. Two names in each list belong to nobody here."
+  deck: "Rulers on the left, dynasties on the right, and two names too many."
+  sets:
+    - title: Before the year 650
+      extra: [shunga-kanva, vakatakas]
+      items:
+        - { id: ashoka, how: "His edicts are cut into rocks and pillars from Kandahar to Karnataka." }
+        - { id: menander, how: "His coins are Greek on one side and Prakrit on the other." }
+        - { id: gautamiputra-satakarni, how: "He struck his own signs over the silver of his defeated rival." }
+        - { id: rudradaman, how: "A long inscription in fine Sanskrit at Girnar records how he mended a dam." }
+        - { id: harsha, how: "His signature survives on a copper plate." }
+    - title: From 650 to 1530
+      extra: [rashtrakutas, hoysalas]
+      items:
+        - { id: dharmapala, how: "He founded the monasteries of Paharpur and Vikramashila." }
+        - { id: rajaraja-i, how: "The great temple at Thanjavur was his work." }
+        - { id: iltutmish, how: "He made Delhi a capital, and struck the silver tanka." }
+        - { id: rudrama-devi, how: "She ruled in her own name and appears in inscriptions with a king's titles." }
+        - { id: krishnadevaraya, how: "He ruled from Hampi, and wrote a poem in Telugu." }
+    - title: From 1530 to 1850
+      extra: [bengal-nawabs, hyderabad-state]
+      items:
+        - { id: sher-shah, how: "He drove out Humayun and gave India its rupee." }
+        - { id: jahangir, how: "He kept a diary, and had animals and flowers painted from life." }
+        - { id: shivaji, how: "He was crowned at Raigad in 1674." }
+        - { id: tipu-sultan, how: "He died on the walls of Srirangapatna in 1799." }
+        - { id: ranjit-singh, how: "His court was at Lahore. He signed a treaty with the Company in 1809 and never had to fight it." }
+cases:
+  title: Read the evidence
+  lead: "Three puzzles that archaeologists had to solve. Choose what you would conclude at each step. Not every question has one right answer."
+  deck: "Three real puzzles: skeletons in a lane, Roman plates in a southern port, a king without a date."
+  items:
+    - id: indus-decline
+      title: The skeletons of Mohenjo-daro
+      pic: mohenjo-daro-1924
+      intro: "Around 1925 diggers at [[mohenjo-daro|Mohenjo-daro]] came on groups of skeletons lying in lanes and rooms, some of them in twisted positions. Hardly any other graves have been found there. The city was abandoned about 1900 BCE. Were these its last defenders?"
+      steps:
+        - say: "In 1947 the archaeologist Mortimer Wheeler linked them with the *Rigveda*, in which the god Indra breaks down forts. He wrote that Indra stood accused."
+          ask: What would test his idea best?
+          options:
+            - { t: "Look for more forts in the Rigveda", r: "Hymns can tell you what the poets admired. They cannot tell you who died in this lane, or when." }
+            - { t: "Find out whether they all died at the same time", ok: true, r: "Yes. A massacre happens on one day. If the bodies lie in different layers there was no such day." }
+            - { t: "Search for weapons near by", r: "Useful, but weapons lie around in peaceful towns too. The dates of the bodies are the stronger test." }
+        - say: "The layers were checked. The dead belong to different periods of the city's life. And when the bones were studied again, few showed wounds."
+          ask: What follows?
+          options:
+            - { t: "There was no single massacre", ok: true, r: "Right. Wheeler himself later backed away from the idea." }
+            - { t: "Nobody was ever killed at Mohenjo-daro", r: "That goes too far. A few skulls do show injuries. The bones only rule out one great slaughter that ended the city." }
+            - { t: "Wheeler was wrong about everything", r: "He was wrong here. His careful recording of layers is part of the reason why others could correct him." }
+        - say: "Meanwhile other evidence came in. The rains grew weaker from about 2200 BCE. Rivers changed. Trade with Mesopotamia stopped. Villages in the east went on, with millet and rice."
+          ask: So why did the city empty?
+          options:
+            - { t: "The climate did it", r: "It was part of it. But villages adapted to the same climate, so something about cities in particular must have failed as well." }
+            - { t: "Several pressures at once, and people moved", ok: true, r: "This is what most archaeologists now think. What ended was a way of organising life, not the people [@wright-2010; @singh-2008]." }
+            - { t: "It is quite unknown", r: "Not quite. The weight of each cause is argued over, but the list of causes is fairly well agreed." }
+    - id: arikamedu
+      title: A Roman town in India?
+      pic: arikamedu
+      intro: "In 1945 Mortimer Wheeler dug beside a river near Pondicherry. At [[arikamedu|Arikamedu]] he found bright red plates made at Arezzo in Italy, and pieces of wine jars from the Mediterranean. The plates could be dated to within a few decades of the year 1."
+      steps:
+        - say: "Beneath and beside the Italian plates lay large amounts of local pottery that nobody had been able to date."
+          ask: What can the Italian plates do for the local pots?
+          options:
+            - { t: "Nothing, since they come from another country", r: "On the contrary. Something of known date in the same layer tells you when the layer was formed." }
+            - { t: "Give them a date", ok: true, r: "Yes. This was the first firm peg on which the early archaeology of southern India could be hung." }
+            - { t: "Prove that Romans made them", r: "Things that lie together were used together. That says nothing about who made them." }
+        - say: "Wheeler called the place an Indo-Roman trading station, founded about the time of Augustus."
+          ask: What would show that he was wrong?
+          options:
+            - { t: "Finding layers that are older than the plates", ok: true, r: "Yes, and later digs found them. The town existed from at least the second century BCE. Foreign goods came to a port that was already busy." }
+            - { t: "Finding no Roman coins", r: "Absence is weak evidence, especially for things that people pick up." }
+            - { t: "Finding many Indian beads", r: "They did find them, by the thousand. But beads alone would fit either story." }
+        - say: "Beads from Arikamedu's workshops have turned up in South-East Asia, and Tamil names are scratched on pots in Egyptian harbours."
+          ask: Which picture fits best?
+          options:
+            - { t: "A Roman colony with Indian servants", r: "Nothing shows Roman rule here. This was the picture that colonial scholars found natural." }
+            - { t: "An Indian port that traded in two directions", ok: true, r: "This is how it looks now. The Roman side was one part of a much larger trade across the ocean [@tomber-2008]." }
+            - { t: "A place of no importance", r: "Its glass beads have been found as far away as Java and Korea." }
+    - id: date-of-kanishka
+      title: The king without a date
+      pic: coin-kanishka
+      intro: "[[kanishka|Kanishka]] ruled from the Oxus to the Ganga. His coins are plentiful, and inscriptions are dated in the years of his era: year 3, year 22, year 98. But nobody wrote down when year 1 was. Guesses ran from 78 to 230 CE."
+      steps:
+        - say: "Roman gold coins are sometimes found together with his."
+          ask: What do they tell you?
+          options:
+            - { t: "He ruled in the same years as the Roman emperors on them", r: "Not safely. Good gold went on circulating long after the emperor had died." }
+            - { t: "He cannot be older than the Roman coins he copied", ok: true, r: "Yes. A coin gives an earliest possible date, never a latest one." }
+            - { t: "He was a vassal of Rome", r: "Gold travels without armies." }
+        - say: "In 1993 a stone was found at Rabatak in Afghanistan. On it Kanishka names his forefathers: Kujula, Vima Taktu, and Vima Kadphises."
+          ask: How does a list of names help?
+          options:
+            - { t: "It does not, because it has no years", r: "It has no years, but it has an order. Three long reigns must fit in between the first Kushan king and Kanishka." }
+            - { t: "It leaves too little room for a date of 78", ok: true, r: "So most specialists concluded. The early date became very hard to hold [@sims-williams-1996]." }
+            - { t: "It proves that he began in 127", r: "It pushes him later. How much later it cannot say." }
+        - say: "Then Harry Falk read again a Sanskrit handbook of astrology. It says how to turn a year of the Kushan era into a year of the Shaka era, whose start in 78 CE is known. The sum gives 227."
+          ask: Coins make 227 too late. What now?
+          options:
+            - { t: "Throw the handbook out", r: "Better to ask first how its author counted." }
+            - { t: "Perhaps the count began again after a hundred years", ok: true, r: "This was Falk's suggestion: 127. Most scholars accept it for now, and this site uses it. A new find could change it [@falk-2001]." }
+            - { t: "Prefer the coins and choose a round number", r: "Then you would have a guess again, and no way to test it." }
+maps:
+  title: Two maps, one place
+  lead: "Drag the handle to pass from one map to the other. All of them were drawn by people with a point of view."
+  deck: "Old maps laid exactly on top of each other. Drag across the years and see what the mapmakers wanted you to see."
+  items:
+    # t = affine matrix (a b c d e f) that lays a scan on the frame, in the frame's pixels (computed by matching features).
+    - key: "1793–1800"
+      name: Mysore, 1793 and 1800
+      frame: faden-map
+      a: { pic: faden-map, label: "Printed in 1793" }
+      b: { pic: peninsula-1795, label: "Coloured about 1800", t: [1.03372, 0.00704, -0.00036, 1.02168, -22.23365, -18.13238] }
+      ask: "One copper plate, two sets of colours. What happened in between?"
+      look:
+        - "Look at the middle of the peninsula. In 1793 [[tipu-sultan|Tipu Sultan]]'s Mysore is a large block that reaches the western coast."
+        - "On the second map a small inland state is left, and pink has flowed round it to both coasts."
+        - "In May 1799 Tipu was killed at Srirangapatna and the [[east-india-company|Company]] and its allies [[anglo-mysore-wars|shared out his country]]. The plate stayed as it was. Only the colouring changed."
+    - key: "1525–1605"
+      name: India, 1525 and 1605
+      frame: joppen-1605
+      a: { pic: joppen-1525, label: "1525", t: [0.95079, 0.00024, -0.0027, 0.94726, 35.77719, -9.3672] }
+      b: { pic: joppen-1605, label: "1605" }
+      ask: "Eighty years, from many colours to one. What does the green hide?"
+      look:
+        - "In 1525 the north is a patchwork. By 1605 [[akbar|Akbar]]'s green covers it, with the names of his provinces."
+        - "Rajputana loses its colour, but its rulers did not vanish. They governed their own lands and commanded [[mughal-empire|Mughal]] armies."
+        - "Gondwana is green too. Large forests there hardly saw a tax collector."
+        - "Charles Joppen drew these maps for schools in 1907. Firm edges and flat colours suited an empire that thought of itself as the heir."
+    - key: "1605–1751"
+      name: India, 1605 and 1751
+      frame: joppen-1605
+      a: { pic: joppen-1605, label: "1605" }
+      b: { pic: joppen-1751, label: "1751", t: [0.92016, 0.00182, 0.00747, 0.92186, 46.9225, -2.01413] }
+      ask: "Where has the empire gone?"
+      look:
+        - "In 1751 the [[marathas|Marathas]] hold the centre in yellow. Bengal, Awadh and Hyderabad are run by governors who still used the emperor's name and coins."
+        - "The map calls Bengal and Bihar a remnant of the Mughal empire. The [[bengal-nawabs|Nawabs]] had in fact ruled by themselves for decades."
+        - "Along the south-eastern coast small names are underlined in red: Madras, Fort St David, Devicota. These are the English settlements."
+    - key: "1751–1805"
+      name: India, 1751 and 1805
+      frame: joppen-1605
+      a: { pic: joppen-1751, label: "1751", t: [0.92016, 0.00182, 0.00747, 0.92186, 46.9225, -2.01413] }
+      b: { pic: joppen-1805, label: "1805", t: [2.56053, 0.00537, 0.00162, 2.51134, 2.83231, 11.94173] }
+      ask: "How did a trading company come by so much land in fifty-four years?"
+      look:
+        - "In 1751 the red marks of the English are a handful of harbours. In 1805 pink runs without a break from Bengal round to the south."
+        - "It came by battle, by [[buxar|the right to collect taxes]] in Bengal, and by treaties that made rulers pay for British troops."
+        - "The blue lands are called protected states. The map does not say from whom."

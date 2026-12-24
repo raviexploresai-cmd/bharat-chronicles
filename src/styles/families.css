@@ -35,7 +35,6 @@
 .fam-chart li.is-pick .fam-name { color: var(--age-text); } .fam-line.is-kin { border-left-color: var(--age-text); }
 .fam-card { position: sticky; top: 6rem; background: var(--card); border-top: 4px solid var(--age); padding: 1.2rem 1.4rem 1.4rem; font: 400 1rem/1.5 var(--ui); min-height: 15rem; }
 .fam-card h3 { font-size: 1.5rem; line-height: 1.15; margin-bottom: 0.35rem; } .fam-card dl { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.9rem; margin: 0.8rem 0; } .fam-card dt { color: var(--ink-3); } .fam-card .is-how { font-weight: 600; margin-top: 0.8rem; }
-.linkish { font: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; text-decoration-color: var(--link-line); text-underline-offset: 0.18em; cursor: pointer; text-align: left; }
 .fam-table { margin-top: 1.4rem; font: 400 1rem/1.45 var(--ui); } .fam-table summary { cursor: pointer; font-weight: 600; color: var(--link); padding: 0.5rem 0; width: max-content; max-width: 100%; }
 .fam-table > div { overflow-x: auto; } .fam-table table { min-width: 48rem; } .fam-table td, .fam-table th { text-align: left; padding: 0.5rem 1.2rem 0.5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; } .fam-table thead th { color: var(--ink-3); font-weight: 500; }
 .fam-src { margin-top: 0.8rem; font: 400 var(--s1)/1.5 var(--ui); color: var(--ink-3); max-width: 60rem; }

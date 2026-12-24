@@ -1,0 +1,129 @@
+---
+/** One activity. Everything is in the page: without scripts the questions simply stand above their answers. */
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/discover.css';
+import { discover, GAMES, mixed } from '../../../lib/discover.ts';
+import type { Game } from '../../../lib/discover.ts';
+import { creditLine, esc, imageUrl, img } from '../../../lib/img.ts';
+import type { Asset } from '../../../lib/library.ts';
+import { ages, get, library, pic } from '../../../lib/library.ts';
+import { render } from '../../../lib/markdown.ts';
+import { sourceLine } from '../../../lib/article.ts';
+import { toPos } from '../../../lib/timescale.ts';
+import { crumbs, datesOf } from '../../../lib/present.ts';
+import { link, perLocale } from '../../../lib/routes.ts';
+export const getStaticPaths = () => perLocale().flatMap((p) => GAMES.map((game) => ({ params: { ...p.params, game }, props: { ...p.props, game } })));
+const { locale, game } = Astro.props as { locale: ReturnType<typeof perLocale>[number]['props']['locale']; game: Game };
+const lib = library(locale), d = discover[game];
+const P = (id?: string): Asset => { const a = pic(lib, id); if (!a) throw new Error(`data/discover.yaml: no picture "${id}"`); return a; };
+const url = (id: string) => link(locale, get(lib, id).path);
+const refs = new Map<string, number>();
+const html = (s: string) => render(s, {
+  link: (id, words) => `<a href="${url(id)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/discover.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
+  figure: () => '', map: () => '',
+}).html.replace(/^<p>|<\/p>\s*$/g, '');
+const { dates, buildings, details, rulers, cases, maps } = discover;
+const rule = (id: string) => { const r = lib.edges.find((e) => e.from === id && e.rel === 'ruled'); if (!r) throw new Error(`data/discover.yaml: ${id} has no "ruled" relation`); return r.to; };
+const picks = game === 'buildings' ? buildings.items.map((x) => ({ ...x, a: P(x.pic), zoom: undefined })) : game === 'details' ? details.items.map((x) => ({ ...x, a: P(get(lib, x.id).hero), zoom: { x: x.x, y: x.y, z: x.z } })) : [];
+const band = ages(lib).map((e) => ({ id: e.id, title: e.title, a: toPos(e.start!), b: toPos(e.end ?? 1950) }));
+const story = game === 'cases' ? cases.items.map((c) => ({ ...c, a: P(c.pic), intro: html(c.intro), steps: c.steps.map((s) => ({ ...s, say: html(s.say), options: s.options.map((o) => ({ ...o, r: html(o.r) })) })) })) : [];
+const over = game === 'maps' ? maps.items.map((m) => ({ ...m, f: P(m.frame), look: m.look.map(html) })) : [];
+const lead = d.lead.replace('{n}', 'items' in d ? String(d.items.length) : '');
+---
+<Base locale={locale} title={d.title} description={d.deck} section="discover" night image={imageUrl(P(game === 'maps' ? 'joppen-1751' : game === 'cases' ? 'mohenjo-daro-1924' : 'jantar-mantar'), 1600)} data={crumbs([['Discover', '/discover/'], [d.title, `/discover/${game}/`]], locale)}>
+  <script>import '../../../scripts/discover.ts';</script>
+  <div class="night flush play" data-play={game}>
+    <header class="wrap play-head"><h1>{d.title}</h1><p>{lead}</p></header>
+
+    {game === 'dates' && <div class="wrap" data-rounds="8">
+      {dates.items.map((x) => { const e = get(lib, x.id), a = P(e.hero); return (
+        <section class="round" data-round data-a={e.start} data-b={e.end ?? e.start}>
+          <figure class="round-pic" set:html={img(a, { sizes: '(min-width: 60rem) 48rem, 100vw' })} />
+          <div class="round-say">
+            <form data-date>
+              <h2><label for={`y-${x.id}`}>Your date</label></h2>
+              <output for={`y-${x.id}`}></output>
+              <div class="dater">
+                <div class="dater-ages" aria-hidden="true">{band.map((b) => <i data-age={b.id} title={b.title} style={`left:${b.a / 10}%;width:${(b.b - b.a) / 10}%`}></i>)}<b hidden></b></div>
+                <input type="range" id={`y-${x.id}`} min="0" max="1000" value="500" />
+                <p class="dater-ends" aria-hidden="true"><span>10,000 BCE</span><span>1950</span></p>
+              </div>
+              <button class="btn btn-main">This is my date</button>
+            </form>
+            <div class="round-ans" tabindex="-1">
+              <p class="verdict" data-verdict></p>
+              <h3><a href={url(x.id)}>{e.title}</a></h3><p class="round-dates">{datesOf(e).replace(/^./, (c) => c.toUpperCase())}</p><p>{x.how}</p>
+              <p class="credit" set:html={creditLine(a)} />
+              <button type="button" class="btn" data-next>Next object</button>
+            </div>
+          </div>
+        </section>
+      ); })}
+    </div>}
+
+    {picks.length > 0 && <div class="wrap" data-rounds={picks.length}>
+      {picks.map((x) => (
+        <section class="round" data-round>
+          <figure class:list={['round-pic', x.zoom && 'round-zoom']} style={x.zoom && `--x:${x.zoom.x}%;--y:${x.zoom.y}%;--z:${x.zoom.z}`} data-z={x.zoom?.z} set:html={img(x.a, { sizes: x.zoom ? '100rem' : '(min-width: 60rem) 48rem, 100vw', alt: x.zoom ? 'An enlarged detail. The whole picture is described in the answer.' : undefined })} />
+          <div class="round-say">
+            <h2>{game === 'details' ? details.ask : buildings.ask}</h2>
+            {x.zoom && <button type="button" class="btn" data-back>Step back</button>}
+            <ul class="opts">{mixed(x.name, x.not).map((o) => <li><button type="button" data-opt data-ok={o.ok ? '' : undefined}>{o.t}</button></li>)}</ul>
+            <div class="round-ans" tabindex="-1">
+              <p class="verdict" data-verdict></p>
+              <h3><a href={url(x.id)}>{x.name}</a></h3><p>{x.how}</p>
+              <p class="credit">{x.zoom && <>{x.a.alt}. </>}<Fragment set:html={creditLine(x.a)} /></p>
+              <button type="button" class="btn" data-next>Next picture</button>
+            </div>
+          </div>
+        </section>
+      ))}
+    </div>}
+
+    {(game === 'dates' || picks.length > 0) && <section class="wrap play-end" data-end hidden tabindex="-1"><h2 data-result></h2><ul data-list></ul><p class="play-go"><button type="button" class="btn btn-main" data-again>Again, in another order</button> <a class="btn" href={link(locale, '/discover/')}>Another activity</a></p></section>}
+
+    {game === 'rulers' && rulers.sets.map((s, i) => { const names = [...new Set([...s.items.map((x) => rule(x.id)), ...s.extra])].map((id) => get(lib, id)).sort((a, b) => a.title.localeCompare(b.title)); return (
+      <form class="wrap match" data-match aria-labelledby={`m-${i}`}>
+        <h2 id={`m-${i}`}>{s.title}</h2>
+        <ul>{s.items.map((x) => { const e = get(lib, x.id), h = P(e.hero); return (
+          <li data-right={rule(x.id)}>
+            <Fragment set:html={img(h, { sizes: '14rem', className: h.w / h.h > 1.25 ? 'whole' : undefined })} />
+            <label for={`r-${x.id}`}>{e.title}</label>
+            <select id={`r-${x.id}`}><option value="">Choose</option>{names.map((n) => <option value={n.id}>{n.title}</option>)}</select>
+            <div class="round-ans"><p class="verdict" data-verdict></p><p><a href={url(rule(x.id))}>{get(lib, rule(x.id)).title}</a>. {x.how} <a href={url(x.id)}>Read about {e.title.replace(/ \(.*/, '')}</a></p><p class="credit" set:html={creditLine(h)} /></div>
+          </li>
+        ); })}</ul>
+        <p class="match-go"><button class="btn btn-main">Check</button><output></output></p>
+      </form>
+    ); })}
+
+    {story.map((c) => (
+      <article class="wrap case" id={c.id}>
+        <div class="case-head"><figure><a href={imageUrl(c.a)} data-view={c.a.id} set:html={img(c.a, { sizes: '(min-width: 60rem) 34rem, 100vw' })} /><figcaption>{c.a.caption}<small set:html={creditLine(c.a)} /></figcaption></figure>
+          <div><h2>{c.title}</h2><p set:html={c.intro} /></div></div>
+        <ol class="case-steps">{c.steps.map((s, i) => (
+          <li data-step class:list={[i === 0 && 'open']}><p set:html={s.say} /><h3>{s.ask}</h3>
+            <ul class="opts">{s.options.map((o) => <li><button type="button" data-try aria-expanded="false">{o.t}</button><p class:list={['reply', o.ok && 'reply-ok']} set:html={o.r} /></li>)}</ul></li>
+        ))}</ol>
+      </article>
+    ))}
+    {game === 'cases' && <section class="wrap play-refs" aria-labelledby="refs"><h2 id="refs">Sources</h2><ol>{[...refs].map(([id, n]) => <li id={`ref-${n}`} set:html={sourceLine(lib.sources.get(id)!)} />)}</ol></section>}
+
+    {over.map((m, i) => (
+      <section class="wrap over" data-over aria-labelledby={`o-${i}`}>
+        <div class="over-stage" style={`--ar:${(m.f.w / m.f.h).toFixed(4)}`}>
+          {[m.a, m.b].map((s, k) => { const a = P(s.pic); return <svg class:list={['over-map', k && 'over-top']} viewBox={`0 0 ${m.f.w} ${m.f.h}`} role="img" aria-label={`${a.title}. ${a.alt}`}><image href={i ? undefined : imageUrl(a)} data-href={i ? imageUrl(a) : undefined} width={a.w} height={a.h} transform={`matrix(${s.t.join(' ')})`} /></svg>; })}
+          <span class="over-tag over-a" aria-hidden="true">{m.a.label}</span><span class="over-tag over-b" aria-hidden="true">{m.b.label}</span>
+          <input type="range" min="0" max="100" value="50" aria-label={`Slide between ${m.a.label} and ${m.b.label}`} />
+          <i class="over-bar" aria-hidden="true"></i>
+        </div>
+        <div class="over-say">
+          <h2 id={`o-${i}`}>{m.name}</h2><p class="over-ask">{m.ask}</p>
+          <details open={undefined}><summary>What to look for</summary><ul>{m.look.map((l) => <li set:html={l} />)}</ul></details>
+          {[m.a, m.b].map((s) => <p class="credit"><a href={imageUrl(P(s.pic))} data-view={s.pic}>{P(s.pic).title}</a>. <Fragment set:html={creditLine(P(s.pic))} /></p>)}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

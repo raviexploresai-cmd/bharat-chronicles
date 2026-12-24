@@ -2657,3 +2657,12 @@
   in: World Heritage List
   url: https://whc.unesco.org/en/list/211/
   checked: Listing and number read on the World Heritage List, 23 December 2026
+
+- id: willis-2009
+  kind: book
+  by: Michael Willis
+  title: "The Archaeology of Hindu Ritual: Temples and the Establishment of the Gods"
+  pub: Cambridge University Press
+  year: 2009
+  isbn: 978-0-521-51874-1
+  checked: Title, publisher and ISBN found on the publisher's page and in a journal review, 24 December 2026

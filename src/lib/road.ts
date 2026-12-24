@@ -7,7 +7,7 @@ const file = z.object({
   tracks: z.record(z.string(), z.string()),
   chapters: z.array(z.object({
     id: z.string(), years: z.string(), title: z.string(), pic: z.string(), text: z.string(),
-    events: z.array(z.object({ y: z.number().int(), track: z.string(), id: z.string(), pic: z.string().optional(), say: z.string().min(10) }).strict()),
+    events: z.array(z.object({ y: z.number().int(), track: z.string(), id: z.string(), /** Shown instead of the entry's own title. */ name: z.string().optional(), pic: z.string().optional(), say: z.string().min(10) }).strict()),
   }).strict()),
 }).strict();
 

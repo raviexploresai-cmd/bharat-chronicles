@@ -42,7 +42,8 @@ export function renderEntry(lib: Library, e: Entry, locale: Locale) {
 /** A source as one readable line. */
 export function sourceLine(s: Source): string {
   const italic = ['book', 'primary', 'report', 'data', 'reference'].includes(s.kind);
-  const title = italic ? `<cite>${esc(s.title)}</cite>` : `“${esc(s.title)}”`;
+  const inner = s.title.replace(/“/g, '‘').replace(/”/g, '’');
+  const title = italic ? `<cite>${esc(s.title)}</cite>` : `“${esc(inner)}”`;
   const url = s.url ?? (s.doi ? `https://doi.org/${s.doi}` : undefined);
   const parts = [
     s.by && `${esc(s.by)}`,

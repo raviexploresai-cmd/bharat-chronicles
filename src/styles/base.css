@@ -33,6 +33,12 @@ table { border-collapse: collapse; }
 .night { background: var(--night); color: var(--on-night); --ink: var(--on-night); --ink-2: var(--on-night-2); --ink-3: var(--on-night-2); --line: #333d70; --line-2: #55609a; --link: #cdd6ff; --link-line: #5a68a8; --gold: var(--gold-hi); --card: var(--night-2); --leaf: var(--night-2); --focus: #f0a27f; --map-sea: transparent; --map-land: #27306040; --map-edge: #6d78b0; --map-river: #5f83ad; --map-text: var(--on-night); --age-text: var(--gold-hi); }
 .fieldage { background: var(--age-field); color: #fbf5e8; --ink: #fbf5e8; --ink-2: #eadfcd; --ink-3: #eadfcd; --link: #fff3da; --link-line: #ffffff70; --line: #ffffff38; --line-2: #ffffff60; --gold: #f3dba6; --focus: #ffd9a0; --age-text: #f3dba6; }
 
+/* the head of a section page */
+.sec-head { padding-block: clamp(2.2rem, 5vw, 4.6rem) clamp(1.4rem, 3vw, 2.4rem); }
+.sec-head h1 { font-size: var(--s6); max-width: 16ch; }
+.sec-head .lead { max-width: 42rem; margin-top: 1.1rem; }
+.linkish { font: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; text-decoration-color: var(--link-line); text-underline-offset: 0.18em; cursor: pointer; text-align: left; }
+
 /* buttons */
 .btn { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.9rem; padding: 0.55rem 1.35rem 0.5rem; font: 650 var(--s1)/1.2 var(--ui); font-stretch: 100%; text-decoration: none; border: 1px solid currentColor; color: var(--ink); background: transparent; transition: background 0.18s, color 0.18s; }
 .btn:hover { background: var(--ink); color: var(--paper); }

@@ -65,6 +65,7 @@ const json = data ? (Array.isArray(data) ? data : [data]).map((d) => JSON.string
     <link rel="preload" href={tiro} as="font" type="font/woff2" crossorigin />
     <script is:inline>
       try { var s = localStorage.getItem('bc-theme'); } catch (e) {}
+      document.documentElement.classList.add('js');
       document.documentElement.dataset.theme = s || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     </script>
     {json.map((j) => <script type="application/ld+json" is:inline set:html={j} />)}

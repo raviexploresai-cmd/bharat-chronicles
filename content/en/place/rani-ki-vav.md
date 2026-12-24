@@ -40,4 +40,4 @@ Here the corridor became a gallery. Vishnu appears in all his incarnations among
 
 The river Sarasvati flooded and filled the whole with silt, probably not long after it was finished. That is why it is so fresh. Excavation was completed in the 1980s.
 
-Later wells such as Adalaj near Ahmedabad (1499) combine Hindu craft with Islamic pattern. At Chand Baori in Rajasthan thirteen rows of steps make a geometry that has attracted film makers [@unesco-922].
+Later wells such as Adalaj near Ahmedabad (1498–99) combine Hindu craft with Islamic pattern. At Chand Baori in Rajasthan thirteen rows of steps make a geometry that has attracted film makers [@unesco-922].

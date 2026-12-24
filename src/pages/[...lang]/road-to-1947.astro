@@ -22,6 +22,7 @@ const n = chapters.reduce((s, c) => s + c.events.length, 0);
 const description = 'How British rule in India ended, from the uprising of 1857 to the republic of 1950, on five tracks: councils, mass movements, fields and mills, armed resistance, and the struggles of women and of the oppressed castes.';
 ---
 <Base locale={locale} title="The road to 1947" description={description} section="ages" night data={crumbs([['The road to 1947', '/road-to-1947/']], locale)}>
+  <script>import '../../scripts/road.ts';</script>
   <div class="rail flush">
     <header class="wrap rail-head">
       <h1>The road to 1947</h1>
@@ -36,12 +37,11 @@ const description = 'How British rule in India ended, from the uprising of 1857 
         </div>
         <div class="rail-grid">
           {tracks.map((t) => <ul class={`rail-lane t-${t.id}`} aria-label={t.name}>{c.events.filter((e) => e.track === t.id).map((e) => { const x = get(lib, e.id); return (
-            <li style={`--y:${e.y}`}><a href={link(locale, x.path)} data-k={x.id}><b>{e.y}</b><i>{t.name}</i>{e.pic && <Fragment set:html={img(P(e.pic), { sizes: '(min-width: 64rem) 16rem, 26rem', alt: '' })} />}<strong>{x.title}</strong><span>{e.say}</span></a></li>
+            <li style={`--y:${e.y}`}><a href={link(locale, x.path)} data-k={x.id}><b>{e.y}</b><i>{t.name}</i>{e.pic && <Fragment set:html={img(P(e.pic), { sizes: '(min-width: 64rem) 16rem, 26rem', alt: '' })} />}<strong>{e.name ?? x.title}</strong><span>{e.say}</span></a></li>
           ); })}</ul>)}
         </div>
       </section>
     ); })}
     <section class="wrap rail-refs" aria-labelledby="refs"><h2 id="refs">Sources</h2><ol>{[...refs].map(([id, k]) => <li id={`ref-${k}`} set:html={sourceLine(lib.sources.get(id)!)} />)}</ol><p class="note">Each event links to an article with its own sources.</p></section>
   </div>
-  <script>import '../../scripts/road.ts';</script>
 </Base>
