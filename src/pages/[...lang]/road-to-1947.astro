@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/road.css';
+import { chapters, tracks } from '../../lib/road.ts';
+import { render } from '../../lib/markdown.ts';
+import { creditLine, esc, img, imageUrl } from '../../lib/img.ts';
+import { sourceLine } from '../../lib/article.ts';
+import { get, library, pic } from '../../lib/library.ts';
+import { link, perLocale } from '../../lib/routes.ts';
+import { crumbs } from '../../lib/present.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), P = (id: string) => { const a = pic(lib, id); if (!a) throw new Error(`data/road.yaml: no picture "${id}"`); return a; };
+const refs = new Map<string, number>();
+const html = (s: string) => render(s, {
+  link: (id, words) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/road.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
+  figure: () => '', map: () => '',
+}).html;
+const list = chapters.map((c) => ({ ...c, html: html(c.text) }));
+const n = chapters.reduce((s, c) => s + c.events.length, 0);
+const description = 'How British rule in India ended, from the uprising of 1857 to the republic of 1950, on five tracks: councils, mass movements, fields and mills, armed resistance, and the struggles of women and of the oppressed castes.';
+---
+<Base locale={locale} title="The road to 1947" description={description} section="ages" night data={crumbs([['The road to 1947', '/road-to-1947/']], locale)}>
+  <div class="rail flush">
+    <header class="wrap rail-head">
+      <h1>The road to 1947</h1>
+      <p>There were at least five roads. People argued in councils, marched, struck, took up arms and fought over who would be free once the British had gone. Follow them side by side through {n} events.</p>
+    </header>
+    <div class="rail-tracks" role="group" aria-label="Show or hide a track"><div class="wrap">{tracks.map((t) => <button type="button" class={`t-${t.id}`} data-track={t.id} aria-pressed="true">{t.name}</button>)}</div></div>
+    {list.map((c) => { const a = P(c.pic); return (
+      <section class="wrap rail-ch" id={c.id} aria-labelledby={`${c.id}-h`}>
+        <div class="rail-intro">
+          <div><p class="rail-y">{c.years}</p><h2 id={`${c.id}-h`}>{c.title}</h2><Fragment set:html={c.html} /></div>
+          <figure><a href={imageUrl(a)} data-view={a.id} set:html={img(a, { sizes: '(min-width: 64rem) 42rem, 100vw' })} /><figcaption>{a.caption}<small set:html={creditLine(a)} /></figcaption></figure>
+        </div>
+        <div class="rail-grid">
+          {tracks.map((t) => <ul class={`rail-lane t-${t.id}`} aria-label={t.name}>{c.events.filter((e) => e.track === t.id).map((e) => { const x = get(lib, e.id); return (
+            <li style={`--y:${e.y}`}><a href={link(locale, x.path)} data-k={x.id}><b>{e.y}</b><i>{t.name}</i>{e.pic && <Fragment set:html={img(P(e.pic), { sizes: '(min-width: 64rem) 16rem, 26rem', alt: '' })} />}<strong>{x.title}</strong><span>{e.say}</span></a></li>
+          ); })}</ul>)}
+        </div>
+      </section>
+    ); })}
+    <section class="wrap rail-refs" aria-labelledby="refs"><h2 id="refs">Sources</h2><ol>{[...refs].map(([id, k]) => <li id={`ref-${k}`} set:html={sourceLine(lib.sources.get(id)!)} />)}</ol><p class="note">Each event links to an article with its own sources.</p></section>
+  </div>
+  <script>import '../../scripts/road.ts';</script>
+</Base>

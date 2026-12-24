@@ -1,0 +1,32 @@
+/* The road to 1947: five tracks running down the page */
+.rail { background: #2b2825; color: #f6eddd; --ink: #f6eddd; --ink-2: #d8cdbb; --ink-3: #c9bda9; --link: #ffe3b0; --link-line: #ffffff55; --focus: #ffd9a0; --line: #ffffff2b; --t-law: #aebcf2; --t-street: #f0c987; --t-land: #b5cd8a; --t-arms: #f2a58d; --t-equal: #e2b3dd; padding-bottom: var(--band); }
+.rail-head { padding-block: clamp(2.4rem, 5vw, 5rem) 2rem; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1.4rem clamp(2rem, 6vw, 6rem); align-items: end; }
+.rail-head h1 { font-size: var(--s7); line-height: 0.98; } .rail-head p { font-size: var(--s3); line-height: 1.55; color: var(--ink-2); }
+.rail-tracks { position: sticky; top: 4.1rem; z-index: 5; background: #2b2825; border-block: 1px solid var(--line); }
+.rail-tracks .wrap { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 1.6rem; }
+.rail-tracks button { font: 600 1.05rem/1.25 var(--ui); color: var(--ink); background: none; border: 0; text-align: left; padding: 0.85rem 0 0.85rem 1.1rem; cursor: pointer; position: relative; }
+.rail-tracks button::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--t); }
+.rail-tracks button[aria-pressed='false'] { color: #a89d8c; } .rail-tracks button[aria-pressed='false']::before { opacity: 0.3; }
+.rail-ch { position: relative; padding-top: clamp(3rem, 6vw, 6rem); }
+.rail-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.6rem clamp(2rem, 5vw, 5rem); align-items: center; }
+.rail-intro .rail-y { font: 650 var(--s4)/1.1 var(--display); color: #f0c987; } .rail-intro h2 { font-size: var(--s6); margin: 0.2rem 0 1rem; line-height: 1.04; } .rail-intro p { line-height: 1.65; } .rail-intro div p + p { margin-top: 0.9rem; }
+.rail-intro figure { margin: 0; } .rail-intro figure img { width: 100%; max-height: 30rem; object-fit: cover; } .rail-intro a[data-view] { display: block; cursor: zoom-in; }
+.rail-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 1.6rem; margin-top: 2.4rem; }
+.rail-lane { list-style: none; border-left: 5px solid var(--t); padding: 0.4rem 0 1.4rem 1.1rem; min-height: 6rem; }
+.rail-lane li { position: relative; padding-bottom: 1.9rem; }
+.rail-lane li::before { content: ''; position: absolute; left: calc(-1.1rem - 11px); top: 0.45rem; width: 11px; height: 11px; border-radius: 50%; background: #2b2825; border: 3px solid var(--t); }
+.rail-lane a { color: inherit; text-decoration: none; display: block; }
+.rail-lane b { display: block; font: 640 1.7rem/1.15 var(--display); color: var(--t); }
+.rail-lane img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 15%; margin: 0.5rem 0 0.2rem; }
+.rail-lane strong { display: block; font: 600 1.14rem/1.22 var(--display); margin: 0.4rem 0 0.3rem; } .rail-lane a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; }
+.rail-lane span { display: block; font: 400 1rem/1.45 var(--ui); color: var(--ink-2); } .rail-lane i { display: none; }
+.rail .rail-lane.is-off { opacity: 0.22; }
+.t-law { --t: var(--t-law); } .t-street { --t: var(--t-street); } .t-land { --t: var(--t-land); } .t-arms { --t: var(--t-arms); } .t-equal { --t: var(--t-equal); }
+.rail-refs { margin-top: 5rem; border-top: 1px solid var(--line); padding-top: 1.6rem; } .rail-refs h2 { font-size: var(--s4); } .rail-refs ol { columns: 2; column-gap: 3.4rem; list-style: decimal; padding-left: 2rem; font: 400 1rem/1.45 var(--ui); color: var(--ink-2); margin-top: 0.8rem; } .rail-refs li { break-inside: avoid; padding: 0.25rem 0; }
+@media (max-width: 64rem) {
+  .rail-head, .rail-intro { grid-template-columns: 1fr; }
+  .rail-tracks .wrap { display: flex; overflow-x: auto; scrollbar-width: none; gap: 0; } .rail-tracks button { flex: none; padding-right: 1.4rem; white-space: nowrap; }
+  .rail-grid { display: flex; flex-direction: column; border-left: 3px solid var(--line); margin-top: 1.6rem; } .rail-lane { display: contents; }
+  .rail-lane li { order: var(--y); padding: 0 0 1.8rem 1.4rem; } .rail-lane li::before { left: -7px; } .rail-lane i { display: block; font: 600 var(--s1)/1.4 var(--ui); color: var(--t); font-style: normal; } .rail-lane img { max-width: 26rem; } .rail-lane.is-off li { display: none; }
+  .rail-refs ol { columns: 1; }
+}
