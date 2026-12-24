@@ -1,0 +1,189 @@
+# Nine societies described under the same fourteen headings, for /compare/.
+# Text may hold [[entry-id|words]] links and [@source-id] citations. "ranks" feed the small charts and are years.
+topics:
+  dates: Dates
+  geography: Geography
+  politics: Political organisation
+  cities: Cities
+  economy: Economy
+  farming: Agriculture
+  trade: Trade
+  technology: Technology
+  writing: Writing
+  art: Art
+  architecture: Architecture
+  religion: Religion
+  society: Society
+  evidence: Archaeological and written evidence
+subjects:
+  - id: indus-civilisation
+    name: The Indus civilisation
+    short: Indus
+    years: [-2600, -1900]
+    pic: mohenjo-daro-stupa
+    dates: "Cities from about 2600 to 1900 BCE, after some six centuries of growth. Village life in the same tradition went on until about 1300 BCE [@possehl-2002]."
+    geography: "The Indus plains, Gujarat, the Ghaggar-Hakra valley and the coast of Makran, with one outpost on the Amu Darya. By area it was the largest of the early urban cultures [@coningham-2015]."
+    politics: "Unknown. There are no named rulers, no palaces that can be proved to be palaces, and no scenes of war. Shared weights and brick sizes show that something held the cities together [@possehl-2002]."
+    cities: "Five very large ones, among them [[mohenjo-daro|Mohenjo-daro]], [[harappa|Harappa]] and [[dholavira|Dholavira]], and many small towns. Streets were planned and houses had drains [@kenoyer-1998]."
+    economy: "Craft towns, herding and farming. Goods were weighed on a common standard, but there were no coins. Seals probably marked who was responsible for a load [@wright-2010]."
+    farming: "Wheat and barley in winter, with peas and sesame. Millets and some rice were grown in summer in the east and in Gujarat. Cotton was spun. Fields were watered mainly by floods [@coningham-2015]."
+    trade: "By sea to Oman and Mesopotamia, whose texts call the country Meluhha. Beads, timber and ivory went out. Copper came in [@wright-2010]."
+    technology: "Bored carnelian beads, faience, lost-wax bronze, standard baked bricks, wells lined with wedge-shaped bricks, and a true drainage system [@kenoyer-1998]. No iron."
+    writing: "Some four thousand short texts in [[indus-script|a script no one can read]]. The language is not known [@parpola-2015]."
+    art: "Small things, finely made: animal seals, bronze figures, painted pots, terracotta carts and toys. Large sculpture is absent [@kenoyer-1998]."
+    architecture: "Brick platforms, houses round courtyards, a watertight tank at Mohenjo-daro, stone reservoirs at Dholavira. No building is certainly a temple [@possehl-2002]."
+    religion: "Unknown in detail. Water, certain trees and horned figures mattered. Links to later Hindu gods have been proposed since 1931 and remain unproved [@marshall-1931; @singh-2008]."
+    society: "Houses vary in size, but graves show little difference in wealth. Whether there were hereditary groups cannot be told [@wright-2010]."
+    evidence: "Excavation only. Over a thousand sites are known and a small share has been dug. Everything said here could be changed by one long inscription."
+  - id: maurya-empire
+    name: The Maurya empire
+    short: Maurya
+    years: [-321, -185]
+    pic: sarnath-lions
+    dates: "About 321 to 185 BCE, from [[chandragupta-maurya|Chandragupta]] to Brihadratha [@thapar-2012]."
+    geography: "From Kandahar to Bengal and south to Karnataka under [[ashoka|Ashoka]]. The Tamil kingdoms and Sri Lanka stayed outside [@thapar-2002]."
+    politics: "A monarchy with princes as governors of four provinces. Control was close on the Ganga and thin between the main roads. How closely the *Arthashastra* describes it is disputed [@thapar-2012; @lahiri-2015]."
+    cities: "[[pataliputra|Pataliputra]], with a timber wall that impressed a Greek envoy, was one of the great cities of its day. Taxila, Ujjain and Tosali were provincial centres [@mccrindle-1877]."
+    economy: "Taxes on land and trade, crown lands, and mines. Punch-marked silver coins circulated everywhere, and the later ones hold less silver [@thapar-2012]."
+    farming: "Rice in the middle Ganga plain, wheat and barley further west. The state is said to have settled people on new land and built a dam at Junagadh, later repaired by others [@thapar-2002]."
+    trade: "Overland to the Greek kingdoms of the west, and along the northern and southern roads within India. Ashoka had trees and wells placed beside them [@olivelle-2024]."
+    technology: "Iron tools in general use. Single stone shafts of up to fifty tonnes were quarried, polished and moved hundreds of kilometres [@singh-2008]."
+    writing: "Brahmi over most of the empire, Kharoshthi, Greek and Aramaic in the north-west. Ashoka's [[ashokan-edicts|edicts]] are the first long Indian texts that can be dated [@salomon-1998]."
+    art: "Polished pillars with animal capitals, and terracottas. The debt to Persian stone carving is an old argument [@huntington-1985]."
+    architecture: "Halls and walls of timber. The first [[barabar-caves|rock-cut caves]], and brick stupas later enlarged by others [@huntington-1985]."
+    religion: "Sacrifice and Brahmin learning, [[buddhism|Buddhism]], [[jainism|Jainism]] and the [[ajivikas|Ajivikas]]. Ashoka was a Buddhist and gave to all of them [@olivelle-2024]."
+    society: "Ashoka's edicts speak of servants and slaves, Brahmins and wandering ascetics, householders and forest peoples. Megasthenes counted seven classes, which match no Indian list [@mccrindle-1877]."
+    evidence: "The king's own inscriptions, fragments of a Greek book, coins, some excavation at Patna and Taxila, and texts written or completed later [@thapar-2012]."
+  - id: kushan-empire
+    name: The Kushan empire
+    short: Kushan
+    years: [30, 230]
+    pic: kanishka-statue
+    dates: "About 30 to 230 CE at full size. Local kings carried on the name until the fourth century. The dates rest on [[date-of-kanishka|a long argument about Kanishka]] [@falk-2001]."
+    geography: "From the Amu Darya across the Hindu Kush to Mathura and beyond, joining Central Asia to the Ganga plain [@neelis-2010]."
+    politics: "Kings of nomad descent with titles taken from India, Iran, China and perhaps Rome. Much was left to local rulers called satraps [@sims-williams-1996]."
+    cities: "Peshawar, Mathura, [[taxila|Taxila]] (Sirsukh), Begram and Balkh. Many towns of northern India were at their largest in this period [@singh-2008]."
+    economy: "The first regular gold coinage in India, and copper in enormous quantities for daily use [@singh-2008]."
+    farming: "Irrigated valleys in Bactria and Gandhara, wheat and rice on the plains. Written evidence is scarce [@coningham-2015]."
+    trade: "The middle of the [[silk-road|Silk Road]] and the roads down to the ports of Sind and Gujarat. A storeroom at Begram held Roman glass, Indian ivory and Chinese lacquer [@neelis-2010]."
+    technology: "Mounted archery and heavy riding gear, fine die-cutting for coins, stucco work, and canals in Bactria [@neelis-2010]."
+    writing: "Bactrian in Greek letters for the court, Gandhari in Kharoshthi, and Sanskrit and Prakrit in Brahmi. The oldest surviving Buddhist manuscripts date from about this time [@salomon-1998]."
+    art: "[[gandhara-art|Gandhara]] sculpture with Hellenistic drapery, and the red sandstone figures of [[mathura-art|Mathura]]. Both gave the Buddha a human shape [@huntington-1985]."
+    architecture: "Stupas and monasteries by the hundred. Dynastic shrines with statues of the kings at Mat and Surkh Kotal [@huntington-1985]."
+    religion: "Indian, Iranian and Greek gods share the coins. Kings gave to Buddhist houses, and may not have been Buddhists themselves [@neelis-2010]."
+    society: "Monks, merchants, soldiers and craftsmen of many languages. Women appear often as donors in Mathura inscriptions [@singh-2008]."
+    evidence: "Coins, inscriptions such as the one found at Rabatak in 1993, Chinese histories and much excavation. No chronicle from inside the empire survives [@sims-williams-1996]."
+  - id: gupta-empire
+    name: The Gupta empire
+    short: Gupta
+    years: [319, 550]
+    pic: sarnath-buddha
+    dates: "319 to about 550 CE, at its strongest between 335 and 467 [@singh-2008]."
+    geography: "The Ganga plain, Bengal, Malwa and Gujarat. The [[vakatakas|Vakatakas]] of the Deccan were tied to it by marriage. Southern kings paid tribute once and were left in place [@thapar-2002]."
+    politics: "Provinces and districts, with posts that often passed from father to son. Beyond them lay a wide ring of dependent kings [@thapar-2002]."
+    cities: "Pataliputra and Ujjain were famous. Many northern towns had begun to shrink, and how far this went is debated [@sharma-1965; @chattopadhyaya-1994]."
+    economy: "Splendid gold coins, but fewer small ones. Land was more and more often granted away with the taxes on it [@singh-2008]."
+    farming: "Rice, wheat, sugar cane and cotton. Grants to Brahmins and temples brought new land under the plough, and new masters over those who ploughed it [@sharma-1965]."
+    trade: "Western ports after 400, and ships from Tamralipti to Sri Lanka and beyond. The pilgrim [[faxian|Faxian]] sailed home that way [@legge-1886]."
+    technology: "The [[qutb-complex|iron pillar]] at Delhi, over six tonnes and hardly rusted. [[aryabhata|Aryabhata]]'s astronomy of 499 CE and decimal place value [@balasubramaniam-2005; @plofker-2009]."
+    writing: "Sanskrit became the language of public inscriptions across South Asia. The poet [[kalidasa|Kalidasa]] is usually placed here [@pollock-2006]."
+    art: "Calm, smooth Buddhas from [[sarnath|Sarnath]] and Mathura, images of Vishnu and Shiva, and wall painting at [[ajanta|Ajanta]] under Vakataka patrons [@harle-1994]."
+    architecture: "Small stone and brick temples with a square cell and a carved door, the start of a long tradition [@michell-1977]."
+    religion: "Kings devoted to Vishnu, who also gave to Buddhist and Jain houses. Image worship in temples spread, and the Puranas took shape [@flood-1996]."
+    society: "Law books set out caste duties strictly. Faxian writes of untouchables who had to strike a piece of wood to warn of their approach [@legge-1886]."
+    evidence: "Inscriptions, copper plates, coins, a Chinese travel book and much literature that carries no date [@fleet-1888]."
+  - id: cholas
+    name: The Chola empire
+    short: Chola
+    years: [848, 1279]
+    pic: thanjavur-court
+    dates: "About 848 to 1279, at its height from 985 to 1070 [@karashima-2014]."
+    geography: "The Kaveri delta and the Tamil plains, at times northern Sri Lanka, southern Karnataka and coastal Andhra, with raids to the Ganga and [[chola-srivijaya-raid|Southeast Asia]] [@kulke-2009]."
+    politics: "Kings with an active body of officials and careful surveys of land, working beside strong [[uttaramerur|local assemblies]] of Brahmins, farmers and merchants [@karashima-2014]."
+    cities: "Thanjavur and [[gangaikondacholapuram|Gangaikondacholapuram]] as royal centres, Kanchipuram, and the port of Nagapattinam. Towns grew round temples [@heitzman-2008]."
+    economy: "Tax on rice land, paid largely in grain. Temples received land, gold and livestock, lent them out and employed hundreds of people [@karashima-2014]."
+    farming: "Wet rice fed by river channels and thousands of tanks. Committees of villagers looked after the water [@karashima-2014]."
+    trade: "[[merchant-guilds|Guilds]] of merchants sailed to Sri Lanka, Sumatra and China. Embassies went to the Song court [@kulke-2009]."
+    technology: "Granite towers of sixty metres, sluices and embankments, seagoing ships, and [[chola-bronzes|bronze casting]] by the lost-wax method [@dehejia-1990]."
+    writing: "Tamil and Sanskrit, cut on temple walls in more than ten thousand inscriptions. The poet Kamban retold the *Ramayana* in Tamil [@sastri-1976]."
+    art: "Bronze gods made to be dressed and carried in procession. The dancing Shiva took its best-known form here [@dehejia-1990]."
+    architecture: "The [[thanjavur-temple|great temple]] at Thanjavur, finished in 1010, was then the tallest in India [@michell-1995]."
+    religion: "Devotion to Shiva and Vishnu, sung in the hymns of the Tamil saints. A Buddhist monastery at Nagapattinam was built with royal leave for the ruler of Srivijaya [@karashima-2014]."
+    society: "Landholders and Brahmins ran the assemblies. Bound labourers worked the fields, and some were sold to temples. Temple women held property [@orr-2000]."
+    evidence: "One of the largest bodies of inscriptions in India, many still unpublished. They were cut for temples, so they see what temples cared about [@karashima-2014]."
+  - id: delhi-sultanate
+    name: The Delhi sultanate
+    short: Delhi
+    years: [1206, 1526]
+    pic: qutb-minar
+    dates: "1206 to 1526, under five dynasties [@jackson-1999]."
+    geography: "The Punjab and the Ganga plain. For a few decades after 1310 also the Deccan and the far south, and by 1400 little more than the country round Delhi [@jackson-1999]."
+    politics: "A sultan, a corps of military slaves and nobles, and officers paid with the revenue of a district, an *iqta*. No fixed rule of succession [@jackson-1999]."
+    cities: "Delhi was among the largest cities of the Islamic world. New garrison towns became markets, and [[daulatabad|Daulatabad]] was briefly a second capital [@asher-talbot-2006]."
+    economy: "Land tax increasingly paid in cash. Silver *tanka* and copper coins. [[alauddin-khalji|Alauddin]] fixed prices in Delhi's markets to feed a large army [@habib-2011]."
+    farming: "A tax of up to half the crop in the Doab. Canals cut from the Yamuna in the fourteenth century. The Persian wheel became common in the Punjab [@habib-2011]."
+    trade: "Horses from Central Asia and Arabia, cloth and slaves in return. Gujarat's ports, held in the fourteenth century, sold to the whole Indian Ocean [@wink-1997]."
+    technology: "Paper, the spinning wheel, lime mortar, true arches and domes, and late in the period gunpowder [@habib-2011]."
+    writing: "Persian for the state and for history writing, Arabic for religion. [[amir-khusrau|Amir Khusrau]] also wrote in the speech of Delhi [@asher-talbot-2006]."
+    art: "Calligraphy in stone, glazed tiles and, in the provinces, [[sultanate-manuscripts|illustrated books]] [@asher-talbot-2006]."
+    architecture: "The [[qutb-complex|Qutb Minar]] and its mosque, built partly from the stones of temples. Later came plain, massive tombs and forts [@asher-talbot-2006]."
+    religion: "Muslim rulers over a mostly Hindu population. Sufi lodges drew followers of both. Temples in enemy capitals were attacked, and others were left alone or protected [@eaton-2019]."
+    society: "Turks, Afghans and Indian Muslims competed for office. Hindu chiefs and accountants ran the countryside. Slavery was widespread [@chatterjee-eaton-2006]."
+    evidence: "Court chronicles in Persian, written to instruct or please a patron, together with coins, buildings and the travels of [[ibn-battuta|Ibn Battuta]] [@jackson-1999]."
+  - id: vijayanagara
+    name: Vijayanagara
+    short: Vijayanagara
+    years: [1336, 1565]
+    pic: hampi-chariot
+    dates: "1336 (the traditional date) to the sack of the capital in 1565. Kings ruled a remnant into the 1640s [@stein-1989]."
+    geography: "India south of the Krishna and Tungabhadra, with a frontier in the Raichur country fought over for two centuries [@stein-1989]."
+    politics: "Kings of four families in turn. Military chiefs called *nayakas* held land in return for troops, and grew into independent rulers [@stein-1989]."
+    cities: "The capital at [[hampi|Hampi]] covered some twenty-five square kilometres at its core and amazed visitors from Portugal and Iran [@sewell-1900]."
+    economy: "Tribute, customs and land tax, with small gold coins in daily use. Temples invested gifts of money in irrigation [@stein-1989]."
+    farming: "Dry country opened up with tanks and canals. Rice grew under them, millet and cotton beyond [@lycett-morrison-2013]."
+    trade: "War horses from Arabia and Iran, paid for with cloth, pepper and diamonds. The Portuguese took over much of the business after 1500 [@sewell-1900]."
+    technology: "Stone aqueducts and long feeder canals, some still in use. Gunners, many of them hired from outside, served in the armies [@lycett-morrison-2013]."
+    writing: "Sanskrit, Telugu, Kannada and Tamil. [[krishnadevaraya|Krishnadevaraya]] wrote a long poem in Telugu [@stein-1989]."
+    art: "Ceiling paintings, reliefs of hunts, dancers and horses, and temple bronzes [@michell-1995]."
+    architecture: "Long pillared halls and tall gateways for temples. Palaces and stables with domes and arches after the fashion of the sultanates [@michell-1995; @wagoner-1996]."
+    religion: "Virupaksha, a form of Shiva, was the protector of the state. Later kings favoured Vishnu at Tirupati. Jains and Muslims lived in the capital [@wagoner-1996]."
+    society: "Warriors and merchants on the move from the Telugu country, large temple staffs, and craftsmen who protested against taxes in groups [@karashima-2014]."
+    evidence: "A ruined city that was never built over, inscriptions, and eyewitness reports by [[krishnadevaraya|Paes, Nuniz]] and Abd al-Razzaq [@sewell-1900]."
+  - id: mughal-empire
+    name: The Mughal empire
+    short: Mughal
+    years: [1526, 1757]
+    pic: taj-mahal
+    dates: "1526 to 1857 in name. Real power over most of India from the 1570s to about 1739 [@richards-1993]."
+    geography: "From Kabul to Bengal, and by 1690 almost to the southern tip. [[ahom-kingdom|Assam]] and the far south held out [@richards-1993]."
+    politics: "One graded service of nobles, paid in cash or with the tax of lands that were changed every few years. Rajputs, Iranians and Indian Muslims served together [@richards-1993]."
+    cities: "Agra, Delhi, Lahore and Ahmedabad were as large as any in Europe. Perhaps fifteen per cent of people lived in towns [@moosvi-2008]."
+    economy: "A tax on land paid in silver, reckoned from measured fields and average prices. Silver came from Mexico and Japan in return for goods [@habib-1963; @haider-1996]."
+    farming: "Up to two harvests a year. Tobacco, maize and chillies arrived from the Americas. Peasants gave up a third to a half of the crop [@habib-1963]."
+    trade: "Cotton cloth, silk, indigo and saltpetre, bought by Asian and European merchants at Surat and Hooghly [@prakash-1998]."
+    technology: "Cannon, muskets, fine steel, vast tents, water wheels for palaces. Printing and clocks were seen and not taken up [@habib-2011]."
+    writing: "Persian for the state. Braj Bhasha, Punjabi, Bengali and Marathi for poetry, and Urdu by the end [@alam-2013]."
+    art: "[[mughal-painting|Miniature painting]], portraits, carpets, jade and jewelled gold, made in imperial workshops [@beach-1992]."
+    architecture: "Red sandstone and white marble, gardens divided by water, and tombs such as [[humayuns-tomb|Humayun's]] and the [[taj-mahal|Taj Mahal]] [@asher-1992; @koch-2006]."
+    religion: "Muslim emperors over a Hindu majority. [[akbar|Akbar]] ended the poll tax on non-Muslims in 1564, and [[aurangzeb|Aurangzeb]] restored it in 1679 [@truschke-2017]."
+    society: "A small and very rich nobility, a wide middle of merchants, clerks and village headmen, and peasants who could flee because land was still plentiful [@habib-1963]."
+    evidence: "Histories, memoirs, letters, tax papers, paintings and European travel books in great number. Peasants speak in almost none of them [@moosvi-2008]."
+  - id: british-raj
+    name: The British Raj
+    short: Raj
+    years: [1858, 1947]
+    pic: cst
+    dates: "1858 to 1947 under the Crown, after a century of [[east-india-company|Company]] rule [@metcalf-2012]."
+    geography: "The whole subcontinent, and Burma until 1937. Two fifths of the area lay in more than 560 [[princely-states|princely states]] [@metcalf-2012]."
+    politics: "A cabinet minister in London, a Viceroy in India, and some thousand senior civil servants. Elected Indians had a limited share from 1909 [@metcalf-2012]."
+    cities: "Calcutta, Bombay and Madras, with mill districts, cantonments and hill stations. In 1901 only about one person in ten lived in a town [@dyson-2018]."
+    economy: "Raw materials exported, manufactures imported, tariffs kept low until the 1920s. Growth per head was close to nothing. [[colonial-drain|How much was drained away]] is disputed [@roy-2020]."
+    farming: "Large canal schemes in the Punjab, and wheat, jute and cotton for export. Yields hardly rose. [[famines-raj|Famines]] killed millions before 1901, and again in 1943 [@roy-2020; @dyson-2018]."
+    trade: "Cotton, jute, tea and wheat out through the great ports, and machinery and Lancashire cloth in. Labourers were shipped too, [[indentured-labour|under indenture]] [@roy-2020; @tinker-1974]."
+    technology: "[[railways|Railways]] from 1853, telegraph, steamships, and steel at Jamshedpur from 1912. Technical training for Indians came late [@kerr-2007]."
+    writing: "English for higher education and the law. Printing presses gave every large language newspapers and novels [@metcalf-2012]."
+    art: "Art schools and oil painting, photography, and a [[modern-art|Bengal school]] that turned back to Ajanta and the Mughals [@mitter-1994]."
+    architecture: "Railway stations and law courts in mixed Gothic and Indian dress, and the new capital at Delhi, opened in 1931 [@metcalf-1989]."
+    religion: "Official neutrality after 1858. Censuses, separate electorates and [[reform-movements|reform movements]] hardened the lines between communities [@bandyopadhyay-2004]."
+    society: "Lawyers, clerks and teachers formed a new middle class. Movements of women, workers, peasants and Dalits challenged both the rulers and older hierarchies [@forbes-1996; @omvedt-1994]."
+    evidence: "Government papers by the kilometre, newspapers in every language, photographs, film and living memory. Officials decided what was counted [@cohn-1996]."

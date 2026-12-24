@@ -1,0 +1,57 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/compare.css';
+import { subjects, topics } from '../../lib/compare.ts';
+import { render } from '../../lib/markdown.ts';
+import { esc, img } from '../../lib/img.ts';
+import { sourceLine } from '../../lib/article.ts';
+import { ageOf, get, library, pic } from '../../lib/library.ts';
+import { peak } from '../../lib/minimap.ts';
+import { thin } from '../../lib/moment.ts';
+import { pigment } from '../../lib/atlasdata.ts';
+import { range, year } from '../../lib/dates.ts';
+import { link, perLocale } from '../../lib/routes.ts';
+import { crumbs } from '../../lib/present.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale);
+
+const refs = new Map<string, number>();
+const html = (s: string) => render(s, {
+  link: (id, words) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/compare.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
+  figure: () => '', map: () => '',
+}).html.replace(/^<p>|<\/p>\s*$/g, '');
+const rows = topics.map((t) => ({ ...t, cells: subjects.map((s) => ({ s, html: html(s.cells[t.id]) })) }));
+const shape = new Map(subjects.map((s) => { const top = peak(s.id); return [s.id, top && { d: top.list.map((x) => thin(x.d, 1.6, 2)).join(''), y: top.year }]; }));
+const A = -2700, B = 1950, at = (y: number) => ((y - A) / (B - A)) * 100;
+const pairs: [string, string, string][] = [['indus-civilisation', 'maurya-empire', 'Two worlds of the north-west'], ['cholas', 'mughal-empire', 'A rice delta and a land empire'], ['delhi-sultanate', 'vijayanagara', 'Neighbours and rivals'], ['mughal-empire', 'british-raj', 'The same land, taxed twice'], ['kushan-empire', 'gupta-empire', 'Before and after 300 CE']];
+const description = 'Set two societies of the Indian subcontinent side by side, from the Indus cities to the British Raj, on fourteen points: dates, politics, cities, farming, trade, writing, art, religion, evidence and more.';
+---
+<Base locale={locale} title="Compare civilisations" description={description} section="discover" data={crumbs([['Compare civilisations', '/compare/']], locale)}>
+  <header class="wrap sec-head"><h1>Compare civilisations</h1><p class="lead">Choose two. Each row answers the same question for both. Some answers are short because the evidence is, and the last row says what the evidence consists of.</p>
+    <p class="cmp-pairs">{pairs.map(([a, b, t]) => <a href={`?a=${a}&b=${b}`} data-pair={`${a} ${b}`}>{t}</a>)}</p></header>
+  <section class="wrap cmp" data-compare aria-label="Comparison">
+    <div class="cmp-pick">
+      <button type="button" class="cmp-swap" data-swap>Swap sides</button>
+      {['First', 'Second'].map((w, i) => <label>{w}<select data-was={subjects[i * 7].id}>{subjects.map((s, k) => <option value={s.id} selected={k === i * 7}>{s.name}</option>)}</select></label>)}
+    </div>
+    <div class="cmp-look">
+      {subjects.map((s) => { const x = shape.get(s.id), e = get(lib, s.id); return (
+        <figure data-s={s.id} style={`--c:${pigment(s.id)}`} data-age={ageOf(e)}>
+          <Fragment set:html={img(pic(lib, s.pic)!, { sizes: '16rem' })} />
+          <svg viewBox="150 60 730 850" role="img" aria-label={x ? `Extent about ${year(x.y)}` : 'Map'}><use href="/atlas/base.svg#land" class="cmp-land" />{x && <path d={x.d} class="cmp-shape" />}</svg>
+          <figcaption><div class="cmp-time" aria-hidden="true"><i style={`left:${at(s.years[0]).toFixed(1)}%;width:${(at(s.years[1]) - at(s.years[0])).toFixed(1)}%`}></i><span style={at(s.years[0]) > 60 ? `right:${(100 - at(s.years[1])).toFixed(1)}%` : `left:${at(s.years[0]).toFixed(1)}%`}>{range(...s.years)}</span></div>{x && <small>Outline about {year(x.y)}, approximate. The bar runs from 2700 BCE to 1950. <a href={link(locale, e.path)}>Read the article</a></small>}</figcaption>
+        </figure>
+      ); })}
+    </div>
+    <div class="cmp-table" tabindex="0" role="region" aria-label="Comparison table">
+      <table>
+        <thead><tr><th scope="col">Topic</th>{subjects.map((s) => <th scope="col" data-s={s.id}>{s.name}</th>)}</tr></thead>
+        <tbody>{rows.map((r) => <tr><th scope="row">{r.name}</th>{r.cells.map((c) => <td data-s={c.s.id} data-name={c.s.name} set:html={c.html} />)}</tr>)}</tbody>
+      </table>
+    </div>
+  </section>
+  <section class="wrap" aria-labelledby="refs"><h2 id="refs">Sources</h2><ol class="cmp-refs">{[...refs].map(([id, n]) => <li id={`ref-${n}`} set:html={sourceLine(lib.sources.get(id)!)} />)}</ol></section>
+  <script>import '../../scripts/compare.ts';</script>
+</Base>
