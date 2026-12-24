@@ -1,0 +1,291 @@
+---
+/** The opening page. Curated choices live in data/home.yaml; every number on the page is counted from the content. */
+import { parse } from 'yaml';
+import homeYaml from '../../../data/home.yaml?raw';
+import Base from '../../layouts/Base.astro';
+import '../../styles/home.css';
+import { SITE } from '../../../site.config.mjs';
+import { ages, get, heroIn, library, live, ofKind, pic } from '../../lib/library.ts';
+import type { Entry } from '../../lib/library.ts';
+import { kindPath, link, perLocale } from '../../lib/routes.ts';
+import { cap, datesOf, typeLabel } from '../../lib/present.ts';
+import { creditLine, img, imageUrl } from '../../lib/img.ts';
+import { brahmi } from '../../lib/numerals.ts';
+import { moments } from '../../lib/atlas.ts';
+import { peak, bounds } from '../../lib/minimap.ts';
+import { pigment } from '../../lib/atlasdata.ts';
+import { KM_PER_UNIT, project } from '../../lib/projection.ts';
+import { thin } from '../../lib/moment.ts';
+import { year } from '../../lib/dates.ts';
+import { citedIn } from '../../lib/archive.ts';
+import { sourceLine } from '../../lib/article.ts';
+import { OCEAN, PORTS, lanes, sea } from '../../lib/ocean.ts';
+export const getStaticPaths = perLocale;
+const { locale } = Astro.props;
+const lib = library(locale), L = (p: string) => link(locale, p), href = (e: Entry) => L(e.path);
+interface Home { doors: { age: string; pic: string; say: string; focus: string }[]; faces: { id: string; note: string }[]; trench: { id: string; pic: string; dug: string; found: string; age: string; soil: string }[]; scale: { id: string; cm: number }[]; gallery: string[]; empires: string[]; papers: { pic: string; id: string }[]; road: { id: string; y: string }[]; texts: { id: string; pic?: string }[] }
+const home: Home = parse(homeYaml);
+const P = (id: string) => pic(lib, id)!, E = (id: string) => get(lib, id);
+const entries = [...lib.entries.values()].filter(live), cited = citedIn(lib), list = ages(lib);
+const cultures = ofKind(lib, 'culture');
+
+// reign bars for the leading states
+const states = ofKind(lib, 'polity').filter((p) => p.weight === 1).slice(0, 18);
+const A = -350, B = 1950, at = (y: number) => ((Math.min(Math.max(y, A), B) - A) / (B - A)) * 100;
+
+// outlines of empires, all at one scale
+const shapes = home.empires.map((id) => { const top = peak(id)!; const box = top.list.map((x) => bounds(x.d)).reduce((a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]); return { e: E(id), y: top.year, d: top.list.map((x) => thin(x.d, 1.6, 2)).join(''), box }; });
+
+const traditions = ofKind(lib, 'tradition').filter((t) => t.start !== undefined);
+const TA = -1600, TB = 2000, tat = (y: number) => ((Math.max(y, TA) - TA) / (TB - TA)) * 100;
+const recent = [...lib.sources.values()].filter((s) => Number(s.year) >= 2018 && ['article', 'report', 'book', 'data'].includes(s.kind) && cited.has(s.id)).sort((a, b) => Number(b.year) - Number(a.year)).slice(0, 7);
+const debates = ofKind(lib, 'debate').slice(0, 9);
+const regions = ofKind(lib, 'region').filter((r) => r.place);
+// the four widest regions overlap the rest, so they stay in the list and off the map
+const onMap = regions.filter((r) => !['gangetic-plains', 'indus-region', 'himalaya', 'deccan'].includes(r.id));
+const NUDGE: Record<string, [number, number]> = { gandhara: [-8, 30], kashmir: [34, -12], 'northwest-frontier': [-24, 14], punjab: [24, 14], kerala: [-30, -22], 'tamil-region': [14, -30], telangana: [8, -4] };
+const m0 = moments.findIndex((m) => m.year === -250);
+const knowledge = ['decimal-zero', 'metallurgy', 'astronomy', 'ayurveda', 'grammar-linguistics', 'water-management'].filter((x) => lib.entries.has(x)).map(E);
+const forms: [string, string, string, string][] = [
+  ['stupa-architecture', 'Stupa', 'A solid mound over a relic, with a railing to walk round', 'M8 92H112M14 92V84H106V92M22 84C22 44 40 30 60 30S98 44 98 84M50 30V20H70V30M60 20V4M52 14H68M55 9H65'],
+  ['rock-cut-architecture', 'Cut from the rock', 'No stone was laid. Everything that is not temple was carried away', 'M4 92V40C20 20 40 12 60 10S104 22 116 40V92M4 92H116M36 92V54C36 38 48 30 60 24C72 30 84 38 84 54V92M46 92V60H74V92M60 60V92'],
+  ['temple-architecture', 'Nagara, the north', 'A tower that curves inward and carries a ribbed stone disc', 'M10 92H110M18 92V80H102V92M30 80C32 50 42 26 52 16H68C78 26 88 50 90 80M44 80C45 52 50 28 55 16M76 80C75 52 70 28 65 16M48 16V11H72V16M56 11C56 6 64 6 64 11M60 7V2'],
+  ['temple-architecture', 'Dravida, the south', 'Storeys of small shrines, stepping up to a dome', 'M10 92H110M18 92V72H102V92M22 72V60H98V72M30 60V48H90V60M38 48V37H82V48M46 37V28H74V37M48 28C48 14 72 14 72 28M60 17V6M33 92V72M52 92V72M68 92V72M87 92V72'],
+  ['indo-islamic-architecture', 'Arch and dome', 'New engineering from Iran and Central Asia, in the hands of Indian masons', 'M8 92H112M24 92V46H96V92M36 46C32 22 48 18 60 6C72 18 88 22 84 46M48 92V68C48 60 55 56 60 50C65 56 72 60 72 68V92M12 92V26M18 92V26M10 26H20M12 26C12 19 18 19 18 26M102 92V26M108 92V26M100 26H110M102 26C102 19 108 19 108 26M60 6V0'],
+];
+const data = [
+  { '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.tagline, inLanguage: locale, potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}${L('/search/')}?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
+];
+const num = (n: number) => n.toLocaleString('en-GB');
+---
+<Base locale={locale} title={SITE.name} description={SITE.tagline} night data={data}>
+  {/* 1 opening */}
+  <section class="night hero" aria-labelledby="title">
+    <div class="wrap hero-text">
+      <div><h1 id="title">Bharat Chronicles</h1><p class="hero-sub">The Living History of the Indian Subcontinent</p></div>
+      <div class="hero-side">
+        <p>Explore thousands of years of history, civilisation, culture, knowledge and human achievement.</p>
+        <p class="hero-go"><a class="btn btn-main" href={L('/ages/')}>Explore the history</a><a class="btn" href={L('/atlas/')}>Enter the historical atlas</a></p>
+      </div>
+    </div>
+    <ol class="arcade" aria-label="Twelve ages, each shown through a doorway of its time">
+      {home.doors.map((d, i) => { const e = E(d.age); return (
+        <li data-age={d.age}><a href={href(e)}><span class="arch" style={`clip-path:url(#open-${d.age})`} set:html={img(P(d.pic), { sizes: '(min-width: 60rem) 9vw, 34vw', eager: i < 9, focus: d.focus })} /><strong>{e.title}</strong><small>{d.say}</small></a></li>
+      ); })}
+    </ol>
+  </section>
+
+  {/* 2 introduction */}
+  <section class="wrap intro">
+    <p class="intro-big">People have lived in the lands between the Hindu Kush and the southern seas for more than a million years. They have left hand axes, drains, hymns, tax rolls, love poems, temples, mosques and railway timetables.</p>
+    <div class="intro-side">
+      <p>This is a free encyclopaedia and atlas of what they did, and of how we know. It covers the whole subcontinent, across today’s borders. Where historians disagree, it says so. Where nothing survives, it leaves the space empty.</p>
+      <p class="intro-n"><a href={L('/explore/')}><b>{num(entries.length)}</b> entries</a><a href={L('/archive/')}><b>{num(lib.assets.size)}</b> pictures of real things</a><a href={L('/sources/')}><b>{num(cited.size)}</b> cited sources</a></p>
+    </div>
+  </section>
+
+  {/* 3 the journey, on palm leaves */}
+  <section class="journey" aria-labelledby="journey">
+    <div class="wrap">
+      <h2 id="journey">Twelve ages, one leaf each</h2>
+      <ol class="leaves">
+        {list.slice(0, 12).map((e, i) => (
+          <li data-age={e.id}><a href={href(e)}>
+            <i class="leaf-n" aria-hidden="true">{brahmi(i + 1)}</i><b class="hole" aria-hidden="true" />
+            <strong>{e.title}</strong><span class="leaf-d">{cap(datesOf(e))}</span><span class="leaf-s">{e.summary}</span><b class="hole" aria-hidden="true" />
+          </a></li>
+        ))}
+      </ol>
+      <p class="note">The numbers are written as scribes of the first centuries wrote them, in Brahmi. There was a separate sign for ten.</p>
+    </div>
+  </section>
+
+  {/* 4 timeline */}
+  <section class="wrap who" aria-labelledby="who">
+    <div class="split-head"><h2 id="who">Who ruled when</h2><p>Dynasties overlapped, and no single throne ever governed the whole land. Soft ends mean uncertain dates. <a href={L('/timeline/')}>See all ten streams of the timeline</a></p></div>
+    <div class="reign">
+      <div class="reign-axis" aria-hidden="true">{[-250, 1, 250, 500, 750, 1000, 1250, 1500, 1750].map((y) => <span style={`left:${at(y)}%`}>{y < 0 ? `${-y} BCE` : y === 1 ? '1 CE' : y}</span>)}</div>
+      <ol>{states.map((p) => { const a = at(p.start!), b = at(p.end ?? p.start! + 100); return <li><a href={href(p)} data-k={p.id} class:list={[p.circa && 'is-soft', a > 66 && 'is-late']} style={`--a:${a.toFixed(2)}%;--w:${(b - a).toFixed(2)}%;--c:${pigment(p.id)}`}><i /><span>{p.title.replace(/^The /, '')}<small>{datesOf(p)}</small></span></a></li>; })}</ol>
+    </div>
+  </section>
+
+  {/* 5 atlas */}
+  <section class="night tm" aria-labelledby="tm" data-machine>
+    <div class="wrap tm-in">
+      <div class="tm-text">
+        <h2 id="tm">The time machine of the Indian subcontinent</h2>
+        <div class="tm-now" aria-live="polite">{moments.map((m, i) => <div hidden={i !== m0} data-moment={i}><p class="tm-year">{year(m.year)}</p><h3>{m.title}</h3><p>{m.text}</p></div>)}</div>
+        <label class="tm-slide"><span class="sr">Moment in time</span><input type="range" min="0" max={moments.length - 1} value={m0} step="1" data-slide /></label>
+        <p class="tm-go"><a class="btn btn-main" href={L(`/atlas/?year=-250`)} data-enter>Open this year in the atlas</a></p>
+        <p class="note">Outlines are approximate. The atlas marks which are documented and which are reconstructions.</p>
+      </div>
+      <div class="tm-map">{moments.map((m, i) => <img src={i === m0 ? `/atlas/moment-${m.year}.svg` : undefined} data-src={`/atlas/moment-${m.year}.svg`} class:list={[i === m0 && 'is-on']} alt={i === m0 ? `Map of the subcontinent about ${year(m.year)}` : ''} width="720" height="810" loading="lazy" />)}</div>
+    </div>
+  </section>
+
+  {/* 6 civilisations */}
+  <section class="civ" aria-labelledby="civ">
+    <a class="civ-pic" href={href(E('indus-civilisation'))} tabindex="-1" aria-hidden="true" set:html={img(P('mohenjo-daro-stupa'), { sizes: '(min-width: 60rem) 58vw, 100vw', alt: '' })} />
+    <div class="civ-text">
+      <h2 id="civ">Before the first king we can name</h2>
+      <p class="lead">Most of this history has no names in it. Archaeologists know its people by their pots, tools, houses and graves.</p>
+      <ul>{cultures.map((c) => <li><a href={href(c)} data-k={c.id}>{c.title.replace(/^The /, '')}</a><span>{datesOf(c)}</span></li>)}</ul>
+    </div>
+  </section>
+
+  {/* 7 empires at one scale */}
+  <section class="wrap empires" aria-labelledby="empires">
+    <div class="split-head"><h2 id="empires">Empires and kingdoms at the same scale</h2><p>Each outline is drawn at its widest, on the same scale. Size on a map says little about how firmly the land was held. The Kushan outline is cut off where this map ends, in the north. <a href={L(kindPath('polity'))}>All {ofKind(lib, 'polity').length} states</a></p></div>
+    <ul>
+      {shapes.map((s) => { const [x0, y0, x1, y1] = s.box, w = x1 - x0, h = y1 - y0; return <li><a href={href(s.e)} data-k={s.e.id}><svg viewBox={`${x0.toFixed(0)} ${y0.toFixed(0)} ${w.toFixed(0)} ${h.toFixed(0)}`} style={`width:calc(${w.toFixed(0)} * var(--u));--c:${pigment(s.e.id)}`} aria-hidden="true"><path d={s.d} /></svg><strong>{s.e.title.replace(/^The /, '')}</strong><span>about {year(s.y)}</span></a></li>; })}
+    </ul>
+    <p class="scalebar" style={`width:calc(${(1000 / KM_PER_UNIT).toFixed(0)} * var(--u))`}>1,000 km</p>
+  </section>
+
+  {/* 8 people */}
+  <section class="faceband" aria-labelledby="faces">
+    <div class="wrap">
+      <div class="split-head"><h2 id="faces">How do we know their faces?</h2><p>For most people in this history, we do not. A portrait may be a likeness, a compliment or a guess. <a href={L(kindPath('person'))}>All {ofKind(lib, 'person').length} biographies</a></p></div>
+      <ul class="facewall">{home.faces.map((f) => { const p = E(f.id); return <li><a href={href(p)} data-k={p.id}><Fragment set:html={img(heroIn(lib, p)!, { sizes: '(min-width: 60rem) 15rem, 45vw', alt: '' })} /><strong>{p.title}</strong><span>{datesOf(p)}</span><em>{f.note}</em></a></li>; })}</ul>
+    </div>
+  </section>
+
+  {/* 9 discoveries */}
+  <section class="wrap dig" aria-labelledby="dig">
+    <div class="split-head"><h2 id="dig">Deeper is older</h2><p>Five finds that changed the story, set out like the side of a trench. The youngest layer is at the top. The year beside each is when it came to light.</p></div>
+    <ol>{home.trench.map((t) => <li style={`--soil:${t.soil}`}><a href={href(E(t.id))}><span class="dig-y">{t.dug}</span><span class="dig-t"><strong>{t.found}</strong><small>{t.age}</small></span><Fragment set:html={img(P(t.pic), { sizes: '20rem', alt: '' })} /></a></li>)}</ol>
+  </section>
+
+  {/* 10 objects at one scale */}
+  <section class="night scale" aria-labelledby="scale">
+    <div class="wrap">
+      <div class="split-head"><h2 id="scale">Eight things, true to size</h2><p>A photograph makes a seal as large as a statue. Here all eight share one scale. The smallest, at the far right, is a gold coin of the emperor Jahangir. <a href={L(kindPath('object'))}>All {ofKind(lib, 'object').length} objects</a></p></div>
+      <ul>{home.scale.map((s) => { const o = E(s.id), a = heroIn(lib, o)!; return <li><a href={href(o)} data-k={o.id}><span class="scale-pic" style={`height:calc(${s.cm} * var(--cm));aspect-ratio:${a.w}/${a.h}`} set:html={img(a, { sizes: '16rem', alt: '' })} /><strong>{o.title}</strong><span>{s.cm} cm</span></a></li>; })}</ul>
+      <p class="note">Heights from the museum records. The photographs include a little space round each object, so the fit is close rather than exact.</p>
+    </div>
+  </section>
+
+  {/* 11 monuments */}
+  <section class="walk" aria-labelledby="walk">
+    <div class="wrap split-head"><h2 id="walk">From Punakha to Sigiriya</h2><p>Twelve places, from the gateways of Sanchi to the age of steam. <a href={L(kindPath('place'))}>Find {ofKind(lib, 'place').length} places on the map</a></p></div>
+    <ul class="walk-row" tabindex="0" aria-label="Monument photographs, scrolls sideways">
+      {home.gallery.map((id) => { const a = P(id); return <li><figure><a href={imageUrl(a)} data-view={a.id} set:html={img(a, { sizes: '(min-width: 60rem) 60rem, 90vw' })} /><figcaption>{a.caption}<small set:html={creditLine(a)} /></figcaption></figure></li>; })}
+    </ul>
+  </section>
+
+  {/* 12 knowledge */}
+  <section class="wrap zero" aria-labelledby="zero">
+    <h2 id="zero">Ten signs that count everything</h2>
+    <table class="numerals"><caption class="sr">Numerals from Brahmi to the present</caption>
+      <tbody>
+        <tr><th scope="row">Brahmi, early centuries CE</th>{[...'123456789'].map((n) => <td class="n-brahmi">{brahmi(+n)}</td>)}<td class="n-none">no zero</td></tr>
+        <tr><th scope="row">Devanagari</th>{[...'१२३४५६७८९०'].map((n) => <td class="n-deva">{n}</td>)}</tr>
+        <tr><th scope="row">Eastern Arabic</th>{[...'١٢٣٤٥٦٧٨٩٠'].map((n) => <td>{n}</td>)}</tr>
+        <tr><th scope="row">Worldwide today</th>{[...'1234567890'].map((n) => <td>{n}</td>)}</tr>
+      </tbody>
+    </table>
+    <div class="zero-text">
+      <p class="lead">Scribes once needed a new sign for ten, for a hundred, for a thousand. Indian mathematicians let the place of a digit give its value, and treated the empty place as a number. Scholars writing in Arabic carried the system west.</p>
+      <ul>{knowledge.map((k) => <li><a href={href(k)} data-k={k.id}>{k.title}</a><span>{k.summary.split('. ')[0].replace(/\.$/, '')}.</span></li>)}</ul>
+    </div>
+  </section>
+
+  {/* 13 traditions */}
+  <section class="talk" aria-labelledby="talk">
+    <div class="wrap">
+      <div class="split-head"><h2 id="talk">Long conversations</h2><p>Ways of worship and thought in the order in which the evidence for them begins. They argued, borrowed and changed, and nearly all are still alive. <a href={L(kindPath('tradition'))}>Religion and philosophy</a></p></div>
+      <ol>{traditions.map((t) => { const a = tat(t.start!), b = tat(t.end ?? 2000); return <li><a href={href(t)} data-k={t.id} data-age={t.period[0]} style={`--a:${a.toFixed(1)}%;--w:${(b - a).toFixed(1)}%`} class:list={[a > 62 && 'is-late', t.circa && 'is-soft']}><i /><span>{t.title.replace(/:.*$/, '').replace(/ in (South Asia|India)$| of the Nineteenth Century$/, '')}</span></a></li>; })}</ol>
+      <div class="talk-axis" aria-hidden="true">{[-1500, -1000, -500, 1, 500, 1000, 1500, 2000].map((y) => <span style={`left:${tat(y)}%`}>{y < 0 ? `${-y} BCE` : y === 1 ? '1 CE' : y}</span>)}</div>
+    </div>
+  </section>
+
+  {/* 14 architecture */}
+  <section class="wrap roofs" aria-labelledby="roofs">
+    <h2 id="roofs">Five ways to raise a roof</h2>
+    <ul>{forms.map(([id, n, s, d]) => <li><a href={href(E(id))}><svg viewBox="0 -2 120 98" aria-hidden="true"><path d={d} /></svg><strong>{n}</strong><span>{s}</span></a></li>)}</ul>
+    <p class="note">Simplified profiles, not drawn from single buildings. <a href={L(kindPath('art'))}>Art and architecture</a></p>
+  </section>
+
+  {/* 15 ocean */}
+  <section class="night ocean" aria-labelledby="ocean">
+    <svg viewBox={`60 40 ${OCEAN.w - 90} ${OCEAN.h - 46}`} role="img" aria-label="Map of the Indian Ocean with sea lanes from the Red Sea and the Gulf to India, Southeast Asia and China">
+      <image href="/atlas/ocean-1800.webp" x="0" y="0" width={OCEAN.w} height={OCEAN.h} opacity=".34" preserveAspectRatio="none" />
+      <path d={OCEAN.land} class="oc-land" />
+      <g class="oc-wind" aria-hidden="true">{[[3, 56], [6.5, 63], [11, 67.5]].map(([a, b]) => { const [x, y] = sea(a, b); return <path d={`M${x} ${y}c14-4 22-14 34-22m-9 0h9v9`} />; })}{[[16.5, 91], [14.6, 85.5]].map(([a, b]) => { const [x, y] = sea(a, b); return <path class="is-ne" d={`M${x} ${y}c-10 8-20 12-32 24m9 0h-9v-9`} />; })}</g>
+      <g class="oc-lanes">{lanes.map((d) => <path d={d} />)}</g>
+      <defs><linearGradient id="oc-fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--night)" stop-opacity="0" /><stop offset="1" stop-color="var(--night)" /></linearGradient></defs>
+      <rect x="0" y={OCEAN.h - 84} width={OCEAN.w} height="80" fill="url(#oc-fade)" />
+      {PORTS.map(([n, a, b, s = 'r']) => { const [x, y] = sea(a, b); return <g class="oc-port"><circle cx={x} cy={y} r="3.4" /><text x={x + (s === 'r' ? 8 : s === 'l' ? -8 : 0)} y={y + (s === 't' ? -9 : s === 'b' ? 18 : 4.5)} text-anchor={s === 'r' ? 'start' : s === 'l' ? 'end' : 'middle'}>{n}</text></g>; })}
+    </svg>
+    <div class="wrap ocean-text">
+      <h2 id="ocean">The sea that turned round twice a year</h2>
+      <p>From June the wind blows towards India, and from November it blows back. Sailors who knew this could cross open water from Arabia to Malabar in a few weeks, load pepper and cloth, and wait for the turn.</p>
+      <p class="ocean-links"><a href={href(E('indian-ocean-trade'))} data-k="indian-ocean-trade">The Indian Ocean</a><a href={href(E('roman-trade'))} data-k="roman-trade">Trade with Rome</a><a href={href(E('spice-trade'))} data-k="spice-trade">Spices</a><a href={href(E('textiles'))} data-k="textiles">Cotton and silk</a><a href={href(E('merchant-guilds'))} data-k="merchant-guilds">Merchant guilds</a></p>
+      <p class="note">The lanes are schematic and join ports of different centuries.</p>
+    </div>
+  </section>
+
+  {/* 16 colonial rule */}
+  <section class="wrap paper" aria-labelledby="paper">
+    <div class="paper-text">
+      <h2 id="paper">Ruled on paper</h2>
+      <p class="lead">A trading company became a government by a grant of revenue in 1765. What followed can be read in a mountain of paper: treaties, surveys, land records, famine reports and shipping lists of labourers.</p>
+      <p>Those papers record what officials wished to know. The people they counted appear in them mostly as numbers.</p>
+      <p class="paper-links"><a href={href(E('colonial-drain'))}>Did British rule drain India’s wealth?</a><a href={href(E('deindustrialisation'))} data-k="deindustrialisation">What happened to the weavers</a><a href={href(E('company-age'))}>The Company’s century</a></p>
+    </div>
+    {home.papers.map((p, i) => <figure class={`paper-${i + 1}`}><a href={imageUrl(P(p.pic))} data-view={p.pic} set:html={img(P(p.pic), { sizes: '(min-width: 60rem) 34rem, 90vw' })} /><figcaption>{P(p.pic).caption} <a href={href(E(p.id))}>{E(p.id).title}</a></figcaption></figure>)}
+  </section>
+
+  {/* 17 the road to 1947 */}
+  <section class="road" aria-labelledby="road">
+    <div class="wrap split-head"><h2 id="road">The road to 1947</h2><p>Lawyers, peasants, students, mill hands, soldiers and women who had never before spoken in public. They did not all want the same thing. <a href={L('/road-to-1947/')}>Follow the whole road</a></p></div>
+    <ol class="road-row" tabindex="0" aria-label="Events from 1857 to 1947, scrolls sideways">{home.road.map((r) => { const e = E(r.id), h = heroIn(lib, e); return <li><a href={href(e)}><b>{r.y}</b>{h && <Fragment set:html={img(h, { sizes: '18rem', alt: '' })} />}<strong>{e.title}</strong><span>{e.summary}</span></a></li>; })}</ol>
+  </section>
+
+  {/* 18 documents */}
+  <section class="wrap docs" aria-labelledby="docs">
+    <h2 id="docs">In their own words</h2>
+    <ul>{home.texts.map((x) => { const e = E(x.id), h = x.pic ? P(x.pic) : heroIn(lib, e); return <li><a href={href(e)} data-k={e.id}>{h && <span class="docs-pic" set:html={img(h, { sizes: '(min-width: 60rem) 30rem, 90vw', alt: '' })} />}<span class="docs-t"><strong>{e.title}</strong><small>{cap(datesOf(e))}</small><span>{e.summary}</span></span></a></li>; })}</ul>
+    <p><a class="more" href={L(kindPath('work'))}>All texts, inscriptions and documents</a></p>
+  </section>
+
+  {/* 19 regions */}
+  <section class="land" aria-labelledby="land">
+    <div class="wrap land-in">
+      <div><h2 id="land">Start from a region</h2><p class="lead">Seen from Assam, Sindh or the Tamil country, the same centuries look different. {regions.length} regional histories follow each land through all its rulers.</p><p class="land-list">{[...regions].sort((a, b) => a.title.localeCompare(b.title)).map((r) => <a href={href(r)} data-k={r.id}>{r.title}</a>)}</p></div>
+      <svg viewBox="130 70 760 840" class="land-map" aria-hidden="true">
+        <use href="/atlas/base.svg#land" class="land-shape" /><g class="land-rivers"><use href="/atlas/base.svg#r1" /></g>
+        {onMap.map((r) => { const [x, y] = project(r.place!.lon, r.place!.lat), [dx, dy] = NUDGE[r.id] ?? [0, 0]; return <a href={href(r)} tabindex="-1" data-k={r.id}><text x={(x + dx).toFixed(0)} y={(y + dy).toFixed(0)}>{r.id === 'uttar-pradesh' ? 'Upper Ganga' : r.title.replace(/ and .*$| \(.*$|^The /g, '')}</text></a>; })}
+      </svg>
+    </div>
+  </section>
+
+  {/* 20 research */}
+  <section class="wrap news" aria-labelledby="news">
+    <div>
+      <h2 id="news">Recent research</h2>
+      <p>Studies of the last few years that changed what these pages say.</p>
+      <ol>{recent.map((s) => <li><span class="news-y">{s.year}</span><div><p set:html={sourceLine(s)} /><p class="news-in">Used in {cited.get(s.id)!.slice(0, 3).map((x, i) => <>{i > 0 && ', '}<a href={href(E(x))} data-k={x}>{E(x).title}</a></>)}</p></div></li>)}</ol>
+    </div>
+    <div class="news-q">
+      <h2>Still open</h2>
+      <p>Questions on which careful scholars disagree.</p>
+      <ul>{debates.map((d) => <li><a href={href(d)}>{d.title}</a></li>)}</ul>
+    </div>
+  </section>
+
+  {/* 21 discover */}
+  <section class="more-ways" aria-labelledby="ways">
+    <div class="wrap">
+      <h2 id="ways">Look at it another way</h2>
+      <ul>
+        <li><a href={L('/discover/')}><strong>Test your eye</strong><span>Date an object, name a building, or work out what a trench contained.</span></a></li>
+        <li><a href={L('/compare/')}><strong>Compare civilisations</strong><span>Harappans and Mauryas, Cholas and Mughals, on fourteen points.</span></a></li>
+        <li><a href={L('/connections/')}><strong>Follow connections</strong><span>{num(lib.edges.length)} links between people, places, states and ideas.</span></a></li>
+        <li><a href={L('/families/')}><strong>Meet the families</strong><span>Dynasties as family trees, with the doubtful parents marked.</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <script>import '../../scripts/home.ts';</script>
+  <div class="flush"></div>
+</Base>
