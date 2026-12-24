@@ -11,9 +11,9 @@ In order of importance. "Planned" means that nothing about it is on the site as 
 
 ## 2. Depth for the main subjects
 
-Articles have about 200 words on average. These deserve 800 to 1,500 words, with sub-headings and more pictures:
+Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-headings and more pictures:
 
-- [ ] The 13 ages
+- [x] The 13 ages (24 December 2026)
 - [ ] The Indus civilisation, the Mauryas, the Guptas, the Cholas, Vijayanagara, the Delhi Sultanate, the Mughals, the Marathas, the East India Company, the Raj
 - [ ] Ashoka, the Buddha, Mahavira, Akbar, Shivaji, Ambedkar, Gandhi, Nehru, Jinnah, Tagore
 - [ ] The Revolt of 1857, the Bengal famine of 1943, Partition

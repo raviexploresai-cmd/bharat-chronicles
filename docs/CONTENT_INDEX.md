@@ -1,22 +1,22 @@
 # Content index
 
-This file is written by `npm run docs`. It lists every entry on the site: 558 entries and 112,235 words, joined by 2,334 recorded relationships.
+This file is written by `npm run docs`. It lists every entry on the site: 558 entries and 123,509 words, joined by 2,334 recorded relationships.
 
 ## Ages (13)
 
-- The Stone Age (about 1.5 million years ago to about 7000 BCE), 296 words
-- The First Farmers (about 7000 to 3300 BCE (the beginning is debated)), 308 words
-- The Indus Age (about 3300 to 1900 BCE, with a late phase to about 1300), 299 words
-- Vedic Hymns and Iron (about 1900 to 600 BCE), 292 words
-- Magadha and the Mauryas (about 600 to 185 BCE), 287 words
-- Kushans and Satavahanas (about 185 BCE to 300 CE), 270 words
-- The Guptas and Their World (about 300 to 600 CE), 253 words
-- Kingdoms and Temples (about 600 to 1200 CE), 270 words
-- Sultanates and Vijayanagara (1200 to 1526), 280 words
-- The Mughal Age (1526 to 1757), 275 words
-- The Company's Century (1757 to 1858), 268 words
-- The Raj and the Struggle for Freedom (1858 to 1947), 296 words
-- After 1947 (1947 to the present), 262 words
+- The Stone Age (about 1.5 million years ago to about 7000 BCE), 1168 words
+- The First Farmers (about 7000 to 3300 BCE (the beginning is debated)), 1008 words
+- The Indus Age (about 3300 to 1900 BCE, with a late phase to about 1300), 1134 words
+- Vedic Hymns and Iron (about 1900 to 600 BCE), 1176 words
+- Magadha and the Mauryas (about 600 to 185 BCE), 1272 words
+- Kushans and Satavahanas (about 185 BCE to 300 CE), 1106 words
+- The Guptas and Their World (about 300 to 600 CE), 1061 words
+- Kingdoms and Temples (about 600 to 1200 CE), 1294 words
+- Sultanates and Vijayanagara (1200 to 1526), 1259 words
+- The Mughal Age (1526 to 1757), 1202 words
+- The Company's Century (1757 to 1858), 1169 words
+- The Raj and the Struggle for Freedom (1858 to 1947), 1139 words
+- After 1947 (1947 to the present), 942 words
 
 ## Civilisations and archaeological cultures (9)
 

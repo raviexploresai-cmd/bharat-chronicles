@@ -48,7 +48,7 @@ All four are open fonts served from this site. Sizes run from `--s0` (13 px) to 
 
 ## Layout
 
-`.wrap` centres the content at 84 rem. `.lead` is the opening sentence. `.sec-head` is a heading with a short text beside it. `.flush` lets a last section touch the footer. `.night` and `.fieldage` turn a section into a dark room or a field of the age's colour. Vertical space between sections is `--band`.
+`.wrap` centres the content at 84 rem. `.lead` is the opening sentence. `.sec-head` is a heading with a short text beside it. On the page of an age the text runs down the left; the right column holds the main facts, a list of the sections and the map, and the map stays in view while the text is read. On a phone the facts come first and the map follows the text. `.flush` lets a last section touch the footer. `.night` and `.fieldage` turn a section into a dark room or a field of the age's colour. Vertical space between sections is `--band`.
 
 The site is checked at 390, 820, 1280 and 1440 pixels.
 
@@ -62,7 +62,7 @@ Movement explains or it is left out: the arches of the opening rise once, the at
 - Everything works by keyboard, with a visible focus ring and a link to skip the menu.
 - The atlas has a list beside it that names all it shows. The web of connections and the family charts have a list or a table.
 - Colour never carries a meaning alone. Lines also differ in dash, and marks in shape.
-- Pictures have descriptions. All 482 were compared with the pictures by eye.
+- Pictures have descriptions. All 485 were compared with the pictures by eye.
 
 ## Pictures
 

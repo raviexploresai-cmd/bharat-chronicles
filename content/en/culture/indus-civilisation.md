@@ -49,7 +49,7 @@ stream: archaeology
 weight: 1
 ---
 
-In January 1924 the Director-General of Archaeology, John Marshall, told readers of the *Illustrated London News* that his department had found a forgotten civilisation. Daya Ram Sahni had dug at [[harappa]] and Rakhaldas Banerji at [[mohenjo-daro]], 600 kilometres apart. Both had found the same seals with the same unreadable signs. Scholars who worked in Iraq wrote in at once to say that they had such seals too, from layers of the third millennium BCE. Indian history had become two thousand years longer [@lahiri-2005].
+In September 1924 the Director-General of Archaeology, John Marshall, told readers of the *Illustrated London News* that his department had found a forgotten civilisation. Daya Ram Sahni had dug at [[harappa]] and Rakhaldas Banerji at [[mohenjo-daro]], 600 kilometres apart. Both had found the same seals with the same unreadable signs. Scholars who worked in Iraq wrote in at once to say that they had such seals too, from layers of the third millennium BCE. Indian history had become two thousand years longer [@lahiri-2005].
 
 ::map 2300BCE indus-civilisation
 

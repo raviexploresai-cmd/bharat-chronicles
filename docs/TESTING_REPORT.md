@@ -1,15 +1,15 @@
 # Testing report
 
-*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses. The section "The live site" gives the results online.*
+*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses, and run again the same day after the 13 ages had been extended. The section "The live site" gives the results online.*
 
 ## Summary
 
 | Test | Result |
 | --- | --- |
-| Data check (`npm run check:data`) | 558 entries, 2,334 relationships, 480 sources, 482 pictures: no problems |
+| Data check (`npm run check:data`) | 558 entries, 2,334 relationships, 492 sources, 485 pictures: no problems |
 | Unit tests (`npm test`) | 39 of 39 passed |
 | TypeScript (`npm run check:types`) | 96 files, 0 errors, 0 warnings |
-| Production build (`npm run build`) | Succeeds: 598 pages, 3,110 files, 149.0 MB, largest file 1.2 MB |
+| Production build (`npm run build`) | Succeeds: 598 pages, 3,121 files, 150.1 MB, largest file 1.2 MB |
 | Browser tests (`npm run test:e2e -- --all`) | 35 of 35 passed |
 
 ## What the unit tests cover
@@ -20,10 +20,10 @@ Dates in order and without a year 0. Unique titles. Summaries of a sensible leng
 
 | Area | Checked | Result |
 | --- | --- | --- |
-| Every built page, read as text | 598 pages, 58,630 links and their anchors, 4,367 pictures and their sizes and descriptions, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
+| Every built page, read as text | 598 pages, 59,182 links and their anchors, 4,388 pictures and their sizes and descriptions, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
 | Every page, in the browser | 597 pages at 390 px: console errors, script errors, pages wider than the window | None |
 | Sample of 41 pages | At 390, 820 and 1440 px, light and dark: errors, failed or outside requests, broken pictures, text running off the edge | None |
-| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, 1280 px light and 390 px dark | No violations |
+| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, and all 13 ages, 1280 px light and 390 px dark | No violations |
 | Navigation | Phone menu, Escape, skip link, focus ring, theme remembered, 404 page, redirects | Pass |
 | Search | Finds, filters, opens, and says when nothing matches | Pass |
 | Filters | Objects 87 → 16 by material, places 89 → 1 by faith, people 110 → 6 by age; text filter; clear; address keeps the filter | Pass |
@@ -71,7 +71,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 
 ## Outside links
 
-- All **344** Wikimedia Commons file pages exist (asked of Commons' own interface).
+- All **347** Wikimedia Commons file pages exist (asked of Commons' own interface).
 - A sample of **13** other links was opened and led to the right page: the Metropolitan Museum, the National Museum of Asian Art, UNESCO, legislation.gov.uk, nobelprize.org, accesstoinsight.org, franpritchett.com, constitutionofindia.net, indianculture.gov.in, the National Gallery of Australia, the Free Art License, AWS open data and one DOI.
 - **Not opened again on this day:** the other 124 Metropolitan Museum and 47 UNESCO pages, most DOIs (the service limited requests), and the Gokhale Institute's page, which shows a check for robots. Their records were confirmed when they were added.
 

@@ -77,7 +77,7 @@
   .spot { max-width: 24rem; }
 }
 
-.prose > p + p { margin-top: 1.05em; }
+.prose > p + p, .prose > p + :is(.fig-right, .fig-left) + p { margin-top: 1.05em; }
 .prose > p:first-of-type { font-size: 1.22rem; line-height: 1.6; }
 .prose h2 { font-size: var(--s4); margin: 2.4rem 0 0.7rem; }
 .prose h3 { font-size: var(--s3); margin: 1.8rem 0 0.5rem; }

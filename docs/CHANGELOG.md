@@ -20,8 +20,17 @@
 
 The site went online at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>. A settings file for Cloudflare Workers was added, and the address was set in `site.config.mjs`.
 
+## The 13 ages in full, 24 December 2026
+
+- Each of the 13 ages grew from about 280 words to between 950 and 1,300, with sections, more pictures, comparison tables where they help, and five or six statements marked by the kind of evidence behind them.
+- Twelve sources were added, among them Clarkson 2020 on people in India before and after the Toba eruption, Wedage 2019 and Langley 2020 on the Fa-Hien Lena cave, Green 2021 on the Indus cities without kings, and Solanki 2025 on the river droughts.
+- Three pictures were added: Robert Bruce Foote, a wall of animals at Bhimbetka, and the dolmens of Hirebenkal.
+- The page of an age now has its main facts and a list of its sections beside the text.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
 
-*None yet.*
+| Date | Page | It said | Correct | Source |
+| --- | --- | --- | --- | --- |
+| 24 December 2026 | The Indus Civilisation | The discovery was announced in January 1924 | September 1924, in the *Illustrated London News* | Lahiri, *Finding Forgotten Cities* |

@@ -8,7 +8,7 @@ circa: true
 period: [vedic-iron-age, magadha-maurya]
 regions: [karnataka, kerala, tamil-region, andhra, telangana]
 summary: "Thousands of stone circles, dolmens and urn fields cover the hills of peninsular India. The people who built them worked iron and rode horses."
-hero: edakkal
+hero: hirebenkal
 images: [keeladi-b]
 facts:
   Types: "Dolmens, cists, stone circles, umbrella stones, urns"

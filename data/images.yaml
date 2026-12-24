@@ -16,6 +16,35 @@
   retrieved: 2026-12-23
   verification: photographer-record
 
+- id: bhimbetka-animals
+  folder: archaeology
+  period: stone-age
+  title: "A wall of animals at Bhimbetka"
+  alt: "Rows of white and yellowish animals, deer and cattle among them, painted over one another on a brown rock wall"
+  caption: "Deer, cattle and other animals crowd one shelter wall at Bhimbetka. Some are painted across older ones, which is how the pictures are put in order."
+  creator: "Nandanupadhyay"
+  photographed: "16 March 2011"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Animal_figures_at_Bhimbekta.jpg"
+  file: "Animal figures at Bhimbekta.jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
+- id: bruce-foote
+  folder: historical-photographs
+  period: stone-age
+  title: "Robert Bruce Foote"
+  alt: "A black and white portrait of an elderly man with a white beard, in a dark suit"
+  caption: "Robert Bruce Foote (1834-1912) of the Geological Survey of India, who recognised a stone tool near Madras in 1863. The photographer is not recorded."
+  creator: "Unknown"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Robert_Bruce_Foote.jpg"
+  file: "Robert Bruce Foote.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
 - id: bhimbetka-shelter
   folder: archaeology
   period: stone-age
@@ -51,7 +80,7 @@
   period: first-farmers
   title: "The mound at Mehrgarh"
   alt: "An eroded earth mound under a blue sky with dry grass in front"
-  caption: "Part of the mound at Mehrgarh in Balochistan, cut by the Bolan river. Farming villages stood here from about the eighth or seventh millennium BCE."
+  caption: "Part of the mound at Mehrgarh in Balochistan, cut by the Bolan river. Farming villages stood here from about 7000 BCE on the older dating, or from about 5200 BCE on the dates published in 2025."
   creator: "mhtoori"
   photographed: "9 September 2018"
   licence: CC BY-SA 4.0
@@ -354,6 +383,21 @@
   source: "https://commons.wikimedia.org/wiki/File:Harappan_Burnished_and_Painted_Clay_Ovoid_Vase_with_Round_Carnelian_Beads_in_National_Museum,_Delhi_(3rd_Millennium-2nd_Millennium_BC).jpg"
   file: "Harappan Burnished and Painted Clay Ovoid Vase with Round Carnelian Beads in National Museum, Delhi (3rd Millennium-2nd Millennium BC).jpg"
   retrieved: 2026-12-23
+  verification: photographer-record
+
+- id: hirebenkal
+  folder: archaeology
+  period: vedic-iron-age
+  title: "Dolmens at Hirebenkal"
+  alt: "Many stone chambers, each a flat slab resting on upright slabs, scattered over a rocky hilltop with boulders behind"
+  caption: "Granite slab monuments on a hill at Hirebenkal in northern Karnataka. Hundreds stand here. They were probably tombs or memorials, and people went on building them for many centuries."
+  creator: "Krishnakulkarni36"
+  photographed: "26 June 2023"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Overview_of_Hirebenakal_megalithic_site.jpg"
+  file: "Overview of Hirebenakal megalithic site.jpg"
+  retrieved: 2026-12-24
   verification: photographer-record
 
 - id: copper-harpoon
