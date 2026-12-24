@@ -16,6 +16,10 @@ type Pick = { type: 'state'; id: string } | { type: 'spot'; id: string } | { typ
 
 const W = 1000, H = 965;
 const HOME: [number, number, number, number] = [165, 88, 835, 930];
+/** The base map ends somewhere; its four edges fade into the sea colour instead of being cut. */
+const EDGES: [id: string, x: number, y: number][] = [['l', -1, 0], ['r', 1, 0], ['t', 0, -1], ['b', 0, 1]], EDGE = 110;
+/** Decided once, so that a phone fetches only the small relief picture (the page preloads it by the same rule). */
+const NARROW = typeof matchMedia === 'function' && matchMedia('(max-width: 699px)').matches;
 const START: Layer[] = ['states', 'capitals', 'cities', 'events', 'rivers', 'relief'];
 const POINT_LAYERS: Layer[] = ['cities', 'sites', 'sacred', 'monuments', 'events', 'texts'];
 
@@ -26,7 +30,7 @@ const Land = memo(function Land({ base, relief, rivers, small }: { base: Base; r
   return (
     <>
       <path d={base.land} className="a-land" />
-      {relief && <image href={`/atlas/relief-${small ? 1300 : 2600}.webp`} x="0" y="0" width={base.w} height={base.h} className="a-relief" preserveAspectRatio="none" />}
+      {relief && <image href={`/atlas/relief-${small ? 1200 : 2600}.webp`} x="0" y="0" width={base.w} height={base.h} className="a-relief" preserveAspectRatio="none" />}
       <path d={base.lakes} className="a-lake" />
       {rivers && base.rivers.map((r, i) => <path key={i} d={r.d} className={`a-river r${r.r}`} />)}
       <path d={base.land} className="a-coast" />
@@ -179,6 +183,8 @@ export default function Atlas({ base: prefix, layers: names, mapsHref }: Props) 
   const routes = useMemo(() => (data && layers.has('routes') ? data.at.routes.filter((r) => r.a <= year && r.b >= year) : []), [data, layers, year]);
   const age = data?.at.ages.find((a) => year >= a.a && year < a.b) ?? data?.at.ages.at(-1);
   const moment = data?.at.moments.find((m) => m.year === year);
+  /** The names on the map in this year. An article often covers more than one state, or more than one age of it. */
+  const shownAs = useMemo(() => { const by: Record<string, Set<string>> = {}; for (const x of drawn) if (x.e) (by[x.e] ??= new Set()).add(x.n); return Object.fromEntries(Object.entries(by).filter(([, n]) => n.size < 4).map(([e, n]) => [e, [...n].sort().join(', ')])); }, [drawn]);
   const states = useMemo(() => [...new Map([...drawn].reverse().filter((x) => x.e && data?.at.polities[x.e]).map((x) => [x.e, x])).values()].reverse(), [drawn, data]);
 
   // names: states by the size of their land, then capitals, then the rest by weight
@@ -256,10 +262,12 @@ export default function Atlas({ base: prefix, layers: names, mapsHref }: Props) 
             <pattern id="p-subordinate" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" className="a-hatch" strokeWidth="2.6" /></pattern>
             <pattern id="p-contested" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8M0 0H8" className="a-hatch" strokeWidth="1.6" /></pattern>
             <pattern id="p-influence" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" className="a-dotfill" /></pattern>
+            {EDGES.map(([id, x, y]) => <linearGradient key={id} id={`e-${id}`} x1={x ? (x > 0 ? 1 : 0) : 0} x2={x ? (x > 0 ? 0 : 1) : 0} y1={y ? (y > 0 ? 1 : 0) : 0} y2={y ? (y > 0 ? 0 : 1) : 0}><stop offset="0.16" className="a-edge" /><stop offset="1" className="a-edge" stopOpacity="0" /></linearGradient>)}
           </defs>
           <g ref={world}>
-            {data && <Land base={data.base} relief={layers.has('relief')} rivers={layers.has('rivers')} small={size[0] < 700} />}
+            {data && <Land base={data.base} relief={layers.has('relief')} rivers={layers.has('rivers')} small={NARROW} />}
             {layers.has('states') && drawn.map((x) => <Shape key={`${x.e}${x.n}${x.a}${x.s}`} x={x} on={pick?.type === 'state' && pick.id === x.e} dim={pick?.type === 'state' && pick.id !== x.e} onPick={pickState} onTip={onTip} />)}
+            <g className="a-edges">{EDGES.map(([id, x, y]) => <rect key={id} fill={`url(#e-${id})`} x={x > 0 ? W - EDGE + 16 : -16} y={y > 0 ? H - EDGE + 16 : -16} width={x ? EDGE : W + 32} height={y ? EDGE : H + 32} />)}</g>
             {routes.map((r) => <RouteLine key={r.id} r={r} on={pick?.type === 'route' && pick.id === r.id} scale={scale} onPick={() => { setPick({ type: 'route', id: r.id }); setOpen('panel'); }} onTip={onTip} />)}
             {labels.map(({ x, f, i }) => <text key={`${x.e}${x.n}`} x={dots.get(`x${i}`)![0]} y={dots.get(`x${i}`)![1]} className={`a-name${x.e ? '' : ' is-far'}${pick?.type === 'state' && pick.id !== x.e ? ' is-dim' : ''}`} style={{ '--x': `${x.c[0]}px`, '--y': `${x.c[1]}px`, fontSize: f } as CSSProperties}>{x.n}</text>)}
             {spots.map((s) => <Mark key={s.id} s={s} on={pick?.id === s.id} label={dots.get(s.id)?.join() ?? ''} onPick={() => { setPick({ type: 'spot', id: s.id }); setOpen('panel'); }} onTip={onTip} />)}
@@ -307,7 +315,7 @@ export default function Atlas({ base: prefix, layers: names, mapsHref }: Props) 
         {data && (pick?.type === 'state' && data.at.polities[pick.id] ? <State p={data.at.polities[pick.id]} year={year} parts={drawn.filter((x) => x.e === pick.id)} life={data.ex.extents.filter((x) => x.e === pick.id)} notes={data.ex.notes} go={go} close={() => setPick(null)} />
           : pick?.type === 'spot' ? <Place s={data.at.spots.find((s) => s.id === pick.id)!} close={() => setPick(null)} />
           : pick?.type === 'route' ? <RouteCard r={data.at.routes.find((r) => r.id === pick.id)!} close={() => setPick(null)} />
-          : <Now year={year} states={states} polities={data.at.polities} spots={spots} routes={routes} names={names} pick={pickState} pickSpot={(s) => setPick({ type: 'spot', id: s.id })} pickRoute={(id) => setPick({ type: 'route', id })} />)}
+          : <Now year={year} states={states} shownAs={shownAs} polities={data.at.polities} spots={spots} routes={routes} names={names} pick={pickState} pickSpot={(s) => setPick({ type: 'spot', id: s.id })} pickRoute={(id) => setPick({ type: 'route', id })} />)}
       </aside>
 
       <div className="a-time" role="group" aria-label="Time Machine">
@@ -383,7 +391,7 @@ function State({ p, year, parts, life, notes, go, close }: { p: PolityInfo; year
         {p.seat && <div><dt>{p.seat.split(': ')[0]}</dt><dd>{p.seat.split(': ').slice(1).join(': ')}</dd></div>}
         {p.rulers.length > 0 && <div><dt>{now.length ? 'Living then' : 'Rulers with articles'}</dt><dd>{(now.length ? now : p.rulers).slice(0, 8).map((r, i) => <span key={r.u}>{i > 0 && ', '}<a href={r.u}>{r.t}</a></span>)}</dd></div>}
         {p.events.length > 0 && <div><dt>Events</dt><dd><ul>{p.events.slice(0, 7).map((e) => <li key={e.u}><a href={e.u}>{e.t}</a> {e.a !== undefined && <button type="button" onClick={() => go(e.a!)}>{e.d}</button>}</li>)}</ul></dd></div>}
-        {parts.length > 0 && <div><dt>The outline</dt><dd>{[...new Set(parts.map((x) => x.k))].map((x) => <span key={x}><strong>{EXTENT_KINDS[x].label}.</strong> {EXTENT_KINDS[x].note} </span>)}{said.join(' ')}</dd></div>}
+        {parts.length > 0 && <div><dt>The outline</dt><dd>{[...new Set(parts.map((x) => x.n))].sort().join(', ')}. {[...new Set(parts.map((x) => x.k))].map((x) => <span key={x}><strong>{EXTENT_KINDS[x].label}.</strong> {EXTENT_KINDS[x].note} </span>)}{said.join(' ')}</dd></div>}
         {life.length > 0 && <div><dt>On the map</dt><dd>{fmt(from)} to {fmt(to)}</dd></div>}
       </dl>
       <p className="a-go"><a className="btn btn-main" href={p.u}>Read the article</a></p>
@@ -416,11 +424,11 @@ function RouteCard({ r, close }: { r: Route; close: () => void }) {
   );
 }
 /** The same map as a list, for reading rather than looking. */
-function Now({ year, states, polities, spots, routes, names, pick, pickSpot, pickRoute }: { year: number; states: Extent[]; polities: Record<string, PolityInfo>; spots: Spot[]; routes: Route[]; names: Record<Layer, string>; pick: (id: string) => void; pickSpot: (s: Spot) => void; pickRoute: (id: string) => void }) {
+function Now({ year, states, shownAs, polities, spots, routes, names, pick, pickSpot, pickRoute }: { year: number; states: Extent[]; shownAs: Record<string, string>; polities: Record<string, PolityInfo>; spots: Spot[]; routes: Route[]; names: Record<Layer, string>; pick: (id: string) => void; pickSpot: (s: Spot) => void; pickRoute: (id: string) => void }) {
   return (
     <div className="a-now">
       <h2>On the map in {fmt(year)}</h2>
-      {states.length > 0 ? <ul className="a-states">{states.map((x) => <li key={x.e}><button type="button" onClick={() => pick(x.e)}><i style={{ background: polities[x.e].c }} /><span>{x.k === 'contested' ? x.n : polities[x.e].t.replace(/^The /, '')}</span><small>{EXTENT_KINDS[x.k].label.replace(' extent', '')}</small></button></li>)}</ul>
+      {states.length > 0 ? <ul className="a-states">{states.map((x) => <li key={x.e}><button type="button" onClick={() => pick(x.e)}><i style={{ background: polities[x.e].c }} /><span>{shownAs[x.e] ?? polities[x.e].t.replace(/^The /, '')}</span><small>{EXTENT_KINDS[x.k].label.replace(' extent', '')}</small></button></li>)}</ul>
         : <p>No state is drawn for this year. {year < -600 ? 'Nobody has left us the name of a kingdom this early that can be placed on a map.' : ''}</p>}
       {routes.length > 0 && <details><summary>{names.routes} ({routes.length})</summary><ul>{routes.map((r) => <li key={r.id}><button type="button" onClick={() => pickRoute(r.id)}>{r.t}</button></li>)}</ul></details>}
       {POINT_LAYERS.map((l) => { const list = spots.filter((s) => s.l === l); return list.length ? <details key={l} open={l === 'events'}><summary>{names[l]} ({list.length})</summary><ul>{list.map((s) => <li key={s.id}><button type="button" onClick={() => pickSpot(s)}>{s.t}</button></li>)}</ul></details> : null; })}

@@ -32,7 +32,7 @@
     ring: [[80.4,7.5],[80.7,7.9],[81.2,7.7],[81.3,7.0],[80.9,6.6],[80.5,6.8]] }
 - { entry: travancore, name: Travancore, from: 1729, to: 1947, as: subordinate, note: "Expanded north under Marthanda Varma. A British protected state from 1795.",
     ring: [[77.55,8.1],[77.4,8.9],[77.3,9.6],[77.0,10.1],[76.5,10.0],[76.35,9.6],[76.6,8.9],[77.0,8.3]] }
-- { entry: muziris, name: Calicut, from: 1200, to: 1766, as: core, note: "The Zamorins' port kingdom on the Malabar coast.",
+- { entry: kerala, name: Calicut, from: 1200, to: 1766, as: core, note: "The Zamorins' port kingdom on the Malabar coast.",
     ring: [[75.6,11.6],[76.1,11.5],[76.5,10.9],[76.2,10.5],[75.9,10.7]] }
 - { entry: jats-rohillas, name: Rohillas, from: 1721, to: 1774, as: core, note: "Afghan-led states in the upper Ganga plain.",
     ring: [[78.4,29.3],[79.3,29.1],[80.2,28.4],[79.7,27.8],[78.8,28.1]] }

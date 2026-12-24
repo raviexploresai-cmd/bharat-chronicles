@@ -11,6 +11,13 @@ const { locale } = Astro.props;
 const description = 'An interactive historical atlas of the Indian subcontinent. Move through time to see states, capitals, cities, battles, trade routes and inscriptions, with the certainty of every outline marked.';
 ---
 <Base locale={locale} title="Historical atlas: the time machine of the Indian subcontinent" description={description} section="atlas" data={crumbs([['Atlas', '/atlas/']], locale)}>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href="/atlas/relief-1200.webp" media="(max-width: 699px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/atlas/relief-2600.webp" media="(min-width: 700px)" fetchpriority="high" />
+    <link rel="preload" as="fetch" href="/atlas/base.json" crossorigin="anonymous" />
+    <link rel="preload" as="fetch" href="/atlas/extents.json" crossorigin="anonymous" />
+    <link rel="preload" as="fetch" href={`${LOCALES[locale].prefix ? `/${LOCALES[locale].prefix}` : ''}/data/atlas.json`} crossorigin="anonymous" />
+  </Fragment>
   <h1 class="sr">Historical atlas: the time machine of the Indian subcontinent</h1>
   <div class="atlas-shell"><Atlas client:only="react" base={LOCALES[locale].prefix ? `/${LOCALES[locale].prefix}` : ''} layers={LAYERS} mapsHref={link(locale, '/about/maps/')} /></div>
   <section class="wrap a-below" aria-labelledby="moments">

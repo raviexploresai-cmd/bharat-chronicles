@@ -1,4 +1,9 @@
 /* Colour, type and space. docs/DESIGN_SYSTEM.md explains every decision here. */
+/* System fonts stretched to the measure of the real ones, so that nothing jumps when those arrive. */
+@font-face { font-family: 'Eczar Stand-in'; src: local('Times New Roman Bold'), local('Liberation Serif Bold'), local('Noto Serif Bold'); size-adjust: 107.6%; ascent-override: 105.9%; descent-override: 58.5%; line-gap-override: 0%; font-weight: 400 800; }
+@font-face { font-family: 'Tiro Stand-in'; src: local('Times New Roman'), local('Liberation Serif'), local('Noto Serif'); size-adjust: 110.6%; ascent-override: 68.7%; descent-override: 22.6%; line-gap-override: 0%; }
+@font-face { font-family: 'Anek Stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 92.8%; ascent-override: 96.9%; descent-override: 21.6%; line-gap-override: 0%; font-weight: 100 800; }
+
 :root {
   color-scheme: light;
   --paper: #f7f3e9;
@@ -30,9 +35,9 @@
   --map-river: #7d9bb0;
   --map-text: #2b2833;
 
-  --display: 'Eczar Variable', 'Eczar', Georgia, serif;
-  --text: 'Tiro Devanagari Sanskrit', 'Tiro Devanagari Hindi', Georgia, serif;
-  --ui: 'Anek Latin Variable', 'Anek Latin', 'Segoe UI', system-ui, sans-serif;
+  --display: 'Eczar Variable', 'Eczar', 'Eczar Stand-in', Georgia, serif;
+  --text: 'Tiro Devanagari Sanskrit', 'Tiro Devanagari Hindi', 'Tiro Stand-in', Georgia, serif;
+  --ui: 'Anek Latin Variable', 'Anek Latin', 'Anek Stand-in', system-ui, sans-serif;
   --brahmi: 'Noto Sans Brahmi', sans-serif;
 
   --s0: 0.8125rem;

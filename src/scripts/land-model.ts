@@ -34,7 +34,7 @@ function paint(field: ReturnType<typeof heights>, base: Base, relief: HTMLImageE
   g.fill(new Path2D(base.lakes));
   for (const r of base.rivers) { g.lineWidth = r.r === 1 ? 1.7 : r.r === 2 ? 1.1 : 0.7; g.stroke(new Path2D(r.d)); }
   g.restore();
-  g.globalAlpha = 0.75; g.drawImage(relief, 0, 0, c.width, c.height);
+  g.globalAlpha = 0.75; g.globalCompositeOperation = 'multiply'; g.drawImage(relief, 0, 0, c.width, c.height); g.globalCompositeOperation = 'source-over';
   const t = new CanvasTexture(c); t.colorSpace = SRGBColorSpace; t.anisotropy = 8;
   return t;
 }
@@ -66,7 +66,7 @@ function high(f: ReturnType<typeof heights>, u: number, v: number) {
 export async function start(stage: HTMLElement) {
   const data = JSON.parse(document.getElementById('land-data')!.textContent!) as LandData;
   const small = innerWidth < 900 || (navigator.hardwareConcurrency ?? 8) < 4, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const [hi, relief, base] = await Promise.all([picture('/atlas/height-640.png'), picture('/atlas/relief-1300.webp'), fetch('/atlas/base.json').then((r) => r.json() as Promise<Base>)]);
+  const [hi, relief, base] = await Promise.all([picture('/atlas/height-640.png'), picture('/atlas/relief-1200.webp'), fetch('/atlas/base.json').then((r) => r.json() as Promise<Base>)]);
   const field = heights(hi), renderer = new WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' });
   renderer.setPixelRatio(Math.min(devicePixelRatio, small ? 1.5 : 2));
   const scene = new Scene(), camera = new PerspectiveCamera(34, 1, 5, 4000);

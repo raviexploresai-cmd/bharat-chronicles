@@ -2,7 +2,7 @@
  * Browser tests against dist/ (build first). `node tests/e2e/run.mjs` checks a sample of pages and every tool;
  * `--all` opens every page of the site as well. Uses CHROME, or Playwright's own Chromium.
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { AxeBuilder } from '@axe-core/playwright';
 import { chromium } from 'playwright';
 import { serve } from './server.mjs';

@@ -111,4 +111,4 @@ export function atlasData(lib: Library, locale: Locale): AtlasData {
 /** One word for each age, for narrow places. */
 export const AGE_SHORT: Record<string, string> = { 'stone-age': 'Stone', 'first-farmers': 'Farmers', 'indus-age': 'Indus', 'vedic-iron-age': 'Vedic', 'magadha-maurya': 'Maurya', 'kushan-satavahana': 'Kushan', 'gupta-age': 'Gupta', 'regional-kingdoms': 'Kingdoms', 'sultanates-vijayanagara': 'Sultanates', 'mughal-age': 'Mughal', 'company-age': 'Company', 'raj-freedom': 'Raj', epilogue: '' };
 /** Entries that are not states but have an outline in the atlas. */
-const DRAWN = new Set(['hathigumpha', 'kalinga-war', 'muziris', 'nadir-shah-delhi']);
+const DRAWN = new Set(['hathigumpha', 'kalinga-war', 'kerala', 'nadir-shah-delhi']);
