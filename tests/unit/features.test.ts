@@ -25,6 +25,7 @@ describe('the text format', () => {
     expect(fit('The Marathas', 'He fought ')).toBe('the Marathas'); expect(fit('The Palas', '')).toBe('The Palas'); expect(fit('The Palas', 'It fell [@sen-1999]. ')).toBe('The Palas'); expect(fit('Hampi', 'at ')).toBe('Hampi');
   });
   it('takes words for a link inside a table', () => expect(render('| A |\n|---|\n| the [[cholas\\|kings]] |', hooks).html).toContain('<td>the <a>kings</a></td>'));
+  it('names the rows of a table whose first column has no heading', () => { expect(render('| | Then |\n|---|---|\n| Seats | 4 |', hooks).html).toContain('<th scope="row">Seats</th>'); expect(render('| Year | What |\n|---|---|\n| 8 | War |', hooks).html).not.toContain('scope'); });
   it('reads page numbers in citations', () => expect(parseCite('singh-2008, 12–14; @thapar-2005')).toEqual([{ id: 'singh-2008', at: '12–14' }, { id: 'thapar-2005' }]));
 });
 

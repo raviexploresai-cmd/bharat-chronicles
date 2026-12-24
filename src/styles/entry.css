@@ -87,7 +87,7 @@
 .prose .table-scroll { overflow-x: auto; margin: 1.6rem 0; }
 .prose table { font: 400 1rem/1.45 var(--ui); min-width: 100%; }
 .prose th, .prose td { text-align: left; padding: 0.55rem 1rem 0.55rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-.prose th { font-weight: 650; border-color: var(--line-2); }
+.prose th { font-weight: 650; border-color: var(--line-2); } .prose tbody th { font-weight: inherit; border-color: var(--line); }
 .prose .k { text-decoration-color: var(--link-line); }
 .cite { font: 600 0.72rem/0 var(--ui); vertical-align: 0.45em; margin-left: 0.12em; white-space: nowrap; }
 .cite a { text-decoration: none; padding: 0.35em 0.16em; }

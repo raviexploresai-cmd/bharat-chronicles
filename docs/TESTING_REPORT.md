@@ -7,20 +7,20 @@
 | Test | Result |
 | --- | --- |
 | Data check (`npm run check:data`) | 558 entries, 2,341 relationships, 673 sources, 515 pictures: no problems |
-| Unit tests (`npm test`) | 43 of 43 passed |
+| Unit tests (`npm test`) | 44 of 44 passed |
 | TypeScript (`npm run check:types`) | 96 files, 0 errors, 0 warnings |
 | Production build (`npm run build`) | Succeeds: 598 pages, 3,223 files, 158.3 MB, largest file 1.2 MB |
 | Browser tests (`npm run test:e2e -- --all`) | 35 of 35 passed |
 
 ## What the unit tests cover
 
-Dates in order and without a year 0. Unique titles. Summaries of a sensible length. A source for every published entry. Coordinates inside the area covered. Entries inside the age they are filed under. Relationships that point to real entries, do not repeat and have an inverse. No entry without a relationship. Free licences only, each picture with a source page and a description. Plausible ISBNs. The wording of years. Titles that fit into the sentence they stand in, and words for a link inside a table. Main facts that keep to one fact each. Atlas outlines with sound years, shapes and colours, and capitals inside their states. The names in the key of a map inside an article. The data behind the comparison, families, road to 1947, activities, relief model and web of connections.
+Dates in order and without a year 0. Unique titles. Summaries of a sensible length. A source for every published entry. Coordinates inside the area covered. Entries inside the age they are filed under. Relationships that point to real entries, do not repeat and have an inverse. No entry without a relationship. Free licences only, each picture with a source page and a description. Plausible ISBNs. The wording of years. Titles that fit into the sentence they stand in, words for a link inside a table, and rows that say what they are about. Main facts that keep to one fact each. Atlas outlines with sound years, shapes and colours, and capitals inside their states. The names in the key of a map inside an article. The data behind the comparison, families, road to 1947, activities, relief model and web of connections.
 
 ## What the browser tests cover
 
 | Area | Checked | Result |
 | --- | --- | --- |
-| Every built page, read as text | 598 pages, 60,645 links and their anchors, 4,481 pictures and their sizes and descriptions, doubled words, leftover marks of the text format, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
+| Every built page, read as text | 598 pages, 60,646 links and their anchors, 4,481 pictures and their sizes and descriptions, doubled words, leftover marks of the text format, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
 | Every page, in the browser | 597 pages at 390 px: console errors, script errors, pages wider than the window | None |
 | Sample of 41 pages | At 390, 820 and 1440 px, light and dark: errors, failed or outside requests, broken pictures, text running off the edge | None |
 | Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, all 13 ages, the ten extended subjects and the ten extended biographies, 1280 px light and 390 px dark | No violations |
@@ -64,6 +64,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - The redirects, the "not found" page and the security headers work as intended.
 - After the 13 ages were extended the same day: 314 files were compared again, among them every age, person, place and state, and all were identical. 12 of 12 browser checks passed, and all 13 ages opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - After the ten large subjects were extended the same day: 338 files were compared, and all were identical. 12 of 12 browser checks passed, and the ten pages opened at 390 and 1440 px without an error, a missing picture or text off the edge. A first round, begun seconds after the build had finished, still met a mixture of old and new files. Half a minute later it did not.
+- After the ten biographies were extended the same day: 756 files were compared, among them every page of the site and the new pictures, and all were identical. 12 of 12 browser checks passed, and the ten pages opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -75,6 +76,9 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Age (Stone Age), after the extension | 99 | 100 | 100 | 100 | 2.0 s |
 | State (Mughal Empire), after the extension | 100 | 100 | 100 | 100 | 1.1 s |
 | Culture (Indus civilisation), after the extension | 100 | 100 | 100 | 100 | 1.1 s |
+| Person (Ashoka), after the extension | 99 | 100 | 100 | 100 | 1.7 s |
+| Person (Gandhi), after the extension | 100 | 100 | 100 | 100 | 1.6 s |
+| Person (Tagore), after the extension | 100 | 100 | 100 | 100 | 1.3 s |
 
 ## Outside links
 

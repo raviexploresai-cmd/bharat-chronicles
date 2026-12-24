@@ -68,7 +68,14 @@ export function render(src: string, hooks: RenderHooks): { html: string; heading
   md.renderer.rules.table_open = () => '<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>';
   md.renderer.rules.table_close = () => '</table></div>';
   // citations follow the punctuation, without a space: “… of Kalinga.¹”
-  return { html: md.render(src.replace(/\s+(\[@[^\]]+\])([.,;:?!]?)/g, '$2$1')), headings };
+  const tokens = md.parse(src.replace(/\s+(\[@[^\]]+\])([.,;:?!]?)/g, '$2$1'), {});
+  // Where the first column has no heading, the first cell of a row is the name of the row.
+  let unnamed = false;
+  tokens.forEach((t, i) => {
+    if (t.type === 'table_open') unnamed = tokens[i + 4].content === '';   // table, thead, tr, th, its text
+    if (unnamed && t.type === 'tr_open' && tokens[i + 1].type === 'td_open') { tokens[i + 1].tag = tokens[i + 3].tag = 'th'; tokens[i + 1].attrSet('scope', 'row'); }
+  });
+  return { html: md.renderer.render(tokens, md.options, {}), headings };
 }
 
 export function parseCite(s: string): { id: string; at?: string }[] {

@@ -41,7 +41,7 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 97 sources were added. Among them are discourses of the Pali Canon in translation, Jacobi's *Jaina Sutras* (1884), Akbar's sayings in the *Ain-i Akbari*, the letters of Tagore and Gandhi, Ambedkar's *Waiting for a Visa* and the texts of the Communal Award and the Poona Pact, Nehru's attack on himself of 1937, and Jinnah's speech of 11 August 1947.
 - 23 pictures were added, among them the relief from Kanaganahalli with Ashoka's name, two pages of the *Akbarnama*, a page of Tagore's manuscripts, and the leaflet that called people to Mahad in 1927.
 - The title of an entry now fits into the sentence that links to it. "The The Chola Empire" and slips like it stood on 56 pages. The test that reads every page now looks for doubled words and for marks of the text format that were never turned into HTML; it found two of those as well.
-- Links inside a table can have words of their own.
+- Links inside a table can have words of their own. In a table whose first column has no heading, screen readers now hear the first cell as the name of the row.
 
 ## Corrections
 
