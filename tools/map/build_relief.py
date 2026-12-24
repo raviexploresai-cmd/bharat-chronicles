@@ -1,8 +1,8 @@
 """Render the shaded-relief base from open elevation tiles.
 
 usage: python build_relief.py <dir of terrarium z7 tiles> <output dir>
-Output is luminance+alpha WebP: black shadow and white light over transparent, so the page's own
-land and sea colours show through and one file serves both light and dark themes.
+Output is an opaque grey WebP that the page multiplies over its own land and sea colours, so one file
+serves both light and dark themes. height-640.png holds the heights for the 3D model.
 """
 import glob, math, os, sys
 import numpy as np
@@ -51,8 +51,9 @@ use_light = (~sea) & (lite > dark)
 L = np.where(use_light, 255, 0).astype(np.uint8)
 A = np.where(use_light, np.clip(lite - tone * .5, 0, 1), a_dark)
 im = Image.fromarray(np.dstack([L, (A * 255).astype(np.uint8)]), 'LA').convert('RGBA')
-im.save(f'{out}/relief-2600.webp', quality=30, alpha_quality=12, method=6)
-im.resize((1300, round(1300 * PH / PW)), Image.LANCZOS).save(f'{out}/relief-1300.webp', quality=30, alpha_quality=25, method=6)
+flat = Image.new('RGBA', im.size, 'white'); flat.alpha_composite(im.convert('RGBA')); flat = flat.convert('L').convert('RGB')
+flat.save(f'{out}/relief-2600.webp', quality=45, method=6)
+flat.resize((1200, round(1200 * PH / PW)), Image.LANCZOS).save(f'{out}/relief-1200.webp', quality=60, method=6)
 # height field for the 3D view: square-root encoded, sea level = 40
 hs = 640
 hz = np.asarray(Image.fromarray(gaussian_filter(z, 2.0)).resize((hs, round(hs * PH / PW)), Image.BILINEAR))

@@ -1,0 +1,54 @@
+# Content backlog
+
+In order of importance. "Planned" means that nothing about it is on the site as an article yet.
+
+## 1. Review
+
+- [ ] Have a specialist read each of the 13 ages, and the nine open questions.
+- [ ] Compare the 138 statements marked "disputed" with recent literature.
+- [ ] Add page numbers to notes as sources are read again.
+- [ ] Have the articles on religious traditions and communities read by people who belong to them.
+
+## 2. Depth for the main subjects
+
+Articles have about 200 words on average. These deserve 800 to 1,500 words, with sub-headings and more pictures:
+
+- [ ] The 13 ages
+- [ ] The Indus civilisation, the Mauryas, the Guptas, the Cholas, Vijayanagara, the Delhi Sultanate, the Mughals, the Marathas, the East India Company, the Raj
+- [ ] Ashoka, the Buddha, Mahavira, Akbar, Shivaji, Ambedkar, Gandhi, Nehru, Jinnah, Tagore
+- [ ] The Revolt of 1857, the Bengal famine of 1943, Partition
+
+## 3. Gaps in coverage
+
+- [ ] **People.** 110 biographies lean towards rulers and leaders. Planned: more women, artisans, Dalit and Adivasi leaders, merchants, nuns and monks, singers and dancers.
+- [ ] **Regions.** The north-east, Nepal, Bhutan, Balochistan, the Andamans, Lakshadweep and the Maldives are thin. Goa, Coorg and Tulunadu have no regional history.
+- [ ] **Religion and communities.** 14 entries, one for each large tradition. Planned: the Buddhist schools, the Sikh Gurus after Nanak, pilgrimages, local deities and village shrines, Adivasi religion.
+- [ ] **Everyday life.** 9 entries: caste, clothing, festivals, food, games, languages and scripts, music and dance, population, women. Planned: houses, childhood and schooling, marriage, markets, travel, illness, death.
+- [ ] **Science.** Planned: water works, shipbuilding, veterinary knowledge, printing, colonial science and its Indian workers.
+- [ ] **Labour and migration.** Planned: indenture, lascars, tea gardens, mills, railways as work, slavery in the Indian Ocean.
+- [ ] **Entity types without an entry:** `garden`, `historical-location`, `physician` and `settlement` are still empty. Their subjects are filed under neighbouring types for now.
+
+## 4. Maps
+
+- [ ] Princely states as separate outlines for 1858 to 1947
+- [ ] Old river courses for Bengal, Sindh and the Ghaggar-Hakra
+- [ ] Railways by decade, famine districts, the Radcliffe line as announced
+- [ ] More battle and march routes
+
+## 5. Collections
+
+- [ ] More objects from museums in South Asia. Most object records come from the Metropolitan Museum (125) and the Smithsonian (13), because those museums release data and pictures freely. This shapes what the site shows and should be balanced.
+- [ ] Historic audio and film, if any can be found under an open licence
+- [ ] 3D scans of objects. The first edition has none. Its only 3D work is the relief model of the land.
+
+## 6. Languages
+
+- [ ] Hindi, starting with the ages, the menus and the 50 most-linked entries
+- [ ] Then Tamil, Bengali, Urdu, Marathi, Telugu
+
+## 7. Tools
+
+- [ ] Battle plans that can be stepped through
+- [ ] Cut-away drawings of monuments
+- [ ] Lesson sheets for teachers, made from the existing entries
+- [ ] A printable version of the timeline

@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "astro dev",
     "images": "node scripts/images.mjs",
+    "docs": "node scripts/docs.mjs",
     "check:data": "node scripts/validate.mjs",
     "check:types": "astro check",
     "build": "node scripts/validate.mjs && astro build && node scripts/postbuild.mjs",

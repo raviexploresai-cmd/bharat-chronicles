@@ -1,0 +1,84 @@
+# Testing report
+
+*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare will use.*
+
+## Summary
+
+| Test | Result |
+| --- | --- |
+| Data check (`npm run check:data`) | 558 entries, 2,334 relationships, 480 sources, 482 pictures: no problems |
+| Unit tests (`npm test`) | 39 of 39 passed |
+| TypeScript (`npm run check:types`) | 96 files, 0 errors, 0 warnings |
+| Production build (`npm run build`) | Succeeds: 598 pages, 3,110 files, 149.0 MB, largest file 1.2 MB |
+| Browser tests (`npm run test:e2e -- --all`) | 35 of 35 passed |
+
+## What the unit tests cover
+
+Dates in order and without a year 0. Unique titles. Summaries of a sensible length. A source for every published entry. Coordinates inside the area covered. Entries inside the age they are filed under. Relationships that point to real entries, do not repeat and have an inverse. No entry without a relationship. Free licences only, each picture with a source page and a description. Plausible ISBNs. The wording of years. Atlas outlines with sound years, shapes and colours, and capitals inside their states. The data behind the comparison, families, road to 1947, activities, relief model and web of connections.
+
+## What the browser tests cover
+
+| Area | Checked | Result |
+| --- | --- | --- |
+| Every built page, read as text | 598 pages, 58,630 links and their anchors, 4,367 pictures and their sizes and descriptions, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
+| Every page, in the browser | 597 pages at 390 px: console errors, script errors, pages wider than the window | None |
+| Sample of 41 pages | At 390, 820 and 1440 px, light and dark: errors, failed or outside requests, broken pictures, text running off the edge | None |
+| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, 1280 px light and 390 px dark | No violations |
+| Navigation | Phone menu, Escape, skip link, focus ring, theme remembered, 404 page, redirects | Pass |
+| Search | Finds, filters, opens, and says when nothing matches | Pass |
+| Filters | Objects 87 → 16 by material, places 89 → 1 by faith, people 110 → 6 by age; text filter; clear; address keeps the filter | Pass |
+| Articles | Notes lead to sources, map, related entries, picture viewer with zoom, caption and return of focus | Pass |
+| Atlas | Keyboard on the slider, opening a state from its address, layers, phone layout | Pass |
+| Relief model | Draws, shows labels, turns to the view being read | Pass |
+| Timeline | 129 main events, 509 entries at full detail, a mark opens its entry | Pass |
+| Connections, comparison, family charts, road to 1947 | List and network, path between two entries, swap, card and line of descent, tracks | Pass |
+| Six activities | Played to the end or to a right and a wrong answer | Pass |
+| Without JavaScript | Nine pages, tools included, still give readable text | Pass |
+| Security headers | Present | Pass |
+
+## Speed
+
+Lighthouse 13.9.1, Chrome 159, one run per page, on the build machine. "Phone" is Lighthouse's simulated mid-range phone on slow 4G. Results on the live site will differ a little.
+
+| Page | Device | Performance | Accessibility | Best practices | SEO | Largest paint | Blocking | Layout shift |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Front page | Phone | 100 | 100 | 100 | 100 | 1.2 s | 0 ms | 0 |
+| Article (Ashoka) | Phone | 95 | 100 | 100 | 100 | 2.6 s | 0 ms | 0.088 |
+| Atlas | Phone | 91 | 100 | 100 | 100 | 3.5 s | 0 ms | 0 |
+| Age (Mughal) | Phone | 99 | 100 | 100 | 100 | 2.3 s | 0 ms | 0 |
+| Objects | Phone | 98 | 100 | 100 | 100 | 2.4 s | 0 ms | 0 |
+| Timeline | Phone | 100 | 100 | 100 | 100 | 1.1 s | 0 ms | 0.038 |
+| Front page | Desktop | 100 | 100 | 100 | 100 | 0.3 s | 0 ms | 0 |
+| Article (Ashoka) | Desktop | 100 | 100 | 100 | 100 | 0.6 s | 0 ms | 0.001 |
+| Atlas | Desktop | 99 | 100 | 100 | 100 | 1.0 s | 0 ms | 0.001 |
+
+**The relief model scored 70 for performance on the phone setting.** The machine has no graphics chip, so the processor drew every frame, which blocks the page for seconds. A phone or computer with a graphics chip will do better, but that has not been measured.
+
+## Outside links
+
+- All **344** Wikimedia Commons file pages exist (asked of Commons' own interface).
+- A sample of **13** other links was opened and led to the right page: the Metropolitan Museum, the National Museum of Asian Art, UNESCO, legislation.gov.uk, nobelprize.org, accesstoinsight.org, franpritchett.com, constitutionofindia.net, indianculture.gov.in, the National Gallery of Australia, the Free Art License, AWS open data and one DOI.
+- **Not opened again on this day:** the other 124 Metropolitan Museum and 47 UNESCO pages, most DOIs (the service limited requests), and the Gokhale Institute's page, which shows a check for robots. Their records were confirmed when they were added.
+
+## Looked at by eye
+
+The front page, atlas, relief model, timeline, connections, comparison, families, road to 1947, all six activities, search, lists, and examples of every kind of article, on a wide screen and a phone, light and dark. All 482 pictures were compared with their descriptions; 26 descriptions were wrong and were rewritten.
+
+## Not tested
+
+- Firefox and Safari. Only Chrome was available.
+- Real phones and tablets. Their sizes were simulated.
+- Screen readers. The automatic checks and the keyboard were used instead.
+- The live site, because it is not live yet.
+- Whether each statement in the articles is right. See [HISTORICAL_RESEARCH_STANDARDS](HISTORICAL_RESEARCH_STANDARDS.md).
+
+## Run the tests again
+
+```bash
+npm run check:data && npm test && npm run check:types
+npm run build
+npm run test:e2e -- --all            # everything, about three minutes
+npm run test:e2e -- "--only=atlas"   # one part
+```
+
+The browser tests use Chrome at `/usr/bin/google-chrome`, the program named in the variable `CHROME`, or Playwright's own browser after `npx playwright install chromium`.

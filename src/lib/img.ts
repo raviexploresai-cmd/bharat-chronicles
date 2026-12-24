@@ -15,7 +15,7 @@ export function img(a: Asset, o: ImgOptions): string {
 /** "Bernard Gagnon, 17 January 2006 · CC BY-SA 3.0" */
 export function creditLine(a: Asset): string {
   const who = a.collection && a.verification === 'museum-record' ? [a.collection, a.accession].filter(Boolean).join(', ') : [a.creator === 'Unknown' ? '' : a.creator, a.collection].filter(Boolean).join('; ');
-  return `${who ? `${esc(who)} · ` : ''}<a href="${a.licenceUrl}" rel="license noopener">${esc(a.licence)}</a> · <a href="${esc(a.source)}" rel="noopener">source</a>`;
+  return `<span data-pagefind-ignore>${who ? `${esc(who)} · ` : ''}<a href="${a.licenceUrl}" rel="license noopener">${esc(a.licence)}</a> · <a href="${esc(a.source)}" rel="noopener">source</a></span>`;
 }
 
 /** A figure that opens in the viewer. Shared by Markdown articles and page templates. */

@@ -23,7 +23,7 @@ export function renderEntry(lib: Library, e: Entry, locale: Locale) {
     const text = esc(words ?? t.title);
     return live(t) ? `<a class="k" href="${link(locale, t.path)}" data-k="${id}">${text}</a>` : text;
   };
-  const citeHtml = (list: { id: string; at?: string }[]) => `<sup class="cite">${list.map((c) => {
+  const citeHtml = (list: { id: string; at?: string }[]) => `<sup class="cite" data-pagefind-ignore>${list.map((c) => {
     const r = cite(c.id, c.at);
     return `<a href="#ref-${r.n}" aria-label="Source ${r.n}">${r.n}${c.at ? `<span class="cite-at">, ${esc(c.at)}</span>` : ''}</a>`;
   }).join('<span aria-hidden="true"> </span>')}</sup>`;
