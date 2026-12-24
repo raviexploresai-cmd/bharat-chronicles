@@ -31,7 +31,7 @@ weight: 3
 
 Ganapati had no son. In inscriptions his daughter is addressed with the masculine titles of a king, and in sculpture she rides a lion with sword and shield.
 
-Not everyone accepted it. Nobles rebelled, and the [[yadavas]] of Devagiri marched to Warangal. She drove them back, by one account as far as their own capital. In the south the chief Ambadeva broke away, and it was in fighting him that she seems to have lost her life, probably in her seventies.
+Not everyone accepted it. Nobles rebelled, and the [[yadavas|Yadavas]] of Devagiri marched to Warangal. She drove them back, by one account as far as their own capital. In the south the chief Ambadeva broke away, and it was in fighting him that she seems to have lost her life, probably in her seventies.
 
 Like her father she raised men of humble origin, whose loyalty was to her and not to their ancestry [@talbot-2001]. She completed the great walls of Warangal.
 

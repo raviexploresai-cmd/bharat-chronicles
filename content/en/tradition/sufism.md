@@ -11,7 +11,8 @@ hero: moinuddin-chishti
 images: [dervishes, rukn-e-alam, salim-chishti, holy-men]
 facts:
   Orders: "Chishti, Suhrawardi, Qadiri, Naqshbandi, Firdausi, Shattari"
-  Great shrines: "Ajmer, Delhi, Pakpattan, Multan, Sehwan, Gulbarga, Srinagar; First book in Persian on the subject=Kashf al-Mahjub by Hujwiri, Lahore, 11th century"
+  Great shrines: "Ajmer, Delhi, Pakpattan, Multan, Sehwan, Gulbarga, Srinagar"
+  First book in Persian on the subject: "Kashf al-Mahjub by Hujwiri, Lahore, 11th century"
 rel:
   part-of: [islam-in-south-asia]
   see: [nizamuddin-auliya, amir-khusrau, bhakti, guru-nanak, dara-shukoh, multan-thatta, akbar, music-dance]

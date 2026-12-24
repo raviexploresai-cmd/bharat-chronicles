@@ -10,7 +10,8 @@ summary: A press meant for Ethiopia landed at Goa by accident. It took two and a
 hero: serampore
 images: [writers-building]
 facts:
-  First press: "Goa, 1556; First book in an Indian language=Tamil, Quilon, 1578"
+  First press: "Goa, 1556"
+  First book in an Indian language: "Tamil, Quilon, 1578"
   First newspaper: "Hicky's Bengal Gazette, Calcutta, 1780"
   Vernacular Press Act: "1878"
 rel:

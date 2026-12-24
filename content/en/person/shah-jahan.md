@@ -11,7 +11,8 @@ summary: "The builder of the Taj Mahal and of Old Delhi, whose last eight years 
 hero: shah-jahan-terrace
 images: [shah-jahan-horse, shah-jahan-dara, elephant-fight, shamsa]
 facts:
-  Wife: "Mumtaz Mahal, died 1631; Children who fought for the throne=Dara, Shuja, Aurangzeb, Murad"
+  Wife: "Mumtaz Mahal, died 1631"
+  Children who fought for the throne: "Dara, Shuja, Aurangzeb, Murad"
   City: "Shahjahanabad, 1639–48"
 rel:
   ruled: [mughal-empire]

@@ -62,4 +62,4 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Regional histories | 27 |
 | Open questions | 9 |
 
-[CONTENT_INDEX](CONTENT_INDEX.md) names them all. The 13 ages are full articles of about 950 to 1,300 words, and ten large subjects, from the Indus civilisation to the Raj, have 1,150 to 1,450. Most others have 100 to 300: enough to place a subject and lead on, not enough to exhaust it. [CONTENT_BACKLOG](CONTENT_BACKLOG.md) sets out what comes next.
+[CONTENT_INDEX](CONTENT_INDEX.md) names them all. The 13 ages are full articles of about 950 to 1,300 words, ten large subjects, from the Indus civilisation to the Raj, have 1,150 to 1,450, and ten biographies, from Ashoka to Ambedkar, 1,080 to 1,480. Most others have 100 to 300: enough to place a subject and lead on, not enough to exhaust it. [CONTENT_BACKLOG](CONTENT_BACKLOG.md) sets out what comes next.

@@ -28,4 +28,4 @@ Alivardi Khan (1740–56) seized power and spent a decade fighting off [[maratha
 
 His grandson Siraj ud-Daula, about twenty-three years old, quarrelled with the English over their forts and their abuse of trading passes. He took Calcutta in June 1756. The deaths of prisoners in the "Black Hole" were later used to justify what followed, though the number was exaggerated. The bankers and the general Mir Jafar plotted with [[robert-clive]], and [[plassey]] was the result.
 
-Mir Qasim, installed in 1760, tried to rebuild an independent state. His defeat at [[buxar]] ended the experiment.
+Mir Qasim, installed in 1760, tried to rebuild an independent state. His defeat at [[buxar|Buxar]] ended the experiment.

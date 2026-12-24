@@ -28,7 +28,7 @@ Smallpox took his left eye in childhood. God had wanted him to look upon all rel
 
 A French visitor, Victor Jacquemont, found his conversation "a nightmare": a hundred thousand questions about India, Europe, Bonaparte, hell, paradise, God and the devil. He looked like a mouse, others wrote, and became a hero as soon as he sat on a horse.
 
-He ruled as a [[sikhism|Sikh]] and as king of everyone. The [[golden-temple]] got its marble and gilded copper from him. He gave to mosques and to the Vishvanath temple, forbade the killing of cows, and did not, as far as is known, sentence anyone to death in cold blood.
+He ruled as a [[sikhism|Sikh]] and as king of everyone. The [[golden-temple|Golden Temple]] got its marble and gilded copper from him. He gave to mosques and to the Vishvanath temple, forbade the killing of cows, and did not, as far as is known, sentence anyone to death in cold blood.
 
 The guns taken in his campaigns were studied and copied in Lahore. Allard drilled his cavalry and Court his artillery. He saw what the British were. Shown a map with their lands in red, he is said to have remarked, "It will all be red."
 

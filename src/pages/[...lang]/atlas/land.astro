@@ -5,7 +5,7 @@ import '../../../styles/land.css';
 import { labels, views } from '../../../lib/land.ts';
 import { sourceLine } from '../../../lib/article.ts';
 import { esc } from '../../../lib/img.ts';
-import { render } from '../../../lib/markdown.ts';
+import { fit, render } from '../../../lib/markdown.ts';
 import { get, library } from '../../../lib/library.ts';
 import { link, perLocale } from '../../../lib/routes.ts';
 import { crumbs } from '../../../lib/present.ts';
@@ -13,7 +13,7 @@ export const getStaticPaths = perLocale;
 const { locale } = Astro.props;
 const lib = library(locale), refs = new Map<string, number>();
 const html = (s: string) => render(s, {
-  link: (id, words) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  link: (id, words, before) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? fit(get(lib, id).title, before))}</a>`,
   cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/land.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
   figure: () => '', map: () => '',
 }).html;

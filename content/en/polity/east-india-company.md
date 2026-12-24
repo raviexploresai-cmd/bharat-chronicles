@@ -107,7 +107,7 @@ Its government in Bengal had the answer. From 1773 it alone could buy the opium 
 
 Twenty-four directors, elected by the shareholders, met in Leadenhall Street and wrote letters. It could take more than a year to get an answer. Appointments in India were in their gift, and went to nephews. Charles Lamb kept their books. James Mill wrote a famous history of India without having seen the country, and was given a post in the London office on the strength of it. His son John Stuart Mill drafted dispatches there for thirty-five years.
 
-In India a few hundred covenanted civil servants ruled through thousands of Indian clerks. Around 1790 Lord Cornwallis closed the higher posts to Indians on principle. The Company taxed land in cash and sold it if the tax was late; see [[permanent-settlement]]. It had "Hindu" and "Muslim" law written down with the help of pandits and maulvis, and so made both more rigid than they had been [@cohn-1996]. It measured the country in the [[survey-of-india|Great Trigonometrical Survey]].
+In India a few hundred covenanted civil servants ruled through thousands of Indian clerks. Around 1790 Lord Cornwallis closed the higher posts to Indians on principle. The Company taxed land in cash and sold it if the tax was late; see [[permanent-settlement|the Permanent Settlement]]. It had "Hindu" and "Muslim" law written down with the help of pandits and maulvis, and so made both more rigid than they had been [@cohn-1996]. It measured the country in the [[survey-of-india|Great Trigonometrical Survey]].
 
 ## For and against
 

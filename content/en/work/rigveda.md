@@ -12,7 +12,8 @@ hero: rigveda-ms
 facts:
   Hymns: "1,028 in ten books"
   Language: Vedic Sanskrit
-  Oldest manuscripts: "14th to 15th century; Manuscripts in the UNESCO register=30, at Pune"
+  Oldest manuscripts: "14th to 15th century"
+  Manuscripts in the UNESCO register: "30, at Pune"
 rel:
   see: [vedic-religion, indo-aryan-migrations, upanishads, painted-grey-ware, caste, languages-scripts, games, grammar-linguistics]
 claims:

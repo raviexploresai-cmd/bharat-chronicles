@@ -1910,6 +1910,22 @@
   retrieved: 2026-12-23
   verification: photographer-record
 
+- id: ashoka-kanaganahalli
+  folder: sculptures
+  period: kushan-satavahana
+  title: "Ashoka and his queens, Kanaganahalli"
+  alt: "A cracked slab of pale limestone. A king in a high turban stands beside his queen with women around them, below the edge of a parasol"
+  caption: "A slab from the great stupa at Kanaganahalli in Karnataka, carved a few centuries after Ashoka died. The words Raya Asoko, King Ashoka, are cut over the scene but cannot be read in this photograph."
+  place: "Kanaganahalli, Karnataka"
+  creator: "Ashokha"
+  photographed: "14 July 2018"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ashoka_with_his_Queens_at_Sannati-Kanaganahalli_Stupa.jpg"
+  file: "Ashoka with his Queens at Sannati-Kanaganahalli Stupa.jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
 - id: samadhi-buddha
   folder: sculptures
   period: gupta-age
@@ -7343,6 +7359,38 @@
   retrieved: 2026-12-23
   verification: archive-record
 
+- id: ambedkar-nagpur
+  folder: historical-photographs
+  period: epilogue
+  title: "Nagpur, 14 October 1956"
+  alt: "A man in glasses and a woman, both in white with garlands of flowers, sit holding a carved panel of the Buddha, with several people standing behind them"
+  caption: "B. R. Ambedkar and his wife Savita with an image of the Buddha on the day of their conversion."
+  place: "Nagpur"
+  creator: "Unknown"
+  photographed: "14 October 1956"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Dr_Babasaheb_Ambedkar_with_his_second_wife_Dr_Savita_Ambedkar,_holding_a_statue_of_the_Buddha,_during_the_Dhamma_Diksha_ceremony_in_Nagpur._October_14,_1956.jpg"
+  file: "Dr Babasaheb Ambedkar with his second wife Dr Savita Ambedkar, holding a statue of the Buddha, during the Dhamma Diksha ceremony in Nagpur. October 14, 1956.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: ambedkar-statues
+  folder: sculptures
+  period: epilogue
+  title: "Cleaning the statues, Nagpur"
+  alt: "Two women clean three painted statues under a tree: the Buddha in orange, a man in glasses and a blue coat with a book, and a man in a red turban"
+  caption: "Women clean the statues of the Buddha, Ambedkar and Jyotirao Phule at a Buddhist hall in Nagpur."
+  place: "Nagpur"
+  creator: "Ganesh Dhamodkar"
+  photographed: "12 November 2019"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Women_cleaning_statues_of_Buddha,_Dr._Ambedkar,_and_Mahatma_Phule.jpg"
+  file: "Women cleaning statues of Buddha, Dr. Ambedkar, and Mahatma Phule.jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
 - id: ramanujan
   folder: historical-photographs
   period: raj-freedom
@@ -7613,6 +7661,22 @@
   retrieved: 2026-12-23
   verification: photographer-record
 
+- id: pawapuri
+  folder: temples
+  period: magadha-maurya
+  title: "The temple in the pond, Pawapuri"
+  alt: "A low white temple with small domes stands on a terrace in a pond. Behind it are a spire, white houses and two building cranes"
+  caption: "The Jal Mandir at Pawapuri in Bihar, a modern building on the spot where Jains believe that Mahavira was cremated."
+  place: "Pawapuri, Bihar"
+  creator: "Photo Dharma from Penang, Malaysia"
+  photographed: "3 March 2013"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pawapuri_-_001_Temple_marking_Mahavira%27s_Passing_(9243092471).jpg"
+  file: "Pawapuri - 001 Temple marking Mahavira's Passing (9243092471).jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
 - id: rajatarangini-ms
   folder: manuscripts
   period: regional-kingdoms
@@ -7731,6 +7795,97 @@
   file: "A draught of the Isleand Calaba belonging to Angria, being 8 leauges from Bombay and all the land from thence to Choul and the North point of Dunde Rajapore - btv1b85931677.jpg"
   retrieved: 2026-12-24
   verification: archive-record
+
+- id: mahavira-embryo
+  folder: manuscripts
+  period: mughal-age
+  title: "The embryo of Mahavira is brought to Trishala"
+  alt: "A painted page. A god with the head of an antelope holds a tiny child before a woman lying on a couch, under a crescent moon"
+  caption: "Harinaigameshin, a god with the head of an antelope, carries the unborn Mahavira to Trishala at night. A page from a Kalpa Sutra painted at Sirohi in Rajasthan."
+  made: "Mid-17th century"
+  place: "Sirohi, Rajasthan"
+  collection: "Los Angeles County Museum of Art"
+  accession: "M.71.1.18"
+  creator: "Unknown"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Harinaigameshin_Brings_the_Embryo_of_Jina_Mahavira_to_Queen_Trishala,_Folio_from_a_Kalpasutra_(Book_of_Sacred_Precepts)_LACMA_M.71.1.18.jpg"
+  file: "Harinaigameshin Brings the Embryo of Jina Mahavira to Queen Trishala, Folio from a Kalpasutra (Book of Sacred Precepts) LACMA M.71.1.18.jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
+
+- id: akbar-adham-khan
+  folder: paintings
+  period: mughal-age
+  title: "Adham Khan is thrown from the terrace, 1562"
+  alt: "A crowded painting of a palace. A man falls head first from a high terrace on which a young king stands, and a body lies in the court below"
+  caption: "Akbar punishes his foster-brother, who has just murdered the chief minister. Miskin drew the scene and Shankar coloured it for the Akbarnama, some thirty years after the event."
+  made: "About 1590–95"
+  collection: "Victoria and Albert Museum, London"
+  accession: "IS.2:29-1896"
+  material: "Opaque watercolour and gold on paper"
+  dimensions: "33 × 19.5 cm"
+  creator: "Miskin and Shankar"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:1._Akbar-nama,_Adham_Khan_wird_zu_Tode_gestürzt.jpg"
+  file: "1. Akbar-nama, Adham Khan wird zu Tode gestürzt.jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
+
+- id: akbar-jesuits
+  folder: paintings
+  period: mughal-age
+  title: "Jesuits at Akbar's court"
+  alt: "A night scene under a crescent moon. A king sits beneath a red canopy, men in turbans sit around a carpet with books on it, and two men at the left wear long dark robes and black hats"
+  caption: "A debate in the house of worship at Fatehpur Sikri. The two men in dark robes are Jesuits from Goa. Painted by Narsingh for a copy of the Akbarnama."
+  made: "About 1603–05"
+  collection: "Chester Beatty Library, Dublin"
+  accession: "In 03.263"
+  creator: "Narsingh"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Jesuits_at_Akbar%27s_court.jpg"
+  file: "Jesuits at Akbar's court.jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
+
+- id: akbar-hawai
+  folder: paintings
+  period: mughal-age
+  title: "Akbar rides the elephant Hawai, 1561"
+  alt: "Two dark elephants with riders rush over a bridge of boats that is breaking under them. Men fall and swim in the river, and a red fort stands on the bank"
+  caption: "At Agra, Akbar on Hawai chases a second elephant over a bridge of boats on the Yamuna. This is one half of a double page. Basawan drew it and Chetar coloured it."
+  made: "About 1590–95"
+  collection: "Victoria and Albert Museum, London"
+  accession: "IS.2:22-1896"
+  material: "Opaque watercolour and gold on paper"
+  creator: "Basawan and Chetar"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Basawan._Akbar_Taming_Mad_Elephant_Hawai._Composition_by_Basawan,_coloring_by_Chitra._(left_part)_Akbarnama,_ca._1590,_Victoria_and_Albert_Museum,_London.jpg"
+  file: "Basawan. Akbar Taming Mad Elephant Hawai. Composition by Basawan, coloring by Chitra. (left part) Akbarnama, ca. 1590, Victoria and Albert Museum, London.jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
+
+- id: shivaji-dutch
+  folder: paintings
+  period: mughal-age
+  title: "Shivaji, about 1680"
+  alt: "A painted portrait, in profile, of a bearded man in a gold turban with a black plume, one hand on a sword, in an oval frame with flowers around it and handwriting below"
+  caption: "A portrait made at Golconda for the European market. The Dutch lines under it praise his courage and his cunning attacks, and say that he torments Aurangzeb and threatens the Portuguese."
+  made: "About 1680"
+  place: "Golconda"
+  collection: "Rijksmuseum, Amsterdam"
+  accession: "RP-T-1972-25"
+  dimensions: "23.8 × 18.7 cm"
+  creator: "Unknown"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://www.rijksmuseum.nl/en/collection/object/RP-T-1972-25--2057e6862ac56723692de9508306979d"
+  file: "Shivaji Rijksmuseum.jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
 
 - id: tambura
   folder: artefacts
@@ -7931,4 +8086,221 @@
   file: "Delhi, India, Secretariat Building (Central Secretariat).jpg"
   retrieved: 2026-12-24
   verification: photographer-record
+
+- id: shivaji-oleograph
+  folder: illustrations
+  period: raj-freedom
+  title: "Shivaji in a print from the Ravi Varma Press"
+  alt: "A coloured print of a bearded man in white on a dark horse, a sword in his hand, with three riders behind him and a fort on a hill"
+  caption: "An oleograph after Raja Ravi Varma, printed before 1910. Cheap colour prints like this one hung in many homes in western India."
+  made: "Before 1910"
+  creator: "After Raja Ravi Varma (1848–1906)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Shivaji_Maharaj_(Oleographic_Print).jpg"
+  file: "Raja Ravi Varma, Shivaji Maharaj (Oleographic Print).jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: tagore-boat
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The Padma, houseboat of the Tagores"
+  alt: "A long wooden houseboat with a row of windows, moored in still water, with people standing on its roof"
+  caption: "The boat in which Tagore lived for weeks at a time while he managed the family estates in eastern Bengal."
+  creator: "Unknown"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Tagore_family_boat_Padma.jpg"
+  file: "Tagore family boat Padma.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: tagore-manuscript
+  folder: manuscripts
+  period: raj-freedom
+  title: "A song in Tagore’s hand, 1905"
+  alt: "A page of Bengali handwriting. The words that were struck out are joined by curling lines into a shape like a plant"
+  caption: "The song Bidhir bandhan katbe tumi, written at Giridih in the autumn of 1905. The crossed-out words have been joined up into an ornament."
+  made: "Ashwin 1312, autumn 1905"
+  place: "Giridih"
+  creator: "Rabindranath Tagore (1861–1941)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Tagore_manuscript6_c.jpg"
+  file: "Tagore manuscript6 c.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: tagore-gandhi
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Tagore and Gandhi, 1940"
+  alt: "Two old men sit side by side, one with white hair and a long beard in a loose robe, the other in a white shawl and glasses, smiling"
+  caption: "Gandhi’s last visit to Santiniketan, in February 1940."
+  creator: "Unknown"
+  photographed: "1940"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Tagore_Gandhi.jpg"
+  file: "Tagore Gandhi.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: tagore-head
+  folder: paintings
+  period: raj-freedom
+  title: "Head study"
+  alt: "An ink drawing of a head in profile built from hatched angular planes, with a pointed roof in place of hair"
+  caption: "One of more than two thousand pictures that Tagore made after the age of sixty."
+  made: "1928–29"
+  collection: "National Gallery of Modern Art, New Delhi"
+  material: "Ink on paper"
+  creator: "Rabindranath Tagore (1861–1941)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_Head_Study_(Geometric).jpg"
+  file: "Rabindranath Tagore Head Study (Geometric).jpg"
+  retrieved: 2026-12-24
+  verification: museum-record
+
+- id: tagore-tokyo
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Tagore in Tokyo, 1916"
+  alt: "A man with a grey beard in a pale suit sits in the back of an open motor car in front of a low wooden house"
+  caption: "Tagore is driven through Tokyo in 1916. The welcome cooled when he began to lecture against nationalism."
+  collection: "Library of Congress, Washington"
+  creator: "Bain News Service"
+  photographed: "1916"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Tagore_in_Tokyo_LCCN2014702163.jpg"
+  file: "Tagore in Tokyo LCCN2014702163.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: gandhi-1908
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Gandhi in Johannesburg, February 1908"
+  alt: "A young man in a suit, with short hair and a moustache, sits in an armchair against a brick wall with a paper in his hands and a small table beside him"
+  caption: "Gandhi at the house of the minister Joseph Doke, about 18 February 1908. A week earlier Mir Alam, who thought that he had betrayed the Indians of the Transvaal, had beaten him unconscious."
+  place: "Johannesburg"
+  creator: "Unknown"
+  photographed: "About 18 February 1908"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Gandhi_1908.jpg"
+  file: "Gandhi 1908.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: gandhi-noakhali
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Gandhi in Noakhali"
+  alt: "An old man in white with a long staff walks along an earth bank at the head of a file of people, a young woman at his side"
+  caption: "Gandhi walks from village to village in Noakhali, in eastern Bengal, in the winter of 1946–47."
+  place: "Noakhali, Bangladesh"
+  creator: "Unknown"
+  photographed: "Winter of 1946–47"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Gandhi_in_Noakhali_1946.jpg"
+  file: "Gandhi in Noakhali 1946.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: jinnah-1910
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Jinnah as a barrister, about 1910"
+  alt: "A slim man in his thirties with a moustache, in a dark three-piece suit and a high white collar"
+  caption: "Jinnah in the years when his practice in Bombay was making him rich and the Congress counted him among its younger leaders."
+  creator: "Unknown"
+  photographed: "About 1910"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Mohammad_Ali_Jinnah,_1910.jpg"
+  file: "Mohammad Ali Jinnah, 1910.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: jinnah-dina
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Jinnah and his daughter Dina, about 1930"
+  alt: "A thin grey-haired man in a pale suit sits in a garden chair, a young woman in white stands beside him, and there are two dogs at their feet"
+  caption: "Jinnah with his only child and their dogs. When she married against his wish they saw little of each other."
+  creator: "Unknown"
+  photographed: "About 1930"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Dina_Wadia_with_her_father.jpg"
+  file: "Dina Wadia with her father.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: nehru-mother
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Nehru and his mother, about 1900"
+  alt: "A boy in a striped coat and an embroidered cap sits beside a woman in a patterned sari who has her arm round his shoulders"
+  caption: "Jawaharlal Nehru as a boy with his mother, Swarup Rani."
+  creator: "Unknown"
+  photographed: "About 1900"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_and_his_mother_Swarup_Rani.jpg"
+  file: "Jawaharlal Nehru and his mother Swarup Rani.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: nehru-gandhi
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Nehru and Gandhi, July 1946"
+  alt: "Two men sit close together on a white floor-cushion. One wears a white cap and a waistcoat, the other only a loincloth and glasses, and leans over to speak"
+  caption: "At the meeting of the All-India Congress Committee in Bombay, 6 July 1946. Nehru was about to become president of the party. The photograph was taken by Max Desfor."
+  place: "Bombay"
+  creator: "Max Desfor, credited to Dave Davis, Acme Newspictures"
+  photographed: "6 July 1946"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Gandhi_and_Nehru_in_1946.jpg"
+  file: "Gandhi and Nehru in 1946.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
+
+- id: nehru-ahmednagar
+  folder: forts
+  period: raj-freedom
+  title: "Nehru's room in Ahmednagar fort"
+  alt: "A bare whitewashed room with a barred window, a cane chair, an armchair under a white cover and a narrow bed with a frame for a mosquito net"
+  caption: "Nehru was held here with other leaders of the Congress from August 1942 to March 1945, and wrote The Discovery of India."
+  place: "Ahmednagar, Maharashtra"
+  creator: "Jonathansammy"
+  photographed: "26 December 2015"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru%27s_room_at_Ahmednagar_fort_-_20151226_031536.jpg"
+  file: "Jawaharlal Nehru's room at Ahmednagar fort - 20151226 031536.jpg"
+  retrieved: 2026-12-24
+  verification: photographer-record
+
+- id: ambedkar-flyer
+  folder: documents
+  period: raj-freedom
+  title: "Public notice for those going to Mahad, December 1927"
+  alt: "A printed leaflet of two paragraphs in Marathi with a heading and a signature"
+  caption: "A Marathi leaflet for the gathering at Mahad that was to begin on 25 December 1927. It asks people to bring a plate, a water pot, a blanket and food for three days, and to wear the badge of the organisers."
+  made: "December 1927"
+  creator: "Sitaram Namdev Shivtarkar, for the Bahishkrit Hitakarini Sabha"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Flyer_published_before_Mahad_Satyagraha_in_1927.jpg"
+  file: "Flyer published before Mahad Satyagraha in 1927.jpg"
+  retrieved: 2026-12-24
+  verification: archive-record
 

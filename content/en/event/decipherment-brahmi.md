@@ -11,7 +11,7 @@ hero: prinsep-brahmi
 images: [prinsep, lauriya-inscription, dhamma-word]
 facts:
   Reader: "James Prinsep, with help from many correspondents"
-  Key word: "*dānaṃ*, \"gift\""
+  Key word: "dānaṃ, \"gift\""
   Result: The edicts of Ashoka
 place: { lat: 22.57, lon: 88.36, name: "Calcutta", country: "India", certainty: "exact" }
 rel:

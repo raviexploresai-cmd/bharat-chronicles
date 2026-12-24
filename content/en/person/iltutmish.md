@@ -11,7 +11,8 @@ hero: coin-iltutmish
 images: [qutb-minar]
 facts:
   Origin: Ilbari Turk
-  Former master: Qutb al-Din Aibak; Robe of honour from the caliph=1229
+  Former master: "Qutb al-Din Aibak"
+  Robe of honour from the caliph: "1229"
   Coins: Silver tanka and copper-silver jital
 rel:
   ruled: [delhi-sultanate]

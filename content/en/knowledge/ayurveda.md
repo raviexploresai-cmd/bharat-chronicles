@@ -11,7 +11,8 @@ summary: "Two great compendia, a theory of three humours, and an operation on th
 hero: bower-ms
 facts:
   Classics: "Charaka (medicine), Sushruta (surgery), Vagbhata"
-  Humours: "Wind, bile, phlegm; Oldest dated manuscript of Sushruta=Nepal, 878"
+  Humours: "Wind, bile, phlegm"
+  Oldest dated manuscript of Sushruta: "Nepal, 878"
 rel:
   see: [bower-gilgit, buddhism, islam-in-south-asia]
 claims:

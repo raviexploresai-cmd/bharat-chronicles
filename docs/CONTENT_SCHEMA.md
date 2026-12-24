@@ -93,7 +93,7 @@ Three of these ensembles joined the World Heritage List in 2023 [@unesco-1670].
 | `[@thapar-2002]` or `[@a; @b]` | A numbered note |
 | `![[halebidu-frieze]]` alone on a line | A picture across the column, with its caption and credit. `![[id\|left]]` and `![[id\|right]]` put it beside the text, `![[id\|tall]]` makes an upright one smaller |
 | `::map 250BCE maurya-empire` alone on a line | A map of one or more states in that year, from the outlines of the atlas. The build stops if one of them is not drawn then. A state drawn in several parts goes by the title of its entry |
-| `\| King \| Reigned \|` and so on | A table, as usual in Markdown. Links inside a table are written `[[id]]`, without other words |
+| `\| King \| Reigned \|` and so on | A table, as usual in Markdown. Inside a table the words of a link follow a backslash and a bar: `[[id\\|words]]` |
 
 ## Relationships
 

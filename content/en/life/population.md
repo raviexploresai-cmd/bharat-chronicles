@@ -13,7 +13,8 @@ facts:
   Indus age: Perhaps 4 to 6 million
   Mauryan age: Perhaps 15 to 30 million
   About 1600: Perhaps 100 to 150 million
-  Census of 1901: "285 million; Life expectancy, 1911–21=About 20 years"
+  Census of 1901: "285 million"
+  "Life expectancy, 1911–21": "About 20 years"
 rel:
   see: [famines-raj, first-world-war-india, bengal-famine-1943, mughal-economy, food]
 claims:

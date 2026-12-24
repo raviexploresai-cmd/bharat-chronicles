@@ -11,7 +11,8 @@ summary: "Kings we would otherwise not know, languages nobody could read, a quee
 hero: coin-punch
 images: [coin-kumaradevi, coin-iltutmish, coin-tughluq-token, coin-sher-shah, coin-jahangir-portrait, coin-1817]
 facts:
-  Oldest: "Punch-marked silver, by the 5th century BCE; First with portraits and names=Indo-Greek, 2nd century BCE"
+  Oldest: "Punch-marked silver, by the 5th century BCE"
+  First with portraits and names: "Indo-Greek, 2nd century BCE"
   Finest gold: Guptas
   The rupee: "Sher Shah, about 1540, 11.5 g silver"
   Decimal: "1957"

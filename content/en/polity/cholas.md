@@ -77,7 +77,7 @@ Fields were measured, sorted into a dozen or more classes of quality, and conver
 | Body | Who belonged | Business |
 |---|---|---|
 | *Ur* | The landholders of an ordinary village | Land, water and tax |
-| *Sabha* | The Brahmins of a village given to them | The same, by committees chosen by lot, as at [[uttaramerur]] |
+| *Sabha* | The Brahmins of a village given to them | The same, by committees chosen by lot, as at [[uttaramerur\|Uttaramerur]] |
 | *Nagaram* | The merchants of a market town | Tolls, prices, gifts to temples |
 | *Nadu* | Spokesmen of a whole district | Tax, irrigation and large donations |
 

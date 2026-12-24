@@ -11,7 +11,8 @@ hero: gandhi-naidu
 images: [dharasana, naidu, rokeya]
 facts:
   First women at the Congress: "1889"
-  Presidents of the Congress: "Annie Besant 1917, Sarojini Naidu 1925, Nellie Sengupta 1933; Jailed in 1930–31=About 17,000"
+  Presidents of the Congress: "Annie Besant 1917, Sarojini Naidu 1925, Nellie Sengupta 1933"
+  "Jailed in 1930–31": "About 17,000"
   In the Constituent Assembly: Fifteen
 rel:
   participant: [sarojini-naidu, annie-besant, pandita-ramabai]

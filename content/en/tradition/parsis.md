@@ -10,7 +10,8 @@ summary: "Zoroastrians from Iran who settled on the coast of Gujarat. In Bombay 
 hero: naoroji
 facts:
   Arrived: Between the 8th and 10th centuries
-  Told in: "Qissa-i Sanjan, a poem of 1599; Numbers in India, 2011=57,264"
+  Told in: "Qissa-i Sanjan, a poem of 1599"
+  Numbers in India, 2011: "57,264"
   Fire temples: The oldest fire burns at Udvada
 rel:
   see: [bombay, dadabhai-naoroji, textiles, indian-ocean-trade, railways]

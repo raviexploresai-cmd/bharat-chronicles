@@ -12,7 +12,8 @@ images: [ambedkar]
 facts:
   Adopted: 26 November 1949
   In force: 26 January 1950
-  First version: "395 articles, 8 schedules; Chairman of the drafting committee=B. R. Ambedkar"
+  First version: "395 articles, 8 schedules"
+  Chairman of the drafting committee: "B. R. Ambedkar"
   Copy: "Written by hand by Prem Behari Narain Raizada, decorated by artists from Santiniketan"
 rel:
   see: [ambedkar, nehru, caste, government-act-1935, cabinet-mission, independence-1947, princely-states-1947, poona-pact, women, languages-scripts, tryst-with-destiny]
@@ -20,7 +21,7 @@ claims:
   - text: About 250 articles come from the Government of India Act of 1935.
     is: documented
     why: "Critics said so at the time. Ambedkar answered that nobody holds a patent on the basic ideas of a constitution. New were universal suffrage, fundamental rights and the abolition of untouchability."
-    refs: [austin-1966, cad-1947]
+    refs: [austin-1966, cad-1948]
 stream: political
 weight: 1
 ---
@@ -33,4 +34,4 @@ They voted on nearly 2,500 amendments. Should the state be called *Bharat*? Both
 
 It gives every adult a vote, with no test of property or schooling. No large country had dared to do that from one day to the next. It forbids discrimination, abolishes untouchability "in any form", and allows special help for those held down. The centre is strong and may suspend states, a legacy of 1935 and of the fear of 1947.
 
-On the last day but one Ambedkar warned them. "On the 26th of January 1950, we are going to enter into a life of contradictions. In politics we will have equality and in social and economic life we will have inequality." How long could that go on [@austin-1966; @cad-1947; @guha-2007]?
+On the last day but one Ambedkar warned them. "On the 26th of January 1950, we are going to enter into a life of contradictions. In politics we will have equality and in social and economic life we will have inequality." How long could that go on [@austin-1966; @cad-1949; @guha-2007]?

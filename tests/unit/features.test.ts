@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { library, get } from '../../src/lib/library.ts';
-import { citedIds, linkedIds, parseCite, render } from '../../src/lib/markdown.ts';
+import { citedIds, fit, linkedIds, parseCite, render } from '../../src/lib/markdown.ts';
 import { charts } from '../../src/lib/families.ts';
 import { subjects, topics } from '../../src/lib/compare.ts';
 import { chapters, tracks } from '../../src/lib/road.ts';
@@ -20,6 +20,11 @@ describe('the text format', () => {
     expect(html).toContain('<a>the king</a>'); expect(html).toContain('<sup>singh-2008,thapar-2005</sup>'); expect(html).toContain('<figure>sanchi-gateway</figure>'); expect(headings[0].text).toBe('A head');
   });
   it('does not let raw HTML through', () => expect(render('<script>alert(1)</script> <img src=x onerror=y>', hooks).html).not.toMatch(/<script|<img/));
+  it('fits the title of an entry into its sentence', () => {
+    expect(fit('The Chola Empire', 'A century of war with the ')).toBe('Chola Empire'); expect(fit('The Arthashastra', 'The *')).toBe('Arthashastra');
+    expect(fit('The Marathas', 'He fought ')).toBe('the Marathas'); expect(fit('The Palas', '')).toBe('The Palas'); expect(fit('The Palas', 'It fell [@sen-1999]. ')).toBe('The Palas'); expect(fit('Hampi', 'at ')).toBe('Hampi');
+  });
+  it('takes words for a link inside a table', () => expect(render('| A |\n|---|\n| the [[cholas\\|kings]] |', hooks).html).toContain('<td>the <a>kings</a></td>'));
   it('reads page numbers in citations', () => expect(parseCite('singh-2008, 12–14; @thapar-2005')).toEqual([{ id: 'singh-2008', at: '12–14' }, { id: 'thapar-2005' }]));
 });
 

@@ -18,7 +18,7 @@ place: { lat: 23.5497, lon: 77.8001, name: "Besnagar, near Vidisha", country: "I
 rel:
   see: [indo-greeks, shunga-kanva, vaishnavism-shaivism, taxila, sanchi, udayagiri]
 claims:
-  - text: "A Greek called himself a *bhagavata*, a worshipper of Vasudeva."
+  - text: "A Greek called himself a bhagavata, a worshipper of Vasudeva."
     is: documented
     why: The inscription says so. Whether he had become a devotee or was being a good diplomat is not something it can tell us.
     refs: [salomon-1998, singh-2008]

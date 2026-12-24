@@ -11,7 +11,8 @@ hero: girnar-edict
 images: [prinsep-brahmi, kandahar-edict, coin-agathocles, odisha-ivory]
 facts:
   Families: "Indo-Aryan, Dravidian, Austroasiatic, Tibeto-Burman"
-  Isolates: "Burushaski, Nihali, Andamanese; Languages in the Indian census of 2011=121 with over 10,000 speakers"
+  Isolates: "Burushaski, Nihali, Andamanese"
+  Languages in the Indian census of 2011: "121 with over 10,000 speakers"
   Mother script: Brahmi
 rel:
   see: [panini, grammar-linguistics, decipherment-brahmi, indo-aryan-migrations, sangam-poetry, amir-khusrau, printing, indus-script, ashokan-edicts, tamil-region]

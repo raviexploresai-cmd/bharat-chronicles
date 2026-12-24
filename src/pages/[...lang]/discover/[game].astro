@@ -7,7 +7,7 @@ import type { Game } from '../../../lib/discover.ts';
 import { creditLine, esc, imageUrl, img } from '../../../lib/img.ts';
 import type { Asset } from '../../../lib/library.ts';
 import { ages, get, library, pic } from '../../../lib/library.ts';
-import { render } from '../../../lib/markdown.ts';
+import { fit, render } from '../../../lib/markdown.ts';
 import { sourceLine } from '../../../lib/article.ts';
 import { toPos } from '../../../lib/timescale.ts';
 import { crumbs, datesOf } from '../../../lib/present.ts';
@@ -19,7 +19,7 @@ const P = (id?: string): Asset => { const a = pic(lib, id); if (!a) throw new Er
 const url = (id: string) => link(locale, get(lib, id).path);
 const refs = new Map<string, number>();
 const html = (s: string) => render(s, {
-  link: (id, words) => `<a href="${url(id)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  link: (id, words, before) => `<a href="${url(id)}" data-k="${id}">${esc(words ?? fit(get(lib, id).title, before))}</a>`,
   cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/discover.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
   figure: () => '', map: () => '',
 }).html.replace(/^<p>|<\/p>\s*$/g, '');

@@ -33,4 +33,4 @@ Most of these courts were related by marriage and at war with one another. In 11
 
 Further west, Guhilas in Mewar and Rathors in Marwar held out through the sultanate period. Rana Kumbha of [[chittorgarh|Chittor]] (1433–68) built a nine-storey tower and wrote on music. His grandson Sanga led the alliance that [[babur]] broke at Khanua in 1527.
 
-Kinship was the frame of these states. Land belonged to clans, brothers claimed shares, and a ruler was first among cousins. [[akbar|Akbar]] understood this and offered rank and marriage in return for service. Most accepted. The refusal of Pratap Singh of Mewar, and the battle of [[haldighati]], became legend [@hooja-2006].
+Kinship was the frame of these states. Land belonged to clans, brothers claimed shares, and a ruler was first among cousins. [[akbar|Akbar]] understood this and offered rank and marriage in return for service. Most accepted. The refusal of Pratap Singh of Mewar, and the battle of [[haldighati|Haldighati]], became legend [@hooja-2006].

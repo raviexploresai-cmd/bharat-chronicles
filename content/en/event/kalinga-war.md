@@ -11,7 +11,8 @@ summary: "Ashoka conquered the kingdom on the Bay of Bengal, and then put into w
 hero: girnar-edict
 images: [sanchi-ashoka]
 facts:
-  Known from: "Rock Edict XIII; Dead, by the king's count=100,000 killed, 150,000 deported, \"many more\" from other causes"
+  Known from: "Rock Edict XIII"
+  Dead, by the king's count: "100,000 killed, 150,000 deported, \"many more\" from other causes"
   Kalinga: Coastal Odisha and northern Andhra
 place: { lat: 20.19, lon: 85.84, name: "Dhauli, by later tradition", country: "India", certainty: "uncertain" }
 rel:

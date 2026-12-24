@@ -21,7 +21,7 @@ After the Achaemenids came [[alexander-in-india|Alexander]], then the Mauryas, w
 
 ## Monasteries on the hills
 
-Between the first and fifth centuries CE Buddhist communities covered the foothills with stupas and cells, of which [[takht-i-bahi]] is the best preserved. Workshops carved the life of the Buddha in grey schist, using poses and drapery learned from the Mediterranean to tell Indian stories. The style is described in [[gandhara-art]]. Birch-bark scrolls found in clay jars, some from the first century CE, are the oldest surviving Buddhist manuscripts anywhere [@salomon-1998].
+Between the first and fifth centuries CE Buddhist communities covered the foothills with stupas and cells, of which [[takht-i-bahi]] is the best preserved. Workshops carved the life of the Buddha in grey schist, using poses and drapery learned from the Mediterranean to tell Indian stories. The style has [[gandhara-art|an article of its own]]. Birch-bark scrolls found in clay jars, some from the first century CE, are the oldest surviving Buddhist manuscripts anywhere [@salomon-1998].
 
 ## Afterwards
 

@@ -13,7 +13,8 @@ images: [gujarat-cotton, kalamkari, embroidered-hanging, muslin-woman]
 facts:
   Oldest cotton threads: "Mehrgarh, 6th millennium BCE"
   Regions: "Gujarat, Coromandel, Bengal, Punjab"
-  Words from India: "Calico, chintz, bandanna, dungaree, shawl; Share of world trade about 1750=Largest exporter of cotton cloth"
+  Words from India: "Calico, chintz, bandanna, dungaree, shawl"
+  Share of world trade about 1750: "Largest exporter of cotton cloth"
 rel:
   see: [indian-ocean-trade, deindustrialisation, dhaka, ahmedabad, clothing, east-india-company, gandhi, partition-bengal-swadeshi, mughal-economy, arcot-carnatic]
 claims:

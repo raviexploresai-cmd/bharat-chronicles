@@ -1,5 +1,5 @@
 /** Turns an entry's Markdown into HTML with links, numbered citations, figures and maps. */
-import { render } from './markdown.ts';
+import { fit, render } from './markdown.ts';
 import { esc, figure } from './img.ts';
 import { get, live } from './library.ts';
 import type { Entry, Library } from './library.ts';
@@ -18,9 +18,9 @@ export function renderEntry(lib: Library, e: Entry, locale: Locale) {
     if (at && !r.at.includes(at)) r.at.push(at);
     return r;
   };
-  const anchor = (id: string, words?: string) => {
+  const anchor = (id: string, words: string | undefined, before: string) => {
     const t = get(lib, id);
-    const text = esc(words ?? t.title);
+    const text = esc(words ?? fit(t.title, before));
     return live(t) ? `<a class="k" href="${link(locale, t.path)}" data-k="${id}">${text}</a>` : text;
   };
   const citeHtml = (list: { id: string; at?: string }[]) => `<sup class="cite" data-pagefind-ignore>${list.map((c) => {

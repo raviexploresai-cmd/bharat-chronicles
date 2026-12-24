@@ -11,7 +11,8 @@ regions: [bihar, gangetic-plains]
 summary: "For most of a thousand years the most important city of northern India, first of the Nandas and Mauryas and then of the Guptas."
 hero: didarganj
 facts:
-  River port: "At the meeting of Ganga and Son; Size, by Megasthenes=80 by 15 stadia, about 14 by 3 km"
+  River port: "At the meeting of Ganga and Son"
+  Size, by Megasthenes: "80 by 15 stadia, about 14 by 3 km"
   Excavated: "Kumhrar, Bulandi Bagh"
 facets:
   type: City

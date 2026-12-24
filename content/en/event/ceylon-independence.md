@@ -12,7 +12,8 @@ images: [galle-fort]
 facts:
   Universal suffrage: "1931, the first in Asia"
   Independence: 4 February 1948
-  First prime minister: "D. S. Senanayake; Republic, and the name Sri Lanka=1972"
+  First prime minister: "D. S. Senanayake"
+  Republic, and the name Sri Lanka: "1972"
 place: { lat: 6.93, lon: 79.85, name: "Colombo", country: "Sri Lanka", certainty: "exact" }
 rel:
   see: [anagarika-dharmapala, kandy, sri-lanka, independence-1947, indentured-labour]

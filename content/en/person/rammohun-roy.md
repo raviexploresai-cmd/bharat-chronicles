@@ -27,7 +27,7 @@ weight: 2
 
 He learned Persian and Arabic at Patna and Sanskrit at Varanasi, worked for Company officers, lent money, and retired at about forty-two with enough to do as he liked.
 
-His first book, in Persian, attacked the priests of all religions. He then translated the principal [[upanishads]] into Bengali and English to show that the oldest Hindu texts teach one God without images. A book on the ethics of Jesus, leaving out the miracles, annoyed the missionaries.
+His first book, in Persian, attacked the priests of all religions. He then translated the principal [[upanishads|Upanishads]] into Bengali and English to show that the oldest Hindu texts teach one God without images. A book on the ethics of Jesus, leaving out the miracles, annoyed the missionaries.
 
 He had seen a sister-in-law burned, it is said. From 1818 he wrote pamphlets in the form of dialogues between an advocate and an opponent of [[women|widow-burning]]. The scriptures, he shows, prefer a life of chastity. He adds in plain words what men do to women: they deny them education, and then say that they lack understanding.
 

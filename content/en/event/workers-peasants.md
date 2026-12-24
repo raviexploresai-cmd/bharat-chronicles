@@ -11,7 +11,8 @@ hero: strike-1930
 images: [bardoli, women-grinding]
 facts:
   First known railway strike: "Howrah, 1862, for an eight-hour day"
-  First lasting union: "Madras, April 1918; All-India Trade Union Congress=Bombay, 31 October 1920"
+  First lasting union: "Madras, April 1918"
+  All-India Trade Union Congress: "Bombay, 31 October 1920"
   All-India Kisan Sabha: "Lucknow, April 1936"
 place: { lat: 18.99, lon: 72.84, name: "Girangaon, the mill district of Bombay", country: "India", certainty: "exact" }
 rel:

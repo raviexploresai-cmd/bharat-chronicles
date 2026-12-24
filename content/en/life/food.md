@@ -10,8 +10,10 @@ summary: "Barley came first. Chillies, potatoes and tomatoes came last, on Portu
 hero: women-grinding
 images: [darjeeling-market]
 facts:
-  First crops: "Barley and wheat at Mehrgarh, by about 6000 BCE; Millets, mung=South India, 3rd millennium BCE"
-  From America after 1500: "Chilli, potato, tomato, maize, cashew, papaya, guava; First printed cookery book in Bengali=1831"
+  First crops: "Barley and wheat at Mehrgarh, by about 6000 BCE"
+  Millets, mung: "South India, 3rd millennium BCE"
+  From America after 1500: "Chilli, potato, tomato, maize, cashew, papaya, guava"
+  First printed cookery book in Bengali: "1831"
 rel:
   see: [mehrgarh, southern-neolithic, indus-civilisation, spice-trade, sultanate-manuscripts, famines-raj, jainism, caste, textiles]
 claims:

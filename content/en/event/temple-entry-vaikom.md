@@ -11,7 +11,8 @@ hero: vaikom
 images: [periyar, ambedkar]
 facts:
   Vaikom: 30 March 1924 to 23 November 1925
-  Mahad: "20 March 1927; Kalaram temple, Nashik=1930–35"
+  Mahad: "20 March 1927"
+  Kalaram temple, Nashik: "1930–35"
   "Travancore's proclamation": 12 November 1936
 place: { lat: 9.75, lon: 76.40, name: "Vaikom, Kerala", country: "India", certainty: "exact" }
 rel:

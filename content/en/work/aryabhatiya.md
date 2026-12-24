@@ -10,7 +10,8 @@ summary: "Mathematics and astronomy in 121 verses, by a man of twenty-three who 
 hero: bakhshali
 facts:
   Author: "Aryabhata, at Kusumapura (Pataliputra)"
-  Verses: "121 in four chapters; Circumference of a circle of 20,000=62,832"
+  Verses: "121 in four chapters"
+  Circumference of a circle of 20,000: "62,832"
   Length of a day by the stars: 23 h 56 min 4.1 s
 rel:
   see: [aryabhata, astronomy, mathematics, kerala-school, decimal-zero, brahmagupta]

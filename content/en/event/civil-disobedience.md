@@ -12,7 +12,8 @@ images: [gandhi-dandi, gandhi-naidu, dharasana, vedaranyam, strike-1930]
 facts:
   March: "Sabarmati to Dandi, about 385 km, 12 March to 5 April 1930"
   First marchers: "78"
-  Broke the law: "6 April 1930; In prison by the end of the year=60,000 to 90,000"
+  Broke the law: "6 April 1930"
+  In prison by the end of the year: "60,000 to 90,000"
   Pact with the Viceroy: 5 March 1931
 place: { lat: 20.89, lon: 72.80, name: "Dandi, Gujarat", country: "India", certainty: "exact" }
 rel:

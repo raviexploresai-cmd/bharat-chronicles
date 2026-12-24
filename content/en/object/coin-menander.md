@@ -17,4 +17,4 @@ weight: 3
 
 "Of King Menander, the Saviour" runs round the bust in Greek. On the other side Athena throws a thunderbolt, and round her the same words stand in Prakrit in the Kharosthi script: *Maharajasa tratarasa Menamdrasa*. An owner did not need to read. The weight was Indian, the art was Greek, and both sides of the bazaar could trust it.
 
-His are the commonest of all Indo-Greek coins. The author of the [[roman-trade|*Periplus*]] around 50 CE noticed old drachmas of Apollodotus and Menander circulating at Barygaza [@casson-1989; @singh-2008].
+His are the commonest of all Indo-Greek coins. The author of the *[[roman-trade|Periplus]]* around 50 CE noticed old drachmas of Apollodotus and Menander circulating at Barygaza [@casson-1989; @singh-2008].

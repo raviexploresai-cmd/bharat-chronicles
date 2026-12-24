@@ -1,6 +1,6 @@
 /**
  * Article Markdown. Standard Markdown plus four additions, all checked at build time:
- *   [[entry-id]] or [[entry-id|words]]     link to another entry
+ *   [[entry-id]] or [[entry-id|words]]     link to another entry (in a table: [[entry-id\|words]])
  *   [@source-id] or [@a, ch. 3; @b]        numbered citation
  *   ![[asset-id]] or ![[asset-id|wide]]    figure with its own caption and credit (alone on a line)
  *   ::map 250BCE polity-id                 locator map from the atlas data (alone on a line)
@@ -8,7 +8,8 @@
 import MarkdownIt from 'markdown-it';
 
 export interface RenderHooks {
-  link(id: string, words?: string): string;
+  /** `before` is the text of the paragraph or table cell up to the link. */
+  link(id: string, words: string | undefined, before: string): string;
   cite(refs: { id: string; at?: string }[]): string;
   figure(id: string, layout: string): string;
   map(args: string): string;
@@ -18,6 +19,15 @@ export interface Heading { id: string; text: string; level: number }
 export const slugify = (s: string) =>
   s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+/** A title as the words of a link: "war with the [[cholas]]" reads "war with the Chola Empire", not "with the The Chola Empire". */
+export function fit(title: string, before: string): string {
+  const article = /^(?:The|An?) (?=\S)/.exec(title)?.[0];
+  if (!article) return title;
+  const words = before.replace(/\[@[^\]]+\]/g, '').replace(/[\s*_“"(]+$/, '');
+  if (/(?:^|\s)(?:the|an?)$/i.test(words)) return title.slice(article.length);
+  return !words || /[.!?:]$/.test(words) ? title : title[0].toLowerCase() + title.slice(1);
+}
+
 export function render(src: string, hooks: RenderHooks): { html: string; headings: Heading[] } {
   const md = new MarkdownIt({ html: false, linkify: false, typographer: true, quotes: '“”‘’' });
   const headings: Heading[] = [];
@@ -25,7 +35,7 @@ export function render(src: string, hooks: RenderHooks): { html: string; heading
   md.inline.ruler.before('link', 'entry_link', (st, silent) => {
     const m = /^\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/.exec(st.src.slice(st.pos, st.pos + 200));
     if (!m) return false;
-    if (!silent) { const t = st.push('raw_html', '', 0); t.content = hooks.link(m[1], m[2]); }
+    if (!silent) { const t = st.push('raw_html', '', 0); t.content = hooks.link(m[1], m[2], st.src.slice(0, st.pos)); }
     st.pos += m[0].length;
     return true;
   });
@@ -74,5 +84,5 @@ export const figureIds = (src: string) => [...src.matchAll(/!\[\[([a-z0-9-]+)/g)
 export const citedIds = (src: string) => [...src.matchAll(/\[@([^\]]+)\]/g)].flatMap((m) => parseCite(m[1]).map((c) => c.id));
 export const plain = (src: string) => src
   .replace(/!\[\[[^\]]+\]\]|::map .+/g, '').replace(/\[@[^\]]+\]/g, '')
-  .replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g, '$1').replace(/\[\[([a-z0-9-]+)\]\]/g, (_, s) => s.replace(/-/g, ' '))
+  .replace(/\[\[[a-z0-9-]+\\?\|([^\]]+)\]\]/g, '$1').replace(/\[\[([a-z0-9-]+)\]\]/g, (_, s) => s.replace(/-/g, ' '))
   .replace(/[#>*_`|]/g, '').replace(/\s+/g, ' ').trim();

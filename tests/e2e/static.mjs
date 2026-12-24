@@ -22,6 +22,9 @@ export function audit(dir = 'dist') {
     const h1 = (t.match(/<h1[\s>]/g) ?? []).length; if (h1 !== 1) say(`${h1} main headings`);
     const seen = new Set(); for (const [, i] of t.matchAll(/<(?!symbol|use|clipPath)[a-zA-Z][^>]*?\sid="([^"]+)"/g)) { if (seen.has(i)) say(`id "${i}" used twice`); seen.add(i); }
     for (const [, j] of t.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) try { JSON.parse(j); } catch { say('structured data is not JSON'); }
+    // Slips a reader would see: "the The Chola Empire", or marks of the text format that were never turned into HTML.
+    const text = t.replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/g, '').replace(/<\/?(?:a|em|strong|cite|span|sup)\b[^>]*>/g, '').replace(/<[^>]+>/g, '\n');
+    for (const [x] of text.matchAll(/.{0,20}(?:\b(of|to|by|from|with|and|is) \1 |\b(?:the|an?) (?:the|an?) |\[\[|\[@|\*[A-Za-z][^*\n]{0,40}\*)/gi)) say(`slip in the text: "${x.trim()}"`);
     for (const [tag] of t.matchAll(/<img\b[^>]*>/g)) {
       pictures++;
       if (!/\salt(="|\s|>)/.test(tag)) say(`picture without alt: ${tag.slice(0, 90)}`);

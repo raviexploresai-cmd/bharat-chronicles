@@ -6,7 +6,8 @@ hero: hampi-chariot
 images: [badami, halebidu, pattadakal, hampi-virupaksha, tipu]
 facts:
   Modern country: India
-  Dynasties: "Kadambas, Western Gangas, Chalukyas, Rashtrakutas, Hoysalas, Vijayanagara, Wodeyars; Oldest long Kannada inscription=Halmidi, fifth century"
+  Dynasties: "Kadambas, Western Gangas, Chalukyas, Rashtrakutas, Hoysalas, Vijayanagara, Wodeyars"
+  Oldest long Kannada inscription: "Halmidi, fifth century"
   Language: Kannada
 place: { lat: 14.8, lon: 75.9, name: "Karnataka", country: "India" }
 refs: [sastri-1976, karashima-2014, stein-1989]

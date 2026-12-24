@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import '../../styles/road.css';
 import { chapters, tracks } from '../../lib/road.ts';
-import { render } from '../../lib/markdown.ts';
+import { fit, render } from '../../lib/markdown.ts';
 import { creditLine, esc, img, imageUrl } from '../../lib/img.ts';
 import { sourceLine } from '../../lib/article.ts';
 import { get, library, pic } from '../../lib/library.ts';
@@ -13,7 +13,7 @@ const { locale } = Astro.props;
 const lib = library(locale), P = (id: string) => { const a = pic(lib, id); if (!a) throw new Error(`data/road.yaml: no picture "${id}"`); return a; };
 const refs = new Map<string, number>();
 const html = (s: string) => render(s, {
-  link: (id, words) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  link: (id, words, before) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? fit(get(lib, id).title, before))}</a>`,
   cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/road.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
   figure: () => '', map: () => '',
 }).html;

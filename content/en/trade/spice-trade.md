@@ -12,7 +12,9 @@ hero: da-gama
 images: [mallet-ceylon]
 facts:
   Pepper: Malabar coast
-  Cinnamon: "Sri Lanka; Cardamom, ginger, turmeric=The south; Cloves, nutmeg=From the Moluccas, by way of India"
+  Cinnamon: "Sri Lanka"
+  Cardamom, ginger, turmeric: "The south"
+  Cloves, nutmeg: "From the Moluccas, by way of India"
 rel:
   see: [vasco-da-gama, muziris, roman-trade, indian-ocean-trade, portuguese-india, dutch-in-south-asia, kandy, food, travancore]
   part-of: [indian-ocean-trade]

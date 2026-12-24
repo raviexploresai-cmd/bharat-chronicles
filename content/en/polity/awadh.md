@@ -23,7 +23,7 @@ stream: political
 weight: 3
 ---
 
-Saadat Khan, an Iranian Shia noble, was made governor in 1722 and founded a line. Shuja ud-Daula joined the losing side at [[buxar]] in 1764 and had to pay for a British garrison from then on.
+Saadat Khan, an Iranian Shia noble, was made governor in 1722 and founded a line. Shuja ud-Daula joined the losing side at [[buxar|Buxar]] in 1764 and had to pay for a British garrison from then on.
 
 As Delhi declined, its poets moved to Lucknow. Mir Taqi Mir came, and complained about the audience. Asaf ud-Daula built the Bara Imambara during a famine to give people work. Its great hall, about fifty metres long, is roofed by a vault without a single beam. Rulers and rich courtesans supported Urdu verse, *kathak* and *thumri*.
 

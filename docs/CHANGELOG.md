@@ -35,6 +35,14 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - The key under a map inside an article names a state by its entry when the map draws it in several parts, and the build stops if a state in the list is not drawn in that year.
 - A table or a broad picture no longer slides beside another picture, on any page.
 
+## Ten people in full, 24 December 2026
+
+- Ashoka, the Buddha, Mahavira, Akbar, Shivaji, Rabindranath Tagore, Gandhi, Jinnah, Nehru and Ambedkar grew from between 200 and 490 words each to between 1,080 and 1,480. Each tells a life in sections, keeps what the documents say apart from what later tradition says, ends with how the person has been judged since, and marks three to eight statements by the kind of evidence behind them.
+- 97 sources were added. Among them are discourses of the Pali Canon in translation, Jacobi's *Jaina Sutras* (1884), Akbar's sayings in the *Ain-i Akbari*, the letters of Tagore and Gandhi, Ambedkar's *Waiting for a Visa* and the texts of the Communal Award and the Poona Pact, Nehru's attack on himself of 1937, and Jinnah's speech of 11 August 1947.
+- 23 pictures were added, among them the relief from Kanaganahalli with Ashoka's name, two pages of the *Akbarnama*, a page of Tagore's manuscripts, and the leaflet that called people to Mahad in 1927.
+- The title of an entry now fits into the sentence that links to it. "The The Chola Empire" and slips like it stood on 56 pages. The test that reads every page now looks for doubled words and for marks of the text format that were never turned into HTML; it found two of those as well.
+- Links inside a table can have words of their own.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
@@ -44,3 +52,6 @@ Mistakes of fact found after publication are recorded here: date, page, what was
 | 24 December 2026 | The Indus Civilisation | The discovery was announced in January 1924 | September 1924, in the *Illustrated London News* | Lahiri, *Finding Forgotten Cities* |
 | 24 December 2026 | The Maurya Empire | The Mauryas were the first in the region to use dressed stone on a large scale | Builders at Dholavira had dressed and polished stone two thousand years earlier. What was new under the Mauryas was the size: single blocks of up to fifty tonnes | Bisht, *Excavations at Dholavira 1989–2005* |
 | 24 December 2026 | Akbar, the Marathas, the East India Company, Vijayanagara | The keys of four maps named a state after one of its parts: "Bidar" for all the Deccan sultanates, "Thanjavur Marathas" for the Marathas in 1760, "Danish" for the Company in 1805, "Raichur Doab" for the Bahmani sultanate | The names of the states | The outlines of the atlas |
+| 24 December 2026 | Gautama Buddha | Early texts say only that his family was well off | One early discourse has him speak of lotus ponds, cloth from Varanasi and a house for each of the three seasons | Anguttara Nikaya 3.38 |
+| 24 December 2026 | The Constitution of India | The notes to two remarks by Ambedkar led to the debate of 14 August 1947 | He spoke about borrowing from the Act of 1935 on 4 November 1948, and about a "life of contradictions" on 25 November 1949 | *Constituent Assembly Debates*, vols. VII and XI |
+| 24 December 2026 | 26 articles, among them the Kalinga War, Coinage, Sufism and the Rigveda | In the box of main facts, two facts had run together on one line, the second under the name of the first | One line for each. The build now stops at such a line | The records of the entries |

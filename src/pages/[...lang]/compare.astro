@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import '../../styles/compare.css';
 import { subjects, topics } from '../../lib/compare.ts';
-import { render } from '../../lib/markdown.ts';
+import { fit, render } from '../../lib/markdown.ts';
 import { esc, img } from '../../lib/img.ts';
 import { sourceLine } from '../../lib/article.ts';
 import { ageOf, get, library, pic } from '../../lib/library.ts';
@@ -18,7 +18,7 @@ const lib = library(locale);
 
 const refs = new Map<string, number>();
 const html = (s: string) => render(s, {
-  link: (id, words) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? get(lib, id).title)}</a>`,
+  link: (id, words, before) => `<a href="${link(locale, get(lib, id).path)}" data-k="${id}">${esc(words ?? fit(get(lib, id).title, before))}</a>`,
   cite: (list) => `<sup class="cite">${list.map(({ id }) => { if (!lib.sources.has(id)) throw new Error(`data/compare.yaml: no source "${id}"`); const n = refs.get(id) ?? refs.set(id, refs.size + 1).get(id)!; return `<a href="#ref-${n}" aria-label="Source ${n}">${n}</a>`; }).join('<span aria-hidden="true"> </span>')}</sup>`,
   figure: () => '', map: () => '',
 }).html.replace(/^<p>|<\/p>\s*$/g, '');

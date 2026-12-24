@@ -12,7 +12,8 @@ images: [phule, vaikom, ambedkar]
 facts:
   Varna: Four ranks in Sanskrit theory
   Jati: Thousands of actual communities
-  First mention: "Rigveda 10.90; Untouchability abolished in law=India, 26 January 1950"
+  First mention: "Rigveda 10.90"
+  Untouchability abolished in law: "India, 26 January 1950"
 rel:
   see: [vedic-religion, bhakti, jyotirao-savitribai-phule, ambedkar, periyar, poona-pact, temple-entry-vaikom, islam-in-south-asia, buddhism, women, begum-samru, indian-constitution]
 claims:

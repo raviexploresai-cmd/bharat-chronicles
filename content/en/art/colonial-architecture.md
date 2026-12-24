@@ -10,7 +10,10 @@ summary: "Greek columns, Gothic spires and Mughal domes on iron frames. Each was
 hero: cst
 images: [victoria-memorial, writers-building, gateway-india]
 facts:
-  Early: "Portuguese baroque, Dutch gables; 1770–1850=Neo-classical; 1860–1890=Gothic; 1870–1930=Indo-Saracenic"
+  Early: "Portuguese baroque, Dutch gables"
+  "1770–1850": "Neo-classical"
+  "1860–1890": "Gothic"
+  "1870–1930": "Indo-Saracenic"
   Capital: "New Delhi, 1911–31"
 facets:
   form: "Church, office, station, palace"

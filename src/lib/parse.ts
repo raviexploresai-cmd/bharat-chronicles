@@ -89,6 +89,7 @@ export function buildLibrary(files: Record<string, string>, sourcesYaml: string,
     catch (err) { problems.push(`${e.id}: ${(err as Error).message}`); }
     if (e.start !== undefined && e.end !== undefined && e.start > e.end) problems.push(`${e.id}: start is after end`);
     if (e.start === 0 || e.end === 0) problems.push(`${e.id}: there is no year 0`);
+    for (const [k, v] of Object.entries(e.facts)) if (/;[^;=]*=/.test(v)) problems.push(`${e.id}: the fact "${k}" holds several facts, give each its own line`);
   }
   for (const [id, a] of assets) if (a.period && entries.get(a.period)?.kind !== 'period') problems.push(`asset ${id}: unknown period "${a.period}"`);
   return { entries, sources, assets, edges, mentions, problems };

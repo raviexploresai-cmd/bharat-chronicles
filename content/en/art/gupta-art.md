@@ -30,7 +30,7 @@ weight: 2
 
 Look at the teaching Buddha of [[sarnath|Sarnath]]. There are no folds in the robe at all, only a line at the neck and wrists. The eyebrows run into the nose in one curve. His fingers touch as if counting the points of an argument. Writers on art of the time said that eyebrows should be like a bow, eyes like lotus petals, shoulders like the head of an elephant. Nothing is copied from a model, and one still believes that he is breathing.
 
-Hindu gods now received the forms that they have kept. At [[udayagiri|Udayagiri]] near Vidisha a boar four metres high lifts the Earth out of the flood on his tusk, while rows of sages applaud. A king who had just added countries to his own could enjoy the comparison. At [[deogarh]] Vishnu sleeps on the serpent and dreams the world.
+Hindu gods now received the forms that they have kept. At [[udayagiri|Udayagiri]] near Vidisha a boar four metres high lifts the Earth out of the flood on his tusk, while rows of sages applaud. A king who had just added countries to his own could enjoy the comparison. At [[deogarh|Deogarh]] Vishnu sleeps on the serpent and dreams the world.
 
 In the Deccan, under the related Vakataka dynasty, the ministers and merchants who paid for [[ajanta]] had its walls covered with stories full of palaces, markets, foreigners and lovers, on a skin of mud, chaff and lime [@spink-2005].
 
