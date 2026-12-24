@@ -1,0 +1,47 @@
+id: mughal
+title: The Mughals
+state: mughal-empire
+age: mughal-age
+from: 1480
+to: 1870
+intro: Court historians recorded almost every birth and marriage, so little here is in doubt. What the chart shows is the price of having no rule of succession. Brothers fought, and those who lost were blinded, exiled or killed.
+refs: [richards-1993, findly-1993]
+people:
+  - { id: babur, name: Babur, entry: babur, born: 1483, died: 1530, reign: [[1526, 1530]] }
+  - { id: kamran, name: Kamran, born: 1509, died: 1557, of: babur, link: contemporary, why: "Held Kabul against his brother, who had him blinded." }
+  - { id: hindal, name: Hindal, born: 1519, died: 1551, of: babur, link: contemporary, why: "Fell fighting for Humayun against Kamran." }
+  - { id: gulbadan, name: Gulbadan, born: 1523, died: 1603, of: babur, link: contemporary, why: "She wrote the only surviving history of the court by a woman of the family.", f: true }
+  - { id: humayun, name: Humayun, entry: humayun, born: 1508, died: 1556, reign: [[1530, 1540], [1555, 1556]], of: babur, link: contemporary, why: "Lost the empire to Sher Shah and won it back." }
+  - { id: hakim, name: Muhammad Hakim, born: 1553, died: 1585, of: humayun, link: contemporary, why: "Ruled Kabul as a rival to Akbar." }
+  - { id: akbar, name: Akbar, entry: akbar, born: 1542, died: 1605, reign: [[1556, 1605]], of: humayun, mother: Hamida Banu Begum, link: contemporary, why: "Recorded in the court histories." }
+  - { id: daniyal, name: Daniyal, born: 1572, died: 1605, of: akbar, link: contemporary, why: "Recorded in the court histories." }
+  - { id: murad, name: Murad, born: 1570, died: 1599, of: akbar, link: contemporary, why: "Recorded in the court histories." }
+  - { id: jahangir, name: Jahangir, entry: jahangir, born: 1569, died: 1627, reign: [[1605, 1627]], of: akbar, mother: a princess of Amber, link: contemporary, why: "Recorded in his own memoirs." }
+  - { id: nur-jahan, name: Nur Jahan, entry: nur-jahan, born: 1577, died: 1645, at: 1611, with: jahangir, link: contemporary, why: "Married in 1611. Coins were struck in her name.", f: true }
+  - { id: shahryar, name: Shahryar, born: 1605, died: 1628, of: jahangir, link: contemporary, why: "Nur Jahan's candidate for the throne. Killed when Shah Jahan won." }
+  - { id: khusrau, name: Khusrau, born: 1587, died: 1622, of: jahangir, link: contemporary, why: "Rebelled in 1606, was partly blinded, and died in Shah Jahan's custody." }
+  - { id: shah-jahan, name: Shah Jahan, entry: shah-jahan, born: 1592, died: 1666, reign: [[1628, 1658]], of: jahangir, mother: Jagat Gosain of Marwar, link: contemporary, why: "Deposed by his son and confined at Agra for his last eight years." }
+  - { id: mumtaz, name: Mumtaz Mahal, born: 1593, died: 1631, at: 1612, with: shah-jahan, link: contemporary, why: "A niece of Nur Jahan. The Taj Mahal is her tomb.", f: true }
+  - { id: murad-bakhsh, name: Murad Bakhsh, born: 1624, died: 1661, of: shah-jahan, mother: Mumtaz Mahal, link: contemporary, why: "Imprisoned and executed by Aurangzeb." }
+  - { id: jahanara, name: Jahanara, born: 1614, died: 1681, of: shah-jahan, mother: Mumtaz Mahal, link: contemporary, why: "First lady of the court from the age of seventeen, a Sufi writer and a shipowner.", f: true }
+  - { id: dara, name: Dara Shukoh, entry: dara-shukoh, born: 1615, died: 1659, of: shah-jahan, mother: Mumtaz Mahal, link: contemporary, why: "The heir. Defeated in 1658 and executed the next year." }
+  - { id: shuja, name: Shah Shuja, born: 1616, died: 1661, of: shah-jahan, mother: Mumtaz Mahal, link: contemporary, why: "Governor of Bengal. He fled to Arakan and disappeared there." }
+  - { id: aurangzeb, name: Aurangzeb, entry: aurangzeb, born: 1618, died: 1707, reign: [[1658, 1707]], of: shah-jahan, mother: Mumtaz Mahal, link: contemporary, why: "Won the war of the four brothers." }
+  - { id: zeb-un-nissa, name: Zeb-un-Nissa, born: 1638, died: 1702, of: aurangzeb, link: contemporary, why: "A scholar and poet, confined for her last twenty years after her brother's rebellion.", f: true }
+  - { id: kam-bakhsh, name: Kam Bakhsh, born: 1667, died: 1709, of: aurangzeb, link: contemporary, why: "Defeated and killed by Bahadur Shah." }
+  - { id: akbar-prince, name: Prince Akbar, born: 1657, died: 1706, of: aurangzeb, link: contemporary, why: "Rebelled in 1681 and died in exile in Iran." }
+  - { id: azam, name: Azam Shah, born: 1653, died: 1707, reign: [[1707, 1707]], of: aurangzeb, link: contemporary, why: "Proclaimed himself emperor and was killed three months later." }
+  - { id: bahadur-shah-i, name: Bahadur Shah I, born: 1643, died: 1712, reign: [[1707, 1712]], of: aurangzeb, link: contemporary, why: "Succeeded at the age of sixty-three." }
+  - { id: jahan-shah, name: Jahan Shah, born: 1674, died: 1712, of: bahadur-shah-i, link: contemporary, why: "Killed in the war of succession of 1712." }
+  - { id: muhammad-shah, name: Muhammad Shah, born: 1702, died: 1748, reign: [[1719, 1748]], of: jahan-shah, link: contemporary, why: "Emperor when Nadir Shah sacked Delhi in 1739." }
+  - { id: ahmad-shah, name: Ahmad Shah, born: 1725, died: 1775, reign: [[1748, 1754]], of: muhammad-shah, link: contemporary, why: "Blinded and deposed by his minister." }
+  - { id: rafi-ush-shan, name: Rafi ush-Shan, born: 1671, died: 1712, of: bahadur-shah-i, link: contemporary, why: "Killed in the war of succession of 1712." }
+  - { id: rafi-darajat, name: Rafi ud-Darajat, born: 1699, died: 1719, reign: [[1719, 1719]], of: rafi-ush-shan, link: contemporary, why: "Emperor for a little over three months, already ill." }
+  - { id: shah-jahan-ii, name: Shah Jahan II, born: 1696, died: 1719, reign: [[1719, 1719]], of: rafi-ush-shan, link: contemporary, why: "Followed his younger brother and died within the same year." }
+  - { id: azim-ush-shan, name: Azim ush-Shan, born: 1664, died: 1712, of: bahadur-shah-i, link: contemporary, why: "Governor of Bengal. Killed in the war of succession of 1712." }
+  - { id: farrukhsiyar, name: Farrukhsiyar, born: 1683, died: 1719, reign: [[1713, 1719]], of: azim-ush-shan, link: contemporary, why: "Raised to the throne by the Sayyid brothers and murdered by them." }
+  - { id: jahandar, name: Jahandar Shah, born: 1661, died: 1713, reign: [[1712, 1713]], of: bahadur-shah-i, link: contemporary, why: "Won the war of 1712 and lost the next one." }
+  - { id: alamgir-ii, name: Alamgir II, born: 1699, died: 1759, reign: [[1754, 1759]], of: jahandar, link: contemporary, why: "Taken from prison to be emperor, and murdered." }
+  - { id: shah-alam-ii, name: Shah Alam II, born: 1728, died: 1806, reign: [[1760, 1806]], of: alamgir-ii, link: contemporary, why: "Granted the revenues of Bengal to the East India Company in 1765." }
+  - { id: akbar-ii, name: Akbar II, born: 1760, died: 1837, reign: [[1806, 1837]], of: shah-alam-ii, link: contemporary, why: "Emperor in name, pensioner of the Company in fact." }
+  - { id: zafar, name: Bahadur Shah II, entry: bahadur-shah-zafar, born: 1775, died: 1862, reign: [[1837, 1857]], of: akbar-ii, link: contemporary, why: "Tried after the revolt of 1857 and exiled to Rangoon." }

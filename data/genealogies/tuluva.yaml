@@ -1,0 +1,19 @@
+id: tuluva
+title: The Tuluvas of Vijayanagara
+state: vijayanagara
+age: sultanates-vijayanagara
+from: 1455
+to: 1580
+intro: Three brothers followed one another on the throne of Vijayanagara. The last king of the house reigned while his cousin's husband ruled. The Portuguese trader Fernão Nuniz wrote down the court's gossip about them.
+refs: [stein-1989, sewell-1900]
+people:
+  - { id: narasa, name: Narasa Nayaka, at: 1458, reign: [[1491, 1503]], regent: true, link: contemporary, why: "A general who governed for the young kings of the house before." }
+  - { id: vira-narasimha, name: Vira Narasimha, at: 1478, reign: [[1505, 1509]], of: narasa, link: contemporary, why: "Stated in inscriptions." }
+  - { id: krishnadevaraya, name: Krishnadevaraya, entry: krishnadevaraya, at: 1482, reign: [[1509, 1529]], of: narasa, link: contemporary, why: "Stated in inscriptions. He was a half-brother of Vira Narasimha." }
+  - { id: tirumala-devi, name: Tirumala Devi, at: 1512, with: krishnadevaraya, link: contemporary, why: "Shown beside him with Chinna Devi in the bronze group at Tirupati.", f: true }
+  - { id: daughter, name: A daughter, at: 1508, till: 1550, of: krishnadevaraya, link: accepted, why: "Married to Rama Raya, whom people called Aliya, the son-in-law. Books disagree about her name.", f: true }
+  - { id: rama-raya, name: Rama Raya, reign: [[1542, 1565]], regent: true, with: daughter, at: 1520, link: contemporary, why: "Regent for Sadashiva. He was killed at Talikota in 1565, and his brother founded the next dynasty." }
+  - { id: achyuta, name: Achyuta, at: 1488, reign: [[1529, 1542]], of: narasa, link: contemporary, why: "Stated in inscriptions." }
+  - { id: venkata, name: Venkata I, at: 1528, reign: [[1542, 1542]], of: achyuta, link: contemporary, why: "A child, murdered within months." }
+  - { id: ranga, name: Ranga, at: 1486, till: 1530, of: narasa, link: accepted, why: "A fourth brother, who did not reign." }
+  - { id: sadashiva, name: Sadashiva, at: 1526, reign: [[1542, 1570]], of: ranga, link: accepted, why: "Crowned by Rama Raya and kept as a figurehead." }

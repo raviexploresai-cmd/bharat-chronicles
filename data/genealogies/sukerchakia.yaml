@@ -1,0 +1,18 @@
+id: sukerchakia
+title: The family of Ranjit Singh
+state: sikh-empire
+age: company-age
+from: 1730
+to: 1955
+intro: Ranjit Singh inherited one of a dozen Sikh bands and left an empire. Ten years after his death his heirs had killed each other or been set aside, and the last was a boy of ten.
+refs: [atwal-2020, lafont-2002]
+people:
+  - { id: charat, name: Charat Singh, at: 1740, died: 1770, soft: true }
+  - { id: maha, name: Maha Singh, at: 1756, died: 1790, soft: true, of: charat, link: contemporary, why: "He led the Sukerchakia band. The year of his death is given as 1790 or 1792." }
+  - { id: ranjit, name: Ranjit Singh, entry: ranjit-singh, born: 1780, died: 1839, reign: [[1801, 1839]], of: maha, mother: Raj Kaur of Jind, link: contemporary, why: "Recorded by his court." }
+  - { id: jind, name: Jind Kaur, born: 1817, died: 1863, at: 1835, reign: [[1843, 1846]], regent: true, with: ranjit, link: contemporary, why: "Regent for her son. The British exiled her.", f: true }
+  - { id: duleep, name: Duleep Singh, born: 1838, died: 1893, reign: [[1843, 1849]], of: ranjit, mother: Jind Kaur, link: contemporary, why: "Signed away the kingdom in 1849 and grew up in England." }
+  - { id: sophia, name: Sophia Duleep Singh, born: 1876, died: 1948, of: duleep, link: contemporary, why: "Campaigned in London for votes for women.", f: true }
+  - { id: sher, name: Sher Singh, born: 1807, died: 1843, reign: [[1841, 1843]], of: ranjit, mother: Mehtab Kaur, link: disputed, why: "Rivals at court questioned his birth. Ranjit Singh raised him as a prince. He was assassinated." }
+  - { id: kharak, name: Kharak Singh, born: 1801, died: 1840, reign: [[1839, 1840]], of: ranjit, mother: Datar Kaur, link: contemporary, why: "The eldest son. He was pushed aside within months and died, perhaps of poison." }
+  - { id: nau-nihal, name: Nau Nihal Singh, born: 1821, died: 1840, reign: [[1839, 1840]], regent: true, of: kharak, mother: Chand Kaur, link: contemporary, why: "Held the real power under his father. Falling masonry killed him on the day of his father's funeral." }

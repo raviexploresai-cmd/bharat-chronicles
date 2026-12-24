@@ -1,0 +1,20 @@
+id: bhonsle
+title: The Bhonsles
+state: marathas
+age: mughal-age
+from: 1590
+to: 1785
+intro: The house of Shivaji split into two courts, at Satara and Kolhapur, while a younger branch ruled at Thanjavur far to the south. An adoption of 1749 was disputed within months, by the woman who had proposed it.
+refs: [gordon-1993, eaton-2005]
+people:
+  - { id: shahji, name: Shahji, born: 1594, died: 1664, soft: true }
+  - { id: jijabai, name: Jijabai, born: 1598, died: 1674, at: 1605, guess: true, with: shahji, link: contemporary, why: "Daughter of Lakhuji Jadhav of Sindkhed. She brought up Shivaji on the Pune estate.", f: true }
+  - { id: ekoji, name: Ekoji of Thanjavur, at: 1632, reign: [[1675, 1684]], soft: true, of: shahji, link: contemporary, why: "Shivaji's half-brother. He took Thanjavur while in the service of Bijapur." }
+  - { id: shivaji, name: Shivaji, entry: shivaji, born: 1630, died: 1680, reign: [[1674, 1680]], of: shahji, mother: Jijabai, link: contemporary, why: "Recorded in letters and chronicles. An older tradition puts his birth in 1627." }
+  - { id: rajaram, name: Rajaram, born: 1670, died: 1700, reign: [[1689, 1700]], of: shivaji, mother: Soyarabai, link: contemporary, why: "Held out against the Mughals at Senji." }
+  - { id: tarabai, name: Tarabai, entry: tarabai, born: 1675, died: 1761, at: 1684, guess: true, reign: [[1700, 1707]], regent: true, with: rajaram, link: contemporary, why: "Led the kingdom for her son after Rajaram's death.", f: true }
+  - { id: shivaji-ii, name: Shivaji II of Kolhapur, born: 1696, died: 1726, reign: [[1700, 1714]], of: rajaram, mother: Tarabai, link: contemporary, why: "Deposed at Kolhapur in 1714." }
+  - { id: rajaram-ii, name: Rajaram II, at: 1726, reign: [[1749, 1777]], of: shivaji-ii, link: disputed, why: "Tarabai presented him as her grandson, and the dying Shahu adopted him. She then called him an impostor." }
+  - { id: sambhaji-ii, name: Sambhaji II of Kolhapur, born: 1698, died: 1760, reign: [[1714, 1760]], of: rajaram, mother: Rajasbai, link: contemporary, why: "Put on the throne by his mother in place of his half-brother." }
+  - { id: sambhaji, name: Sambhaji, born: 1657, died: 1689, reign: [[1681, 1689]], of: shivaji, mother: Saibai, link: contemporary, why: "Captured and put to death by Aurangzeb." }
+  - { id: shahu, name: Shahu, born: 1682, died: 1749, reign: [[1707, 1749]], of: sambhaji, mother: Yesubai, link: contemporary, why: "Grew up a prisoner in the Mughal camp and was released in 1707." }

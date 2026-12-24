@@ -1,0 +1,33 @@
+id: chola
+title: The imperial Cholas
+state: cholas
+age: regional-kingdoms
+from: 840
+to: 1180
+intro: Long copper-plate charters list these kings in order, and thousands of temple inscriptions date them. Daughters married to the Chalukyas of Vengi carried the claim that joined two thrones in 1070.
+refs: [sastri-1976, karashima-2014]
+people:
+  - { id: vijayalaya, name: Vijayalaya, reign: [[848, 871]], soft: true }
+  - { id: aditya-i, name: Aditya I, reign: [[871, 907]], soft: true, of: vijayalaya, link: contemporary, why: "Listed in Chola charters." }
+  - { id: parantaka-i, name: Parantaka I, reign: [[907, 955]], soft: true, of: aditya-i, link: contemporary, why: "Listed in Chola charters." }
+  - { id: rajaditya, name: Rajaditya, at: 920, died: 949, of: parantaka-i, link: contemporary, why: "The heir. He was killed on his elephant at Takkolam in 949." }
+  - { id: gandaraditya, name: Gandaraditya, at: 925, reign: [[949, 957]], soft: true, of: parantaka-i, link: contemporary, why: "Listed in Chola charters." }
+  - { id: sembiyan, name: Sembiyan Mahadevi, entry: sembiyan-mahadevi, at: 941, died: 1001, with: gandaraditya, link: contemporary, why: "She names her husband and her son in her temple inscriptions.", f: true }
+  - { id: uttama, name: Uttama, at: 950, reign: [[970, 985]], soft: true, of: gandaraditya, mother: Sembiyan Mahadevi, link: contemporary, why: "Named as her son in Sembiyan Mahadevi's inscriptions." }
+  - { id: arinjaya, name: Arinjaya, at: 930, reign: [[956, 957]], soft: true, of: parantaka-i, link: contemporary, why: "Listed in Chola charters." }
+  - { id: sundara, name: Sundara (Parantaka II), at: 938, reign: [[957, 973]], soft: true, of: arinjaya, link: contemporary, why: "Listed in Chola charters." }
+  - { id: aditya-ii, name: Aditya II, at: 956, died: 970, of: sundara, link: contemporary, why: "The crown prince. An inscription records the punishment of his murderers." }
+  - { id: kundavai, name: Kundavai, at: 960, till: 1015, of: sundara, link: contemporary, why: "Rajaraja's elder sister, a donor at Thanjavur.", f: true }
+  - { id: rajaraja, name: Rajaraja I, entry: rajaraja-i, at: 966, reign: [[985, 1014]], of: sundara, link: contemporary, why: "Stated in his son's charters." }
+  - { id: rajendra, name: Rajendra I, entry: rajendra-i, at: 988, reign: [[1012, 1044]], of: rajaraja, link: contemporary, why: "He ruled beside his father from 1012." }
+  - { id: kundavai-vengi, name: Kundavai the younger, at: 992, till: 1030, of: rajaraja, link: contemporary, why: "Married to Vimaladitya, the Eastern Chalukya king of Vengi.", f: true }
+  - { id: rajaraja-narendra, name: Rajaraja Narendra of Vengi, at: 1010, reign: [[1022, 1061]], soft: true, of: kundavai-vengi, link: contemporary, why: "A Chola on his mother's side." }
+  - { id: rajadhiraja, name: Rajadhiraja I, at: 1012, reign: [[1044, 1054]], of: rajendra, link: contemporary, why: "Killed at the battle of Koppam." }
+  - { id: rajendra-ii, name: Rajendra II, at: 1016, reign: [[1054, 1063]], of: rajendra, link: contemporary, why: "Crowned on the battlefield of Koppam when his brother fell." }
+  - { id: virarajendra, name: Virarajendra, at: 1020, reign: [[1063, 1070]], of: rajendra, link: contemporary, why: "The third brother to rule." }
+  - { id: adhirajendra, name: Adhirajendra, reign: [[1070, 1070]], of: virarajendra, link: contemporary, why: "King for some weeks. How he died is uncertain." }
+  - { id: ammangadevi, name: Ammangadevi, at: 1028, till: 1066, of: rajendra, link: contemporary, why: "Married to her cousin Rajaraja Narendra of Vengi.", f: true }
+  - { id: kulottunga-i, name: Kulottunga I, at: 1048, reign: [[1070, 1120]], of: ammangadevi, link: contemporary, why: "Son of Ammangadevi and Rajaraja Narendra. He took the Chola throne and united it with Vengi." }
+  - { id: vikrama, name: Vikrama, reign: [[1118, 1135]], of: kulottunga-i, link: contemporary, why: "Stated in inscriptions." }
+  - { id: kulottunga-ii, name: Kulottunga II, reign: [[1133, 1150]], of: vikrama, link: accepted, why: "Taken as Vikrama's son in modern lists." }
+  - { id: rajaraja-ii, name: Rajaraja II, reign: [[1146, 1173]], of: kulottunga-ii, link: accepted, why: "Taken as his son in modern lists. The descent of the kings after him is unclear." }

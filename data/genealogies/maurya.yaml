@@ -1,0 +1,21 @@
+id: maurya
+title: The Mauryas
+state: maurya-empire
+age: magadha-maurya
+from: -325
+to: -180
+intro: Only Ashoka's own inscriptions speak from inside this family, and they name one queen and one son. Everyone else comes from books written centuries later.
+refs: [thapar-2012, olivelle-2024]
+people:
+  - { id: chandragupta, name: Chandragupta, entry: chandragupta-maurya, reign: [[-321, -297]], soft: true }
+  - { id: bindusara, name: Bindusara, at: -312, reign: [[-297, -273]], soft: true, of: chandragupta, link: accepted, why: "Strabo knew of an envoy to Allitrochades, the son of Sandrocottus. The Puranas and the Buddhist chronicles agree." }
+  - { id: ashoka, name: Ashoka, entry: ashoka, at: -300, reign: [[-268, -232]], soft: true, of: bindusara, link: accepted, why: "His inscriptions do not name his father. The Puranas and the chronicles of Sri Lanka do." }
+  - { id: karuvaki, name: Karuvaki, at: -258, with: ashoka, link: contemporary, why: "An edict on the Allahabad pillar records gifts of the second queen, Karuvaki, mother of Tivala.", f: true }
+  - { id: devi, name: Devi of Vidisha, at: -285, with: ashoka, link: tradition, why: "Known only from the chronicles of Sri Lanka, which call her a merchant's daughter.", f: true }
+  - { id: tivala, name: Tivala, at: -252, of: ashoka, mother: Karuvaki, link: contemporary, why: "The only child named in Ashoka's inscriptions." }
+  - { id: mahinda, name: Mahinda, at: -282, of: ashoka, mother: Devi, link: tradition, why: "The chronicles say that Ashoka's son Mahinda brought Buddhism to Sri Lanka. A Chinese pilgrim was told that he was a brother." }
+  - { id: sanghamitta, name: Sanghamitta, at: -280, of: ashoka, mother: Devi, link: tradition, why: "According to the chronicles she carried a cutting of the Bodhi tree to Anuradhapura.", f: true }
+  - { id: kunala, name: Kunala, at: -268, till: -232, of: ashoka, link: tradition, why: "The blinded prince of Buddhist legend. Some Puranas list him as a king." }
+  - { id: dasharatha, name: Dasharatha, at: -245, reign: [[-232, -224]], soft: true, of: ashoka, rel: grandson, link: accepted, why: "The Puranas call him a grandson of Ashoka. His own cave inscriptions near Gaya show that he ruled, and use Ashoka's title." }
+  - { id: samprati, name: Samprati, at: -240, reign: [[-224, -215]], soft: true, of: kunala, link: tradition, why: "Jain books remember him as a great patron and as Kunala's son. No inscription of his is known." }
+  - { id: brihadratha, name: Brihadratha, reign: [[-192, -185]], soft: true, link: disputed, why: "The Puranas make him the last of the line, killed by his general Pushyamitra. They disagree about the kings between, so no line can be drawn to him." }

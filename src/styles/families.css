@@ -1,0 +1,46 @@
+/* Dynastic families, drawn along time */
+.fam-nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; font: 600 1.08rem/1.7 var(--ui); }
+.fam-key { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.7rem 2.2rem; margin-top: 2rem; padding: 1.1rem 0; border-block: 1px solid var(--line-2); font: 400 1rem/1.4 var(--ui); color: var(--ink-2); }
+.fam-key li { display: grid; grid-template-columns: 2.6rem 1fr; align-items: center; gap: 0.8rem; }
+.fam-key i { height: 1.7rem; justify-self: center; border-left: 2.5px solid var(--ink-2); }
+.fam-key i.is-life { height: 4px; width: 2.4rem; border: 0; background: var(--line-2); } .fam-key i.is-reign { height: 12px; width: 2.4rem; border: 0; background: var(--gold-line); } .fam-key i.is-regent { height: 12px; width: 2.4rem; border: 2px solid var(--gold-line); }
+.fam-key i.is-marriage { border-left: 0; width: 7px; border-inline: 2px solid var(--gold); }
+.l-accepted { border-left-style: dashed !important; } .l-tradition { border-left-style: dotted !important; border-left-width: 3px !important; } .l-disputed { border-left-style: dotted !important; border-left-width: 3px !important; border-left-color: var(--focus) !important; }
+.fam { padding-block: clamp(3rem, 6vw, 6rem) 0; }
+.fam-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 0.6rem clamp(2rem, 6vw, 6rem); align-items: end; margin-bottom: 1.8rem; }
+.fam-head h2 { font-size: var(--s5); } .fam-head p { color: var(--ink-2); }
+.fam-body { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 2.4rem; align-items: start; }
+.fam-chart { position: relative; --h: 3.05rem; padding-top: 1.9rem; }
+.fam-ticks { position: absolute; inset: 0; overflow: clip; } .fam-ticks .is-end { transform: translateX(-100%); border: 0; border-right: 1px solid var(--line); padding: 0 0.3rem 0 0; }
+.fam-ticks span { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line); font: 500 var(--s0)/1.3 var(--ui); color: var(--ink-3); padding-left: 0.3rem; white-space: nowrap; }
+.fam-chart ol { list-style: none; position: relative; }
+.fam-chart li { position: relative; height: var(--h); z-index: 1; }
+.fam-chart button { position: absolute; inset: 0; width: 100%; background: none; border: 0; cursor: pointer; text-align: left; color: var(--ink); font: inherit; }
+.fam-life, .fam-reign { position: absolute; bottom: 0.62rem; pointer-events: none; }
+.fam-life { height: 4px; bottom: calc(0.62rem + 4px); background: var(--line-2); min-width: 7px; } .is-soft .fam-life { mask: linear-gradient(90deg, transparent, #000 30%); }
+.is-open-end .fam-life { mask: linear-gradient(90deg, transparent, #000 25%, #000 70%, transparent); }
+.fam-dot { position: absolute; width: 9px; height: 9px; border-radius: 50%; bottom: calc(0.62rem + 1.5px); margin-left: -4px; background: var(--paper); border: 2.5px solid var(--line-2); }
+.fam-reign { height: 12px; background: var(--age); min-width: 5px; } .fam-reign.is-regent { background: var(--paper); border: 2px solid var(--age); }
+[data-theme='dark'] .fam-reign:not(.is-regent) { background: color-mix(in oklab, var(--age) 72%, #fff2dc); } [data-theme='dark'] .fam-reign.is-regent { border-color: color-mix(in oklab, var(--age) 72%, #fff2dc); }
+.fam-name { position: absolute; left: var(--a); top: 0.1rem; padding: 0 0.45rem; margin-left: 0.1rem; white-space: nowrap; font: 600 1.08rem/1.5 var(--display); background: color-mix(in srgb, var(--paper) 82%, transparent); }
+.fam-name small { font: 400 var(--s0)/1 var(--ui); color: var(--ink-3); margin-left: 0.5rem; }
+@media (min-width: 44.01rem) { .fam-chart li.is-late .fam-name { left: auto; right: var(--b); margin: 0; } }
+@media (max-width: 44rem) { .fam-chart li.is-tight .fam-name { left: auto; right: var(--b); margin: 0; } }
+.fam-chart button:hover .fam-name { text-decoration: underline; text-decoration-thickness: 1px; }
+.fam-line { position: absolute; border-left: 2px solid var(--ink-3); pointer-events: none; }
+.fam-line::after { content: ''; position: absolute; left: -2px; bottom: 0; width: 0; }
+.fam-line.is-marriage { width: 6px; margin-left: -3px; border-left: 2px solid var(--gold); border-right: 2px solid var(--gold); }
+.fam-line.is-marriage.l-tradition { border-right-style: dotted; }
+.fam-chart.has-pick li:not(.is-pick, .is-kin) button { opacity: 0.42; } .fam-chart.has-pick .fam-line:not(.is-kin) { opacity: 0.3; }
+.fam-chart li.is-pick .fam-name { color: var(--age-text); } .fam-line.is-kin { border-left-color: var(--age-text); }
+.fam-card { position: sticky; top: 6rem; background: var(--card); border-top: 4px solid var(--age); padding: 1.2rem 1.4rem 1.4rem; font: 400 1rem/1.5 var(--ui); min-height: 15rem; }
+.fam-card h3 { font-size: 1.5rem; line-height: 1.15; margin-bottom: 0.35rem; } .fam-card dl { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.9rem; margin: 0.8rem 0; } .fam-card dt { color: var(--ink-3); } .fam-card .is-how { font-weight: 600; margin-top: 0.8rem; }
+.linkish { font: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; text-decoration-color: var(--link-line); text-underline-offset: 0.18em; cursor: pointer; text-align: left; }
+.fam-table { margin-top: 1.4rem; font: 400 1rem/1.45 var(--ui); } .fam-table summary { cursor: pointer; font-weight: 600; color: var(--link); padding: 0.5rem 0; width: max-content; max-width: 100%; }
+.fam-table > div { overflow-x: auto; } .fam-table table { min-width: 48rem; } .fam-table td, .fam-table th { text-align: left; padding: 0.5rem 1.2rem 0.5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; } .fam-table thead th { color: var(--ink-3); font-weight: 500; }
+.fam-src { margin-top: 0.8rem; font: 400 var(--s1)/1.5 var(--ui); color: var(--ink-3); max-width: 60rem; }
+@media (max-width: 66rem) {
+  .fam-body, .fam-head { grid-template-columns: 1fr; } .fam-body { gap: 1rem; }
+  .fam-card { position: sticky; top: auto; bottom: 0; min-height: 0; z-index: 4; box-shadow: 0 -10px 30px rgb(var(--shade) / 0.18); padding: 0.9rem 1.1rem 1rem; } .fam-card:not(.is-open) .fam-hint ~ * { display: none; } .fam-card h3 { font-size: 1.25rem; }
+}
+@media (max-width: 44rem) { .fam-name small { display: none; } .fam-ticks span:nth-child(2n) { color: transparent; } .fam-chart { --h: 2.9rem; } }

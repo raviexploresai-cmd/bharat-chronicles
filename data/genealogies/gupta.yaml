@@ -1,0 +1,29 @@
+id: gupta
+title: The Guptas and a Vakataka marriage
+state: gupta-empire
+age: gupta-age
+from: 235
+to: 560
+intro: The Guptas recited their descent, with the names of the queens, at the head of their inscriptions and on their seals. Even so, two kings are missing from the family's own lists.
+refs: [fleet-1888, bakker-1997, singh-2008]
+people:
+  - { id: gupta, name: Gupta, reign: [[240, 280]], soft: true }
+  - { id: ghatotkacha, name: Ghatotkacha, reign: [[280, 319]], soft: true, of: gupta, link: contemporary, why: "Listed in Samudragupta's inscription on the Allahabad pillar." }
+  - { id: chandragupta-i, name: Chandragupta I, at: 297, reign: [[319, 335]], soft: true, of: ghatotkacha, link: contemporary, why: "Listed in Samudragupta's inscription on the Allahabad pillar." }
+  - { id: kumaradevi, name: Kumaradevi, at: 309, guess: true, with: chandragupta-i, link: contemporary, why: "A Lichchhavi princess, named and shown beside the king on gold coins. Her son calls himself the daughter's son of the Lichchhavis.", f: true }
+  - { id: samudragupta, name: Samudragupta, entry: samudragupta, at: 318, reign: [[335, 375]], soft: true, of: chandragupta-i, mother: Kumaradevi, link: contemporary, why: "Stated in his own inscription." }
+  - { id: ramagupta, name: Ramagupta, reign: [[375, 376]], soft: true, of: samudragupta, link: disputed, why: "An elder brother in a later play. Copper coins and three Jain statues carry the name, but the family's lists leave him out." }
+  - { id: chandragupta-ii, name: Chandragupta II, entry: chandragupta-ii, at: 355, reign: [[376, 415]], soft: true, of: samudragupta, mother: Dattadevi, link: contemporary, why: "Stated in inscriptions of his own reign." }
+  - { id: prabhavatigupta, name: Prabhavatigupta, entry: prabhavatigupta, at: 375, died: 443, reign: [[390, 410]], soft: true, regent: true, of: chandragupta-ii, mother: Kuberanaga, link: contemporary, why: "She gives her Gupta descent in her own copper plates. She governed the Vakataka kingdom for her sons.", f: true }
+  - { id: rudrasena-ii, name: Rudrasena II Vakataka, at: 385, with: prabhavatigupta, link: contemporary, why: "Named as her husband in the plates." }
+  - { id: divakarasena, name: Divakarasena, at: 388, of: prabhavatigupta, link: contemporary, why: "The heir for whom she was regent. He seems never to have reigned." }
+  - { id: damodarasena, name: Damodarasena, at: 391, reign: [[410, 420]], soft: true, of: prabhavatigupta, link: accepted, why: "Named in his mother's later plates. Some take him and Pravarasena for the same man." }
+  - { id: pravarasena, name: Pravarasena II, at: 395, reign: [[420, 455]], soft: true, of: prabhavatigupta, link: contemporary, why: "Many of his own land grants survive." }
+  - { id: govindagupta, name: Govindagupta, at: 392, of: chandragupta-ii, mother: Dhruvadevi, link: contemporary, why: "Known from a clay seal of his mother found at Basarh, the old Vaishali." }
+  - { id: kumaragupta-i, name: Kumaragupta I, at: 395, reign: [[415, 455]], soft: true, of: chandragupta-ii, mother: Dhruvadevi, link: contemporary, why: "Stated in inscriptions of his reign." }
+  - { id: skandagupta, name: Skandagupta, at: 425, reign: [[455, 467]], soft: true, of: kumaragupta-i, link: contemporary, why: "He names his father on the Bhitari pillar, but not his mother. The seals of the later kings leave him out." }
+  - { id: purugupta, name: Purugupta, at: 430, reign: [[467, 473]], soft: true, of: kumaragupta-i, mother: Anantadevi, link: contemporary, why: "Named on royal seals of the next generations. The dates of his reign are guesswork." }
+  - { id: budhagupta, name: Budhagupta, at: 455, reign: [[476, 495]], soft: true, of: purugupta, link: contemporary, why: "Named as Purugupta's son on a clay sealing from Nalanda." }
+  - { id: narasimhagupta, name: Narasimhagupta, at: 462, reign: [[495, 530]], soft: true, of: purugupta, link: contemporary, why: "Named on the royal seals. His dates are uncertain." }
+  - { id: kumaragupta-iii, name: Kumaragupta III, at: 500, reign: [[530, 540]], soft: true, of: narasimhagupta, link: contemporary, why: "The metal seal from Bhitari gives nine generations ending with him." }
+  - { id: vishnugupta, name: Vishnugupta, at: 522, reign: [[540, 550]], soft: true, of: kumaragupta-iii, link: contemporary, why: "Named as his son on a broken sealing from Nalanda. He is the last Gupta king known." }

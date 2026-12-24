@@ -1,0 +1,15 @@
+id: kushan
+title: The Kushans
+state: kushan-empire
+age: kushan-satavahana
+from: 20
+to: 235
+intro: In 1993 an inscribed block turned up at Rabatak in Afghanistan. On it Kanishka names his father, his grandfather and his great-grandfather. No other list of Kushan kings comes from the kings themselves.
+refs: [sims-williams-1996, singh-2008]
+people:
+  - { id: kujula, name: Kujula Kadphises, reign: [[30, 80]], soft: true }
+  - { id: vima-taktu, name: Vima Taktu, reign: [[80, 100]], soft: true, of: kujula, link: contemporary, why: "Named as Kanishka's grandfather in the Rabatak inscription. The letters are worn, and another reading gives a different name." }
+  - { id: vima-kadphises, name: Vima Kadphises, reign: [[100, 127]], soft: true, of: vima-taktu, link: contemporary, why: "Named as Kanishka's father in the Rabatak inscription." }
+  - { id: kanishka, name: Kanishka I, entry: kanishka, reign: [[127, 150]], soft: true, of: vima-kadphises, link: contemporary, why: "He gives his own descent at Rabatak." }
+  - { id: huvishka, name: Huvishka, reign: [[150, 190]], soft: true, of: kanishka, link: accepted, why: "Dated inscriptions show that he followed Kanishka. That he was his son is likely, but no surviving text is known to say so." }
+  - { id: vasudeva, name: Vasudeva I, reign: [[190, 225]], soft: true, of: huvishka, link: disputed, why: "He followed Huvishka. How they were related is not recorded." }
