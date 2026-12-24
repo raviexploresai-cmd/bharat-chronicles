@@ -16,8 +16,9 @@ The first edition is built and tested. It has every section and tool in the plan
 
 ## Next task
 
-1. Connect the repository to Cloudflare Pages: [DEPLOYMENT_GUIDE](DEPLOYMENT_GUIDE.md), steps 3 to 7. If the address is not `https://bharat-chronicles.pages.dev`, change it in `site.config.mjs`.
-2. Then deepen the 13 ages, the first item under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md).
+1. Create the empty repository `bharat-chronicles` on GitHub and push the project to it: [DEPLOYMENT_GUIDE](DEPLOYMENT_GUIDE.md), steps 1 and 2.
+2. Connect it to Cloudflare Pages: steps 3 to 7. If the address is not `https://bharat-chronicles.pages.dev`, change it in `site.config.mjs`.
+3. Then deepen the 13 ages, the first item under "Depth" in [CONTENT_BACKLOG](CONTENT_BACKLOG.md).
 
 ## Continue the work
 
