@@ -63,6 +63,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - 31 of 31 browser checks passed: the 28 checks of navigation and tools, and the 41 sample pages at 390, 820 and 1440 px. The accessibility and every-page checks were not repeated, because the files are the same.
 - The redirects, the "not found" page and the security headers work as intended.
 - After the 13 ages were extended the same day: 314 files were compared again, among them every age, person, place and state, and all were identical. 12 of 12 browser checks passed, and all 13 ages opened at 390 and 1440 px without an error, a missing picture or text off the edge.
+- After the ten large subjects were extended the same day: 338 files were compared, and all were identical. 12 of 12 browser checks passed, and the ten pages opened at 390 and 1440 px without an error, a missing picture or text off the edge. A first round, begun seconds after the build had finished, still met a mixture of old and new files. Half a minute later it did not.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -72,6 +73,8 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Objects | 100 | 100 | 100 | 100 | 1.7 s |
 | Age (Raj and Freedom), after the extension | 99 | 100 | 100 | 100 | 1.1 s |
 | Age (Stone Age), after the extension | 99 | 100 | 100 | 100 | 2.0 s |
+| State (Mughal Empire), after the extension | 100 | 100 | 100 | 100 | 1.1 s |
+| Culture (Indus civilisation), after the extension | 100 | 100 | 100 | 100 | 1.1 s |
 
 ## Outside links
 

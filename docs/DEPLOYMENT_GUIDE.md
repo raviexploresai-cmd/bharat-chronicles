@@ -130,7 +130,7 @@ The project expects `https://bharat-chronicles.bharat-equity-intelligence.worker
 
 ## 8. Update the site later
 
-Every change you commit to the `main` branch is published by Cloudflare in a few minutes. Nothing else needs doing.
+Every change you commit to the `main` branch is published by Cloudflare in a few minutes. Nothing else needs doing. For half a minute around the moment of publishing, a visitor may meet a mixture of the old and the new files. Loading the page again puts that right.
 
 **A small change, in the browser.** Open the file on github.com, press the pencil, edit, press **Commit changes**. Articles are in `content/en/`. [CONTENT_SCHEMA.md](CONTENT_SCHEMA.md) explains their form.
 
