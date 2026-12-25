@@ -66,6 +66,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - After the ten large subjects were extended the same day: 338 files were compared, and all were identical. 12 of 12 browser checks passed, and the ten pages opened at 390 and 1440 px without an error, a missing picture or text off the edge. A first round, begun seconds after the build had finished, still met a mixture of old and new files. Half a minute later it did not.
 - After the ten biographies were extended the same day: 756 files were compared, among them every page of the site and the new pictures, and all were identical. 12 of 12 browser checks passed, and the ten pages opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - After the three events were extended and the atlas was corrected the same day: 674 files were compared, among them every page, the atlas data, the programs and the new pictures, and all were identical. 14 of 14 browser checks passed, this time with the atlas, and the three pages opened at 390 and 1440 px without an error, a missing picture or text off the edge.
+- On 25 December 2026, after 35 articles had been added: 817 files were compared, among them every page, the programs, the atlas data and the new pictures, and all were identical. 14 of 14 browser checks passed. The 35 new pages and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -83,6 +84,10 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Event (Revolt of 1857), after the extension | 100 | 100 | 100 | 100 | 1.4 s |
 | Event (Bengal famine of 1943), after the extension | 99 | 100 | 100 | 100 | 1.9 s |
 | Event (Partition), after the extension | 100 | 100 | 100 | 100 | 1.7 s |
+| Person (Mansur), added 25 December | 100 | 100 | 100 | 100 | 1.6 s |
+| Person (Gaidinliu), added 25 December | 100 | 100 | 100 | 100 | 1.4 s |
+| Everyday life (Adivasi Peoples), added 25 December | 100 | 100 | 100 | 100 | 1.6 s |
+| People, the list of 144 | 100 | 100 | 100 | 100 | 1.1 s |
 
 ## Outside links
 
