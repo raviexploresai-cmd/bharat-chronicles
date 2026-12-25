@@ -25,4 +25,4 @@ Iron-using people buried their dead in urns at Adichanallur. Excavation at [[kee
 
 ## Towers, companies and self-respect
 
-The [[nayakas]] of Madurai raised the gateway towers that now define a southern temple. [[fort-st-george|Madras]] grew around an English fort founded in 1640. In the twentieth century [[periyar|E. V. Ramasamy]] launched the Self-Respect Movement, with marriages that needed no Brahmin priest [@geetha-1998]. It changed the region's politics for good.
+The [[nayakas]] of Madurai raised the gateway towers that now define a southern temple. [[fort-st-george|Madras]] grew around an English fort founded in 1640. From 1907 [[iyothee-thass|Iyothee Thass]] printed a weekly in Madras for people without caste. In the 1920s [[periyar|E. V. Ramasamy]] launched the Self-Respect Movement, with marriages that needed no Brahmin priest [@geetha-1998]. It changed the region's politics for good.

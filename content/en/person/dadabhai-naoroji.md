@@ -4,7 +4,7 @@ type: political-leader
 start: 1825
 end: 1917
 dates: 1825 to 1917
-period: [company-age, raj-freedom]
+period: [raj-freedom, company-age]
 regions: [gujarat, maharashtra]
 summary: "The \"Grand Old Man of India\" worked out what British rule cost the country and was the first Indian elected to the House of Commons."
 hero: naoroji

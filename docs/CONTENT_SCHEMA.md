@@ -16,14 +16,14 @@ Everything the site says is in text files. This page explains how to write them.
 
 ## Kinds and types
 
-The folder gives the **kind**, which decides the section and the address. The field `type` gives the finer sort. There are 15 kinds and 77 types, and 73 of the types are in use.
+The folder gives the **kind**, which decides the section and the address. The field `type` gives the finer sort. There are 15 kinds and 78 types, and 75 of the types are in use.
 
 | Kind | Address | Types |
 | --- | --- | --- |
 | `period` | `/ages/` | historical-period |
 | `culture` | `/cultures/` | prehistoric-culture, civilisation, archaeological-culture |
 | `polity` | `/states/` | political-entity, confederacy, kingdom, empire, sultanate, dynasty, company |
-| `person` | `/people/` | ruler, political-leader, military-leader, personality, reformer, philosopher, religious-thinker, scientist, mathematician, physician, artist, writer |
+| `person` | `/people/` | ruler, political-leader, military-leader, personality, reformer, philosopher, religious-thinker, scientist, mathematician, physician, artist, artisan, writer |
 | `place` | `/places/` | historical-location, settlement, city, archaeological-site, monument, temple, stupa, monastery, mosque, church, tomb, fort, palace, caves, garden, port |
 | `event` | `/events/` | battle, war, political-event, social-movement, political-movement, famine, discovery |
 | `tradition` | `/traditions/` | philosophical-school, religious-tradition, religious-movement |
@@ -132,7 +132,7 @@ claims:
 
 Put the original in `originals/<id>.jpg` (the folder is not stored on GitHub), add a record to `data/images.yaml`, and run `npm run images`. The command makes WebP files in up to three widths and a small square, measures them, and rewrites [ASSET_ATTRIBUTION](ASSET_ATTRIBUTION.md).
 
-A record needs `id`, `folder`, `period`, `title`, `alt` (what the picture shows, for people who cannot see it), `caption`, `creator`, `licence`, `licenceUrl`, `source`, `retrieved` and `verification`. Museum objects also carry `made`, `place`, `collection`, `accession`, `material` and `dimensions`. `focus` moves the crop.
+A record needs `id`, `folder`, `period`, `title`, `alt` (what the picture shows, for people who cannot see it), `caption`, `creator`, `licence`, `licenceUrl`, `source`, `retrieved` and `verification`. Museum objects also carry `made`, `place`, `collection`, `accession`, `material` and `dimensions`. `focus`, for example `"96% 50%"`, says which part stays in view when the picture is cut to another shape.
 
 ## Another language
 

@@ -26,7 +26,7 @@ stream: social
 weight: 1
 ---
 
-[[pandita-ramabai|Pandita Ramabai]] and nine other women sat in the Congress of 1889. They were not allowed to speak or to vote. The next year Kadambini Ganguly, one of the first women doctors in the country, moved the vote of thanks.
+[[pandita-ramabai|Pandita Ramabai]] and nine other women sat in the Congress of 1889. They were not allowed to speak or to vote. The next year [[kadambini-ganguly|Kadambini Ganguly]], one of the first women doctors in the country, moved the vote of thanks.
 
 ## Salt
 
@@ -36,7 +36,7 @@ Every morning groups in orange saris went round the lanes of Bombay singing. Mot
 
 ## With arms
 
-In Bengal a few chose another way. Bina Das shot at the governor during a degree ceremony in 1932, and missed. In September of that year Pritilata Waddedar, a teacher of twenty-one, led an attack in men's clothes on a European club at Chittagong and took poison afterwards. In the hills of Manipur Gaidinliu, a Naga, led a religious movement which told people not to pay house tax. She was caught at seventeen and stayed in prison until independence.
+In Bengal a few chose another way. Bina Das shot at the governor during a degree ceremony in 1932, and missed. In September of that year Pritilata Waddedar, a teacher of twenty-one, led an attack in men's clothes on a European club at Chittagong and took poison afterwards. In the hills of Manipur [[gaidinliu|Gaidinliu]], a Naga, led a religious movement which told people not to pay house tax. She was caught at seventeen and stayed in prison until independence.
 
 ## Underground
 

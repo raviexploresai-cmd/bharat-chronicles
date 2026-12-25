@@ -24,4 +24,4 @@ Sufi shrines at Pakpattan and Multan drew farming clans who slowly came to think
 
 ## Soldiers, canals and a border
 
-Under British rule Punjab supplied about half of the Indian army and was laid out with canal colonies. The [[rowlatt-amritsar|massacre at Amritsar]] in 1919 happened here. In 1947 a boundary commission divided the province in six weeks. About ten million people crossed the new line in both directions, and several hundred thousand were killed [@talbot-singh-2009]. Punjabi poetry, food and song are shared to this day.
+Under British rule Punjab supplied about half of the Indian army and was laid out with canal colonies. The [[rowlatt-amritsar|massacre at Amritsar]] in 1919 happened here. In the census of 1931 more than 400,000 people held to be untouchable gave as their religion Ad Dharm, which [[mangoo-ram|Mangoo Ram]] had founded five years before. In 1947 a boundary commission divided the province in six weeks. About ten million people crossed the new line in both directions, and several hundred thousand were killed [@talbot-singh-2009]. Punjabi poetry, food and song are shared to this day.

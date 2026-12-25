@@ -25,7 +25,7 @@ stream: political
 weight: 3
 ---
 
-The Gonds, one of the largest forest peoples of India, had built up a kingdom in the hills around the upper Narmada, rich in elephants and well supplied with water tanks. Durgavati, a Rajput princess, married its heir and was widowed about 1550 with a son of five.
+The Gonds, one of the largest [[adivasi-peoples|forest peoples]] of India, had built up a kingdom in the hills around the upper Narmada, rich in elephants and well supplied with water tanks. Durgavati, a Rajput princess, married its heir and was widowed about 1550 with a son of five.
 
 She governed for him, repelled Baz Bahadur of Malwa, and had large reservoirs dug near Jabalpur, one of which is still called Rani Tal.
 

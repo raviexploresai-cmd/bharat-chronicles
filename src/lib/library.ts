@@ -1,5 +1,5 @@
 /** The content of the site, loaded once per language at build time. */
-import { buildLibrary, relationsOf } from './parse.ts';
+import { buildLibrary, relationsOf, sortYear } from './parse.ts';
 import type { Entry, Library } from './parse.ts';
 import type { Asset, Kind, Relation } from './schema.ts';
 import { DEFAULT_LOCALE } from './routes.ts';
@@ -27,7 +27,7 @@ export function library(locale: Locale = DEFAULT_LOCALE as Locale): Library {
 }
 
 export const live = (e: Entry) => e.status !== 'planned';
-export const byDate = (a: Entry, b: Entry) => (a.start ?? 99999) - (b.start ?? 99999) || (a.end ?? 99999) - (b.end ?? 99999) || a.title.localeCompare(b.title);
+export const byDate = (a: Entry, b: Entry) => (sortYear(a) ?? 99999) - (sortYear(b) ?? 99999) || (a.end ?? 99999) - (b.end ?? 99999) || a.title.localeCompare(b.title);
 export const ofKind = (lib: Library, kind: Kind) => [...lib.entries.values()].filter((e) => e.kind === kind && live(e)).sort(byDate);
 export const ages = (lib: Library) => ofKind(lib, 'period');
 export const get = (lib: Library, id: string): Entry => {

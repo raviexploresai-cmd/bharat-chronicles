@@ -37,7 +37,7 @@
 /* an object on the museum table */
 .head-object .head-in, .head-upright .head-in, .head-map .head-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(1.5rem, 4vw, 4.5rem); padding-block: clamp(1.6rem, 4vw, 4rem) 0; align-items: center; }
 .head-object .head-pic { background: var(--leaf); padding: clamp(1rem, 3vw, 2.6rem); order: -1; }
-.head-object .head-pic img { width: 100%; max-height: 66vh; object-fit: contain; background: none; }
+.head-object .head-pic img { width: 100%; max-height: 66vh; object-fit: contain; object-position: 50% 50% !important; background: none; }
 .head-object .head-pic figcaption { border-top: 1px solid var(--line-2); margin-top: 1.4rem; }
 .head-upright .head-pic img { width: 100%; max-height: 74vh; object-fit: cover; }
 .head-map .head-map .mm { border: 1px solid var(--line-2); outline: 1px solid var(--line-2); outline-offset: 4px; }

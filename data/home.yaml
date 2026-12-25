@@ -19,9 +19,9 @@ faces: # portraits, and what each one is worth as a likeness
   - { id: kanishka, note: "Statue of his own time. The head is lost" }
   - { id: begum-rokeya, note: "Photograph" }
   - { id: kabir, note: "Imagined, three centuries later" }
-  - { id: tipu-sultan, note: "Painted from life in the 1790s" }
+  - { id: gauhar-jaan, note: "Photograph, coloured for a postcard" }
   - { id: sembiyan-mahadevi, note: "A goddess, perhaps with the queen’s features" }
-  - { id: ramanujan, note: "Photograph, about 1913" }
+  - { id: nainsukh, note: "A self-portrait: the man behind the chair" }
   - { id: mirabai, note: "Imagined. No portrait of her time is known" }
 trench: # youngest layer first
   - { id: keeladi, pic: keeladi, dug: "2015", found: "A brick-built town on the Vaigai", age: "Early centuries BCE; the first date is debated", soil: "#755636" }

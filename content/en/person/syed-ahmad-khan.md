@@ -4,7 +4,7 @@ type: reformer
 start: 1817
 end: 1898
 dates: 1817 to 1898
-period: [company-age, raj-freedom]
+period: [raj-freedom, company-age]
 regions: [uttar-pradesh, gangetic-plains]
 summary: "A judge who saved British lives in 1857, told the British why the revolt had been their own fault, and founded the college at Aligarh."
 hero: syed-ahmad

@@ -18,6 +18,6 @@ weight: 2
 
 [[jahangir|Jahangir]] weighed, measured, dissected and asked questions. He put a pair of cranes under observation for five years and wrote down how they took turns on the eggs. When a turkey came from Goa, brought from America by the Portuguese, he described it and called for a painter.
 
-His great-grandfather [[babur|Babur]], he says, had described animals and never had them painted. The pictures were to increase the amazement of those who only heard of them. Mansur also painted a dodo, one of the best likenesses there is of a bird that died out soon after, a zebra, and over a hundred flowers of Kashmir, almost all lost.
+His great-grandfather [[babur|Babur]], he says, had described animals and never had them painted. The pictures were to increase the amazement of those who only heard of them. [[mansur|Mansur]] also painted a dodo, one of the best likenesses there is of a bird that died out soon after, a zebra, and over a hundred flowers of Kashmir, almost all lost.
 
 The hornbill stands on a rock before a pale ground, alone and dignified like a courtier. Nothing here is a symbol. That was new [@rec-hornbill; @thackston-1999; @welch-1985].

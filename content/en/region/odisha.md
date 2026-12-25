@@ -25,4 +25,4 @@ From the sixth century large monasteries stood on the hills of Ratnagiri, Udayag
 
 ## Later rulers and a famine
 
-The Gajapatis held the coast from Bengal to the Kaveri for a time in the fifteenth century. Afghans, Mughals and Marathas followed, then the British in 1803. In the famine of 1866 about a million people died, close to a third of the population. In 1936 Odisha became the first province of British India formed on the basis of language.
+The Gajapatis held the coast from Bengal to the Kaveri for a time in the fifteenth century. Afghans, Mughals and Marathas followed, then the British in 1803. In the famine of 1866 about a million people died, close to a third of the population. In the hard years after it the Khond poet [[bhima-bhoi|Bhima Bhoi]] sang of a god who needs no temple. In 1936 Odisha became the first province of British India formed on the basis of language.

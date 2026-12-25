@@ -35,7 +35,7 @@ stream: political
 weight: 2
 ---
 
-He recorded what interested him. A pair of tame cranes that mated at court. The weight of a peach. A meteor from which he had two swords and a dagger forged. The liver of a lion, examined to find the seat of courage. When a turkey and a zebra were brought to him he had Mansur draw them, and scientists still use Mansur's picture of a dodo.
+He recorded what interested him. A pair of tame cranes that mated at court. The weight of a peach. A meteor from which he had two swords and a dagger forged. The liver of a lion, examined to find the seat of courage. When a turkey and a zebra were brought to him he had [[mansur|Mansur]] draw them, and scientists still use Mansur's picture of a dodo.
 
 He boasted that he could tell which of his painters had done a face and which had done the eyebrows. In allegories from his studio he stands on a globe, embraces the shah of Iran, whom he never met, and prefers a Sufi to the king of England.
 

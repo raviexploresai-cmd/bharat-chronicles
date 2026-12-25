@@ -95,6 +95,9 @@ export function buildLibrary(files: Record<string, string>, sourcesYaml: string,
   return { entries, sources, assets, edges, mentions, problems };
 }
 
+/** The year an entry is sorted by. When nobody wrote down a birth, sixty years before the death. */
+export const sortYear = (e: Entry) => e.start ?? (e.end === undefined ? undefined : e.end - 60);
+
 /** Relationships seen from one entry, grouped by the wording that fits its side. */
 export function relationsOf(lib: Library, id: string): { rel: Relation; label: string; ids: string[] }[] {
   const groups = new Map<Relation, Set<string>>();
@@ -105,5 +108,5 @@ export function relationsOf(lib: Library, id: string): { rel: Relation; label: s
   }
   const order = Object.keys(RELATIONS);
   return [...groups].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]))
-    .map(([rel, s]) => ({ rel, label: RELATIONS[rel].label, ids: [...s].sort((a, b) => (lib.entries.get(a)!.start ?? 0) - (lib.entries.get(b)!.start ?? 0)) }));
+    .map(([rel, s]) => ({ rel, label: RELATIONS[rel].label, ids: [...s].sort((a, b) => (sortYear(lib.entries.get(a)!) ?? 0) - (sortYear(lib.entries.get(b)!) ?? 0)) }));
 }

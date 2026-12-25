@@ -5,9 +5,9 @@ In order of importance. "Planned" means that nothing about it is on the site as 
 ## 1. Review
 
 - [ ] Have a specialist read each of the 13 ages, the ten long articles on large subjects, the ten long biographies, the three long articles on events, and the nine open questions.
-- [ ] Compare the 169 statements marked "disputed" with recent literature.
+- [ ] Compare the 183 statements marked "disputed" with recent literature.
 - [ ] Add page numbers to notes as sources are read again.
-- [ ] Have the articles on religious traditions and communities read by people who belong to them.
+- [ ] Have the articles on religious traditions and communities, and the lives of Dalit and Adivasi leaders, read by people who belong to them.
 
 ## 2. Depth for the main subjects
 
@@ -20,13 +20,15 @@ Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-
 
 ## 3. Gaps in coverage
 
-- [ ] **People.** 110 biographies lean towards rulers and leaders. Planned: more women, artisans, Dalit and Adivasi leaders, merchants, nuns and monks, singers and dancers.
+- [x] **People, first round** (25 December 2026): 34 biographies of women, artisans, Dalit and Adivasi leaders, and an article on the Adivasi peoples.
+- [ ] **People, still thin.** Of 144 biographies most are of men, and most of those ruled or led. Planned: merchants, nuns and monks, singers and dancers, farmers and workers with a name, and people from what are now Bangladesh, Nepal, Bhutan and Sri Lanka.
+- [ ] **Adivasi peoples outside India.** The article keeps to India. The Chittagong hills, Nepal and the Vedda of Sri Lanka are missing.
 - [ ] **Regions.** The north-east, Nepal, Bhutan, Balochistan, the Andamans, Lakshadweep and the Maldives are thin. Goa, Coorg and Tulunadu have no regional history.
 - [ ] **Religion and communities.** 14 entries, one for each large tradition. Planned: the Buddhist schools, the Sikh Gurus after Nanak, pilgrimages, local deities and village shrines, Adivasi religion.
-- [ ] **Everyday life.** 9 entries: caste, clothing, festivals, food, games, languages and scripts, music and dance, population, women. Planned: houses, childhood and schooling, marriage, markets, travel, illness, death.
+- [ ] **Everyday life.** 10 entries: Adivasi peoples, caste, clothing, festivals, food, games, languages and scripts, music and dance, population, women. Planned: houses, childhood and schooling, marriage, markets, travel, illness, death.
 - [ ] **Science.** Planned: water works, shipbuilding, veterinary knowledge, printing, colonial science and its Indian workers.
 - [ ] **Labour and migration.** Planned: indenture, lascars, tea gardens, mills, railways as work, slavery in the Indian Ocean.
-- [ ] **Entity types without an entry:** `garden`, `historical-location`, `physician` and `settlement` are still empty. Their subjects are filed under neighbouring types for now.
+- [ ] **Entity types without an entry:** `garden`, `historical-location` and `settlement` are still empty. Their subjects are filed under neighbouring types for now.
 
 ## 4. Maps
 

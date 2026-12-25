@@ -13,6 +13,7 @@ const n = (f: (a: (typeof assets)[number]) => boolean) => assets.filter(f).lengt
 const ASKS: Record<string, string> = {
   'Public domain': 'Nothing. Copyright has expired or never applied. Naming the maker and museum is good manners.', CC0: 'Nothing. The museum or photographer gave up their rights.',
   'CC BY': 'Name the maker, link the licence, and say if you changed the picture.', 'CC BY-SA': 'The same, and share any changed version under the same licence.', 'Free Art License': 'Name the maker, and keep the same licence on copies and changed versions.',
+  'GODL-India': 'Name the source and link the licence. It is the open licence of the government of India.',
 };
 const fams = [...new Set(assets.map(licenceFamily))].map((l) => [l, n((a) => licenceFamily(a) === l)] as const).sort((a, b) => b[1] - a[1]);
 const description = 'Where the pictures come from, how they were checked, and what their licences ask of you.';

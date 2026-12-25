@@ -31,7 +31,7 @@ weight: 1
 
 On a walk from Kashmir to Kanyakumari one would pass through some twenty languages of the kind that has newspapers, and a few hundred more. They belong to four families, which have lived side by side so long that they have grown alike. Tamil and Hindi put the verb at the end, and both curl the tongue back for *ṭ* and *ḍ*.
 
-**Dravidian** languages, among them Tamil, Telugu, Kannada and Malayalam, are spoken in the south, with one outlier, Brahui, in Baluchistan. **Austroasiatic** ones, such as Santali, Mundari and Khasi, are mostly found in hills. **Tibeto-Burman** follows the Himalaya to Manipur. **Indo-Aryan** covers the rest, from Sindhi and Punjabi to Bengali, Nepali and Sinhala. It came with, or developed from, [[indo-aryan-migrations|the speech of the Vedas]] [@masica-1991; @krishnamurti-2003].
+**Dravidian** languages, among them Tamil, Telugu, Kannada and Malayalam, are spoken in the south, with one outlier, Brahui, in Baluchistan. **Austroasiatic** ones, such as Santali, Mundari and Khasi, are spoken mostly by [[adivasi-peoples|peoples of the hills]]. **Tibeto-Burman** follows the Himalaya to Manipur. **Indo-Aryan** covers the rest, from Sindhi and Punjabi to Bengali, Nepali and Sinhala. It came with, or developed from, [[indo-aryan-migrations|the speech of the Vedas]] [@masica-1991; @krishnamurti-2003].
 
 ## Sanskrit and the others
 
@@ -42,5 +42,7 @@ Persian was the language of government from 1200 to 1837. Out of its contact wit
 ## Scripts
 
 **Brahmi** is written from left to right, with a sign for each consonant and small strokes for the vowels that follow. Carved on stone it had corners. Written on palm leaf with an iron point, which splits the leaf if one draws straight lines along the grain, it became round in the south and Odisha. With pen and ink it became the hanging washing line of Nagari. Tibetan, Thai, Khmer, Burmese and Javanese descend from it.
+
+Some scripts are younger than the railway. In the 1920s the schoolteacher [[raghunath-murmu|Raghunath Murmu]] began to draw one for Santali, thirty letters that owe nothing to Brahmi.
 
 In Dhaka on 21 February 1952 students were shot because they wanted Bengali as a state language of Pakistan. That day is now International Mother Language Day.

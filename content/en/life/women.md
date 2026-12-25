@@ -34,15 +34,15 @@ weight: 1
 
 ## Voices
 
-The *Therigatha* contains verses by Buddhist nuns, some very old. Mutta is glad to be free from three crooked things: her mortar, her pestle and her crooked husband. In the Upanishads Gargi asks what the world is woven on, and is told to stop asking or her head will burst. Tamil anthologies have about thirty women poets. Avvaiyar went to war councils and drank with a chief.
+The *Therigatha* contains verses by Buddhist nuns, some very old. Mutta is glad to be free from three crooked things: her mortar, her pestle and her crooked husband. In the Upanishads Gargi asks what the world is woven on, and is told to stop asking or her head will burst. Tamil anthologies have about thirty women poets. Avvaiyar went to war councils and drank with a chief. In the twelfth century [[akka-mahadevi|Akka Mahadevi]] left her husband for a god, and [[janabai|Janabai]], a maid, had hers help her with the grinding.
 
 ## Power
 
-Naganika ruled for her sons in the Deccan and recorded her sacrifices on a rock. [[prabhavatigupta|Prabhavatigupta]] signed land grants with her father's genealogy, not her husband's. [[razia|Razia]] was sultan, [[rudrama-devi|Rudrama]] was king. In the Mughal palace, as Ruby Lal has shown, elder women made matches, peace and policy, and the harem became a closed institution only under Akbar [@lal-2005]. [[nur-jahan]] had coins struck in her name.
+Naganika ruled for her sons in the Deccan and recorded her sacrifices on a rock. [[prabhavatigupta|Prabhavatigupta]] signed land grants with her father's genealogy, not her husband's. [[razia|Razia]] was sultan, [[rudrama-devi|Rudrama]] was king. In the Mughal palace, as Ruby Lal has shown, elder women made matches, peace and policy, and the harem became a closed institution only under Akbar [@lal-2005]. [[nur-jahan]] had coins struck in her name. [[jahanara|Jahanara]] built the great mosque of Agra from her own purse, and [[begum-hazrat-mahal|Hazrat Mahal]] ruled Lucknow in the year of the great revolt.
 
 ## Work
 
-Most women worked. They transplanted rice, spun, carried bricks, sold fish, and ground grain for two or three hours every day before dawn. There are thousands of songs for the grindstone. Temple women sang and danced for the god, owned land and could read. Slaves of both sexes were bought and sold until the law of 1843, and in fact later [@chatterjee-eaton-2006].
+Most women worked. They transplanted rice, spun, carried bricks, sold fish, and ground grain for two or three hours every day before dawn. There are thousands of songs for the grindstone. Temple women sang and danced for the god, owned land and could read. Courtesans such as [[mah-laqa-bai|Mah Laqa Bai]] of Hyderabad were trained in music and verse, and kept what they earned. Slaves of both sexes were bought and sold until the law of 1843, and in fact later [@chatterjee-eaton-2006].
 
 ## Law and body
 
@@ -50,4 +50,4 @@ Upper caste widows were not to remarry, had to shave their heads and eat once a 
 
 ## Change
 
-The [[jyotirao-savitribai-phule|Phules]] opened a school for girls in 1848. Others followed, and with them novels, magazines, women doctors. In the 1870s Rassundari Debi published her autobiography. She had taught herself to read in secret at the kitchen hearth, with a page torn from her husband's book. From 1905 on women were [[women-freedom-movement|in the streets]] [@forbes-1996; @kumar-1993; @olivelle-2005].
+The [[jyotirao-savitribai-phule|Phules]] opened a school for girls in 1848. Others followed, and with them novels, magazines, women doctors. [[kadambini-ganguly|Kadambini Ganguly]] got into the medical college of Calcutta, and [[rukhmabai|Rukhmabai]] said in court that she would rather go to prison than to a husband chosen for her as a child. In the 1870s [[rashsundari-debi|Rassundari Debi]] published her autobiography. She had taught herself to read in secret at the kitchen hearth, with a page torn from her husband's book. From 1905 on women were [[women-freedom-movement|in the streets]] [@forbes-1996; @kumar-1993; @olivelle-2005].

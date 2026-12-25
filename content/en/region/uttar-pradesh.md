@@ -20,7 +20,7 @@ Villages with [[painted-grey-ware]] lie beneath towns named in the [[mahabharata
 
 ## Kannauj, Jaunpur, Agra
 
-[[harsha|Harsha]] ruled from [[kannauj]] in the seventh century. In the fifteenth the sultans of [[malwa-jaunpur|Jaunpur]] built mosques with towering gateways and patronised music. [[akbar|Akbar]] built the [[agra-fort|fort at Agra]] and the new city of [[fatehpur-sikri|Fatehpur Sikri]]. Varanasi meanwhile was home to [[kabir]] the weaver, to Ravidas the leather worker, and to [[tulsidas]], who retold the Ramayana in Awadhi.
+[[harsha|Harsha]] ruled from [[kannauj]] in the seventh century. In the fifteenth the sultans of [[malwa-jaunpur|Jaunpur]] built mosques with towering gateways and patronised music. [[akbar|Akbar]] built the [[agra-fort|fort at Agra]] and the new city of [[fatehpur-sikri|Fatehpur Sikri]]. Varanasi meanwhile was home to [[kabir]] the weaver, to [[ravidas|Ravidas]] the leather worker, and to [[tulsidas]], who retold the Ramayana in Awadhi.
 
 ## Awadh and after
 

@@ -53,6 +53,7 @@ export const TYPES = {
   mathematician: ['person', 'Mathematician'],
   physician: ['person', 'Physician'],
   artist: ['person', 'Artist'],
+  artisan: ['person', 'Artisan'],
   writer: ['person', 'Writer'],
   // events
   battle: ['event', 'Battle'],

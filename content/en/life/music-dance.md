@@ -33,6 +33,6 @@ Sharngadeva, an accountant of Kashmiri family at the Yadava court, summed up wha
 
 In the **south** three men born near Tiruvarur within fourteen years, Tyagaraja, Muttusvami Dikshitar and Shyama Shastri, gave Karnatak music most of the songs that are sung today. Tyagaraja refused to sing for the king of Thanjavur and asked himself in a song which makes one happier, treasure or the presence of Rama.
 
-Dancers in temples and at courts were trained from childhood and could own property. Victorian opinion, English and Indian, saw only prostitutes. An "anti-nautch" campaign from 1892 took their audiences away, and laws from 1934 their temples. In the same years Brahmin ladies such as Rukmini Devi learned the dance from their teachers, cleaned it, named it Bharatanatyam and put it on a stage [@orr-2000; @forbes-1996].
+Dancers in temples and at courts were trained from childhood and could own property. [[mah-laqa-bai|Mah Laqa Bai]] of Hyderabad gave a book of her own poems to an English officer in 1799. Victorian opinion, English and Indian, saw only prostitutes. An "anti-nautch" campaign from 1892 took their audiences away, and laws from 1934 their temples. In the same years Brahmin ladies such as Rukmini Devi learned the dance from their teachers, cleaned it, named it Bharatanatyam and put it on a stage [@orr-2000; @forbes-1996].
 
-In November 1902 Gauhar Jaan of Calcutta sang into the horn of a gramophone for three minutes, a cut for a form that takes an hour, and announced at the end in English: "My name is Gauhar Jaan."
+In November 1902 [[gauhar-jaan|Gauhar Jaan]] of Calcutta sang into the horn of a gramophone for three minutes, a cut for a form that takes an hour, and announced at the end in English: "My name is Gauhar Jaan."

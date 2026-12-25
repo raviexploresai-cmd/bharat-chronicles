@@ -1,6 +1,6 @@
 # Content index
 
-This file is written by `npm run docs`. It lists every entry on the site: 558 entries and 144,289 words, joined by 2,341 recorded relationships.
+This file is written by `npm run docs`. It lists every entry on the site: 593 entries and 154,320 words, joined by 2,551 recorded relationships.
 
 ## Ages (13)
 
@@ -34,19 +34,21 @@ This file is written by `npm run docs`. It lists every entry on the site: 558 en
 - **Political entity**: Cheras, Cholas and Pandyas in the Age of the Poems; The Princely States; The Sixteen Great States.
 - **Confederacy**: The Marathas; The Sikh Misls.
 
-## People (110)
+## People (144)
 
-- **Political leader**: Abdul Ghaffar Khan; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Jawaharlal Nehru; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
+- **Political leader**: Abdul Ghaffar Khan; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Dakshayani Velayudhan; Jaipal Singh Munda; Jawaharlal Nehru; Jogendranath Mandal; Komaram Bheem; Mangoo Ram; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
 - **Philosopher**: Abhinavagupta; Nagarjuna; Ramanuja; Shankara.
-- **Writer**: Abul Fazl; Amir Khusrau; Andal; Dara Shukoh; Faxian; Hemachandra; Ibn Battuta; Kabir; Kalhana; Kalidasa; Lal Ded; Mirabai; Rabindranath Tagore; Rokeya Sakhawat Hossain; Tulsidas; Xuanzang.
-- **Ruler**: Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Razia Sultan; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Tarabai; Tipu Sultan.
+- **Writer**: Abul Fazl; Akka Mahadevi; Amir Khusrau; Andal; Bhima Bhoi; Chokhamela and his family; Dara Shukoh; Faxian; Gulbadan Begum; Hemachandra; Ibn Battuta; Janabai; Kabir; Kalhana; Kalidasa; Lal Ded; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Rokeya Sakhawat Hossain; Tulsidas; Xuanzang.
+- **Ruler**: Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Hazrat Mahal; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Razia Sultan; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Tarabai; Tipu Sultan; Tirot Sing.
 - **Scientist**: Al-Biruni; C. V. Raman; Panini.
-- **Religious thinker**: Anagarika Dharmapala; Atisha; Birsa Munda; Chaitanya; Gautama Buddha; Guru Gobind Singh; Guru Nanak; Mahavira; Nizamuddin Auliya; Swami Vivekananda.
-- **Reformer**: Annie Besant; Basava; E. V. Ramasamy, called Periyar; Jyotirao and Savitribai Phule; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan.
+- **Artisan**: Allahdad and the astrolabe makers of Lahore; Mallitamma; Panchanan Karmakar; Ustad Ahmad Lahori.
+- **Religious thinker**: Anagarika Dharmapala; Atisha; Birsa Munda; Chaitanya; Gaidinliu; Gautama Buddha; Ghasidas; Govind Guru; Guru Gobind Singh; Guru Nanak; Mahavira; Nizamuddin Auliya; Swami Vivekananda.
+- **Reformer**: Annie Besant; Ayyankali; Basava; E. V. Ramasamy, called Periyar; Iyothee Thass; Jyotirao and Savitribai Phule; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan.
 - **Mathematician**: Aryabhata; Bhaskara II; Brahmagupta; Madhava of Sangamagrama; Srinivasa Ramanujan.
 - **Military leader**: Bajirao I; Lachit Borphukan; Malik Ambar; Robert Clive.
-- **Historical figure**: Chanakya, also called Kautilya; James Prinsep; Sembiyan Mahadevi.
-- **Artist**: Tansen.
+- **Artist**: Binodini Dasi; Daswanth; Gauhar Jaan; Mansur; Nainsukh; Tansen.
+- **Historical figure**: Chanakya, also called Kautilya; Jahanara Begum; James Prinsep; Sembiyan Mahadevi.
+- **Physician**: Kadambini Ganguly; Rukhmabai.
 
 ## Sites and monuments (89)
 
@@ -90,9 +92,9 @@ This file is written by `npm run docs`. It lists every entry on the site: 558 en
 - **Art tradition**: Chola Bronzes; Company Painting; Gupta and Vakataka Art; Modern Painting and the Nation; Mughal Painting; Painted Books before the Mughals; Rajput and Pahari Painting; The Art of Gandhara; The Art of Mathura.
 - **Architectural style**: Architecture Cut from the Rock; Colonial Architecture; Indo-Islamic Architecture; The Hindu Temple; The Stupa.
 
-## Everyday life, language and society (9)
+## Everyday life, language and society (10)
 
-- **Society**: Caste; How Many People?; Women in South Asian History.
+- **Society**: Adivasi Peoples; Caste; How Many People?; Women in South Asian History.
 - **Cultural practice**: Clothes; Festivals and the Year; Food and Cooking; Games; Music, Dance and Theatre.
 - **Language**: Languages and Scripts.
 

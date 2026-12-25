@@ -36,6 +36,6 @@ The texts were sent out as letters. Local officers had them cut, sometimes with 
 
 What do they ask? Obey father and mother. Be generous to friends, Brahmins and ascetics. Do not kill animals for show. Honour other people's religion, because "whoever praises his own religion, due to excessive devotion, and condemns others" only harms his own. The king has planted herbs for men and animals, dug wells and put up shade trees. He may be disturbed with public business at any hour, at dinner or in the women's rooms.
 
-The Buddha's teaching is named only in the smaller edicts. *Dhamma* in the great ones is wider: decency. There is an edge to it, too. The forest peoples are told that he still has the power to punish, in spite of his remorse.
+The Buddha's teaching is named only in the smaller edicts. *Dhamma* in the great ones is wider: decency. There is an edge to it, too. The [[adivasi-peoples|forest peoples]] are told that he still has the power to punish, in spite of his remorse.
 
 After a few centuries no one could read the letters. A sultan had two pillars brought to Delhi and asked the pandits. Some told him it was a prophecy about himself. In 1837 [[decipherment-brahmi|James Prinsep]] solved it [@thapar-2012; @olivelle-2024].

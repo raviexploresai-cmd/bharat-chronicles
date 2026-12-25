@@ -106,7 +106,7 @@ It looks like madness. Munis Faruqui has argued that it was one of the empire's 
 
 ![[jahangir-books|right]]
 
-The *harem* was a household of several thousand, with its own guards, accountants and quarrels. The elder women arranged marriages, made peace between brothers and controlled property. In the 1570s Gulbadan Begum, Akbar's aunt, led a party of royal women on the pilgrimage to Mecca and was away for some seven years. She later wrote one of the few histories of the dynasty by a woman [@lal-2005]. Nur Jahan's name appears on coins and orders. Jahanara, daughter of Shah Jahan, owned ships and laid out the main bazaar of Delhi [@blake-1991].
+The *harem* was a household of several thousand, with its own guards, accountants and quarrels. The elder women arranged marriages, made peace between brothers and controlled property. In the 1570s [[gulbadan-begum|Gulbadan Begum]], Akbar's aunt, led a party of royal women on the pilgrimage to Mecca and was away for some seven years. She later wrote one of the few histories of the dynasty by a woman [@lal-2005]. Nur Jahan's name appears on coins and orders. [[jahanara|Jahanara]], daughter of Shah Jahan, owned ships and laid out the main bazaar of Delhi [@blake-1991].
 
 ## Peace with all
 

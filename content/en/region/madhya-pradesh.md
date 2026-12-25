@@ -28,4 +28,4 @@ Raja Bhoja of Dhar (about 1010–55) wrote or sponsored books on everything from
 
 ## Gonds and Marathas
 
-Gond kings ruled the forested east, and [[rani-durgavati|Rani Durgavati]] died fighting Akbar's army in 1564. In the eighteenth century the Maratha houses of Holkar and Scindia made Indore and Gwalior their capitals. [[ahilyabai-holkar|Ahilyabai Holkar]] rebuilt temples across the country from Maheshwar on the Narmada.
+[[adivasi-peoples|Gond]] kings ruled the forested east, and [[rani-durgavati|Rani Durgavati]] died fighting Akbar's army in 1564. In the eighteenth century the Maratha houses of Holkar and Scindia made Indore and Gwalior their capitals. [[ahilyabai-holkar|Ahilyabai Holkar]] rebuilt temples across the country from Maheshwar on the Narmada. Further east, in Chhattisgarh, the farm servant [[ghasidas|Ghasidas]] won a quarter of a million people for a faith without images.

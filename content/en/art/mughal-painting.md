@@ -32,9 +32,9 @@ weight: 1
 
 Akbar looked at the results every week and gave rewards. "There are many who hate painting," he is quoted as saying, "but such men I dislike." A painter who draws a living being, he thought, must feel that he cannot give it a soul, and is made to think of God.
 
-Epics, [[baburnama|Babur's memoirs]] and [[akbarnama|the history of his own reign]] followed. European engravings, brought by Jesuits, taught shading and distance. Artists used what they could and left the rest.
+Epics, [[baburnama|Babur's memoirs]] and [[akbarnama|the history of his own reign]] followed. [[daswanth|Daswanth]], the son of a palanquin-bearer, drew the wildest pages of the Persian *Mahabharata*. European engravings, brought by Jesuits, taught shading and distance. Artists used what they could and left the rest.
 
-[[jahangir|Jahangir]] wanted fewer pictures and finer ones. He said that he could tell at once which of his masters had painted an eye and which an eyebrow. He had a turkey and a zebra painted because he had never seen such animals, and a courtier who was dying of opium because he had never seen anyone so thin. In allegories he stands on a globe and shoots at the head of an enemy, or offers a book to a Sufi while the king of England waits.
+[[jahangir|Jahangir]] wanted fewer pictures and finer ones. He said that he could tell at once which of his masters had painted an eye and which an eyebrow. He had [[mansur|Mansur]] paint a turkey and a zebra because he had never seen such animals, and a courtier who was dying of opium because he had never seen anyone so thin. In allegories he stands on a globe and shoots at the head of an enemy, or offers a book to a Sufi while the king of England waits.
 
 Under [[shah-jahan]] each hair is in its place and everyone stands in profile. [[aurangzeb|Aurangzeb]] let the workshop go. Its people found work at Hyderabad, Lucknow and in the Rajput and Pahari hills [@beach-1992; @welch-1985].
 

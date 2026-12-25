@@ -27,7 +27,7 @@ weight: 1
 
 Kings before Akbar were praised for piety. [[abul-fazl|Abu'l Fazl]] had something larger in mind. The light that entered a Mongol princess called Alanquva had passed down through the generations until it shone from his master. A just king stands above the religions and is a father to them all, in "peace with all".
 
-So the *Akbarnama* passes gently over cruel things, or explains them. He could have been contradicted by many people who had been present. He had old servants of the family, Akbar's aunt Gulbadan among them, write down what they remembered.
+So the *Akbarnama* passes gently over cruel things, or explains them. He could have been contradicted by many people who had been present. He had old servants of the family, Akbar's aunt [[gulbadan-begum|Gulbadan]] among them, write down what they remembered.
 
 The third part, the **Ain-i Akbari**, "Institutes of Akbar", was something new. It has the pay of a matchlock man, the harness of an elephant, the prices of shawls and cottons, the revenue of every district in the empire. It has perfumes, writing styles, animal fights. It closes with an account of the learning of the Hindus, Jains and Buddhists, written with respect, and the sayings of the emperor. Historians of the [[mughal-economy|economy]] could not do without it.
 

@@ -33,6 +33,6 @@ The stone is soft when it leaves the quarry and hardens in the air. Sculptors ha
 
 Because the plan is a star the wall keeps turning, and every facet has a god in its own frame. Inside the halls the pillars were spun on some kind of lathe and polished black.
 
-The bracket figures at [[belur-halebidu|Belur]] are celebrated: a woman with a mirror, a huntress, a dancer with a fly on the fruit beside her. Many are signed. One sculptor calls himself "a pair of large scissors to the necks of the rival titled carvers" [@unesco-1670].
+The bracket figures at [[belur-halebidu|Belur]] are celebrated: a woman with a mirror, a huntress, a dancer with a fly on the fruit beside her. Many are signed. One sculptor calls himself "a pair of large scissors to the necks of the rival titled carvers" [@unesco-1670]. At Somanathapura about forty figures carry the name [[mallitamma|Mallitamma]].
 
 The temple at Halebidu had been under construction for more than a century when the armies of Delhi came, and it never received its towers.

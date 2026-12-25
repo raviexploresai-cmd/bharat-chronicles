@@ -26,3 +26,5 @@ Between the seventh and twelfth centuries local chiefs across western India took
 ## Courts and colonels
 
 Most Rajput princes became partners of the [[mughal-empire|Mughals]]. Man Singh of Amber was Akbar's leading general. Mewar held out longest. The story of Queen Padmini at [[chittorgarh|Chittor]] comes from a poem written more than two centuries after the siege it describes, and has been retold for many purposes since [@sreenivasan-2007]. Colonel James Tod's *Annals* of 1829 fixed a romantic picture of the region that still sells tickets. Merchants from Shekhawati and Marwar meanwhile built the trading networks of modern Calcutta and Bombay.
+
+The [[adivasi-peoples|Bhils]] of the southern hills appear in few of these stories. In November 1913 troops opened fire on several thousand of them, followers of [[govind-guru|Govind Guru]], on the hill of Mangarh. How many died is not known.

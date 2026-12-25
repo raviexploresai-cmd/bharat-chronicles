@@ -21,7 +21,7 @@ From the second century BCE Buddhist halls and cells were cut at [[karla-bhaja|K
 
 ## Saints and sultans
 
-The Yadavas of Devagiri supported Marathi as a literary language. Jnaneshvar completed his Marathi commentary on the Bhagavad Gita in 1290. The songs of Namdev, Chokhamela, Eknath and Tukaram are still sung on the yearly walk to Pandharpur. After 1318 the region belonged to Delhi, the [[bahmani-sultanate|Bahmanis]], and then the [[deccan-sultanates|sultanates]] of Ahmadnagar and Bijapur, which employed Maratha families as soldiers and tax farmers [@eaton-2005].
+The Yadavas of Devagiri supported Marathi as a literary language. Jnaneshvar completed his Marathi commentary on the Bhagavad Gita in 1290. The songs of Namdev, his maid [[janabai|Janabai]], the Mahar [[chokhamela|Chokhamela]], Eknath and Tukaram are still sung on the yearly walk to Pandharpur. After 1318 the region belonged to Delhi, the [[bahmani-sultanate|Bahmanis]], and then the [[deccan-sultanates|sultanates]] of Ahmadnagar and Bijapur, which employed Maratha families as soldiers and tax farmers [@eaton-2005].
 
 ## Marathas and Bombay
 

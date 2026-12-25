@@ -62,10 +62,12 @@ Movement explains or it is left out: the arches of the opening rise once, the at
 - Everything works by keyboard, with a visible focus ring and a link to skip the menu.
 - The atlas has a list beside it that names all it shows. The web of connections and the family charts have a list or a table.
 - Colour never carries a meaning alone. Lines also differ in dash, and marks in shape.
-- Pictures have descriptions. All 531 were compared with the pictures by eye.
+- Pictures have descriptions. All 571 were compared with the pictures by eye.
 
 ## Pictures
 
 No generated pictures, no invented portraits, no pictures without a known licence. A picture is never tinted or cut in a way that changes what it shows. Its credit stands beside it.
+
+At the top of a biography the picture is cut to an upright arch. The field `focus` of its record says which part must stay in view: the head of an animal, the painter at the edge of the scene, one whole face of a coin.
 
 In a long article an upright or square picture stands beside the text, a third of the column wide, and a broad one fills the column. Tables, maps and broad pictures start below whatever stands beside the text, and a heading wraps next to it. On a phone everything stands in one column.

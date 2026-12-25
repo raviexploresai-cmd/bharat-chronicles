@@ -28,4 +28,4 @@ She went to England to study medicine, was prevented by deafness, and became a C
 
 She argued with bishops too. She would not have the creed dictated to her any more than she had let Brahmins dictate it. She spent her last years on a translation of the Bible into plain Marathi, and set the type with the women of her mission [@kumar-1993; @forbes-1996].
 
-The two women pictured beside her chose other roads out. Anandibai Joshi qualified as a doctor in Philadelphia in 1886 and died the next year. Rukhmabai went to court to refuse a husband married to her as a child, won in the end by a settlement, and practised medicine for thirty-five years.
+The two women pictured beside her chose other roads out. Anandibai Joshi qualified as a doctor in Philadelphia in 1886 and died the next year. [[rukhmabai|Rukhmabai]] went to court to refuse a husband married to her as a child, won in the end by a settlement, and practised medicine for thirty-five years.

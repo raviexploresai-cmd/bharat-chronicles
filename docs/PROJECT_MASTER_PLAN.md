@@ -23,12 +23,12 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Phase | Contents | State |
 | --- | --- | --- |
 | 1. Foundations | Architecture, content model, design system, projection and base maps | Done |
-| 2. First collection | 558 entries across 13 ages and 27 regions, bibliography, picture archive | Done |
+| 2. First collection | 593 entries across 13 ages and 27 regions, bibliography, picture archive | Done |
 | 3. Main experiences | Front page, atlas with its time machine, timeline, search, articles, collections | Done |
 | 4. Connected tools | Web of connections, comparison, family charts, road to 1947, relief model, six activities | Done |
 | 5. Quality | Tests, accessibility, speed, documents | Done for this edition |
 | 6. Publication | GitHub repository, free Cloudflare hosting | Done |
-| 7. Depth | Longer articles for the main subjects, more regions and communities, review by specialists | Next |
+| 7. Depth | Longer articles for the main subjects (done), more people (first round done), more regions and communities, review by specialists | Under way |
 | 8. Languages | Hindi first, then others | Structure is ready, no translation yet |
 
 ## Measures
@@ -49,13 +49,13 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Ages | 13 |
 | Civilisations and archaeological cultures | 9 |
 | Empires, kingdoms and dynasties | 72 |
-| People | 110 |
+| People | 144 |
 | Sites and monuments | 89 |
 | Battles, movements and events | 52 |
 | Religion and philosophy | 14 |
 | Science and knowledge | 13 |
 | Art and architecture | 14 |
-| Everyday life, language and society | 9 |
+| Everyday life, language and society | 10 |
 | Trade and economy | 12 |
 | Texts, inscriptions and documents | 28 |
 | Objects | 87 |

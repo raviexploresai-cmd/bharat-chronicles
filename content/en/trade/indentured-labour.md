@@ -23,7 +23,7 @@ stream: social
 weight: 2
 ---
 
-In November 1834 thirty-six people from the hills of Chotanagpur, who had put their marks under a paper in Calcutta, were landed at Mauritius. The recruiter was paid by the head. He met people in the bazaar, at the pilgrims' ghat, at a railway station: a family with debts, a widow, a man who had quarrelled with his brothers. Some were told that they were going to a place near Calcutta where one sifted sugar. The word on the agreement became *girmit*, and they became *girmitiyas*.
+In November 1834 thirty-six people from the [[adivasi-peoples|hills of Chotanagpur]], who had put their marks under a paper in Calcutta, were landed at Mauritius. The recruiter was paid by the head. He met people in the bazaar, at the pilgrims' ghat, at a railway station: a family with debts, a widow, a man who had quarrelled with his brothers. Some were told that they were going to a place near Calcutta where one sifted sugar. The word on the agreement became *girmit*, and they became *girmitiyas*.
 
 The passage to the Caribbean took three months, and crossing the black water cost one's caste. Those on board became *jahaji bhai* and *jahaji bahin*, brothers and sisters of the ship, for life. Four women had to be sent for every ten men, and never enough were. On the estates one worked by task. An absent day was fined, and leaving without a pass was a crime. In Fiji people called the barracks *narak*, hell.
 

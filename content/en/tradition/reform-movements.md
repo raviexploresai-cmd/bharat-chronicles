@@ -28,4 +28,4 @@ The method was nearly always the same. A reformer showed that the custom had no 
 
 [[syed-ahmad-khan|Sayyid Ahmad Khan]] held that the word of God and the work of God could not contradict each other. [[jyotirao-savitribai-phule|Jyotirao and Savitribai Phule]] had no patience with texts at all. The scriptures were written by Brahmins to keep others down, they said, and what was needed was a school.
 
-Historians have noted that in these debates the women concerned were rarely asked. By the 1880s some answered for themselves. [[pandita-ramabai]] and Tarabai Shinde wrote books. Rukhmabai refused in court to live with a husband to whom she had been married at eleven, and said that she would rather go to prison [@bandyopadhyay-2004; @forbes-1996; @ohanlon-2002; @metcalf-2012].
+Historians have noted that in these debates the women concerned were rarely asked. By the 1880s some answered for themselves. [[pandita-ramabai]] and Tarabai Shinde wrote books. [[rukhmabai|Rukhmabai]] refused in court to live with a husband to whom she had been married at eleven, and said that she would rather go to prison [@bandyopadhyay-2004; @forbes-1996; @ohanlon-2002; @metcalf-2012].

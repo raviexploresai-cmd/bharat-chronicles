@@ -26,7 +26,7 @@ Many of them had served in the British army. In Oregon and British Columbia they
 
 In May 1914 the steamer Komagata Maru arrived at Vancouver with 376 passengers, almost all of them Sikhs. They were kept on board for two months and then sent back. When they landed near Calcutta the police opened fire and about twenty were killed.
 
-War broke out in August. Several thousand emigrants went home to raise the army in revolt. Village elders reported them to the authorities. An informer gave away the date. In special courts without appeal over forty were sentenced to death and some two hundred to the Andamans or prison. Kartar Singh Sarabha was nineteen when he was hanged. [[bhagat-singh|Bhagat Singh]] carried his picture.
+War broke out in August. Several thousand emigrants went home to raise the army in revolt. Village elders reported them to the authorities. An informer gave away the date. In special courts without appeal over forty were sentenced to death and some two hundred to the Andamans or prison. Kartar Singh Sarabha was nineteen when he was hanged. [[bhagat-singh|Bhagat Singh]] carried his picture. [[mangoo-ram|Mangoo Ram]], a leather dealer's son sent to bring a shipload of rifles, never got further than the Philippines.
 
 In Singapore an Indian regiment did mutiny, in February 1915.
 

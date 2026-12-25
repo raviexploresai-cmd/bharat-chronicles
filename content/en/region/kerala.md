@@ -29,4 +29,4 @@ Calicut under the Zamorins welcomed all merchants. [[vasco-da-gama|Vasco da Gama
 
 ## Caste and reform
 
-Caste rules here were among the harshest anywhere, down to the distance that people had to keep from one another. Narayana Guru, Ayyankali and the [[temple-entry-vaikom|Vaikom satyagraha]] of 1924–25 fought them, and Travancore opened its temples to all Hindus in 1936.
+Caste rules here were among the harshest anywhere, down to the distance that people had to keep from one another. Narayana Guru, [[ayyankali|Ayyankali]] and the [[temple-entry-vaikom|Vaikom satyagraha]] of 1924–25 fought them, and Travancore opened its temples to all Hindus in 1936.

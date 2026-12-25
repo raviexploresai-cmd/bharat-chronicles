@@ -38,7 +38,7 @@ Deccan farmers burned the moneylenders' books in 1875. In Pabna in Bengal, tenan
 
 Swami Sahajanand, a monk, started a peasant league in Bihar to keep the peace between tenants and landlords and changed his mind about the landlords. In 1936 he was the first president of the All-India Kisan Sabha. It wanted the abolition of the *zamindari* system and the cancellation of debts. The Congress accepted some of this on paper.
 
-The poorest, landless labourers, many of them Dalits, were seldom at the centre of these organisations.
+The poorest, landless labourers, many of them Dalits, were seldom at the centre of these organisations. In Travancore they had struck before any of them existed, for schools, under [[ayyankali|Ayyankali]]. For the [[adivasi-peoples|Adivasis]] of the hills it was about the forest. Bhils gathered round [[govind-guru|Govind Guru]] at Mangarh in 1913 and Gonds round [[komaram-bheem|Komaram Bheem]] in 1940, and both times troops or police fired.
 
 ## Two movements or one?
 

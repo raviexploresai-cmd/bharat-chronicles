@@ -35,4 +35,4 @@ On oxbow lakes of the middle Ganga, at Damdama and Mahadaha, families buried the
 
 Painters covered shelters at [[bhimbetka|Bhimbetka]] and hundreds of other places in central India. Hunts, dances, honey gathering, a woman with a basket, animals drawn as if by X-ray with their young inside. They are almost impossible to date directly [@mathpal-1984].
 
-These people were not waiting to become farmers. Some traded honey, ivory or skins to Indus towns. Many forest communities of the present have a long history of combining hunting, herding, trade and cultivation, and it would be a mistake to see them as survivals of the Stone Age.
+These people were not waiting to become farmers. Some traded honey, ivory or skins to Indus towns. Many [[adivasi-peoples|forest communities]] of the present have a long history of combining hunting, herding, trade and cultivation, and it would be a mistake to see them as survivals of the Stone Age.

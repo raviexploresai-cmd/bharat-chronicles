@@ -1319,6 +1319,7 @@
   file: "Menander Alexandria-Kapisa.jpg"
   retrieved: 2026-12-23
   verification: archive-record
+  focus: "6% 50%"
 
 - id: coin-kanishka
   folder: coins
@@ -1369,6 +1370,7 @@
   file: "Coinage of Gautamiputra Satakarni with Brahmi legend.jpg"
   retrieved: 2026-12-23
   verification: archive-record
+  focus: "0% 50%"
 
 - id: coin-ship
   folder: coins
@@ -2896,6 +2898,7 @@
   file: "Gangaikondacholapuram side view.JPG"
   retrieved: 2026-12-23
   verification: photographer-record
+  focus: "0% 50%"
 
 - id: darasuram
   folder: temples
@@ -3283,6 +3286,7 @@
   file: "Islamic Sultanates. Delhi. Shams al-Dīn Iltutmish. AH 607-633 AD 1210-1235. AR Tanka (25mm, 11.07 g, 6h). Sind type.jpg"
   retrieved: 2026-12-23
   verification: photographer-record
+  focus: "6% 50%"
 
 - id: tughlaqabad
   folder: forts
@@ -3345,6 +3349,7 @@
   file: "Forced token currency coin of Muhammad bin Tughlak.jpg"
   retrieved: 2026-12-23
   verification: photographer-record
+  focus: "10% 50%"
 
 - id: daulatabad
   folder: forts
@@ -3545,6 +3550,7 @@
   source: "https://www.metmuseum.org/art/collection/search/37845"
   retrieved: 2026-12-23
   verification: museum-record
+  focus: "94% 50%"
 
 - id: kalpasutra-b
   folder: manuscripts
@@ -3879,6 +3885,7 @@
   file: "The Stone Chariot,Hampi.jpg"
   retrieved: 2026-12-23
   verification: photographer-record
+  focus: "0% 50%"
 
 - id: hampi-1868
   folder: historical-photographs
@@ -4043,6 +4050,7 @@
   file: "Sher shah's rupee.jpg"
   retrieved: 2026-12-23
   verification: photographer-record
+  focus: "7% 50%"
 
 - id: qila-kuhna
   folder: monuments
@@ -6677,6 +6685,7 @@
   file: "Jotirao Phule Savitribai Phule Phulewada Pune.jpg"
   retrieved: 2026-12-23
   verification: photographer-record
+  focus: "42% 50%"
 
 - id: naoroji
   folder: historical-photographs
@@ -8563,4 +8572,668 @@
   file: "Photograph captioned 'The Last Sikhs of Nankana Sahib, October 1947', showing two Sikhs guarding the entrance gateway (Darshani Deori) of Gurdwara Janam Asthan, Nankana Sahib.jpg"
   retrieved: 2026-12-24
   verification: archive-record
+
+- id: akka-mahadevi
+  folder: sculptures
+  period: regional-kingdoms
+  title: "Statue of Akka Mahadevi, Udutadi"
+  alt: "A gilded statue seen from below: a woman with raised eyes whose long loose hair covers her like a dress down to the feet, a string of beads in one hand and the other hand held out, palm open"
+  caption: "A modern statue at Udutadi in Karnataka, held to be her birthplace. It follows the old accounts, in which she gave up clothes and was covered by her hair. No picture from her own time is known."
+  place: "Udutadi, Karnataka"
+  creator: "Amarrg"
+  photographed: "28 April 2008"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Akkamahadevi_Udathadi.JPG"
+  file: "Akkamahadevi Udathadi.JPG"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: babur-khanzada
+  folder: paintings
+  period: mughal-age
+  title: "Babur and his sister Khanzada, from a Baburnama of 1598"
+  alt: "A page with a red tent in which a woman in a purple shawl and a man in a white turban sit facing each other on a blue carpet, with women, guards and led horses outside, and three lines of Persian writing"
+  caption: "Babur meets his sister Khanzada at Kunduz after ten years apart. She was Gulbadan’s aunt. The page is marked as the work of Mansur, better known for his animals."
+  made: "1598"
+  collection: "National Museum, New Delhi"
+  creator: "Mansur"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Babur_meets_Khanzada_Begam_and_other_ladies_at_Qunduz,_in_January_1511._Baburnama_of_1598.jpg"
+  file: "Babur meets Khanzada Begam and other ladies at Qunduz, in January 1511. Baburnama of 1598.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: jahanara-1632
+  folder: paintings
+  period: mughal-age
+  title: "Portrait taken to be Jahanara, 1632"
+  alt: "A young woman in profile standing among small flowers on a dark green ground, with a leaf held up to her face and a small dish in the other hand, in striped trousers, a transparent skirt and a gold-edged veil"
+  caption: "From the album of her brother Dara Shukoh. The British Library takes the young woman to be Jahanara at eighteen, and the painter to be Lalchand."
+  made: "1632"
+  collection: "British Library, London"
+  accession: "Add. Or. 3129, f. 13v"
+  creator: "Attributed to Lalchand"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Princess_Jahanara_aged_18,_British_Library,_Add_Or_3129,_f.13v.jpg"
+  file: "Princess Jahanara aged 18, British Library, Add Or 3129, f.13v.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: jahanara-grave
+  folder: monuments
+  period: mughal-age
+  title: "Headstone of Jahanara, Delhi"
+  alt: "A narrow white marble headstone with a pointed top and seven lines of black Arabic and Persian writing, standing in front of a marble lattice screen"
+  caption: "The headstone at the shrine of Nizamuddin. In the verse she asks that nothing but grass should cover her grave. The last line gives the year, 1092 of the Muslim calendar, which is 1681."
+  place: "Nizamuddin, Delhi"
+  creator: "Debasish Das NMRK"
+  photographed: "26 August 2015"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jahanara_Begum_Tomb_Delhi_1.jpg"
+  file: "Jahanara Begum Tomb Delhi 1.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: agra-jama-masjid
+  folder: monuments
+  period: mughal-age
+  title: "The great mosque of Agra"
+  alt: "A wide paved courtyard of red sandstone with a mosque at its end, which has a tall arch in white and red, three domes with zigzag bands, and a few people walking towards it"
+  caption: "Finished in 1648 and paid for by Jahanara out of her own allowance."
+  place: "Agra, Uttar Pradesh"
+  creator: "Jonathan Freundlich"
+  photographed: "1 March 2012"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jami_Masjid,_Agra.jpg"
+  file: "Jami Masjid, Agra.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: mah-laqa
+  folder: paintings
+  period: company-age
+  title: "Mah Laqa Bai Chanda"
+  alt: "A painting of a woman in profile standing in a green landscape under dark clouds, in a wide pleated dress of white and gold with rows of bracelets and pearls, a dark halo behind her head, on a red page with a line of Nagari writing at the top"
+  caption: "Mah Laqa Bai with a halo, like a queen. The line on the red border gives her names: Shri Chandaji, Mahalaqa."
+  made: "About 1820"
+  place: "Hyderabad"
+  material: "Opaque pigments and gold on paper"
+  dimensions: "Image: 16 x 9.3 cm; page: 21.8 x 15.2 cm"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Painting_of_Mah_Laqa_Bai,_Hyderabad,_ca.1820.jpg"
+  file: "Painting of Mah Laqa Bai, Hyderabad, ca.1820.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: mah-laqa-holi
+  folder: manuscripts
+  period: company-age
+  title: "Mah Laqa Bai playing Holi, 1804"
+  alt: "A page of a manuscript with close lines of Persian writing and below them a painting: a woman in a gold dress and a man with a halo stand facing each other among musicians and servants, with splashes of red and yellow over everything"
+  caption: "The names stand in the blue strip: Chanda Bibi on the left, the general Raja Rao Rambha on the right. From a copy of the book on the modes of music by her teacher Khushhal Khan Anup."
+  made: "1804"
+  place: "Hyderabad"
+  collection: "University of Pennsylvania Libraries"
+  accession: "LJS 63, f. 23v"
+  creator: "Haji Mir Ghulam Hasan"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Folio_23v_from_Ragadarshan_Mah_Laqa_Bai_playing_Holi.jpg"
+  file: "Folio 23v from Ragadarshan Mah Laqa Bai playing Holi.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: mah-laqa-tomb
+  folder: monuments
+  period: company-age
+  title: "Garden tomb of Mah Laqa Bai, Hyderabad"
+  alt: "A garden with palms and a straight water channel leading to a low building with pointed arches, seen through a square gateway"
+  caption: "The walled garden at Maula Ali in which she and her mother are buried."
+  place: "Maula Ali, Hyderabad"
+  creator: "Arshsultanpuri"
+  photographed: "6 March 2026"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Mah_Laqa_Bai.jpg"
+  file: "Mausoleum of Mah Laqa Bai.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: hazrat-mahal-grave
+  folder: monuments
+  period: company-age
+  title: "Grave of Begum Hazrat Mahal, Kathmandu"
+  alt: "A grave of bare earth on top of a stepped platform of grey marble, with a rounded headstone and a sprig of flowers, in the corner of a small white-tiled yard"
+  caption: "The grave beside a mosque in the centre of Kathmandu."
+  place: "Kathmandu, Nepal"
+  creator: "Bijay Chaurasia"
+  photographed: "19 January 2018"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tomb_of_Queen_Begum_Hazrat_Mahal_of_Avadh-4158.jpg"
+  file: "Tomb of Queen Begum Hazrat Mahal of Avadh-4158.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: musa-bagh
+  folder: historical-photographs
+  period: company-age
+  title: "The Musa Bagh, Lucknow, 1858"
+  alt: "A sepia photograph of a large mansion with arcades, balustrades and round turrets on the roof, a small domed pavilion beside it, and carriages and people on the open ground in front"
+  caption: "A country house of the rulers of Awadh west of Lucknow, photographed in the year in which the rebels were driven out of it."
+  made: "1858"
+  place: "Lucknow, Uttar Pradesh"
+  collection: "The Cleveland Museum of Art"
+  accession: "2019.170.25"
+  material: "Albumen print"
+  creator: "Felice Beato (1832–1909)"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://www.clevelandart.org/art/2019.170.25"
+  file: "Felice A. Beato (British, 1830-1906) - The Musabagh - 2019.170.25 - Cleveland Museum of Art.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+  focus: "95% 50%"
+
+- id: kadambini
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Kadambini Ganguly"
+  alt: "A black and white portrait of a young woman with her hair tied back, leaning her cheek on her hand and looking straight at the viewer"
+  caption: "Neither the photographer nor the date is known."
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Kadambini_Ganguly.jpg"
+  file: "Kadambini Ganguly.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: rukhmabai-doctor
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Dr Rukhmabai in old age"
+  alt: "An oval black and white photograph of an old woman with white hair in a dark sari and a light blouse, sitting in a wicker chair, mounted on blue card above a typed label"
+  caption: "A card in the Wellcome Collection. The label says: a pioneer medical woman of India."
+  collection: "Wellcome Collection, London"
+  accession: "L0067861"
+  creator: "Not recorded"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Dr._Rukhma_Bai_(1864_-_1955)_Wellcome_L0067861.jpg"
+  file: "Dr. Rukhma Bai (1864 - 1955) Wellcome L0067861.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: binodini-sarojini
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Binodini Dasi as Sarojini"
+  alt: "A black and white studio photograph of a young woman sitting sideways on a chair in an embroidered cap, a velvet jacket with a scarf across it, and white trousers, holding a whip"
+  caption: "In the part of Sarojini in the play Sarat-Sarojini. The photograph is in her autobiography, Amar Katha."
+  collection: "British Library, London, Two Centuries of Indian Print"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Binodini_Dasi_playing_the_role_of_Sarojini_in_the_play_Sarat-Sarojini.jpg"
+  file: "Binodini Dasi playing the role of Sarojini in the play Sarat-Sarojini.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: binodini-bilasini
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Binodini Dasi as Bilasini Karfarma"
+  alt: "A black and white studio photograph of the same young woman standing beside a table with a book and flowers, in a silk sari drawn over her head and a blouse with lace at the wrists"
+  caption: "As Bilasini Karfarma in the farce Bibaha Bibhrat, dressed like a modern lady of Calcutta."
+  collection: "British Library, London, Two Centuries of Indian Print"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Binodini_Dasi_playing_the_role_of_Bilasini_Karfarmar_in_the_play_Bibaha_Bibhrat.jpg"
+  file: "Binodini Dasi playing the role of Bilasini Karfarmar in the play Bibaha Bibhrat.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: gauhar-jaan
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Gauhar Jaan on a postcard"
+  alt: "A tinted postcard of a woman standing with crossed arms, in a blue sari with a gold border, a dark blouse with wide transparent sleeves, rows of bracelets and a pearl necklace"
+  caption: "A coloured postcard sold by the photographer D. A. Ahuja in Rangoon."
+  made: "1910"
+  place: "Rangoon, now Yangon"
+  creator: "D. A. Ahuja"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gohar_Jaan.jpg"
+  file: "Gohar Jaan.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: somanathapura-dancer
+  folder: temples
+  period: sultanates-vijayanagara
+  title: "A signed figure at Somanathapura"
+  alt: "A carved goddess with a tall crown and several arms, some of them broken off, dances under a canopy of leaves, with drummers at her feet; the block of stone below her has a few letters cut into it at the right"
+  caption: "A dancing goddess on the outer wall of the Keshava temple. On the block under her feet, at the right, is the name of the sculptor."
+  place: "Somanathapura, Karnataka"
+  creator: "Ms Sarah Welch"
+  photographed: "3 September 2017"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:A_dancer_with_musicians_with_musical_instruments_below,_13th_century_Keshava_temple_Somanathpur.jpg"
+  file: "A dancer with musicians with musical instruments below, 13th century Keshava temple Somanathpur.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: daswanth-maze
+  folder: paintings
+  period: mughal-age
+  title: "Abhimanyu in the wheel formation, from the Razmnama"
+  alt: "A black and white photograph of a double page on which rows of tiny soldiers form a square maze with many turns, and fighting men fill the edge at the right"
+  caption: "The army of the Kauravas drawn up as a labyrinth. Designed by Daswanth and coloured by Tara for Akbar’s own copy, which is in Jaipur. This is an old photograph of the double page."
+  made: "Between 1582 and 1584"
+  creator: "Daswanth and Tara"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Abhimanyu_kill_in_Chakra-vyuha_of_karvas_,_made_by_mughal_artists_Daswanth_and_tara.jpg"
+  file: "Abhimanyu kill in Chakra-vyuha of karvas , made by mughal artists Daswanth and tara.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+  focus: "28% 50%"
+
+- id: mansur-chameleon
+  folder: paintings
+  period: mughal-age
+  title: "A chameleon"
+  alt: "A green chameleon with a curled tail climbing along a thin branch with small leaves, its eye turned to an insect at the top of the page"
+  caption: "Drawn with the brush from a living animal. The name Ustad Mansur is written between the branches."
+  made: "About 1612"
+  collection: "Royal Collection Trust, Windsor"
+  accession: "RCIN 912081"
+  material: "Brush and ink with green bodycolour on paper"
+  dimensions: "11.0 x 13.8 cm"
+  creator: "Mansur"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_chameleon_by_Ustad_Mansur.jpg"
+  file: "A chameleon by Ustad Mansur.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+  focus: "0% 50%"
+
+- id: mansur-falcon
+  folder: paintings
+  period: mughal-age
+  title: "A falcon on its perch"
+  alt: "A falcon with a black head, blue-grey back and pale orange breast on a red perch, on a small page set in wide borders of green and gold flowers"
+  caption: "The writing above the bird calls the picture a likeness and the work of a master. The borders were added for an album."
+  made: "Early seventeenth century"
+  collection: "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, Mumbai"
+  accession: "15.302"
+  creator: "Mansur"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Peregrine_Falcon_on_Perch_(CSMVS_15.302).jpg"
+  file: "Peregrine Falcon on Perch (CSMVS 15.302).jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: nainsukh-viewing
+  folder: paintings
+  period: mughal-age
+  title: "Balwant Singh looks at a picture with Nainsukh"
+  alt: "A terrace with white columns, on which a bearded prince in a gilded chair holds up a small picture of a blue god; behind the chair a man in white bends forward with folded hands, and five men with instruments sit and stand opposite"
+  caption: "The man waiting behind the chair is the painter himself. The picture in the prince’s hand shows Krishna."
+  made: "About 1745 to 1750"
+  place: "Jasrota, Jammu"
+  collection: "Museum Rietberg, Zurich"
+  accession: "RVI 1551"
+  material: "Opaque watercolour on paper"
+  dimensions: "21 x 30 cm"
+  creator: "Nainsukh"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg"
+  file: "Raja Balwant Singh of Jasrota examining a painting with Nainsukh.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+  focus: "96% 50%"
+
+- id: nainsukh-camp-bed
+  folder: paintings
+  period: mughal-age
+  title: "Balwant Singh writing in his tent"
+  alt: "A drawing with a little colour: a bearded man in a turban sits cross-legged on a wide bed under a round tent and writes, a servant stands behind him, and a water pipe waits on the ground"
+  caption: "Nobody else drew an Indian prince like this, bent over a letter among his cushions. Most of the paper is left bare."
+  made: "About 1760"
+  collection: "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, Mumbai"
+  accession: "33.108"
+  dimensions: "21 x 28.5 cm"
+  creator: "Nainsukh"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Balwant_Singh_Seated_Writing_on_a_Camp-Bed.jpg"
+  file: "Balwant Singh Seated Writing on a Camp-Bed.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: nainsukh-fire
+  folder: paintings
+  period: company-age
+  title: "Villagers around a fire"
+  alt: "A night scene in which villagers in white shawls sit round a small fire under a tree, others in front are black shapes seen from behind, and a woman looks out of a doorway"
+  caption: "All the light comes from the flames. A late work, attributed to Nainsukh."
+  made: "About 1765 to 1775"
+  collection: "Indian Museum, Kolkata"
+  accession: "R. 250 / S. 628"
+  material: "Opaque watercolour on paper"
+  dimensions: "20.8 x 16.5 cm"
+  creator: "Attributed to Nainsukh"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Villagers_around_a_fire.jpg"
+  file: "Villagers around a fire.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: halhed-grammar
+  folder: documents
+  period: company-age
+  title: "A Grammar of the Bengal Language, 1778"
+  alt: "A title page with three lines in Bengali letters at the top, then A Grammar of the Bengal Language by Nathaniel Brassey Halhed, two more lines in Bengali letters, and Printed at Hoogly in Bengal, 1778"
+  caption: "The first book printed with movable Bengali type. The lines at the top are Sanskrit in Bengali letters and say that the Englishman Halhed made the book for the use of foreigners."
+  made: "1778"
+  place: "Hooghly, Bengal"
+  creator: "Nathaniel Brassey Halhed"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_Grammar_of_the_Bengal_Language.png"
+  file: "A Grammar of the Bengal Language.png"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: halhed-alphabet
+  folder: documents
+  period: company-age
+  title: "The Bengali alphabet in Halhed’s grammar, 1778"
+  alt: "A printed page with the headings First Series and Second Series, under which rows of Bengali letters stand beside their sounds in English spelling"
+  caption: "The vowels and the consonants as they were cut in 1778, with a guess at their sounds for English readers."
+  made: "1778"
+  place: "Hooghly, Bengal"
+  creator: "Nathaniel Brassey Halhed"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Halhed_alphabet.png"
+  file: "Halhed alphabet.png"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: chokhamela-samadhi
+  folder: monuments
+  period: sultanates-vijayanagara
+  title: "Shrine of Chokhamela, Pandharpur"
+  alt: "A brass bust hung with garlands of marigolds in a small open shrine on a street, two men in white beside it and a woman bending down to touch it, with a crowd and shops behind"
+  caption: "The shrine stands at the foot of the steps of the Vithoba temple. Pilgrims bow here before they go up."
+  place: "Pandharpur, Maharashtra"
+  creator: "AviSonkar"
+  photographed: "30 September 2018"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Chokhamela_Samadhi,_Pandharpur.jpg"
+  file: "Chokhamela Samadhi, Pandharpur.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: ravidas-shoemaker
+  folder: paintings
+  period: company-age
+  title: "Ravidas at work"
+  alt: "A painting of a thin man in a green cap and a white cloth, who squats before a house and cuts a piece of leather on a block; a basket of hides, a water pot and a pair of shoes stand in front, a bearded visitor with a book sits opposite, and a woman looks out of the door"
+  caption: "From a set of pictures of saints, painted in the Punjab hills by one of the generation after Manaku and Nainsukh."
+  made: "About 1800 to 1810"
+  collection: "Danielle Porret Collection, Museum Rietberg, Zurich"
+  creator: "A master of the first generation after Manaku and Nainsukh"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bhagat_Ravidas_at_work_as_a_shoemaker._Folio_from_a_series_featuring_Bhakti_saints._Master_of_the_first_generation_after_Manaku_and_Nainsukh_of_Guler,_Pahari_region,_ca.1800–1810.jpg"
+  file: "Bhagat Ravidas at work as a shoemaker. Folio from a series featuring Bhakti saints. Master of the first generation after Manaku and Nainsukh of Guler, Pahari region, ca.1800–1810.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: oru-paisa-tamilan
+  folder: documents
+  period: raj-freedom
+  title: "Oru Paisa Tamilan, 3 July 1907"
+  alt: "The front page of a Tamil newspaper: the letters of the title stand on the petals of a wide lotus, a ribbon below says One Pice Tamilian, and three columns of small print follow"
+  caption: "The third number of the weekly. The name of the editor, Pandit C. Iyothee Thass, is at the top right. The lotus is there for the Buddha."
+  made: "3 July 1907"
+  place: "Madras"
+  creator: "C. Iyothee Thass (editor)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Oru_paisa_tamilan_1.jpg"
+  file: "Oru paisa tamilan 1.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: ayyankali-family
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Ayyankali and his family"
+  alt: "A black and white photograph of a family in a room with framed pictures on the wall: an old man in a white turban and dark buttoned coat sits in the middle, with men, women and children around him"
+  caption: "The museum dates the photograph to 1901 to 1908. The old man in the turban is Ayyankali, who would then have been about forty. A date in the 1930s seems more likely to us."
+  collection: "Museum of Archaeology and Anthropology, Cambridge"
+  accession: "P.60764.HUT"
+  creator: "L. K. Ananthakrishna Iyer (1861–1937)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Ayyankali_with_his_family_c._1901-1908.png"
+  file: "Ayyankali with his family c. 1901-1908.png"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: jogendranath-mandal
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Jogendranath Mandal"
+  alt: "A black and white photograph of a man with round glasses and receding hair in a white shawl, with garlands of flowers on his shoulders"
+  caption: "Jogendranath Mandal in the 1940s."
+  made: "About 1940"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Jogendra_Nath_Mandal.jpg"
+  file: "Jogendra Nath Mandal.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: bhima-bhoi-shrine
+  folder: temples
+  period: raj-freedom
+  title: "Temple of Bhima Bhoi, Khaliapali"
+  alt: "A red temple with a ribbed tower and a lower hall beside a lawn with two palm trees"
+  caption: "Khaliapali in western Odisha, where he lived from 1877 and died."
+  place: "Khaliapali, Odisha"
+  creator: "Pdhmishra"
+  photographed: "5 February 2012"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bhima_Bhoi_memorial,_Khaliapali_temple.jpg"
+  file: "Bhima Bhoi memorial, Khaliapali temple.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+  focus: "15% 50%"
+
+- id: hockey-1928
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The Indian hockey team at Amsterdam, 1928"
+  alt: "A brownish photograph of eleven hockey players in white shirts with a round badge, seven standing and four sitting in front with their sticks, the goalkeeper in leg pads at the left"
+  caption: "After the first match, against Austria, on 17 May 1928. The record of the picture does not say who is who."
+  made: "17 May 1928"
+  place: "Amsterdam"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Indian_hockey_team_1928_Olympics.jpg"
+  file: "Indian hockey team 1928 Olympics.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: bheem-jodeghat
+  folder: monuments
+  period: epilogue
+  title: "Statue of Komaram Bheem, Jodeghat"
+  alt: "A dark statue of a man in a turban with garlands round his neck, who holds up a rifle in one hand, under a star-shaped roof of concrete"
+  caption: "The statue at the place where he was killed."
+  place: "Jodeghat, Telangana"
+  creator: "Pawannaik05"
+  photographed: "18 June 2022"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Kumuram_Bheem_statue.jpg"
+  file: "Kumuram Bheem statue.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: murmu-bust
+  folder: monuments
+  period: epilogue
+  title: "Bust of Raghunath Murmu"
+  alt: "A dark bust of a man in a buttoned coat and a shawl on a stone base, with an inscription in two different scripts"
+  caption: "The upper lines on the base are in Ol Chiki, the alphabet that he made. Below is his name in Odia."
+  place: "Odisha"
+  creator: "Subhashish Panigrahi"
+  photographed: "4 July 2014"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Raghunath_Murmu_01.jpg"
+  file: "Raghunath Murmu 01.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: gaidinliu-stamp
+  folder: documents
+  period: epilogue
+  title: "Gaidinliu on a stamp of 1996"
+  alt: "A blue-green postage stamp with the portrait of an old woman in a headcloth and large glasses with shells and tassels round her neck, and the words India, 1.00 and Rani Gaidinliu"
+  caption: "An Indian stamp of 12 September 1996, three years after her death."
+  made: "12 September 1996"
+  creator: "India Post"
+  licence: GODL-India
+  licenceUrl: "https://data.gov.in/government-open-data-license-india"
+  source: "https://commons.wikimedia.org/wiki/File:Rani_Gaidinliu_1996_stamp_of_India.jpg"
+  file: "Rani Gaidinliu 1996 stamp of India.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: giroudpuri
+  folder: monuments
+  period: epilogue
+  title: "The tower at Giroudpuri"
+  alt: "A tall white tower with a flaring top like a flower, seen above trees and a path of red earth"
+  caption: "It marks the birthplace of Ghasidas and has the form of the white pillar that Satnamis set up in their villages."
+  place: "Giroudpuri, Chhattisgarh"
+  creator: "Saugata58243"
+  photographed: "27 August 2021"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Giroudpuri_Dham.jpg"
+  file: "Giroudpuri Dham.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: mallitamma-signature
+  folder: inscriptions
+  period: sultanates-vijayanagara
+  title: "The signature of Mallitamma"
+  alt: "Four rounded Kannada letters cut into a rough block of stone, the first of them chipped"
+  caption: "A detail of the photograph above, as we read it: ma, lli, tam, ma. The first letter is chipped."
+  place: "Somanathapura, Karnataka"
+  creator: "Ms Sarah Welch"
+  photographed: "3 September 2017"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  credit: "Detail, cropped for this site"
+  source: "https://commons.wikimedia.org/wiki/File:A_dancer_with_musicians_with_musical_instruments_below,_13th_century_Keshava_temple_Somanathpur.jpg"
+  file: "A dancer with musicians with musical instruments below, 13th century Keshava temple Somanathpur.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: khasi-hills-1854
+  folder: illustrations
+  period: company-age
+  title: "The Khasi hills and the plain of Sylhet, 1854"
+  alt: "A tinted print of tall standing stones and a stone table on a ridge, with a man carrying a basket on his back beside them, a small settlement on the plateau below, and a wide flat country full of water beyond"
+  caption: "Drawn by the botanist Joseph Hooker, who was here in 1850. Khasis set up such stones for their dead. The buildings are the British station of Cherrapunji, and behind them the hills drop to the flooded plain of Sylhet."
+  made: "1854"
+  place: "Khasi Hills, Meghalaya"
+  creator: "W. L. Walton after J. D. Hooker, from Himalayan Journals"
+  credit: "Biodiversity Heritage Library"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Churra_Station_and_the_Jheels_from_Khasia_mountains_(32384230013).jpg"
+  file: "Churra Station and the Jheels from Khasia mountains (32384230013).jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+  focus: "70% 50%"
+
+- id: constituent-assembly
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The Constituent Assembly, 10 December 1946"
+  alt: "A black and white photograph of a panelled hall with columns, in which a man in a long dark coat and white cap speaks at a desk while rows of men listen from curved benches"
+  caption: "The second day of the assembly in New Delhi. Jawaharlal Nehru is speaking. The president sits on the left under the canopy."
+  made: "10 December 1946"
+  place: "New Delhi"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_addressing_the_constituent_assembly_in_1946.jpg"
+  file: "Jawaharlal Nehru addressing the constituent assembly in 1946.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+  focus: "5% 50%"
+
+- id: bhil-deer-hunt
+  folder: paintings
+  period: mughal-age
+  title: "A deer hunt by night"
+  alt: "A painting of hills at night under stars: a man in a green cap and loincloth draws a bow, a woman in a skirt of leaves holds a large woven torch whose yellow beam falls on a black buck and three does, and another man sits beside a dead deer"
+  caption: "A favourite subject of court painters: Bhils hunt by night, the woman dazzling the deer with a torch. The museum suspects that she is a lady of the court in a leaf skirt."
+  made: "About 1775"
+  collection: "The Walters Art Museum, Baltimore"
+  accession: "W.854"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Indian_-_A_Deer_Hunt_-_Walters_W854.jpg"
+  file: "Indian - A Deer Hunt - Walters W854.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: govindgiri
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Govind Guru"
+  alt: "A coarse black and white photograph of an old man with cropped white hair and a moustache, barefoot, in white clothes and prayer beads, sitting in a wooden armchair with joined hands and two long staffs leaning beside him"
+  caption: "Taken after his release from prison, about 1920. The picture comes from the government of Rajasthan and is known only from print."
+  made: "About 1920"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Govindgiri.jpg"
+  file: "Govindgiri.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
 

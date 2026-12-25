@@ -32,4 +32,4 @@ When Mumtaz Mahal died giving birth to her fourteenth child, chroniclers say tha
 
 The empire spent as much as it earned. Campaigns to recover Samarkand and Kandahar cost millions and failed. In Gujarat and the Deccan a famine in 1630–32 left the roads so full of corpses that the English merchant Peter Mundy could hardly find room to pitch his tent. Shah Jahan remitted taxes, less than was needed.
 
-He fell ill in September 1657, and his four sons went to war. [[aurangzeb|Aurangzeb]] won and shut his father up in Agra fort, where his daughter Jahanara cared for him until January 1666 [@koch-2006; @richards-1993].
+He fell ill in September 1657, and his four sons went to war. [[aurangzeb|Aurangzeb]] won and shut his father up in Agra fort, where his daughter [[jahanara|Jahanara]] cared for him until January 1666 [@koch-2006; @richards-1993].

@@ -25,4 +25,4 @@ The Qutb Shahi sultans (1518–1687) wrote verse in Telugu and Dakhni and mined 
 
 ## Rebellion
 
-Forced labour and debt under the landlords of the Nizam's state led to an armed [[tebhaga-telangana|peasant rising]] from 1946. It won land for thousands of families before it was suppressed in 1951.
+In 1940 police shot ten [[adivasi-peoples|Gonds]] in the hills of Adilabad, [[komaram-bheem|Komaram Bheem]] among them, in a quarrel over the right to farm forest land. Forced labour and debt under the landlords of the Nizam's state led to an armed [[tebhaga-telangana|peasant rising]] from 1946. It won land for thousands of families before it was suppressed in 1951.

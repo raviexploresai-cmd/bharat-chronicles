@@ -92,7 +92,7 @@ The Second World War turned the account round. Britain bought its supplies in In
 
 [[railways|Railways]] and canals were the things the Raj was proudest of. New canals turned the dry west of the Punjab into wheat country from 1885. The land there belonged to the state, which decided who got it, and it liked families that sent it soldiers and horses [@ali-1979].
 
-The forests it took. Acts of 1865 and 1878 turned woods that villagers had used for grazing and firewood into government property, with guards and fines. Teak and sal went into railway sleepers. By 1907 the reserves of India and Burma covered 241,000 square kilometres, about the size of the whole United Kingdom today [@milward-1949]. From then on, protest in the hills was often about wood [@guha-1990].
+The forests it took. Acts of 1865 and 1878 turned woods that villagers and [[adivasi-peoples|forest peoples]] had used for grazing, firewood and food into government property, with guards and fines. Teak and sal went into railway sleepers. By 1907 the reserves of India and Burma covered 241,000 square kilometres, about the size of the whole United Kingdom today [@milward-1949]. From then on, protest in the hills was often about wood [@guha-1990].
 
 ## Plague
 

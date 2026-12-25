@@ -25,4 +25,4 @@ The princes were told that there would be no more annexations. Rebels who had no
 
 Generations of moderate politicians called this text their Magna Carta [@proclamation-1858; @metcalf-2012; @bandyopadhyay-2004].
 
-Begum Hazrat Mahal of Awadh answered it at once with a proclamation of her own, point by point. If the queen meant to restore what had been taken, she asked, why did she not say so about our country?
+[[begum-hazrat-mahal|Begum Hazrat Mahal]] of Awadh answered it at once with a proclamation of her own, point by point. If the queen meant to restore what had been taken, she asked, why did she not say so about our country?

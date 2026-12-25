@@ -27,4 +27,4 @@ Jagadish Chandra Bose sent radio waves through walls in Calcutta in 1895, with a
 
 Colleges for science had few posts for Indians, at two thirds of a European's salary. Bose refused to draw his for three years, until it was made equal.
 
-Women had to fight for a chair in the room. Kadambini Ganguly and Anandibai Joshi took medical degrees in 1886. Kamala Sohonie was turned down by Raman himself in 1933 because she was a woman. She sat outside his office until he gave in, and she became one of the first Indian women with a doctorate in science [@venkataraman-1988; @kanigel-2004; @forbes-1996].
+Women had to fight for a chair in the room. [[kadambini-ganguly|Kadambini Ganguly]] and Anandibai Joshi qualified as doctors in 1886. Kamala Sohonie was turned down by Raman himself in 1933 because she was a woman. She sat outside his office until he gave in, and she became one of the first Indian women with a doctorate in science [@venkataraman-1988; @kanigel-2004; @forbes-1996].

@@ -27,4 +27,4 @@ Shankaradeva (died 1568) led a devotional movement that still organises village 
 
 ## Tea, borders and memory
 
-Burmese invasions after 1817 depopulated the valley. The British expelled the Burmese in 1826 and stayed. They brought labourers from central India to work the tea gardens under conditions close to bondage, and fought long wars in the Naga, Lushai and Khasi hills, where clans ran their own affairs and often went on doing so. In 1947 Partition cut the region off from its nearest port, leaving a corridor some twenty kilometres wide to the rest of India.
+Burmese invasions after 1817 depopulated the valley. The British expelled the Burmese in 1826 and stayed. They brought labourers from central India to work the tea gardens under conditions close to bondage, and fought long wars in the Naga, Lushai and [[tirot-sing|Khasi hills]], where clans ran their own affairs and often went on doing so. In 1947 Partition cut the region off from its nearest port, leaving a corridor some twenty kilometres wide to the rest of India.

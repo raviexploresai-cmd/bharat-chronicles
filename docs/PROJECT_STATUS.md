@@ -1,10 +1,10 @@
 # Project status
 
-*Last updated 24 December 2026.*
+*Last updated 25 December 2026.*
 
 ## Where it stands
 
-The first edition is built and tested. It has every section and tool in the plan, 558 articles, 531 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
+The first edition is built and tested. It has every section and tool in the plan, 593 articles, 571 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ The first edition is built and tested. It has every section and tool in the plan
 
 ## Next task
 
-Fill the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md), beginning with people: women, artisans, Dalit and Adivasi leaders. The list of main subjects that deserved full articles was finished on 24 December 2026: the 13 ages, ten large subjects, ten people and three events.
+Go on with the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md). The next one is the regions: the north-east, Nepal, Bhutan, Balochistan and the islands are thin, and Goa, Coorg and Tulunadu have no article. The main subjects got their full articles on 24 December 2026, and 34 women, artisans, Dalit and Adivasi leaders their biographies on 25 December.
 
 ## Continue the work
 

@@ -52,6 +52,21 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - The list beside the atlas now names every state that is drawn. British Ceylon and Calicut had been missing. The largest state comes first, also when it has small possessions elsewhere.
 - States that share the key of a map inside an article now have colours that can be told apart. On the map of 1450 in the article on the Delhi Sultanate, Jaunpur and Vijayanagara had had the same one.
 
+## Thirty-four lives, 25 December 2026
+
+- The 110 biographies leaned towards rulers and leaders. Thirty-four were added.
+  - **Women:** the poets Akka Mahadevi, Janabai and Mah Laqa Bai Chanda; Gulbadan Begum and Jahanara at the Mughal court; Begum Hazrat Mahal; Rashsundari Debi, who wrote the first autobiography by a Bengali woman; the doctors Kadambini Ganguly and Rukhmabai; the actress Binodini Dasi and the singer Gauhar Jaan.
+  - **Artisans and artists:** the sculptor Mallitamma, the painters Daswanth, Mansur and Nainsukh, the astrolabe makers of Lahore, the architect Ustad Ahmad Lahori, and Panchanan Karmakar, who cut the first good Bengali type.
+  - **Dalit saints, writers and leaders:** Chokhamela and his family, Ravidas, Ghasidas, Mukta Salve, Iyothee Thass, Ayyankali, Mangoo Ram, Jogendranath Mandal and Dakshayani Velayudhan.
+  - **Adivasi leaders and writers:** Tirot Sing, Bhima Bhoi, Govind Guru, Jaipal Singh Munda, Komaram Bheem, Raghunath Murmu and Gaidinliu.
+- A new article on the Adivasi peoples ties them together and sets six risings side by side. It keeps to India for now.
+- 53 older articles mention the new ones and lead to them. The article on Bihar has a section on the hills of Chotanagpur.
+- 98 sources were added. Among them are Mukta Salve's essay of 1855, Rukhmabai's letter to the *Times of India* (1885), two reports of the government of Assam on Gaidinliu (1932 and 1933), the speeches of Jaipal Singh and Dakshayani Velayudhan of 19 December 1946, and Mandal's letter of resignation (1950).
+- 40 pictures were added, among them Mansur's chameleon, Nainsukh's portrait of himself behind his prince's chair, the first Bengali type, the third number of the *Oru Paisa Tamilan*, and a signature on a temple wall.
+- At the top of a biography a wide picture is cut to an upright shape. On sixteen pages the cut had taken away what mattered, a head or half a coin. They now show it.
+- The lists of subjects, such as Everyday life and Religion, no longer leave a hole in a row. Two of the ten faces on the front page are new.
+- People whose birth nobody wrote down stand in the lists where they lived, and not at the end.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
@@ -76,3 +91,5 @@ Mistakes of fact found after publication are recorded here: date, page, what was
 | 24 December 2026 | The atlas | The interior of Ceylon was named Portuguese, Dutch and British Ceylon between 1507 and 1814 | The kingdom of Kandy, from 1595. Before that, the kingdoms of Kotte, Sitawaka, Kandy and Jaffna | De Silva, *A History of Sri Lanka* |
 | 24 December 2026 | The atlas | Goa was missing from 1582 to 1639, and ten times too large from 1706 to 1708 | Portuguese throughout, in its real size | The outlines of the atlas |
 | 24 December 2026 | The atlas | Hyderabad, Mysore and Awadh disappeared about 1800, and Kashmir between 1885 and 1946 | They went on as states under British protection, Awadh until 1856 | *Imperial Gazetteer of India* |
+| 25 December 2026 | The Raj and the Struggle for Freedom | Birsa Munda died in prison at twenty-five | At twenty-four. He was born in November 1875 and died on 9 June 1900 | The article on Birsa Munda and its sources |
+| 25 December 2026 | Modern Science in India | Kadambini Ganguly took a medical degree in 1886 | She missed the degree by one mark. The college gave her a licence of its own, with which she could practise | Royal College of Physicians, London |

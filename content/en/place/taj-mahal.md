@@ -48,7 +48,7 @@ Arjumand Banu, called Mumtaz Mahal, "chosen one of the palace", died at Burhanpu
 
 The tomb does not stand in the middle of its garden, as at [[humayuns-tomb|Humayun's]], but at the far end, above the river. South of the garden lay bazaars and inns whose rents paid for its upkeep. That quarter is now an ordinary part of the city, and few visitors realise that they are walking through one half of the plan.
 
-Ebba Koch, who measured the entire complex, found that it is laid out on a grid of cubits. Everything is symmetrical about one axis. To the west is a mosque and to the east its mirror image, called simply "the answer" [@koch-2006]. The only thing to break the order is Shah Jahan's own grave, which was squeezed in beside hers in 1666.
+Ebba Koch, who measured the entire complex, found that it is laid out on a grid of cubits. Everything is symmetrical about one axis. To the west is a mosque and to the east its mirror image, called simply "the answer" [@koch-2006]. No chronicle of the reign names the architect. A poem does: [[ustad-ahmad-lahori|Ustad Ahmad]] of Lahore, says his son. The only thing to break the order is Shah Jahan's own grave, which was squeezed in beside hers in 1666.
 
 The four minarets lean outwards very slightly, so that they would fall away from the tomb.
 

@@ -123,7 +123,7 @@ It did not manage to feed the city. In the middle of June a newspaper complained
 
 Shah Mal, a farmer from near Meerut, roused eighty-four villages and sat as judge in an English officer's bungalow. He was killed in battle in July. Gonoo, another farmer, led the Kols in the forests of Singhbhum. In many places the first things to burn were the moneylenders' account books [@ncert-rebels]. Kunwar Singh, a landlord of eighty from Bihar, won his last battle on 23 April 1858, wounded, and died three days later [@kunwar-bhojpur].
 
-In Awadh landlords and peasants fought together. They had lived off one another, Rudrangshu Mukherjee writes, until the first British tax settlement broke the bond [@mukherjee-1981]. Begum Hazrat Mahal, whom the deposed king had left behind, crowned her young son and held out until the end of 1858. Eric Stokes went through the land records of the districts further west, and found that a village's choice often depended on canals, credit and kinship [@stokes-1986].
+In Awadh landlords and peasants fought together. They had lived off one another, Rudrangshu Mukherjee writes, until the first British tax settlement broke the bond [@mukherjee-1981]. [[begum-hazrat-mahal|Begum Hazrat Mahal]], whom the deposed king had left behind, crowned her young son and held out until the end of 1858. Eric Stokes went through the land records of the districts further west, and found that a village's choice often depended on canals, credit and kinship [@stokes-1986].
 
 ## The well at Ajnala
 

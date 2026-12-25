@@ -22,7 +22,7 @@ stream: social
 weight: 2
 ---
 
-In Travancore a member of an "untouchable" caste could pollute a Brahmin from a distance, and the distances were laid down in feet. Boards on the four roads round the temple at **Vaikom** told Ezhavas and Pulayas to go no further. A Christian or a Muslim might pass.
+In Travancore a member of an "untouchable" caste could pollute a Brahmin from a distance, and the distances were laid down in feet. Boards on the four roads round the temple at **Vaikom** told Ezhavas and Pulayas to go no further. A Christian or a Muslim might pass. In 1893 the Pulaya [[ayyankali|Ayyankali]] had driven a cart down a forbidden road, and there had been fights over it.
 
 The Ezhavas had been changing for a generation. Their teacher Narayana Guru had consecrated temples himself, and in one of them put up a mirror in place of a god. From 30 March 1924 three volunteers, of three castes, walked up to the board every day and were arrested. Later they stood in front of the barrier in monsoon water up to their chests. [[periyar]] came from Tamil Nadu, spoke, was jailed twice, and came back. [[gandhi|Gandhi]] arrived in March 1925 and argued for three hours with the chief priest, who kept him outside his house. The compromise opened three roads and built a detour for the eastern one.
 

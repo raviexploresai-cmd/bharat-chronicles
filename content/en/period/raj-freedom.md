@@ -54,7 +54,7 @@ People who had been to the same colleges and read the same newspapers began to t
 
 ![[inc-1885]]
 
-There were other gatherings. [[syed-ahmad-khan|Sayyid Ahmad Khan]] founded a college at Aligarh so that Muslims should not be left behind. [[jyotirao-savitribai-phule|Jyotirao Phule]] asked what freedom from the British would mean to those who were not free from Brahmins. [[pandita-ramabai|Pandita Ramabai]] wrote about widows for readers on three continents. [[vivekananda|Vivekananda]] told an audience in Chicago that India had something to teach. In the hills of Chota Nagpur [[birsa-munda|Birsa Munda]] promised his people their land back, and died in prison at twenty-five.
+There were other gatherings. [[syed-ahmad-khan|Sayyid Ahmad Khan]] founded a college at Aligarh so that Muslims should not be left behind. [[jyotirao-savitribai-phule|Jyotirao Phule]] asked what freedom from the British would mean to those who were not free from Brahmins. [[pandita-ramabai|Pandita Ramabai]] wrote about widows for readers on three continents. [[vivekananda|Vivekananda]] told an audience in Chicago that India had something to teach. In the hills of Chota Nagpur [[birsa-munda|Birsa Munda]] promised his people their land back, and died in prison at twenty-four.
 
 ## From petition to mass movement
 

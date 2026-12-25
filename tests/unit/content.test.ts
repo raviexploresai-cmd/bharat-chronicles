@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { buildLibrary } from '../../src/lib/parse.ts';
+import { buildLibrary, sortYear } from '../../src/lib/parse.ts';
 import { RELATIONS } from '../../src/lib/schema.ts';
 import { year, range } from '../../src/lib/dates.ts';
 
@@ -51,4 +51,5 @@ describe('sources', () => {
 
 describe('years', () => {
   it('are written with their era', () => { expect(year(-268)).toBe('268 BCE'); expect(year(1526)).toBe('1526 CE'); expect(range(-268, -232)).toBe('268–232 BCE'); expect(range(-100, 300)).toBe('100 BCE – 300 CE'); expect(range(1526, 1526)).toBe('1526 CE'); });
+  it('place somebody whose birth is unknown by the death', () => { const at = (id: string) => sortYear(lib.entries.get(id)!)!; expect(at('amir-khusrau')).toBeLessThan(at('chokhamela')); expect(at('chokhamela')).toBeLessThan(at('ibn-battuta')); });
 });

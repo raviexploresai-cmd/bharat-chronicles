@@ -30,7 +30,7 @@ On 9 December 1946 some two hundred members took their seats in Delhi. The chair
 
 They voted on nearly 2,500 amendments. Should the state be called *Bharat*? Both names are in Article 1. Should cows be protected, alcohol be forbidden, villages be the basis of everything, as [[gandhi|Gandhi]] had wanted? Such things went into "directive principles" that no court can enforce. Which was to be the national language? After three days of bitter debate Hindi became the "official" language, with English beside it for fifteen years. It is still there.
 
-**[[ambedkar|Ambedkar]]**, who had been made to sit outside the classroom as a boy, brought the draft through the house. Fifteen women took part, among them Hansa Mehta, Durgabai Deshmukh and Dakshayani Velayudhan, the only Dalit woman.
+**[[ambedkar|Ambedkar]]**, who had been made to sit outside the classroom as a boy, brought the draft through the house. Fifteen women took part, among them Hansa Mehta, Durgabai Deshmukh and [[dakshayani-velayudhan|Dakshayani Velayudhan]], the only Dalit woman. [[jaipal-singh-munda|Jaipal Singh]], once captain of the Olympic hockey team, spoke for the peoples of the forest.
 
 It gives every adult a vote, with no test of property or schooling. No large country had dared to do that from one day to the next. It forbids discrimination, abolishes untouchability "in any form", and allows special help for those held down. The centre is strong and may suspend states, a legacy of 1935 and of the fear of 1947.
 

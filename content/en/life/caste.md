@@ -39,12 +39,16 @@ Outside the four ranks were people whose touch, and in Kerala whose shadow, was 
 
 ## Change
 
-Families and groups rose by taking a new occupation, moving to new land, giving to temples, or finding a genealogist. Conquerors became Kshatriyas. Forest peoples became castes, mostly low ones. The [[buddhism|Buddha]] said that a man is a Brahmin by what he does. Tamil Siddhas, [[basava|Basava]], [[kabir|Kabir]], Ravidas and Nanak said it again. Muslims, Christians and Sikhs deny caste in principle and have mostly lived with it in practice.
+Families and groups rose by taking a new occupation, moving to new land, giving to temples, or finding a genealogist. Conquerors became Kshatriyas. [[adivasi-peoples|Forest peoples]] became castes, mostly low ones. The [[buddhism|Buddha]] said that a man is a Brahmin by what he does. Tamil Siddhas, [[basava|Basava]], [[kabir|Kabir]], [[ravidas|Ravidas]] and Nanak said it again. Muslims, Christians and Sikhs deny caste in principle and have mostly lived with it in practice.
 
 From 1871 the census wrote everyone into a table. In 1901 its commissioner H. H. Risley tried to rank all castes, and offices were flooded with petitions from groups that thought themselves placed too low. Associations, newspapers and scholarships formed along those lines, and later votes.
 
 ## Against it
 
-[[jyotirao-savitribai-phule|Jyotirao Phule]] said in 1873 that caste was slavery, and dedicated his book to the Americans who had freed theirs. [[periyar|Periyar]] told people to stop hiring priests. For [[ambedkar|Ambedkar]] it was not a division of labour but of labourers, "in which the divisions of labourers are graded one above the other". He did not think that it could be reformed from inside.
+[[jyotirao-savitribai-phule|Jyotirao Phule]] said in 1873 that caste was slavery, and dedicated his book to the Americans who had freed theirs. [[periyar|Periyar]] told people to stop hiring priests.
+
+Those at the bottom spoke for themselves. [[chokhamela|Chokhamela]] and his family had put their questions to God in the fourteenth century. [[mukta-salve|Mukta Salve]], a schoolgirl of the Mang caste, put them to the readers of a newspaper in 1855. [[ayyankali|Ayyankali]] led field labourers in Travancore on strike for schools. [[iyothee-thass|Iyothee Thass]] in Madras and [[mangoo-ram|Mangoo Ram]] in Punjab said that their people had never been Hindus, and wanted the census to write it down. [[jogendranath-mandal|Jogendranath Mandal]] put his trust in Pakistan. [[dakshayani-velayudhan|Dakshayani Velayudhan]] sat in the assembly that made the constitution of India.
+
+For [[ambedkar|Ambedkar]] caste was not a division of labour but of labourers, "in which the divisions of labourers are graded one above the other". He did not think that it could be reformed from inside.
 
 The [[indian-constitution|constitution]] of 1950 forbade untouchability and reserved seats, posts and university places. Many doors opened. Marriage across the line is still rare, and courts still hear cases of people killed for it [@omvedt-1994; @jaffrelot-2005; @singh-2008].

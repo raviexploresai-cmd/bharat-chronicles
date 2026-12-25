@@ -26,3 +26,7 @@ North of the Ganga lay the Vajji confederacy and [[vaishali]], where clan elders
 ## Later centuries
 
 [[sher-shah|Sher Shah]], who took the empire from Humayun in 1540, is buried in a tomb set in a lake at Sasaram. Under the Company, Bihar's farmers were pressed into growing opium and indigo. [[gandhi|Gandhi's]] first campaign in India, in 1917, was for the indigo growers of Champaran.
+
+## The hills in the south
+
+Chotanagpur, south of the plain, is another country, of forest, iron and coal. The [[santal-hul|Santals]] rose in the hills to its east in 1855, and in 1899 the Mundas followed [[birsa-munda|Birsa Munda]]. In the twentieth century its [[adivasi-peoples|Adivasi peoples]] asked for a state of their own, with [[jaipal-singh-munda|Jaipal Singh]] as their speaker. In 2000 it became Jharkhand.

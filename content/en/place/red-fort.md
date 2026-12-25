@@ -32,7 +32,7 @@ weight: 1
 
 A canal called the Stream of Paradise ran through the middle of every royal room, cooled the marble and fell over candles at night. In the hall of private audience, according to the famous couplet, "if there is a paradise on earth, it is this, it is this, it is this." The Peacock Throne stood here until [[nadir-shah-delhi|Nadir Shah]] took it in 1739.
 
-Outside the gate ran Chandni Chowk, laid out by the princess Jahanara, forty yards wide with a pool to reflect the moon. The Jama Masjid stands on its hill opposite, and five thousand men worked on it for six years.
+The plan was drawn by two master builders, [[ustad-ahmad-lahori|Ustad Ahmad]] and Ustad Hamid. Outside the gate ran Chandni Chowk, laid out by the princess [[jahanara|Jahanara]], forty yards wide with a pool to reflect the moon. The Jama Masjid stands on its hill opposite, and five thousand men worked on it for six years.
 
 After 1857 the British tore down four-fifths of the palace and built barracks. They put [[bahadur-shah-zafar|the emperor]] on trial in his own throne room. In 1945 they chose the fort again to try three officers of the [[ina|Indian National Army]], a Hindu, a Muslim and a Sikh. It was hard to think of a better way to unite the country against them.
 
