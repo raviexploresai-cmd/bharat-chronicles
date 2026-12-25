@@ -16,7 +16,7 @@ Everything the site says is in text files. This page explains how to write them.
 
 ## Kinds and types
 
-The folder gives the **kind**, which decides the section and the address. The field `type` gives the finer sort. There are 15 kinds and 78 types, and 75 of the types are in use.
+The folder gives the **kind**, which decides the section and the address. The field `type` gives the finer sort. There are 15 kinds and 78 types, and 76 of the types are in use.
 
 | Kind | Address | Types |
 | --- | --- | --- |

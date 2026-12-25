@@ -1,6 +1,6 @@
 # Content index
 
-This file is written by `npm run docs`. It lists every entry on the site: 593 entries and 154,320 words, joined by 2,551 recorded relationships.
+This file is written by `npm run docs`. It lists every entry on the site: 648 entries and 175,545 words, joined by 2,849 recorded relationships.
 
 ## Ages (13)
 
@@ -18,73 +18,74 @@ This file is written by `npm run docs`. It lists every entry on the site: 593 en
 - The Raj and the Struggle for Freedom (1858 to 1947), 1139 words
 - After 1947 (1947 to the present), 942 words
 
-## Civilisations and archaeological cultures (9)
+## Civilisations and archaeological cultures (10)
 
 - **Prehistoric culture**: Foragers of the Hills and Lakes; The First Toolmakers.
-- **Archaeological culture**: Cattle Keepers of the Southern Deccan; Copper-Age Villages; Gandhara Graves; Megalith Builders of the South; Northern Black Polished Ware; Painted Grey Ware Villages.
+- **Archaeological culture**: Cattle Keepers of the Southern Deccan; Copper-Age Villages; Gandhara Graves; Megalith Builders of the South; Nal and Kulli; Northern Black Polished Ware; Painted Grey Ware Villages.
 - **Civilisation**: The Indus Civilisation.
 
-## Empires, kingdoms and dynasties (72)
+## Empires, kingdoms and dynasties (83)
 
-- **Kingdom**: Arcot and the Carnatic Wars; Awadh; Bhutan under the Zhabdrung and the Desis; Gorkha and the Kingdom of Nepal; Hyderabad and the Nizams; Jats and Rohillas; Kamarupa; Licchavi and Malla Nepal; Magadha; Mysore under Haidar and Tipu; Polonnaruwa and the Later Sinhala Kingdoms; The Ahom Kingdom; The Anuradhapura Kingdom; The Cheras of Makotai; The Empire of Harsha; The Kingdom of Kandy; The Kingdoms of Kashmir; The Nawabs of Bengal; The Nayakas; The Rajput Kingdoms; Travancore.
+- **Kingdom**: Arcot and the Carnatic Wars; Awadh; Bhutan under the Zhabdrung and the Desis; Gorkha and the Kingdom of Nepal; Hyderabad and the Nizams; Jats and Rohillas; Kamarupa; Licchavi and Malla Nepal; Magadha; Mysore under Haidar and Tipu; Polonnaruwa and the Later Sinhala Kingdoms; Sikkim; The Ahom Kingdom; The Anuradhapura Kingdom; The Arakkal Rulers of Cannanore; The Cheras of Makotai; The Empire of Harsha; The Kachari Kingdom; The Kingdom of Kandy; The Kingdom of Ladakh; The Kingdom of Manipur; The Kingdoms of Kashmir; The Koch Kingdom and Cooch Behar; The Nawabs of Bengal; The Nayakas; The Rajas of Coorg; The Rajput Kingdoms; Travancore; Tripura.
 - **Dynasty**: Arab Sindh and Its Successors; Shakas and Indo-Parthians; The Chalukyas of Badami; The Chaulukyas of Gujarat; The Eastern Gangas and Gajapatis; The Ghaznavids; The Ghurids; The Hoysalas; The Huns in India; The Indo-Greek Kings; The Kakatiyas; The Pallavas; The Pandyas; The Satavahanas; The Senas; The Shungas and Kanvas; The Vakatakas; The Western Gangas; The Western Kshatrapas; The Yadavas of Devagiri.
-- **Sultanate**: Malwa and Jaunpur; The Bahmani Sultanate; The Bengal Sultanate; The Deccan Sultanates; The Delhi Sultanate; The Gujarat Sultanate; The Kashmir Sultanate.
+- **Sultanate**: Malwa and Jaunpur; The Bahmani Sultanate; The Bengal Sultanate; The Deccan Sultanates; The Delhi Sultanate; The Gujarat Sultanate; The Kashmir Sultanate; The Sultanate of the Maldives.
 - **Empire**: The British Raj; The Chalukyas of Kalyani; The Chola Empire; The Durrani Empire; The Gupta Empire; The Gurjara-Pratiharas; The Kushan Empire; The Maurya Empire; The Mughal Empire; The Nanda Empire; The Palas; The Rashtrakutas; The Sikh Kingdom of Lahore; The Sur Empire; The Vijayanagara Empire.
 - **Chartered company**: French India; Portuguese India; The Dutch in South Asia; The East India Company.
-- **Political entity**: Cheras, Cholas and Pandyas in the Age of the Poems; The Princely States; The Sixteen Great States.
-- **Confederacy**: The Marathas; The Sikh Misls.
+- **Political entity**: Cheras, Cholas and Pandyas in the Age of the Poems; The Khasi States and Jaintia; The Princely States; The Sixteen Great States.
+- **Confederacy**: The Khanate of Kalat; The Marathas; The Sikh Misls.
 
-## People (144)
+## People (155)
 
-- **Political leader**: Abdul Ghaffar Khan; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Dakshayani Velayudhan; Jaipal Singh Munda; Jawaharlal Nehru; Jogendranath Mandal; Komaram Bheem; Mangoo Ram; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
-- **Philosopher**: Abhinavagupta; Nagarjuna; Ramanuja; Shankara.
-- **Writer**: Abul Fazl; Akka Mahadevi; Amir Khusrau; Andal; Bhima Bhoi; Chokhamela and his family; Dara Shukoh; Faxian; Gulbadan Begum; Hemachandra; Ibn Battuta; Janabai; Kabir; Kalhana; Kalidasa; Lal Ded; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Rokeya Sakhawat Hossain; Tulsidas; Xuanzang.
-- **Ruler**: Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Hazrat Mahal; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Razia Sultan; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Tarabai; Tipu Sultan; Tirot Sing.
+- **Ruler**: Abbakka of Ullal; Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Hazrat Mahal; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Razia Sultan; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Tarabai; Tipu Sultan; Tirot Sing; Zhabdrung Ngawang Namgyal.
+- **Political leader**: Abdul Ghaffar Khan; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Dakshayani Velayudhan; Jaipal Singh Munda; Jang Bahadur Rana; Jawaharlal Nehru; Jogendranath Mandal; Komaram Bheem; Mangoo Ram; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
+- **Philosopher**: Abhinavagupta; Madhva; Nagarjuna; Ramanuja; Shankara.
+- **Writer**: Abul Fazl; Akka Mahadevi; Amir Khusrau; Andal; Bhanubhakta Acharya; Bhima Bhoi; Chokhamela and his family; Dara Shukoh; Faxian; Gulbadan Begum; Hemachandra; Ibn Battuta; Janabai; Kabir; Kalhana; Kalidasa; Khushal Khan Khattak; Lal Ded; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Rokeya Sakhawat Hossain; Tulsidas; Xuanzang.
 - **Scientist**: Al-Biruni; C. V. Raman; Panini.
 - **Artisan**: Allahdad and the astrolabe makers of Lahore; Mallitamma; Panchanan Karmakar; Ustad Ahmad Lahori.
-- **Religious thinker**: Anagarika Dharmapala; Atisha; Birsa Munda; Chaitanya; Gaidinliu; Gautama Buddha; Ghasidas; Govind Guru; Guru Gobind Singh; Guru Nanak; Mahavira; Nizamuddin Auliya; Swami Vivekananda.
+- **Religious thinker**: Anagarika Dharmapala; Atisha; Birsa Munda; Chaitanya; Gaidinliu; Gautama Buddha; Ghasidas; Govind Guru; Guru Gobind Singh; Guru Nanak; Mahavira; Nizamuddin Auliya; Pema Lingpa; Shankaradeva; Swami Vivekananda.
 - **Reformer**: Annie Besant; Ayyankali; Basava; E. V. Ramasamy, called Periyar; Iyothee Thass; Jyotirao and Savitribai Phule; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan.
+- **Artist**: Arniko; Binodini Dasi; Daswanth; Gauhar Jaan; Mansur; Nainsukh; Tansen.
 - **Mathematician**: Aryabhata; Bhaskara II; Brahmagupta; Madhava of Sangamagrama; Srinivasa Ramanujan.
 - **Military leader**: Bajirao I; Lachit Borphukan; Malik Ambar; Robert Clive.
-- **Artist**: Binodini Dasi; Daswanth; Gauhar Jaan; Mansur; Nainsukh; Tansen.
-- **Historical figure**: Chanakya, also called Kautilya; Jahanara Begum; James Prinsep; Sembiyan Mahadevi.
-- **Physician**: Kadambini Ganguly; Rukhmabai.
+- **Historical figure**: Chanakya, also called Kautilya; Gouramma; Jahanara Begum; James Prinsep; Sembiyan Mahadevi.
+- **Physician**: Garcia de Orta; Kadambini Ganguly; Rukhmabai.
 
-## Sites and monuments (89)
+## Sites and monuments (98)
 
-- **Fort**: Agra Fort; Chittor; Daulatabad; Gulbarga and Bidar; Gwalior; Lahore Fort and the Shalimar Gardens; Mehrangarh and the Desert Forts; Raigad and the Hill Forts of the Marathas; The Red Fort and Shahjahanabad; Tughlaqabad and Hauz Khas.
+- **Fort**: Agra Fort; Chittor; Daulatabad; Gulbarga and Bidar; Gwalior; Lahore Fort and the Shalimar Gardens; Mehrangarh and the Desert Forts; Punakha Dzong; Raigad and the Hill Forts of the Marathas; The Red Fort and Shahjahanabad; Tughlaqabad and Hauz Khas.
 - **Historic city**: Ahmedabad and Champaner; Anuradhapura; Bombay (Mumbai); Calcutta (Kolkata); Dhaka; Fatehpur Sikri; Golconda and Hyderabad; Hampi, City of Vijayanagara; Jaipur and the Jantar Mantar; Kanchipuram; Kannauj; Lucknow; Mathura; Pataliputra; Polonnaruwa; The Kathmandu Valley.
 - **Rock-cut caves**: Ajanta; Bamiyan; Elephanta; Ellora; Karla and Bhaja; The Barabar Caves; Udayagiri, near Vidisha.
-- **Stupa**: Amaravati; Bharhut; Sanchi.
+- **Stupa**: Amaravati; Bharhut; Sanchi; Swayambhu and Boudha.
 - **Port**: Arikamedu; Fort St George and Madras; Galle; Muziris.
-- **Temple**: Badami, Aihole and Pattadakal; Belur, Halebidu and Somanathapura; Bhubaneswar and Puri; Bodh Gaya; Dilwara, Mount Abu; Gangaikonda Cholapuram and Darasuram; Khajuraho; Konark; Madurai and the Temple of Minakshi; Mamallapuram (Mahabalipuram); Martand; Modhera; Ramappa Temple and Warangal; Somnath; Srirangam and the Temple Towns of the South; The Dashavatara Temple at Deogarh; The Golden Temple, Amritsar; The Great Temple of Thanjavur.
-- **Mosque**: Gaur, Pandua and Bagerhat; The Badshahi Mosque; The Qutb Complex, Delhi.
+- **Temple**: Badami, Aihole and Pattadakal; Belur, Halebidu and Somanathapura; Bhubaneswar and Puri; Bodh Gaya; Changu Narayan; Dilwara, Mount Abu; Gangaikonda Cholapuram and Darasuram; Hinglaj; Kamakhya; Khajuraho; Konark; Madurai and the Temple of Minakshi; Mamallapuram (Mahabalipuram); Martand; Modhera; Moodabidri and Karkala; Ramappa Temple and Warangal; Somnath; Srirangam and the Temple Towns of the South; The Dashavatara Temple at Deogarh; The Golden Temple, Amritsar; The Great Temple of Thanjavur.
+- **Mosque**: Gaur, Pandua and Bagerhat; The Badshahi Mosque; The Coral Mosques of the Maldives; The Qutb Complex, Delhi.
 - **Archaeological site**: Bhimbetka; Burzahom; Dholavira; Harappa; Kalibangan; Keeladi; Lothal; Mehrgarh; Mohenjo-daro; Nagarjunakonda; Rakhigarhi; Taxila; Vaishali.
+- **Historical location**: The Cellular Jail.
 - **Church**: Old Goa.
 - **Tomb**: Bijapur: Gol Gumbaz and Ibrahim Rauza; Humayun's Tomb; Multan and Thatta; The Taj Mahal.
 - **Monument**: Jallianwala Bagh; Rani ki Vav.
-- **Monastery**: Lumbini; Nalanda; Sarnath; Somapura Mahavihara, Paharpur; Takht-i-Bahi; Taktsang and the Dzongs of Bhutan.
+- **Monastery**: Lumbini; Nalanda; Sarnath; Somapura Mahavihara, Paharpur; Tabo and Alchi; Takht-i-Bahi; Taktsang and the Dzongs of Bhutan.
 - **Palace**: Sigiriya; Sivasagar and Charaideo.
 
-## Battles, movements and events (52)
+## Battles, movements and events (60)
 
-- **War**: Alexander in the Indus Valley; India in the First World War; Nadir Shah in Delhi; The Anglo-Maratha Wars; The Anglo-Mysore Wars; The Anglo-Sikh Wars; The Chola Raid on Srivijaya; The Kalinga War; The Revolt of 1857; Timur Sacks Delhi.
-- **Battle**: The Battle of Buxar and the Diwani; The Battle of Haldighati; The Battle of Plassey; The Battle of Saraighat; The Battle of Talikota; The Battles of Tarain; The First Battle of Panipat; The Second Battle of Panipat; The Third Battle of Panipat.
+- **War**: Alexander in the Indus Valley; India in the First World War; Nadir Shah in Delhi; The Anglo-Maratha Wars; The Anglo-Mysore Wars; The Anglo-Nepalese War; The Anglo-Sikh Wars; The Burmese in Assam and Manipur; The Chola Raid on Srivijaya; The Duar War; The Kalinga War; The March to Lhasa; The Revolt of 1857; Timur Sacks Delhi.
+- **Battle**: Imphal and Kohima; The Battle of Buxar and the Diwani; The Battle of Haldighati; The Battle of Plassey; The Battle of Saraighat; The Battle of Talikota; The Battles of Tarain; The First Battle of Panipat; The Second Battle of Panipat; The Third Battle of Panipat.
 - **Famine**: The Bengal Famine of 1769–70; The Bengal Famine of 1943; The Great Famines of the Raj.
-- **Political event**: Independence; Partition; Sri Lanka's Road to Independence; The Cabinet Mission and Direct Action Day; The Government of India Act and the Elections of 1937; The Naval Mutiny; The Permanent Settlement and the Land Tax; The Poona Pact; The Princely States and the Accessions; The Rowlatt Protests and the Amritsar Massacre; Vasco da Gama Reaches Calicut.
-- **Social movement**: Champaran, Kheda and Bardoli; Tebhaga and Telangana; The Indigo Revolt; The Santal Hul; Vaikom and the Campaigns for Temple Entry; Workers and Peasants in the Freedom Struggle.
+- **Political event**: Goa Joins India; Independence; Partition; Sri Lanka's Road to Independence; The Cabinet Mission and Direct Action Day; The Goa Inquisition; The Government of India Act and the Elections of 1937; The Naval Mutiny; The Permanent Settlement and the Land Tax; The Poona Pact; The Princely States and the Accessions; The Rowlatt Protests and the Amritsar Massacre; Vasco da Gama Reaches Calicut.
+- **Social movement**: Champaran, Kheda and Bardoli; Nupi Lan, the Women's War; Tebhaga and Telangana; The Indigo Revolt; The Santal Hul; Vaikom and the Campaigns for Temple Entry; Workers and Peasants in the Freedom Struggle.
 - **Political movement**: Khilafat and Non-cooperation; Quit India; The All-India Muslim League; The Founding of the Congress; The Ghadar Movement; The Home Rule Leagues; The Indian National Army; The Partition of Bengal and the Swadeshi Movement; The Revolutionaries; The Salt March and Civil Disobedience; Women in the Freedom Movement.
 - **Archaeological discovery**: The Discovery of the Indus Civilisation; The Reading of Brahmi.
 
-## Religion and philosophy (14)
+## Religion and philosophy (15)
 
 - **Religious movement**: Bhakti: Songs of Devotion; Reform Movements of the Nineteenth Century; Sufism in South Asia; The Ajivikas.
-- **Religious tradition**: Buddhism in South Asia; Christianity in South Asia; Hindu Traditions: Vishnu, Shiva and the Goddess; Islam in South Asia; Jainism; Sikhism; The Jews of India; The Parsis; The Vedic Religion.
+- **Religious tradition**: Buddhism in South Asia; Christianity in South Asia; Hindu Traditions: Vishnu, Shiva and the Goddess; Islam in South Asia; Jainism; Sikhism; The Bhutas of Tulunadu; The Jews of India; The Parsis; The Vedic Religion.
 - **Philosophical school**: Philosophy in India.
 
-## Science and knowledge (13)
+## Science and knowledge (14)
 
-- **Science**: Astronomy and the Calendar; Grammar and the Study of Language; Mathematics in India; Medicine: Ayurveda, Unani and Surgery; Modern Science under the Raj; The Decimal Numbers and Zero; The Great Trigonometrical Survey; The Kerala School.
+- **Science**: Astronomy and the Calendar; Earthquakes; Grammar and the Study of Language; Mathematics in India; Medicine: Ayurveda, Unani and Surgery; Modern Science under the Raj; The Decimal Numbers and Zero; The Great Trigonometrical Survey; The Kerala School.
 - **Technology**: Metals: Bronze, Iron, Steel and Zinc; Printing in India; Schools, Monasteries and Universities; Ships and Navigation; Tanks, Canals and Stepwells.
 
 ## Art and architecture (14)
@@ -92,26 +93,26 @@ This file is written by `npm run docs`. It lists every entry on the site: 593 en
 - **Art tradition**: Chola Bronzes; Company Painting; Gupta and Vakataka Art; Modern Painting and the Nation; Mughal Painting; Painted Books before the Mughals; Rajput and Pahari Painting; The Art of Gandhara; The Art of Mathura.
 - **Architectural style**: Architecture Cut from the Rock; Colonial Architecture; Indo-Islamic Architecture; The Hindu Temple; The Stupa.
 
-## Everyday life, language and society (10)
+## Everyday life, language and society (11)
 
-- **Society**: Adivasi Peoples; Caste; How Many People?; Women in South Asian History.
+- **Society**: Adivasi Peoples; Caste; How Many People?; The Peoples of the Andamans; Women in South Asian History.
 - **Cultural practice**: Clothes; Festivals and the Year; Food and Cooking; Games; Music, Dance and Theatre.
 - **Language**: Languages and Scripts.
 
-## Trade and economy (12)
+## Trade and economy (14)
 
-- **Economic history**: Indentured Labour and the Diaspora; Merchant Guilds and Bankers; Textiles: What India Sold to the World; The Mughal Economy; The Railways; The Ruin of the Weavers; Two and a Half Thousand Years of Coins.
+- **Economic history**: Cowries; Indentured Labour and the Diaspora; Merchant Guilds and Bankers; Tea; Textiles: What India Sold to the World; The Mughal Economy; The Railways; The Ruin of the Weavers; Two and a Half Thousand Years of Coins.
 - **Trade route**: The Grand Trunk Road; The Land Routes to Central Asia; The Roman Trade.
 - **Trade network**: Pepper and Spices; The Indian Ocean World.
 
-## Texts, inscriptions and documents (28)
+## Texts, inscriptions and documents (31)
 
-- **Chronicle**: The Akbarnama and the Ain-i Akbari; The Chachnama; The Mahavamsa; The Rajatarangini.
+- **Chronicle**: The Akbarnama and the Ain-i Akbari; The Buranjis; The Chachnama; The Mahavamsa; The Rajatarangini.
 - **Inscription**: The Allahabad Pillar; The Edicts of Ashoka; The Hathigumpha Inscription; The Indus Script; The Pillar of Heliodorus; The Uttaramerur Inscriptions.
-- **Literary work**: Hind Swaraj; Sangam Poetry; The Arthashastra; The Baburnama; The Mahabharata; The Padmavat; The Ramayana.
+- **Literary work**: Hind Swaraj; Sangam Poetry; The Arthashastra; The Baburnama; The Baloch Ballads; The Mahabharata; The Padmavat; The Ramayana.
 - **Scientific text**: The Aryabhatiya; The Ashtadhyayi.
 - **Manuscript tradition**: The Bower and Gilgit Manuscripts.
-- **Religious text**: The Guru Granth Sahib; The Pali Canon; The Rigveda; The Upanishads.
+- **Religious text**: The Guru Granth Sahib; The Krista Purana; The Pali Canon; The Rigveda; The Upanishads.
 - **Historical document**: Queen Victoria's Proclamation; The Constitution of India; The Lahore Resolution; Tryst with Destiny.
 
 ## Objects (87)
@@ -126,9 +127,9 @@ This file is written by `npm run docs`. It lists every entry on the site: 593 en
 - **Manuscript**: A Leaf of the Perfection of Wisdom; Page of a Kalpasutra; Qur'an in Bihari Script; Sunburst of Shah Jahan; The Vasanta Vilasa Scroll.
 - **Arms and armour**: Dagger with Fighting Beasts.
 
-## Regional histories (27)
+## Regional histories (34)
 
-- **Regional history**: Afghanistan and the Subcontinent; Bengal; Bhutan; Bihar; Central India; Coastal Andhra; Gandhara; Gujarat; Karnataka; Kashmir; Kerala; Maharashtra; Nepal; Odisha; Punjab; Rajasthan; Sindh; Sri Lanka; Telangana; The Deccan; The Ganga Plain; The Himalayan Lands; The Indus Basin; The North-east; The North-west Frontier and Balochistan; The Tamil Country; The Upper and Middle Ganga.
+- **Regional history**: Afghanistan and the Subcontinent; Balochistan; Bengal; Bhutan; Bihar; Central India; Coastal Andhra; Coorg; Gandhara; Goa; Gujarat; Karnataka; Kashmir; Kerala; Lakshadweep; Maharashtra; Nepal; Odisha; Punjab; Rajasthan; Sindh; Sri Lanka; Telangana; The Andaman and Nicobar Islands; The Deccan; The Ganga Plain; The Himalayan Lands; The Indus Basin; The Maldives; The North-east; The North-west Frontier; The Tamil Country; The Upper and Middle Ganga; Tulunadu.
 
 ## Open questions (9)
 

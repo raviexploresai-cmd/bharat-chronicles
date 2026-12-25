@@ -67,6 +67,21 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - The lists of subjects, such as Everyday life and Religion, no longer leave a hole in a row. Two of the ten faces on the front page are new.
 - People whose birth nobody wrote down stand in the lists where they lived, and not at the end.
 
+## The thin regions, 26 December 2026
+
+- The north-east, Nepal, Bhutan, the Himalaya and the north-west frontier had short regional histories. All five were written again, with sources and three to five sections each. Seven regions had none and have one now: Balochistan, the Andaman and Nicobar Islands, the Maldives, Lakshadweep, Goa, Coorg and Tulunadu.
+- 48 more articles go with them.
+  - **North-east:** Manipur, the Koch kingdom, Tripura, the Kacharis, the Khasi states and Jaintia; Shankaradeva; the buranjis; Kamakhya; the Burmese in Assam and Manipur; the women's wars of Manipur; Imphal and Kohima; tea.
+  - **Nepal, Bhutan and the Himalaya:** Changu Narayan, Swayambhu and Boudha, Arniko, Jang Bahadur Rana, Bhanubhakta Acharya, the Anglo-Nepalese War, earthquakes; Ngawang Namgyal, Pema Lingpa, Punakha Dzong, the Duar War, the march to Lhasa; Sikkim, Ladakh, Tabo and Alchi.
+  - **Balochistan and the frontier:** Nal and Kulli, Kalat, the Baloch ballads, Hinglaj, Khushal Khan Khattak.
+  - **Islands:** the peoples of the Andamans, the Cellular Jail, the sultanate of the Maldives and its coral mosques, cowries, the Arakkal rulers of Cannanore.
+  - **West coast:** Garcia de Orta, the Krista Purana, the Inquisition, Goa in 1961; the rajas of Coorg and Princess Gouramma; Abbakka of Ullal, Madhva, Moodabidri and Karkala, the bhutas.
+- 29 older articles mention the new ones or stand in the lists of the new regions.
+- The atlas has nine more states, drawn from printed descriptions: Manipur, the Koch kingdom, Tripura, the Kacharis, the Khasi states and Jaintia, Sikkim, Ladakh, Kalat and Coorg. Hill peoples who ruled themselves without a state are still missing.
+- 159 sources were added. Among them are the report of the Jesuit Cacella on Bhutan (1627), Pietro della Valle's letter about the queen of Ullal (1623), a debate of the House of Commons on the prisoners of the Andamans (1933), the treaty by which Tripura joined India (1949), and studies of the copper plates of the Maldives.
+- 106 pictures were added. Two of them show a part of the original, and their records say so. A few were freed from an empty margin or a colour scale.
+- On eight pages about states and cultures without a map at the top, the first picture stood there twice, once at the top and once below. It stands there once now.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.

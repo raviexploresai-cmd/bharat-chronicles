@@ -1,10 +1,10 @@
 # Project status
 
-*Last updated 25 December 2026.*
+*Last updated 26 December 2026.*
 
 ## Where it stands
 
-The first edition is built and tested. It has every section and tool in the plan, 593 articles, 571 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
+The first edition is built and tested. It has every section and tool in the plan, 648 articles, 677 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ The first edition is built and tested. It has every section and tool in the plan
 
 ## Next task
 
-Go on with the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md). The next one is the regions: the north-east, Nepal, Bhutan, Balochistan and the islands are thin, and Goa, Coorg and Tulunadu have no article. The main subjects got their full articles on 24 December 2026, and 34 women, artisans, Dalit and Adivasi leaders their biographies on 25 December.
+Go on with the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md). The next ones are everyday life and work: houses, childhood and schooling, marriage, markets, travel, illness and death, mills and seamen. Done so far: the main subjects (24 December 2026), 34 women, artisans, Dalit and Adivasi leaders (25 December), and the thin regions (26 December).
 
 ## Continue the work
 
@@ -34,7 +34,7 @@ Read first: [CONTENT_SCHEMA](CONTENT_SCHEMA.md) to write, [HISTORICAL_RESEARCH_S
 ## Unfinished and known limits
 
 - **No specialist has reviewed the text.** It was drafted by an AI system. The site says so.
-- **Most articles are short**, 100 to 300 words. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, ten biographies 1,080 to 1,480, and three events 1,060 to 1,470.
+- **Most articles are short**, 100 to 300 words. The 55 added on 26 December have 180 to 530. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, ten biographies 1,080 to 1,480, and three events 1,060 to 1,470.
 - **Citations have no page numbers.**
 - **Only English.** The structure for other languages exists. Some templates still hold English sentences.
 - **Balance of the pictures.** Most museum objects come from two American museums that share their data openly.

@@ -23,12 +23,12 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Phase | Contents | State |
 | --- | --- | --- |
 | 1. Foundations | Architecture, content model, design system, projection and base maps | Done |
-| 2. First collection | 593 entries across 13 ages and 27 regions, bibliography, picture archive | Done |
+| 2. First collection | 648 entries across 13 ages and 34 regions, bibliography, picture archive | Done |
 | 3. Main experiences | Front page, atlas with its time machine, timeline, search, articles, collections | Done |
 | 4. Connected tools | Web of connections, comparison, family charts, road to 1947, relief model, six activities | Done |
 | 5. Quality | Tests, accessibility, speed, documents | Done for this edition |
 | 6. Publication | GitHub repository, free Cloudflare hosting | Done |
-| 7. Depth | Longer articles for the main subjects (done), more people (first round done), more regions and communities, review by specialists | Under way |
+| 7. Depth | Longer articles for the main subjects (done), more people and more regions (first rounds done), everyday life, communities, review by specialists | Under way |
 | 8. Languages | Hindi first, then others | Structure is ready, no translation yet |
 
 ## Measures
@@ -47,19 +47,19 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Section | Entries |
 | --- | ---: |
 | Ages | 13 |
-| Civilisations and archaeological cultures | 9 |
-| Empires, kingdoms and dynasties | 72 |
-| People | 144 |
-| Sites and monuments | 89 |
-| Battles, movements and events | 52 |
-| Religion and philosophy | 14 |
-| Science and knowledge | 13 |
+| Civilisations and archaeological cultures | 10 |
+| Empires, kingdoms and dynasties | 83 |
+| People | 155 |
+| Sites and monuments | 98 |
+| Battles, movements and events | 60 |
+| Religion and philosophy | 15 |
+| Science and knowledge | 14 |
 | Art and architecture | 14 |
-| Everyday life, language and society | 10 |
-| Trade and economy | 12 |
-| Texts, inscriptions and documents | 28 |
+| Everyday life, language and society | 11 |
+| Trade and economy | 14 |
+| Texts, inscriptions and documents | 31 |
 | Objects | 87 |
-| Regional histories | 27 |
+| Regional histories | 34 |
 | Open questions | 9 |
 
 [CONTENT_INDEX](CONTENT_INDEX.md) names them all. The 13 ages are full articles of about 950 to 1,300 words, ten large subjects, from the Indus civilisation to the Raj, have 1,150 to 1,450, ten biographies, from Ashoka to Ambedkar, 1,080 to 1,480, and three events, the Revolt of 1857, the Bengal famine and Partition, 1,060 to 1,470. Most others have 100 to 300: enough to place a subject and lead on, not enough to exhaust it. [CONTENT_BACKLOG](CONTENT_BACKLOG.md) sets out what comes next.
