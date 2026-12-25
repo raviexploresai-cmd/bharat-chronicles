@@ -6,7 +6,7 @@ start: 1897
 end: 1945
 dates: 1897 to 1945
 period: [raj-freedom]
-regions: [bengal, odisha, northeast-india]
+regions: [bengal, odisha, northeast-india, andaman-nicobar]
 summary: "Twice president of the Congress, he broke with Gandhi, escaped from house arrest and led an army beside the Japanese."
 hero: bose
 images: [ina-transmitter]
@@ -35,6 +35,6 @@ He was mayor of Calcutta, a leader of youth and trade unions, and in prison elev
 
 The war looked to him like the chance of the century. In January 1941 he left his house in Calcutta disguised as an insurance agent. Hitler received him once and did little. Two years later submarines, first a German and then a Japanese one, brought him to Sumatra.
 
-In Singapore he took over the [[ina|Indian National Army]], gave it a women's regiment, the slogan *Jai Hind* and the cry "Give me blood and I promise you freedom." Food could not be brought up, and the attack on Imphal in 1944 was a disaster.
+In Singapore he took over the [[ina|Indian National Army]], gave it a women's regiment, the slogan *Jai Hind* and the cry "Give me blood and I promise you freedom." Food could not be brought up, and the [[imphal-kohima|attack on Imphal]] in 1944 was a disaster.
 
-He did not ask what his allies were doing in China, or in Europe, or to Indians in the Andaman Islands. His admirers regard this as the price of a single aim. In independent India he is a hero to almost everyone, and many people refused for decades to believe that he was dead [@gordon-1990].
+He did not ask what his allies were doing in China, or in Europe, or to Indians in the [[cellular-jail|Andaman Islands]]. His admirers regard this as the price of a single aim. In independent India he is a hero to almost everyone, and many people refused for decades to believe that he was dead [@gordon-1990].

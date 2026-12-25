@@ -6,7 +6,7 @@ start: -327
 end: -325
 dates: 327 to 325 BCE
 period: [magadha-maurya]
-regions: [indus-region, punjab]
+regions: [indus-region, punjab, balochistan]
 summary: "A Macedonian army crossed the Hindu Kush, beat King Porus on the Jhelum, and turned back at the Beas because the soldiers refused to go on."
 hero: hercules-lion
 images: [coin-agathocles]

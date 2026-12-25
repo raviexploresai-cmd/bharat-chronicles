@@ -5,7 +5,7 @@ start: 712
 end: 1524
 dates: 712 to 1524
 period: [regional-kingdoms, sultanates-vijayanagara]
-regions: [sindh, indus-region]
+regions: [sindh, indus-region, balochistan]
 summary: "The first lasting Muslim-ruled state in the subcontinent. Arab governors gave way to emirs, and then to local Soomra and Samma kings."
 hero: thatta-mosque
 images: [sindh-armour]

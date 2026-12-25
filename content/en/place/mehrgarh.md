@@ -6,7 +6,7 @@ end: -2500
 dates: about 7000 (or 5200) to 2500 BCE
 circa: true
 period: [first-farmers]
-regions: [indus-region]
+regions: [indus-region, balochistan]
 summary: "One of the first farming villages in South Asia, at the foot of the Bolan pass. A new set of dates has cut its age by more than a thousand years."
 hero: mehrgarh-site
 images: [black-headdress-woman, mouflon]

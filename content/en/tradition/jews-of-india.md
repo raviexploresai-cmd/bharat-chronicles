@@ -5,7 +5,7 @@ start: 900
 dates: known from about 1000 CE
 circa: true
 period: [regional-kingdoms, mughal-age, company-age, raj-freedom]
-regions: [kerala, maharashtra, bengal]
+regions: [kerala, maharashtra, bengal, tulunadu]
 summary: "Three small communities, each with its own language and memory. They lived in India for centuries without being persecuted by their neighbours."
 hero: st-francis-kochi
 facts:
@@ -28,7 +28,7 @@ stream: religion
 weight: 3
 ---
 
-Letters found in an old synagogue in Cairo show Jewish merchants of the eleventh and twelfth centuries at home on the Malabar coast, buying pepper, iron and bronze. One of them, Abraham ben Yiju, ran a brass workshop in Mangalore and married a woman called Ashu, whom he had bought and freed.
+Letters found in an old synagogue in Cairo show Jewish merchants of the eleventh and twelfth centuries at home on the Malabar coast, buying pepper, iron and bronze. One of them, Abraham ben Yiju, ran a brass workshop in [[tulunadu|Mangalore]] and married a woman called Ashu, whom he had bought and freed.
 
 In **Kochi** the king gave them a quarter beside his palace after Portuguese and Moorish attacks on Cranganore. Their synagogue of 1568 has a floor of blue Chinese tiles, laid in the eighteenth century. The community was divided between "white" and "black" Jews, who did not intermarry. In the twentieth century the lawyer A. B. Salem, "the Jewish Gandhi", sat on the floor of the synagogue until this was changed.
 

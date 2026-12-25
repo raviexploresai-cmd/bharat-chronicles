@@ -6,7 +6,7 @@ end: 1782
 dates: about 1720 to 1782; ruled Mysore from 1761
 circa: true
 period: [mughal-age, company-age]
-regions: [karnataka, tamil-region]
+regions: [karnataka, tamil-region, tulunadu]
 summary: A soldier who never learned to write his name and dictated peace to the East India Company at the gates of Madras.
 hero: tipu
 images: [sepoys]

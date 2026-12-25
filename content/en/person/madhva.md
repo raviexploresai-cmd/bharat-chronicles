@@ -43,13 +43,13 @@ God is Vishnu, and he alone depends on nobody. All the rest depends on him. The 
 
 ![[udupi-chariot|right]]
 
-One doctrine was his own and is hard. Souls are not all alike. Some will be saved, some will wander for ever, and some belong in hell by their nature [@stoker-madhva]. No other great teacher of the Vedanta said that.
+One doctrine was his own and is hard. Souls are not all alike. They stand in an order, each with its own virtues and faults [@stoker-madhva]. Some will be saved, some will wander for ever, and some can never be saved at all. No other great teacher of the Vedanta said that.
 
-His commentaries are short and difficult, and they quote books that nobody else had seen. His opponents said that he had made them up. The debate about it is still going on.
+Some thirty-seven works go under his name [@potter-madhva]. They are short and difficult, and they quote books that nobody else had seen. His opponents said that he had made them up. Scholars still argue about it.
 
 ## Udupi
 
-He is said to have been very strong, a wrestler and a swimmer, and to have walked twice to Badrinath in the Himalaya. A ship was caught in a storm off Malpe, the story goes. He calmed the waves with his shawl, and got from the captain a lump of clay. In it was an image of the child Krishna. He put it up in Udupi.
+He walked to Badrinath in the Himalaya at least twice [@potter-madhva], and is said to have been very strong, a wrestler and a swimmer. A ship was once caught in a storm off the coast, the story goes. He calmed the waves with his shawl, and got from the captain a lump of clay. In it was an image of the child Krishna. He put it up in Udupi.
 
 Eight monks, his pupils, were to look after it in turn. Their eight monasteries still do. Every two years on a January night the service passes from one to the next, and the great wooden cars are pulled around the square.
 

@@ -31,7 +31,7 @@ The clay bull has a hump, a dewlap and a cup on its back, and it can be filled a
 
 They were not the first potters in these valleys. The mound of Sohr Damb, near the village of Nal, was settled about 3800 BC [@gorsdorf-2007]. The jars from its graves are painted with fish, leaves and patterns like steps, some of them in several colours. Such pots were carried to every part of southern Balochistan, and as far away as Sistan in Iran people copied them [@franke-balochistan].
 
-![[kulli-zebu|right]]
+![[nal-pot|right]]
 
 ## Neighbours of a great power
 

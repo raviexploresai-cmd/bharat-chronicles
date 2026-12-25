@@ -26,18 +26,18 @@ weight: 1
 reviewed: 2026-12-26
 ---
 
-"You have forbidden us our old books," a Brahmin who had become a Christian told the priest. "Why do you not give us others of the same kind?" That is how the poem itself explains why it was written [@eliasson-2017].
+The old puranas had been forbidden. So a Brahmin who had become a Christian asked the priest for a new one, a Christian purana in Marathi. Otherwise, he said, people would pass their time with gambling. That is how the poem itself explains why it was written [@eliasson-2017].
 
 The priest was Thomas Stephens, an Englishman from Wiltshire. A Catholic had no future in the England of Elizabeth. He became a Jesuit in Rome, came to Goa in 1579, and spent forty years in the villages of Salcete. He learned to speak Konkani and to write Marathi, the language in which the people around him knew their poetry.
 
 ## The Bible as a purana
 
-He knew what a purana should sound like. Vyasa answers the questions of kings. Here a priest answers the questions of Brahmins on Sunday afternoons in church. The verse is the *ovi*, the metre of Jnaneshvar and Eknath, made to be sung. Heaven is Vaikuntha, and God is addressed in words that a worshipper of Vishnu would have used. The first part goes from the creation to the prophets, the second tells the life of Christ. Together they have more than 10,000 stanzas [@eliasson-2017].
+He knew what a purana should sound like. The verse is the *ovi*, the metre of Jnaneshvar and Eknath, made to be sung. Heaven is Vaikuntha, and God is its king, in words that a worshipper of Vishnu would have used. But no name of Vishnu himself is ever given to him. The first part goes from the creation to the prophets, the second tells the life of Christ. Together they have more than 10,000 stanzas [@eliasson-2017].
 
-One stanza has never been forgotten in Maharashtra. It praises Marathi: among languages it is what the jewel is among pebbles.
+One passage is a praise of Marathi. Among languages it is what jasmine is among flowers and musk among perfumes [@eliasson-2017].
 
 ## Lost and found
 
-The book was printed in Roman letters in 1616, and twice more. Then came a time when the government of Goa wanted no books in the languages of the country at all. Not a single copy of the three editions is known. The poem lived on in handwriting and was read aloud in Lent. Two manuscripts in Nagari script lay unnoticed in a collection in London until 1923 [@eliasson-2017].
+The book was printed in Roman letters in 1616, and twice more. Then came a time when the government of Goa wanted no books in the languages of the country at all. Not a single copy of the three editions is known. The poem lived on in handwriting. Two manuscripts in Nagari script lay unnoticed in a collection in London until 1923 [@eliasson-2017].
 
 It is a gentle book from a time that was not. In the same villages temples had been pulled down, and orphans taken from their Hindu relatives to be baptised. Whether Stephens meant his poem as a gift or as a tool is still discussed. It can have been both.

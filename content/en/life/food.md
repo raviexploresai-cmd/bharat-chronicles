@@ -33,6 +33,6 @@ Persian and Central Asian cooks brought *pulao*, the *tandur* habit, stuffed pas
 
 Then came the ships. The Portuguese planted chillies on the west coast in the sixteenth century, and within two hundred years everybody believed that their grandmothers had always used them. Before that sharpness had come from pepper and ginger. Potatoes reached Bengal's kitchens around 1800. Orthodox households did not trust them, or tomatoes, for a long time.
 
-*Curry* is an English word for a hundred dishes with their own names. *Tea* was grown in Assam from the 1830s, for export. Only after 1900 did companies send out vans to give free cups and teach people to brew it, and Indians put in milk, sugar and ginger, against the advice of the experts [@achaya-2003].
+*Curry* is an English word for a hundred dishes with their own names. [[tea|Tea]] was grown in Assam from the 1830s, for export. Only after 1900 did companies send out vans to give free cups and teach people to brew it, and Indians put in milk, sugar and ginger, against the advice of the experts [@achaya-2003].
 
 Most people in most centuries ate one grain, some lentils, a green leaf and salt, and thought themselves lucky.

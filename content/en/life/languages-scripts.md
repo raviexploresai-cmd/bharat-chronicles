@@ -31,7 +31,7 @@ weight: 1
 
 On a walk from Kashmir to Kanyakumari one would pass through some twenty languages of the kind that has newspapers, and a few hundred more. They belong to four families, which have lived side by side so long that they have grown alike. Tamil and Hindi put the verb at the end, and both curl the tongue back for *ṭ* and *ḍ*.
 
-**Dravidian** languages, among them Tamil, Telugu, Kannada and Malayalam, are spoken in the south, with one outlier, Brahui, in Baluchistan. **Austroasiatic** ones, such as Santali, Mundari and Khasi, are spoken mostly by [[adivasi-peoples|peoples of the hills]]. **Tibeto-Burman** follows the Himalaya to Manipur. **Indo-Aryan** covers the rest, from Sindhi and Punjabi to Bengali, Nepali and Sinhala. It came with, or developed from, [[indo-aryan-migrations|the speech of the Vedas]] [@masica-1991; @krishnamurti-2003].
+**Dravidian** languages, among them Tamil, Telugu, Kannada and Malayalam, are spoken in the south, with one outlier, Brahui, in Baluchistan. **Austroasiatic** ones, such as Santali, Mundari and [[khasi-jaintia|Khasi]], are spoken mostly by [[adivasi-peoples|peoples of the hills]]. **Tibeto-Burman** follows the Himalaya to [[manipur|Manipur]]. **Indo-Aryan** covers the rest, from Sindhi and Punjabi to Bengali, Nepali and Sinhala. It came with, or developed from, [[indo-aryan-migrations|the speech of the Vedas]] [@masica-1991; @krishnamurti-2003].
 
 ## Sanskrit and the others
 

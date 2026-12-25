@@ -27,7 +27,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-The British had taken Assam and needed a way to it from Sylhet. Between the two lay the Khasi hills. In 1826 the agent David Scott came up to Nongkhlaw and asked for a road. By Khasi custom a chief could not decide such a thing alone. A durbar was held, the talk went on into a second day, and Scott sat there and listened. It said yes [@bareh-1984].
+The British had taken Assam and needed a way to it from Sylhet. Between the two lay the [[khasi-jaintia|Khasi hills]]. In 1826 the agent David Scott came up to Nongkhlaw and asked for a road. By Khasi custom a chief could not decide such a thing alone. A durbar was held, the talk went on into a second day, and Scott sat there and listened. It said yes [@bareh-1984].
 
 The road brought strangers. A messenger from the plains told the Khasis that they would be made to pay taxes next [@dey-2019; @gait-1926]. On 4 April 1829 warriors attacked the settlement at Nongkhlaw. The lieutenants Bedingfield and Burlton were killed with their men.
 

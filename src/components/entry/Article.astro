@@ -13,7 +13,7 @@ import type { Entry } from '../../lib/library.ts';
 import { renderEntry } from '../../lib/article.ts';
 import { figure, imageUrl, thumbUrl } from '../../lib/img.ts';
 import { ageTitle, certainty, datesOf, factsOf, structured, typeLabel } from '../../lib/present.ts';
-import { minimap, frame } from '../../lib/minimap.ts';
+import { minimap, frame, peak } from '../../lib/minimap.ts';
 import { project } from '../../lib/projection.ts';
 import { link } from '../../lib/routes.ts';
 import type { Locale } from '../../lib/routes.ts';
@@ -27,8 +27,8 @@ const hero = heroIn(lib, e);
 const { html, headings, claims, refs } = renderEntry(lib, e, locale);
 const facts = factsOf(lib, e);
 const inBody = new Set(figureIds(e.body));
-// a state opens on its map, so its picture joins the gallery
-const headIsMap = (e.kind === 'polity' || e.kind === 'culture');
+// a state opens on its map, if it has one, so its picture joins the gallery
+const headIsMap = (e.kind === 'polity' || e.kind === 'culture') && !!peak(e.id);
 const gallery = [...new Set([...(headIsMap || e.kind === 'debate' ? [e.hero] : []), ...e.images])].filter((x): x is string => !!x && !inBody.has(x)).map((x) => pic(lib, x)!);
 const lead = gallery.length && (headIsMap || e.kind === 'debate') ? gallery.shift() : undefined;
 const mentions = mentionsOf(lib, e.id).filter((m) => m.kind !== 'period');

@@ -5,7 +5,7 @@ start: 1556
 end: 1900
 dates: from 1556
 period: [mughal-age, company-age, raj-freedom]
-regions: [tamil-region, bengal, maharashtra]
+regions: [tamil-region, bengal, maharashtra, goa]
 summary: A press meant for Ethiopia landed at Goa by accident. It took two and a half centuries more before the printed page changed how Indians argued.
 hero: serampore
 images: [writers-building]

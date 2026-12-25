@@ -10,7 +10,6 @@ period: [regional-kingdoms, mughal-age]
 regions: [northeast-india]
 summary: "There is no statue of the goddess here. In a cave below the temple a spring runs over a cleft in the rock, and once a year she is said to bleed."
 hero: kamakhya
-images: [vrindavani-vastra]
 facts:
   Goddess: "Kamakhya"
   Older name: "Perhaps Ka Meikha, of the Khasis"

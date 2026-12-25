@@ -6,7 +6,7 @@ end: 1800
 dates: about 2500 BCE to 1800
 circa: true
 period: [indus-age, kushan-satavahana, regional-kingdoms, sultanates-vijayanagara, mughal-age, company-age]
-regions: [gujarat, kerala, tamil-region, sri-lanka, bengal, sindh]
+regions: [gujarat, kerala, tamil-region, sri-lanka, bengal, sindh, maldives]
 summary: "For four thousand years the monsoon carried cloth, pepper, horses, ideas and people between Africa, Arabia, India and China. Nobody owned the sea."
 hero: coin-ship
 images: [catalan-atlas, da-gama, carnelian-beads]

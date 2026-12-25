@@ -30,8 +30,8 @@ weight: 2
 
 A lake is said to have filled the valley until the Bodhisattva Manjushri cut an outlet with his sword. Geologists agree about the lake.
 
-Each of the three Malla kings had a square in front of his palace and wanted it to be better than his cousins'. Temples with two, three or five sloping roofs stand on stepped bases. Struts carved with many-armed gods hold up the eaves. The palace windows are latticed so closely that hardly a hand could pass through. Newar craftsmen also worked in Tibet and China. One of them, Arniko, went to Lhasa in 1260 at the age of about sixteen, became director of the imperial workshops of Kublai Khan, and built the White Stupa in Beijing.
+Each of the three Malla kings had a square in front of his palace and wanted it to be better than his cousins'. Temples with two, three or five sloping roofs stand on stepped bases. Struts carved with many-armed gods hold up the eaves. The palace windows are latticed so closely that hardly a hand could pass through. Newar craftsmen also worked in Tibet and China. One of them, [[arniko]], went to Lhasa in 1260 at the age of about sixteen, became director of the imperial workshops of Kublai Khan, and built the White Stupa in Beijing.
 
-The painted eyes on the stupa of Swayambhu look in four directions. At Pashupati the dead are burned by the river. In one of the courts lives a small girl chosen as the living goddess Taleju, whose blessing the Hindu kings had to obtain every year, although she comes from a Buddhist family.
+The oldest writing in the valley is on a pillar at [[changu-narayan|Changu Narayan]]. The painted eyes on the [[boudha-swayambhu|stupas of Swayambhu and Boudha]] look in four directions. At Pashupati the dead are burned by the river. In one of the courts lives a small girl chosen as the living goddess Taleju, whose blessing the Hindu kings had to obtain every year, although she comes from a Buddhist family.
 
-The earthquake of 25 April 2015 brought down dozens of monuments. Many have been rebuilt with the old bricks and beams, often by the neighbourhoods themselves [@unesco-121; @slusser-1982].
+The [[earthquakes|earthquake]] of 25 April 2015 brought down dozens of monuments. Many have been rebuilt with the old bricks and beams, often by the neighbourhoods themselves [@unesco-121; @slusser-1982].

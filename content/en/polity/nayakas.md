@@ -6,7 +6,7 @@ end: 1763
 dates: 1529 to about 1763
 circa: true
 period: [mughal-age]
-regions: [tamil-region, karnataka]
+regions: [tamil-region, karnataka, tulunadu]
 summary: "Governors of Vijayanagara who became kings of Madurai, Thanjavur, Senji and Ikkeri, and gave southern temples their towering gateways."
 hero: madurai
 images: [madurai-towers, srirangam]

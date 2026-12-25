@@ -44,4 +44,4 @@ The conversation on cholera is interrupted by a messenger, because a man has fal
 
 ## Fire
 
-The [[goa-inquisition|Inquisition]] had come to Goa in 1560. As long as he lived nobody touched him. He died in 1568. The next year his sister Catarina was arrested, questioned and burned. In 1580 his grave was opened, and his remains were burned as well [@keller-orta].
+The [[goa-inquisition|Inquisition]] had come to Goa in 1560. On the title page of his book its first judge, Aleixo Dias Falcão, is named as the man who had read and passed it. As long as Orta lived nobody touched him. He died in 1568. The next year his sister Catarina was arrested, questioned and burned. In 1580 his grave was opened, and his remains were burned as well [@keller-orta].

@@ -30,4 +30,4 @@ Growers in the hills sold to brokers, brokers to Muslim and Jewish merchants at 
 
 The Portuguese never got more than a part of the crop. The Dutch went about it more thoroughly. In Sri Lanka they made cinnamon peeling a compulsory service. In the Banda islands, for nutmeg, they killed or deported the population. On the Malabar coast [[marthanda-varma|Marthanda Varma]] of Travancore beat them in 1741 and made pepper a monopoly of his own.
 
-By then Europeans had grown tired of it. They wanted cotton and tea [@pearson-1987; @chaudhuri-1985; @subrahmanyam-2012].
+By then Europeans had grown tired of it. They wanted cotton and [[tea]] [@pearson-1987; @chaudhuri-1985; @subrahmanyam-2012].

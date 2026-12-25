@@ -20,7 +20,7 @@ facets:
   patron: Merchants and Bhairarasa kings
 place: { lat: 13.0687, lon: 74.9996, name: "Moodabidri", country: "India", certainty: "exact" }
 rel:
-  see: [jainism, shravanabelagola, abbakka, vijayanagara, spice-trade]
+  see: [jainism, western-gangas, abbakka, vijayanagara, spice-trade]
 stream: art
 weight: 1
 reviewed: 2026-12-26
@@ -38,7 +38,7 @@ The largest was begun in 1430, and thirty-one years were spent on it. The front 
 
 ## The man on the rock
 
-At Karkala, not far off, a naked giant looks over the palm trees from a bare hill. This is Bahubali, the prince who gave up his kingdom and stood in meditation until creepers grew up his legs. The great model is at [[shravanabelagola|Shravanabelagola]]. This one is 41 and a half feet high, one block of granite. King Vira Pandya of the Bhairarasa family, who owed allegiance to [[vijayanagara]], had it consecrated on 13 February 1432 [@outlook-karkala].
+At Karkala, not far off, a naked giant looks over the palm trees from a bare hill. This is Bahubali, the prince who gave up his kingdom and stood in meditation until creepers grew up his legs. The great model is at [[western-gangas|Shravanabelagola]]. This one is 41 and a half feet high, one block of granite. King Vira Pandya of the Bhairarasa family, who owed allegiance to [[vijayanagara]], had it consecrated on 13 February 1432 [@outlook-karkala].
 
 Down below stands a temple with four doors that are all the same, from 1586, one for each direction [@outlook-karkala].
 

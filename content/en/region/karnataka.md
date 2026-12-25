@@ -25,4 +25,4 @@ The [[badami-chalukyas|Chalukyas]] experimented with temple plans at [[badami-ai
 
 ## Vijayanagara and Mysore
 
-[[hampi|Vijayanagara]] was among the largest cities on earth in 1500. After its fall the Wodeyars of [[mysore|Mysore]] grew powerful, and [[haidar-ali|Haidar Ali]] and [[tipu-sultan|Tipu Sultan]] made it the strongest opponent the British met in the south. Restored to its old dynasty, Mysore was later known for its planners, power stations and university.
+[[hampi|Vijayanagara]] was among the largest cities on earth in 1500. After its fall the Wodeyars of [[mysore|Mysore]] grew powerful, and [[haidar-ali|Haidar Ali]] and [[tipu-sultan|Tipu Sultan]] made it the strongest opponent the British met in the south. Restored to its old dynasty, Mysore was later known for its planners, power stations and university. Two parts of the state have histories of their own: the hills of [[coorg|Coorg]] and the coast of [[tulunadu|Tulunadu]].

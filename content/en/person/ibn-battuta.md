@@ -5,7 +5,7 @@ start: 1304
 end: 1369
 dates: 1304 to 1369; in India 1333 to about 1345
 period: [sultanates-vijayanagara]
-regions: [sindh, gangetic-plains, kerala, sri-lanka, bengal]
+regions: [sindh, gangetic-plains, kerala, sri-lanka, bengal, maldives]
 summary: "A Moroccan judge whose travels took him to Delhi, Calicut, the Maldives and Bengal, and who left the liveliest description of fourteenth-century India."
 hero: catalan-atlas
 images: [tughlaqabad]
@@ -29,6 +29,6 @@ He crossed the Indus in September 1333. He noted the relay runners who carried m
 
 In Delhi the sultan made him a judge, although he did not know the language and followed a different school of law. He got deep into debt. He saw men thrown to elephants with blades on their tusks. When a holy man of his acquaintance was arrested he expected to be next, fasted for five days and gave away all he owned.
 
-Then he was sent to China as ambassador. Robbers took him near Aligarh, and in Calicut harbour a storm wrecked the ship with the presents while he was on shore at Friday prayers. Not daring to go back, he went to the Maldives, married into the ruling family and tried in vain to make women cover themselves.
+Then he was sent to China as ambassador. Robbers took him near Aligarh, and in Calicut harbour a storm wrecked the ship with the presents while he was on shore at Friday prayers. Not daring to go back, he went to the [[maldives-sultanate|Maldives]], married into the ruling family and tried in vain to make women cover themselves.
 
 He describes the ports of Malabar, the great Chinese junks lying there, a visit to Adam's Peak, and Bengal, "a hell full of good things", as people from Khurasan called it because of its damp [@gibb-ibn-battuta].

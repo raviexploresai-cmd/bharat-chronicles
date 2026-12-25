@@ -9595,7 +9595,7 @@
   folder: manuscripts
   period: company-age
   title: "A manuscript of Bhanubhakta’s Ramayana"
-  alt: "An oblong leaf of brownish paper with nine lines of black Nagari writing between ruled margins, photographed with a colour scale below it"
+  alt: "An oblong leaf of brownish paper with nine lines of black Nagari writing between ruled margins"
   caption: "An early copy of the poem. The verse numbers are touched with red."
   made: "About 1850"
   creator: "Not recorded"
@@ -9605,6 +9605,7 @@
   file: "Bhanubhakta Ramayana manuscript.png"
   retrieved: 2026-12-25
   verification: archive-record
+  focus: "30% 50%"
 
 - id: jaithak
   folder: paintings
@@ -9676,7 +9677,7 @@
   folder: historical-photographs
   period: raj-freedom
   title: "All Saints’ Church, Shillong, 1897"
-  alt: "A sepia photograph of a heap of rubble with a piece of a roof and a broken pointed arch sticking out of it, trees behind, mounted on a page with printed titles"
+  alt: "A sepia photograph of a heap of rubble with a piece of a roof and a broken pointed arch sticking out of it, and trees behind"
   caption: "The church after the earthquake of 12 June 1897. From the report of the geologist Richard Oldham."
   made: "1897, printed 1899"
   place: "Shillong, Meghalaya"
@@ -9703,6 +9704,7 @@
   file: "Bumthang-Tamshing Lhakhang-02-2015-gje.jpg"
   retrieved: 2026-12-25
   verification: photographer-record
+  focus: "62% 50%"
 
 - id: burning-lake
   folder: regional-history
@@ -9751,6 +9753,7 @@
   file: "Dewangiri siege.jpg"
   retrieved: 2026-12-25
   verification: archive-record
+  focus: "50% 42%"
 
 - id: rabdentse
   folder: archaeology
@@ -9814,4 +9817,1142 @@
   file: "Chamba Gompa - Basgo (10034419386).jpg"
   retrieved: 2026-12-25
   verification: photographer-record
+
+- id: tripura-manmohini
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Maharani Manmohini of Tripura"
+  alt: "A black and white photograph of a young woman sitting very upright between two small tables with lamps, in a silk skirt, a jacket and a veil, with a jewel and a white feather on her forehead"
+  caption: "Khuman Chanu Manmohini, the wife of Bir Chandra Manikya, who was a photographer himself."
+  made: "1880"
+  place: "Agartala, Tripura"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Maharani_Khuman_Chanu_Manmohini.jpg"
+  file: "Maharani Khuman Chanu Manmohini.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: ahom-script
+  folder: manuscripts
+  period: mughal-age
+  title: "A page in the Ahom language"
+  alt: "A long narrow strip of brown bark with six lines of rounded black letters, its lower edge worn away"
+  caption: "A leaf of an eighteenth-century manuscript, in the Tai language and script which the Ahoms brought over the mountains."
+  made: "18th century"
+  place: "Assam"
+  material: "Ink on bark"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Tai_Script_of_Ahom_Kingdom.jpg"
+  file: "Tai Script of Ahom Kingdom.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: tea-pickers
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Plucking tea in Assam"
+  alt: "A sepia photograph of women, children and men with baskets and wide hats standing among waist-high tea bushes that reach to the horizon"
+  caption: "A studio in Calcutta sold this view. The number 2830 stands on the plate."
+  made: "1903 or earlier"
+  place: "Assam"
+  creator: "Bourne & Shepherd"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Assamese_women_in_costume,_picking_tea_leaves_by_Bourne_&_Shepherd.jpg"
+  file: "Assamese women in costume, picking tea leaves by Bourne & Shepherd.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: changu-pillar
+  folder: inscriptions
+  period: gupta-age
+  title: "Manadeva’s pillar, Changu Narayan"
+  alt: "A thick stone pillar stands on a lotus base beside the carved wooden front of a temple, with a bell and other pillars behind it"
+  caption: "The inscription of King Manadeva on this pillar is dated to 464."
+  place: "Changu, Kathmandu Valley, Nepal"
+  creator: "Greg Willis"
+  photographed: "5 April 2010"
+  licence: CC BY-SA 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Manadevas_Pillar_(5244432292).jpg"
+  file: "Manadevas Pillar (5244432292).jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: arniko-statue
+  folder: sculptures
+  period: epilogue
+  title: "Statue of Arniko, Beijing"
+  alt: "A dark metal statue of a young man in a Nepali cap and tunic, with one foot forward and a tool in his hand, in front of a red wall"
+  caption: "In the grounds of the Miaoying temple, beside the White Pagoda which he built. It is a modern work, for no portrait of him exists."
+  place: "Beijing"
+  creator: "Smartneddy"
+  photographed: "12 December 2004"
+  licence: CC BY-SA 2.5
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.5"
+  source: "https://commons.wikimedia.org/wiki/File:Statue_of_Araniko_in_Miaoying_Temple.jpg"
+  file: "Statue of Araniko in Miaoying Temple.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: jang-bahadur
+  folder: paintings
+  period: company-age
+  title: "Jang Bahadur, 1849"
+  alt: "A full-length portrait of a man with a moustache in a green and gold coat, patterned boots, a helmet covered with jewels and a white plume, leaning on a curved sword in front of a stormy sky"
+  caption: "Painted by Bhajuman Chitrakar in 1849, before the journey to Europe."
+  made: "1849"
+  place: "Kathmandu, Nepal"
+  creator: "Bhajuman Chitrakar"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Jang_Bahadur_Rana_portrait_by_Bhajuman_Chitrakar_(1849).jpg"
+  file: "Jang Bahadur Rana portrait by Bhajuman Chitrakar (1849).jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: jang-bahadur-paris
+  folder: illustrations
+  period: company-age
+  title: "The Nepalese at a review of French troops, 1850"
+  alt: "A newspaper engraving of a crowd of officers with plumed hats and a line of cavalrymen, and at the left men in turbans and long coats"
+  caption: "From a French paper of September 1850. The mission from Nepal is on the left."
+  made: "1850"
+  place: "France"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Illustration_of_the_Jung_Bahadur_Rana%27s_visit_in_Paris_in_1850.png"
+  file: "Illustration of the Jung Bahadur Rana's visit in Paris in 1850.png"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: bhanubhakta-letter
+  folder: documents
+  period: company-age
+  title: "A letter from Bhanubhakta to his son"
+  alt: "A sheet closely covered with black Nagari writing, which goes on up the left margin"
+  caption: "In this letter, dated 1915 of the Vikrama era (1858), he scolds and advises his son."
+  made: "1858"
+  creator: "Photograph by Naranath Acharya"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bhanubhakta_letter.jpg"
+  file: "Bhanubhakta letter.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: gurkhas-1815
+  folder: paintings
+  period: company-age
+  title: "Gurkha soldiers, 1815"
+  alt: "A watercolour of seven barefoot men with turbans and caps standing in a row, six in long white coats with muskets and knives in their sashes, one bare to the waist with a curved blade raised above his head"
+  caption: "Painted at the time of the war for the Scottish brothers William and James Fraser, who had many such portraits made."
+  made: "1815 or 1816"
+  creator: "Artist not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Nepali_soldiers_1815.jpg"
+  file: "Nepali soldiers 1815.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+  focus: "50% 8%"
+
+- id: kangra-1905
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The temple of Kangra after the earthquake"
+  alt: "A black and white photograph of a hill of broken masonry in which parts of a ribbed temple tower lie on their sides, with a bare tree and mountains behind"
+  caption: "What was left of the Bajreshwari temple in April 1905."
+  made: "April 1905"
+  place: "Kangra, Himachal Pradesh"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Photograph_of_the_ruins_of_Bajreshwari_Mata_Temple,_Kangra_taken_in_the_aftermath_of_the_1905_Kangra_earthquake.jpg"
+  file: "Photograph of the ruins of Bajreshwari Mata Temple, Kangra taken in the aftermath of the 1905 Kangra earthquake.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: tabo-view
+  folder: temples
+  period: sultanates-vijayanagara
+  title: "Tabo"
+  alt: "A village of flat mud roofs among green fields, with a cluster of low windowless mud buildings and small stupas in the middle, below a bare cliff"
+  caption: "The nine temples of Tabo are the low mud buildings in the middle. The first was founded in 996."
+  place: "Tabo, Himachal Pradesh"
+  creator: "Nivedita Ravishankar"
+  photographed: "28 January 2006"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:A_view_of_the_Tabo_Buddhist_monastery,_Himachal_Pradesh.jpg"
+  file: "A view of the Tabo Buddhist monastery, Himachal Pradesh.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: tabo-painting
+  folder: paintings
+  period: sultanates-vijayanagara
+  title: "A Bodhisattva at Tabo"
+  alt: "A wall painting of a seated figure with a calm face, long earrings, a high jewelled crown and a red halo full of flowers, holding a long stalk in one hand"
+  caption: "From the assembly hall, painted about 1040 in the manner of Kashmir."
+  made: "About 1040"
+  place: "Tabo, Himachal Pradesh"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bodhisattva,_wall_painting_in_the_Dukhang,_Tabo_monastery,_Spiti._ca._1st_half_of_the_11_century,_possibly_1040s..jpg"
+  file: "Bodhisattva, wall painting in the Dukhang, Tabo monastery, Spiti. ca. 1st half of the 11 century, possibly 1040s..jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: alchi-sumtsek
+  folder: temples
+  period: sultanates-vijayanagara
+  title: "The front of the Sumtsek, Alchi"
+  alt: "The porch of a small temple: carved wooden columns and beams, triangular gables with little figures sitting in them, faded painted Buddhas on the wall and a low door in a red wall"
+  caption: "The gables repeat in wood a form that the stone temples of Kashmir have."
+  place: "Alchi, Ladakh"
+  creator: "Prof Ranga Sai"
+  photographed: "29 October 2011"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Alchi_Monastery_Sumtsek_Gompa.jpg"
+  file: "Alchi Monastery Sumtsek Gompa.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: alchi-tara
+  folder: paintings
+  period: sultanates-vijayanagara
+  title: "The green goddess of Alchi"
+  alt: "A wall painting of a dark goddess with several arms and a finely drawn face, in a blue bodice and rows of beads, in front of a red halo"
+  caption: "In the Sumtsek. She has the features of Tara and of Prajnaparamita, the perfection of wisdom, and it is disputed which of them she is."
+  made: "About 1220"
+  place: "Alchi, Ladakh"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Green_Tara_as_Prajnaparamita._Sumtsek_hall_at_Alchi_monastery,_Ladakh,_ca._3d_quarter_of_the_11th_century.jpg"
+  file: "Green Tara as Prajnaparamita. Sumtsek hall at Alchi monastery, Ladakh, ca. 3d quarter of the 11th century.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: guru-talks
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The last talk before Guru, 31 March 1904"
+  alt: "A black and white photograph of a crowd of men in thick coats, turbans and sun helmets standing around two parties who sit facing each other on the bare ground"
+  caption: "The Tibetan general talks with Francis Younghusband, shortly before the shooting began. From the book of the newspaper correspondent Edmund Candler."
+  made: "31 March 1904"
+  place: "Guru, Tibet"
+  creator: "From Edmund Candler, The Unveiling of Lhasa (1905)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Depon%27s_last_conference_with_Younghusband_before_Battle_of_Chumik_Shenko,1904.jpg"
+  file: "Depon's last conference with Younghusband before Battle of Chumik Shenko,1904.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: gyantse
+  folder: forts
+  period: raj-freedom
+  title: "The fortress of Gyantse"
+  alt: "White fortress walls and towers on top of a steep bare rock, and in front of them a tall white column with red Chinese characters"
+  caption: "The British stormed it in July 1904. The column in front is a modern Chinese monument to the defenders."
+  place: "Gyantse, Tibet"
+  creator: "Mark Evans"
+  photographed: "November 2005"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gyantse_Fortress.jpg"
+  file: "Gyantse Fortress.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: lhasa-treaty
+  folder: documents
+  period: raj-freedom
+  title: "The seals of the treaty of Lhasa"
+  alt: "A sheet with seven lines of Tibetan writing, a large square seal and six small ones in black, an English signature, and handwritten notes that say whose seals they are"
+  caption: "The large seal is that of the Dalai Lama, who had left; it was put on by the regent. The small ones belong to the council, three monasteries and the assembly."
+  made: "7 September 1904"
+  place: "Lhasa, Tibet"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Seals_affixed_to_Treaty_of_Lhasa_(c._1904).png"
+  file: "Seals affixed to Treaty of Lhasa (c. 1904).png"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: zhabdrung
+  folder: sculptures
+  period: mughal-age
+  title: "Zhabdrung Ngawang Namgyal"
+  alt: "A small clay figure of a seated man with a gilded face, a thin beard, a wide folded hat and red and gold robes, on a painted throne"
+  caption: "A portrait of the founder of Bhutan, made a century after his time."
+  made: "18th century"
+  place: "Bhutan"
+  collection: "The Metropolitan Museum of Art, New York"
+  accession: "2021.130"
+  material: "Clay with colours and gilding"
+  dimensions: "21 x 13.3 x 11.4 cm"
+  creator: "Not recorded"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Portrait_of_Zhabdrung_Ngawang_Namgyal_MET_DP-21711-001.jpg"
+  file: "Portrait of Zhabdrung Ngawang Namgyal MET DP-21711-001.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: pemayangtse
+  folder: temples
+  period: mughal-age
+  title: "The monastery of Pemayangtse"
+  alt: "The front of a blue and white temple of two storeys with yellow railings, painted wooden windows, a wide roof and a tall prayer flag on a pole before the steps"
+  caption: "One of the oldest monasteries of Sikkim, on the ridge near the first palaces."
+  place: "Pelling, Sikkim"
+  creator: "Prof Ranga Sai"
+  photographed: "12 May 2013"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pemayangtse_Monastery_Sikkim_India.jpg"
+  file: "Pemayangtse Monastery Sikkim India.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: kalat-khan
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A khan of Kalat, about 1894"
+  alt: "A sepia photograph of a bearded man sitting in a carved chair out of doors, in a flowered silk coat and a dark turban with a jewelled plume, with a sword between his hands"
+  caption: "Mir Mahmud Khan, called Mohammad Khan on the photograph."
+  made: "About 1894"
+  creator: "Fred Bremner (1863–1941)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Sir_Mir_Mohammad_Khan,_Khan_of_Kalat_(c._1894).jpg"
+  file: "Sir Mir Mohammad Khan, Khan of Kalat (c. 1894).jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: balochistan-1835
+  folder: historical-maps
+  period: company-age
+  title: "Balochistan on a German map, 1835"
+  alt: "An old map of the coast between Persia and the Indus with names in German, mountain ranges drawn like caterpillars, coloured borders and some empty spaces"
+  caption: "The coast was well known to seamen. Inland there is a good deal of guesswork."
+  made: "1835"
+  collection: "Stieler’s Hand-Atlas, no. 43b"
+  creator: "Heinrich Berghaus, printed by Justus Perthes, Gotha"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Balochistan_Map_(1835).jpg"
+  file: "Balochistan Map (1835).jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: hinglaj-cave
+  folder: temples
+  period: epilogue
+  title: "In the cave of Hinglaj"
+  alt: "Under a black overhanging rock a low tiled platform with rounded shapes covered in red and gold cloth, garlands, small tridents, a tin box and pots"
+  caption: "The shrine has no statue in the usual sense, only shapes covered with orange paint and cloths."
+  place: "Hingol, Balochistan"
+  creator: "Bilal Mirza"
+  photographed: "2008 or earlier"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Nani_ki_Mandir2.jpg"
+  file: "Nani ki Mandir2.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: hinglaj-pilgrims
+  folder: regional-history
+  period: epilogue
+  title: "On the mud volcano of Chandragup"
+  alt: "A long line of people in bright clothes walks across dry scrub from a grey cone-shaped hill, on whose top more people stand"
+  caption: "Pilgrims at the volcano on their way to Hinglaj."
+  place: "Hingol, Balochistan"
+  creator: "Banksboomer"
+  photographed: "17 February 2017"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Devotees_going_to_Baba_Chandragup_volcano_on_their_way_to_Hinglaj_Mata.jpg"
+  file: "Devotees going to Baba Chandragup volcano on their way to Hinglaj Mata.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: kulli-zebu
+  folder: artefacts
+  period: indus-age
+  title: "A bull to drink from"
+  alt: "A long-bodied clay bull with a hump, short legs and a round cup between its upright horns, reddish with faint painted lines, on a white plinth in a museum"
+  caption: "A vessel in the shape of a zebu from Nindowari in the hills of Balochistan."
+  made: "2300–2000 BC"
+  place: "Nindowari, Balochistan"
+  material: "Painted terracotta"
+  collection: "Musée Guimet, Paris"
+  accession: "MA 12675"
+  creator: "Photograph by Chatsam"
+  photographed: "1 November 2015"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Guimet_rhyton_zébu_pakistan_ceramique_vase_a_boire.jpg"
+  file: "Guimet rhyton zébu pakistan ceramique vase a boire.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: baz-nama
+  folder: manuscripts
+  period: mughal-age
+  title: "Khushhal Khan’s book of falconry"
+  alt: "The first page of a manuscript with twelve lines of Persian writing in black and red, stained at the edges, and a small brass hand that holds the book open"
+  caption: "The opening page of a copy of 1689 or 1690, made in the year of his death or the year after. He knew hawks as few others did."
+  made: "1689 or 1690"
+  creator: "Khushhal Khan Khattak; the scribe is not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:(Falconry_manuscript)._Khushal_Khan_Khatak._Baz-nama,_(The_Book_of_Falconry)._Central_Asia_-_Afghanistan,_1689-90_CE.jpg"
+  file: "(Falconry manuscript). Khushal Khan Khatak. Baz-nama, (The Book of Falconry). Central Asia - Afghanistan, 1689-90 CE.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: khushal-tomb
+  folder: monuments
+  period: mughal-age
+  title: "The tomb of Khushhal Khan Khattak"
+  alt: "A modern tower of white marble with a high arch, broad steps and two lines of Pashto over the door, among green hills"
+  caption: "The present building is modern."
+  place: "Akora Khattak, Khyber Pakhtunkhwa"
+  creator: "Centiplus"
+  photographed: "19 January 2018"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Khushal_Khan_khattak_Mazar.jpg"
+  file: "Khushal Khan khattak Mazar.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: white-pagoda
+  folder: temples
+  period: sultanates-vijayanagara
+  title: "The White Pagoda, Beijing"
+  alt: "A tall white stupa shaped like a bell with a long ringed neck and a bronze canopy at the top, behind a red wall and grey tiled roofs"
+  caption: "Built by Arniko for Kublai Khan and finished in 1279. It still stands in the west of the city."
+  place: "Miaoying temple, Beijing"
+  creator: "ScareCriterion12"
+  photographed: "12 June 2021"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:北京妙应寺白塔2021_(3).jpg"
+  file: "北京妙应寺白塔2021 (3).jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: quetta-1935
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The gates of the Kabari market, Quetta, 1935"
+  alt: "A black and white photograph of an iron arch with the words Kabari Market, standing between two broken pillars over a street full of rubble and twisted tin sheets"
+  caption: "The market gate after the earthquake of 31 May 1935. The photographer signed himself Hiro."
+  made: "1935"
+  place: "Quetta, Balochistan"
+  creator: "Hiro"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Kabari_Market_in_the_1935_earthquake.jpg"
+  file: "Kabari Market in the 1935 earthquake.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: chakar-tomb
+  folder: monuments
+  period: sultanates-vijayanagara
+  title: "The tomb of Mir Chakar Rind"
+  alt: "A white eight-sided building with a low dome stands between high crumbling walls of mud brick in a dusty courtyard"
+  caption: "At Satghara in the Punjab, far from Sibi. The ballads tell why he left."
+  place: "Satghara, Punjab, Pakistan"
+  creator: "Faisal Kareem"
+  photographed: "28 September 2014"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Mir_Chakar_Rind%27s_Tomb.JPG"
+  file: "Mir Chakar Rind's Tomb.JPG"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: riala
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Riala, 1890"
+  alt: "A black and white portrait of a young man who looks straight at the viewer, with a shaved forehead, two tufts of hair and a necklace of many strings"
+  caption: "Riala belonged to the Aka-Kede. He was about thirty-five and worked as an interpreter between his people and the British."
+  made: "1890"
+  place: "Andaman Islands"
+  creator: "Maurice Vidal Portman (1861–1935)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Great_Andamanese_RIALA_1890.jpg"
+  file: "Great Andamanese RIALA 1890.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: jangil-hut
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A communal hut on Rutland Island"
+  alt: "A blurred black and white photograph of two long low sloping roofs of sticks and leaves at the edge of a forest"
+  caption: "Taken to be a house of the Jangil. They were hardly ever seen, and since the 1920s not at all."
+  made: "1890s"
+  place: "Rutland Island, Andaman Islands"
+  creator: "Probably Maurice Vidal Portman (1861–1935)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Jangil_hut_1890s.jpg"
+  file: "Jangil hut 1890s.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: cellular-jail-wings
+  folder: monuments
+  period: raj-freedom
+  title: "Three spokes of the wheel"
+  alt: "A very wide view from a tower over the flat roofs of three long buildings that run away from it in different directions among palm trees, with the sea behind"
+  caption: "Seen from the central tower, from which one guard could watch every wing."
+  place: "Port Blair, Andaman Islands"
+  creator: "Ankur P"
+  photographed: "18 October 2014"
+  licence: CC BY-SA 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Cellular_Jail_-_3_surviving_%22spokes%22_of_the_original_7_(15111830343).jpg"
+  file: "Cellular Jail - 3 surviving \"spokes\" of the original 7 (15111830343).jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: ross-island
+  folder: regional-history
+  period: raj-freedom
+  title: "The shore of Ross Island"
+  alt: "A rocky shore under tall palms, with a broken stone jetty running out into a dark blue sea to a small light tower"
+  caption: "Here, across the harbour from the jail, the officers of the penal colony lived."
+  place: "Ross Island, now Netaji Subhas Chandra Bose Island"
+  creator: "Vyacheslav Argenberg"
+  photographed: "17 December 2009"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ross_Island,_Andamans,_Penal_Colony_harbor.jpg"
+  file: "Ross Island, Andamans, Penal Colony harbor.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: viper-gallows
+  folder: monuments
+  period: raj-freedom
+  title: "The gallows on Viper Island"
+  alt: "A ruined two-storeyed building of red brick with a small dome and plants growing out of its walls, on a lawn with palm trees"
+  caption: "The prison on Viper Island was older than the Cellular Jail."
+  place: "Viper Island, Andaman Islands"
+  creator: "Sanyam Bahga"
+  photographed: "14 December 2013"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gallows_on_Viper_Island.jpg"
+  file: "Gallows on Viper Island.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: maldivians-1540
+  folder: paintings
+  period: sultanates-vijayanagara
+  title: "A man of the Maldives, about 1540"
+  alt: "A painted page: a bearded man in a loincloth with a sickle in his hand stands beside a tall coconut palm, with three lines of Portuguese writing above him"
+  caption: "From an album of the peoples of Asia and Africa that somebody painted for a Portuguese in India. The writing calls the islanders heathens, although they had been Muslims for centuries."
+  made: "About 1540"
+  collection: "Biblioteca Casanatense, Rome"
+  accession: "Ms. 1889"
+  creator: "Not recorded"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Codice_Casanatense_Maldivans.jpg"
+  file: "Codice Casanatense Maldivans.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+  credit: "Left half of a double page"
+  focus: "50% 0%"
+
+- id: male-harbour
+  folder: illustrations
+  period: raj-freedom
+  title: "The harbour of Malé, 1885"
+  alt: "A line drawing of a harbour with a square bastion, a flagpole and thatched sheds along the water, and three men in two small boats"
+  caption: "From The Graphic, after the traveller C. W. Rosset. The printed line gives the fort to the Portuguese and to the seventeenth century, but they had been driven out in 1573."
+  made: "1885, printed 1886"
+  place: "Malé, Maldives"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:View_in_Male_harbour_-_The_Graphic_1886.jpg"
+  file: "View in Male harbour - The Graphic 1886.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: male-graves
+  folder: monuments
+  period: mughal-age
+  title: "Graves of the sultans, Malé"
+  alt: "Two small houses of carved white stone with wooden doors in a green graveyard full of narrow grey headstones"
+  caption: "Tombs of sultans beside the Friday mosque. Everything is cut from coral."
+  place: "Malé, Maldives"
+  creator: "Jolle"
+  photographed: "July 2006"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Male-cementiri-tombes_dels_sultans.jpg"
+  file: "Male-cementiri-tombes dels sultans.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: fuvahmulah-stupa
+  folder: archaeology
+  period: regional-kingdoms
+  title: "A stupa on Fuvahmulah, 1922"
+  alt: "An old black and white photograph of a big overgrown mound among leaning coconut palms"
+  caption: "The mound as H. C. P. Bell found it. He recognised a Buddhist stupa in it."
+  made: "1922"
+  place: "Fuvahmulah, Maldives"
+  creator: "H. C. P. Bell"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Harry_Charles_Purvis_Bell,_Ruins_of_a_Dagaba_on_Fua_Mulaku_island,_1922.jpg"
+  file: "Harry Charles Purvis Bell, Ruins of a Dagaba on Fua Mulaku island, 1922.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: maldives-buddha
+  folder: sculptures
+  period: regional-kingdoms
+  title: "A Buddha from the Maldives"
+  alt: "A large yellow stone head of a man with wide open eyes and a slight smile, its nose damaged, on a black stand in a museum"
+  caption: "A head shown in Colombo as coming from the Maldives, from the time before the islands became Muslim."
+  place: "Maldives"
+  collection: "National Museum, Colombo"
+  creator: "Kanatonian"
+  photographed: "2011"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Buddhist_sculpture_from_Maldives.jpg"
+  file: "Buddhist sculpture from Maldives.jpg"
+  retrieved: 2026-12-25
+  verification: needs-check
+
+- id: hukuru-miskiy
+  folder: monuments
+  period: mughal-age
+  title: "The Friday mosque of Malé"
+  alt: "A low rectangular mosque of grey carved coral blocks on a moulded base, under a wide roof of corrugated metal, with modern buildings behind"
+  caption: "The walls of 1658. The metal roof was put on in the twentieth century."
+  place: "Malé, Maldives"
+  creator: "Zairon"
+  photographed: "6 November 2018"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Male%27_Hukuru_Miskiy_1.jpg"
+  file: "Male' Hukuru Miskiy 1.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: cowrie-counting
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Counting cowries on the Niger, about 1905"
+  alt: "A black and white postcard: men and boys sit on the ground of a walled yard beside a pile of full sacks and count heaps of small white shells, while a man in a long robe looks on"
+  caption: "A postcard from the French colony of Sudan, now Mali. The shells had come from the Indian Ocean. A thousand of them were worth about one franc, the caption says."
+  made: "About 1905"
+  place: "Bend of the Niger, Mali"
+  creator: "François-Edmond Fortier (1862–1928)"
+  credit: "Detail, cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Comptage_des_Kawris_dans_un_poste-Boucle_du_Niger.jpg"
+  file: "Comptage des Kawris dans un poste-Boucle du Niger.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: cowrie-hoard
+  folder: coins
+  period: sultanates-vijayanagara
+  title: "A hoard of cowries, Vadnagar"
+  alt: "A round clay pot with a piece broken out of its side, so that one sees that it is full of small white shells, some of which have rolled out, on a black ground"
+  caption: "1,198 shells from an excavation at Vadnagar, between the fourteenth and the seventeenth century."
+  place: "Vadnagar, Gujarat"
+  creator: "SpeakingArch"
+  photographed: "6 August 2026"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Cowrie_Hoard,_1198_coins_shells,_14th_and_17th_century_CE,_Amba_Ghat,_Vadnagar.jpg"
+  file: "Cowrie Hoard, 1198 coins shells, 14th and 17th century CE, Amba Ghat, Vadnagar.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: arakkal-museum
+  folder: monuments
+  period: company-age
+  title: "The Arakkal museum, Kannur"
+  alt: "The white front of a two-storeyed house with a tiled roof, wooden shutters, a red lamp post and signs in Malayalam and English"
+  caption: "The old audience hall of the Arakkal family."
+  place: "Kannur, Kerala"
+  creator: "Niraksharan"
+  photographed: "4 April 2011"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Arakkal_Kettu_museum-_kannur.jpg"
+  file: "Arakkal Kettu museum- kannur.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: fort-st-angelo
+  folder: forts
+  period: mughal-age
+  title: "Fort St. Angelo and the sea"
+  alt: "A rocky shore with breaking waves below a low fort wall of dark red stone and palm trees"
+  caption: "The Portuguese built the fort at Cannanore in 1505."
+  place: "Kannur, Kerala"
+  creator: "Rajesh Kakkanatt"
+  photographed: "September 2008"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Kannur-Fort-and-Arabian-Sea.jpg"
+  file: "Kannur-Fort-and-Arabian-Sea.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: bangaram
+  folder: regional-history
+  period: epilogue
+  title: "Bangaram"
+  alt: "Three thatched huts on a strip of white sand between bright blue water and a wall of coconut palms"
+  caption: "One of the small islands of the Lakshadweep group."
+  place: "Bangaram, Lakshadweep"
+  creator: "The.chhayachitrakar"
+  photographed: "25 March 2016"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bangaram_Island,_Lakshadweep_20160325-_DSC1780.jpg"
+  file: "Bangaram Island, Lakshadweep 20160325- DSC1780.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: lakshadweep-space
+  folder: regional-history
+  period: epilogue
+  title: "Lakshadweep from space"
+  alt: "A satellite picture of a dark blue sea with a dozen small bright green rings and crescents scattered over it, and some cloud"
+  caption: "The light rings are reefs and lagoons. The islands themselves are hardly visible."
+  creator: "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC"
+  photographed: "January 2015"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Lakshadweep_Islands,_India_(MODIS_2015-01-14).jpg"
+  file: "Lakshadweep Islands, India (MODIS 2015-01-14).jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: minicoy-boat
+  folder: regional-history
+  period: epilogue
+  title: "A racing boat of Minicoy"
+  alt: "A long narrow racing boat, black with red and yellow stripes, seen from the bow in a shed on the beach, with some forty painted oars laid ready"
+  caption: "Every village on the island has its own."
+  place: "Minicoy, Lakshadweep"
+  creator: "Rudolph A. Furtado"
+  photographed: "11 March 2023"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jahadhoni_race_boat_of_Palleyserey_village_of_Minicoy.jpg"
+  file: "Jahadhoni race boat of Palleyserey village of Minicoy.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: inquisition-procession
+  folder: illustrations
+  period: mughal-age
+  title: "The procession of the condemned, Goa"
+  alt: "An engraving of a long procession of friars, guards and barefoot people in tall caps, which winds in loops across a square and into the door of a church behind a banner, with a title in English and French"
+  caption: "Pictures like this one go back to the book of the French prisoner Charles Dellon. The people walking with candles are the accused."
+  made: "1783"
+  collection: "Wellcome Collection, London"
+  accession: "V0041645"
+  creator: "Not recorded"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:The_procession_of_the_Inquisition_in_Goa_entering_th_Wellcome_V0041645.jpg"
+  file: "The procession of the Inquisition in Goa entering th Wellcome V0041645.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: tambdi-surla
+  folder: temples
+  period: regional-kingdoms
+  title: "The temple of Tambdi Surla"
+  alt: "A small temple of black stone with a pillared porch and a stepped tower, on a lawn in front of forested hills, with a few visitors"
+  caption: "The most complete temple left from the time before the Portuguese. It stands far from the coast, in the forest."
+  made: "12th or 13th century"
+  place: "Tambdi Surla, Goa"
+  creator: "Savika Gomes"
+  photographed: "16 August 2015"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Mahadev_Temple,_Tambdi_Surla_(12th_century).jpg"
+  file: "Mahadev Temple, Tambdi Surla (12th century).jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: coorg-tombs
+  folder: monuments
+  period: company-age
+  title: "Tomb of a raja of Coorg"
+  alt: "A square white building stained by rain, with a dome and four corner turrets with gilt tips, on a platform in a wet green field"
+  caption: "The tomb of Linga Rajendra, who died in 1820. The kings were Lingayats and were buried, under domes like those of the sultans of Mysore."
+  place: "Madikeri, Karnataka"
+  creator: "Pranav Ashok"
+  photographed: "15 June 2010"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tomb_of_Lingarajendra,_Gaddige.jpg"
+  file: "Tomb of Lingarajendra, Gaddige.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: madikeri-1801
+  folder: historical-maps
+  period: company-age
+  title: "Madikeri in 1801"
+  alt: "A hand-drawn map with an oval title at the left, green and blue valleys between shaded hills, and in the middle a small fort with a town beside it"
+  caption: "The fort and the town beside it, on their table land, from a sketch of 1801. Muddukayray was one of many ways to write the name."
+  made: "1801"
+  place: "Madikeri, Karnataka"
+  creator: "Survey of India"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:1801_-_20_-_61_Fort_and_Petta_of_Muddukayray.jpg"
+  file: "1801 - 20 - 61 Fort and Petta of Muddukayray.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: abbakka-statue
+  folder: sculptures
+  period: epilogue
+  title: "Abbakka at a crossroads in Ullal"
+  alt: "A bronze statue of a woman on horseback with a raised sword, on a high round red pedestal in front of a big tree at a crossroads"
+  caption: "How the queen is imagined today. There is no picture of her from her own time."
+  place: "Ullal, Karnataka"
+  creator: "Kiran Vati K"
+  photographed: "25 May 2024"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Abbakka_circle,_Ullal,_Mangalore.jpg"
+  file: "Abbakka circle, Ullal, Mangalore.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: della-valle
+  folder: illustrations
+  period: mughal-age
+  title: "Pietro della Valle"
+  alt: "An engraved portrait in an oval frame of a man with short hair, a thin moustache, a wide white collar and a dark coat, with the name Pietro Della Valle on the stone below"
+  caption: "The Roman traveller who met the queen of Ullal in December 1623. A print made after his time."
+  made: "Between 1669 and 1740"
+  collection: "Rijksmuseum, Amsterdam"
+  accession: "RP-P-1909-4464"
+  creator: "Not recorded"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Portret_van_Pietro_della_Valla,_RP-P-1909-4464.jpg"
+  file: "Portret van Pietro della Valla, RP-P-1909-4464.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: udupi-anantheshwara
+  folder: temples
+  period: regional-kingdoms
+  title: "The Ananteshvara temple, Udupi"
+  alt: "The rounded back of a temple with two very wide sloping roofs of stone slabs above a low white wall, and a few people walking past on the paving"
+  caption: "The temple in which Madhva is said to have taught. Its back is rounded like that of an elephant."
+  place: "Udupi, Karnataka"
+  creator: "Sansshetty17"
+  photographed: "17 March 2018"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Shri_Anantheshwara_temple,udupi.jpg"
+  file: "Shri Anantheshwara temple,udupi.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: udupi-chariot
+  folder: regional-history
+  period: epilogue
+  title: "A temple car at Udupi"
+  alt: "A temple car as high as the houses around it, with a round body wrapped in rows of yellow and red flags, a striped knob on top and a carved wooden base"
+  caption: "One of the cars that are pulled around the Krishna temple."
+  place: "Udupi, Karnataka"
+  creator: "Rayabhari"
+  photographed: "2011"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Decorated_chariot,_Udupi,_India.jpg"
+  file: "Decorated chariot, Udupi, India.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: moodabidri
+  folder: temples
+  period: sultanates-vijayanagara
+  title: "The Thousand Pillar temple, Moodabidri"
+  alt: "A long stone temple with an open hall of thick pillars under wide sloping roofs in several steps, and beside it a tall single pillar with a small shrine on top"
+  caption: "Begun in 1430. The roofs are made for the monsoon."
+  place: "Moodabidri, Karnataka"
+  creator: "Vaikoovery"
+  photographed: "30 April 2011"
+  licence: CC BY 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:1000-Pillar-Temple-_Moodbidri-Right-Side-View.JPG"
+  file: "1000-Pillar-Temple- Moodbidri-Right-Side-View.JPG"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: karkala
+  folder: sculptures
+  period: sultanates-vijayanagara
+  title: "At the feet of Bahubali, Karkala"
+  alt: "A man in white kneels with folded hands beside the huge stone feet of a statue, on whose toes red flowers have been laid; creepers and snakes are carved in the rock beside the legs"
+  caption: "The statue is about 12.6 metres high. It was consecrated on 13 February 1432."
+  place: "Karkala, Karnataka"
+  creator: "Aravindan R"
+  photographed: "13 December 2009"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gomateshwara_statue_at_Karkala.jpg"
+  file: "Gomateshwara statue at Karkala.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: bhuta-mask
+  folder: artefacts
+  period: company-age
+  title: "Mask of a boar spirit"
+  alt: "A dark green bronze mask of a boar with a long tongue hanging out, surrounded by a halo of snake heads"
+  caption: "A bronze mask for the bhuta Panjurli, the boar."
+  made: "18th or 19th century"
+  place: "Karnataka"
+  material: "Bronze"
+  dimensions: "43.2 x 45.7 x 33 cm"
+  collection: "Dallas Museum of Art"
+  accession: "2000.321"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Boar-bhuta_mask_DMA.jpg"
+  file: "Boar-bhuta mask DMA.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: bhuta-dancer
+  folder: regional-history
+  period: epilogue
+  title: "Pilichamundi, the tiger spirit"
+  alt: "A man with a bright yellow painted face, fine black lines around his eyes, a silver crown with a halo and a silver breastplate over red and green tinsel"
+  caption: "A medium in full dress."
+  place: "Coastal Karnataka"
+  creator: "Vishwanatha Badikana"
+  photographed: "27 November 2015"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pilichamundi_Bhuta.jpg"
+  file: "Pilichamundi Bhuta.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: minicoy-wreck
+  folder: illustrations
+  period: raj-freedom
+  title: "A mail steamer on the reef of Minicoy, 1862"
+  alt: "A printed drawing of a big steamship lying on its side in the waves off a low shore, its masts leaning, under a stormy sky"
+  caption: "The Colombo on the northern reef. A lighthouse was built in 1885."
+  made: "January 1863"
+  place: "Minicoy, Lakshadweep"
+  creator: "The Illustrated London News"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:The_Mail-Steamer_Colombo_wrecked_on_the_North_End_of_Minicoy_Island,_One_of_the_Laccadives,_in_the_Indian_Ocean_ILN-1863-0110-0001.jpg"
+  file: "The Mail-Steamer Colombo wrecked on the North End of Minicoy Island, One of the Laccadives, in the Indian Ocean ILN-1863-0110-0001.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: orta-coloquios
+  folder: documents
+  period: mughal-age
+  title: "Title page of the Colloquies, Goa 1563"
+  alt: "A title page in Portuguese, the first line in heavy black letters, with the round stamp of the Lisbon archive and a few lines of old handwriting at the foot"
+  caption: "The title page says that the book has been seen by Aleixo Dias Falcão, “inquisitor in these parts”. After the author’s death the Inquisition burned his sister. Printed on 10 April 1563."
+  made: "1563"
+  place: "Goa"
+  collection: "Arquivo Nacional da Torre do Tombo, Lisbon"
+  creator: "Printed by João de Endem"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Garcia_de_Orta_Coloquios_1563_tp_Torre_do_Tombo.jpg"
+  file: "Garcia de Orta Coloquios 1563 tp Torre do Tombo.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: orta-aromatum
+  folder: documents
+  period: mughal-age
+  title: "The Latin version of Orta’s book, 1574"
+  alt: "A yellowed Latin title page with large spaced capitals and a printer’s mark, a hand with a pair of compasses in an oval frame"
+  caption: "The short version by Clusius, printed in Antwerp, in which most of Europe read him."
+  made: "1574"
+  place: "Antwerp"
+  creator: "Carolus Clusius, after Garcia de Orta"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Aromatum_et_simplicium_Orta.jpg"
+  file: "Aromatum et simplicium Orta.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: rachol
+  folder: monuments
+  period: mughal-age
+  title: "The seminary of Rachol"
+  alt: "A long white building with a church front between two low towers, at the end of a drive beside a garden with flowering trees"
+  caption: "The college of the Jesuits in Salcete. The Krista Purana was printed at Rachol."
+  place: "Rachol, Goa"
+  creator: "Arnaut Pinho"
+  photographed: "8 February 2005"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:The_Patriarchal_Seminary_of_Rachol.jpg"
+  file: "The Patriarchal Seminary of Rachol.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: inquisition-banner
+  folder: illustrations
+  period: mughal-age
+  title: "The banner of the Goa Inquisition"
+  alt: "An engraving of a hanging banner with a friar who holds a branch in one hand and a sword in the other, under a scroll with the words Misericordia et Justitia; at his feet lies a dog with a torch in its mouth"
+  caption: "The banner carried in front of the condemned, engraved in Amsterdam by Bernard Picart. The words mean mercy and justice."
+  made: "1722"
+  collection: "Wellcome Collection, London"
+  creator: "Bernard Picart (1673–1733)"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Banner_of_the_Inquisition_in_Goa.jpg"
+  file: "Banner of the Inquisition in Goa.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: goa-1961-memorial
+  folder: monuments
+  period: epilogue
+  title: "A memorial of 1961"
+  alt: "Sailors in white uniforms stand with bowed heads around a tall blue and white obelisk with an anchor on it, in a garden"
+  caption: "At the naval station INS Gomantak in Goa, for seven Indian sailors who were killed in December 1961."
+  place: "Vasco da Gama, Goa"
+  creator: "Indian Navy"
+  photographed: "6 October 2015"
+  licence: GODL-India
+  licenceUrl: "https://www.data.gov.in/government-open-data-license-india"
+  source: "https://commons.wikimedia.org/wiki/File:The_War_Memorial_at_Indian_Naval_Ship_Gomantak.JPG"
+  file: "The War Memorial at Indian Naval Ship Gomantak.JPG"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: goa-medal
+  folder: artefacts
+  period: epilogue
+  title: "Medal for Operation Vijay"
+  alt: "Both sides of a round silver medal: on one the lions of Ashoka and the words Operation Vijay in Hindi and English, on the other a tower and the words Jai Stambh"
+  caption: "Given to the Indian soldiers, sailors and airmen of 1961."
+  creator: "Ministry of Defence, Government of India"
+  licence: GODL-India
+  licenceUrl: "https://www.data.gov.in/government-open-data-license-india"
+  source: "https://commons.wikimedia.org/wiki/File:Operation_Vijay_Medal.png"
+  file: "Operation Vijay Medal.png"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: coorg-harvest
+  folder: illustrations
+  period: company-age
+  title: "A harvest festival in Coorg, 1852"
+  alt: "A newspaper engraving of a wide field with trees, on which a ring of men in long coats dances with sticks while people sit and stand around"
+  caption: "From the Illustrated London News, in the year in which the last raja came to London."
+  made: "18 September 1852"
+  creator: "The Illustrated London News"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Coorg_harvest_festival,_Madras,_Illustrated_London_News,_1852.jpg"
+  file: "Coorg harvest festival, Madras, Illustrated London News, 1852.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: gouramma
+  folder: paintings
+  period: company-age
+  title: "Princess Gouramma, 1852"
+  alt: "A full-length painting of a serious girl in a white silk sari with gold borders, a red blouse, much jewellery and a white plume in her hair, who holds a small book"
+  caption: "Queen Victoria ordered the picture in the year of the baptism. The book in the girl’s hand is a Bible."
+  made: "1852"
+  place: "Osborne House, Isle of Wight"
+  material: "Oil on canvas"
+  dimensions: "153.2 x 91.8 cm"
+  collection: "Royal Collection"
+  accession: "RCIN 403841"
+  creator: "Franz Xaver Winterhalter (1805–1873)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_(1805-73)_-_Princess_Gouramma_(1841-1864)_-_RCIN_403841_-_Royal_Collection.jpg"
+  file: "Franz Xaver Winterhalter (1805-73) - Princess Gouramma (1841-1864) - RCIN 403841 - Royal Collection.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: madhva-image
+  folder: sculptures
+  period: sultanates-vijayanagara
+  title: "Madhva, at his birthplace"
+  alt: "A black stone image of a seated man in a silver frame shaped like an arch, with oil lamps beside it"
+  caption: "The image at Pajaka near Udupi, which is said to have been set up by the teacher Vadiraja in the sixteenth century."
+  place: "Pajaka, Udupi, Karnataka"
+  creator: "AR767"
+  photographed: "1 December 2023"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Shri_Madhvacharya_Vigraha,_Pajaka,_Udupi.jpg"
+  file: "Shri Madhvacharya Vigraha, Pajaka, Udupi.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: bhuta-1909
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A bhuta dancer, 1909"
+  alt: "An old photograph of a dancer who stands in a yard in a skirt of leaves under a painted pointed frame more than twice his own height"
+  caption: "From Castes and Tribes of Southern India by Edgar Thurston, the superintendent of the Madras museum."
+  made: "1909 or earlier"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Castes_and_tribes_of_southern_India._Assisted_by_K._Rangachari_(1909)_(14587481627).jpg"
+  file: "Castes and tribes of southern India. Assisted by K. Rangachari (1909) (14587481627).jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
 

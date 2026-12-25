@@ -50,13 +50,11 @@ The magnitudes of the older ones are estimates [@bilham-2004; @haines-2024; @eb1
 
 ## A wave through the earth
 
-![[oldham-1897|wide]]
-
 In 1897 boulders in Assam were thrown up without touching the edges of the hollows in which they had lain. The northern edge of the Shillong plateau jumped up by some ten metres [@bilham-1897]. Richard Dixon Oldham of the Geological Survey spent two years writing down everything: cracks, bent rails, twisted monuments. In the records of instruments in Europe he saw that three kinds of waves had arrived one after another. That is still how earthquakes are read. In 1906 he went a step further. Waves which pass through the middle of the earth come out late. So there must be something different in there, a core [@ashworth-oldham].
 
 ## What it means
 
-![[quetta-1935|left]]
+![[kangra-1905|right]]
 
 An earthquake is also a test of those who govern. In 1905 the garrison towns in the valley of Kangra collapsed on their inhabitants. In Quetta, in 1935, the city was put under martial law and sealed off. Volunteers were turned back at railway stations, and more than thirty thousand survivors were sent away in two weeks [@haines-2024].
 

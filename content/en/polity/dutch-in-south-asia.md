@@ -5,7 +5,7 @@ start: 1605
 end: 1825
 dates: 1605 to 1825
 period: [mughal-age, company-age]
-regions: [sri-lanka, andhra, kerala, bengal]
+regions: [sri-lanka, andhra, kerala, bengal, maldives]
 summary: "The Dutch East India Company bought Indian cloth to pay for Indonesian spices, and ruled the cinnamon coast of Sri Lanka for a century and a half."
 hero: galle-fort
 images: [ceylon-dutch, mallet-ceylon]

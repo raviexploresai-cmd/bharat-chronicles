@@ -5,7 +5,7 @@ start: 1751
 end: 1799
 dates: 1751 to 1799; ruled from 1782
 period: [company-age]
-regions: [karnataka, kerala, tamil-region]
+regions: [karnataka, kerala, tamil-region, coorg, tulunadu]
 summary: "The Tiger of Mysore. An innovator and a harsh conqueror, he died sword in hand and has been fought over ever since."
 hero: tipu
 images: [daria-daulat]

@@ -6228,6 +6228,40 @@
   url: "https://www.nam.ac.uk/explore/first-burma-war"
   checked: "Read online, 25 December 2026"
 
+- id: "dadm-nepal"
+  kind: "data"
+  by: "University of Central Arkansas, Department of Political Science"
+  title: "Nepal (1923–present)"
+  in: "Dynamic Analysis of Dispute Management Project"
+  url: "https://uca.edu/politicalscience/dadm-project/asiapacific-region/nepal-1923-present"
+  checked: "Read online, 25 December 2026"
+- id: "dadm-nagas"
+  kind: "data"
+  by: "University of Central Arkansas, Department of Political Science"
+  title: "India/Nagas (1947–present)"
+  in: "Dynamic Analysis of Dispute Management Project"
+  url: "https://uca.edu/politicalscience/dadm-project/asiapacific-region/indianagas-1947-present"
+  checked: "Read online, 25 December 2026"
+
+- id: "lhi-goa-2022"
+  kind: "web"
+  by: "Live History India"
+  title: "Goa: Liberation from the Portuguese"
+  in: "16 July 2022"
+  year: 2022
+  url: "https://livehistoryindia.com/story/eras/goa-liberation-portuguese"
+  checked: "Read online, 25 December 2026"
+
+- id: "potter-madhva"
+  kind: "reference"
+  by: "Karl H. Potter"
+  title: "Madhva"
+  in: "Encyclopedia of Religion"
+  pub: "Macmillan"
+  year: 1987
+  url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/madhva"
+  checked: "Read online, 25 December 2026"
+
 # World Heritage listings
 - id: unesco-242
   kind: web

@@ -5,7 +5,7 @@ start: -450
 dates: from the fifth century BCE
 circa: true
 period: [magadha-maurya, kushan-satavahana, gupta-age, regional-kingdoms, raj-freedom]
-regions: [bihar, gangetic-plains, gandhara, sri-lanka, nepal, bhutan, himalaya]
+regions: [bihar, gangetic-plains, gandhara, sri-lanka, nepal, bhutan, himalaya, maldives, northwest-frontier]
 summary: "It began with one wandering teacher in the Ganga plain, became the first religion to cross the borders of its homeland, died out in most of India, and came back."
 hero: sarnath-buddha
 images: [sanchi-gateway, bamiyan-niche, gal-vihara, prajnaparamita]

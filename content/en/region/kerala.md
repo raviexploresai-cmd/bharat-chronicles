@@ -25,7 +25,7 @@ About 1400 [[madhava|Madhava]] of Sangamagrama found series for the circle and t
 
 ## The Zamorin's port
 
-Calicut under the Zamorins welcomed all merchants. [[vasco-da-gama|Vasco da Gama]] landed near it in 1498 and was politely told that his gifts were too poor for a king. A century of violence followed as the Portuguese tried to control the pepper trade. In 1741 [[marthanda-varma|Marthanda Varma]] of [[travancore]] defeated the Dutch at Kolachel.
+Calicut under the Zamorins welcomed all merchants. [[vasco-da-gama|Vasco da Gama]] landed near it in 1498 and was politely told that his gifts were too poor for a king. A century of violence followed as the Portuguese tried to control the pepper trade. In 1741 [[marthanda-varma|Marthanda Varma]] of [[travancore]] defeated the Dutch at Kolachel. At Cannanore the [[arakkal|Arakkal family]], Muslims with a queen or a king according to age, ruled a town and the Laccadive islands.
 
 ## Caste and reform
 

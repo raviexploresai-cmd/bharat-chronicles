@@ -6,7 +6,7 @@ start: -250
 dates: "in written sources from the third century BCE"
 circa: true
 period: [magadha-maurya, gupta-age, mughal-age, company-age, raj-freedom, epilogue]
-regions: [bihar, odisha, madhya-pradesh, rajasthan, gujarat, telangana, northeast-india]
+regions: [bihar, odisha, madhya-pradesh, rajasthan, gujarat, telangana, northeast-india, andaman-nicobar]
 summary: "More than a hundred million people in India belong to peoples of the hills and forests who are listed as Scheduled Tribes. Many call themselves Adivasi, first inhabitants. The word is from the 1930s."
 hero: bhil-deer-hunt
 images: [santal]
@@ -49,7 +49,7 @@ Some had kingdoms of their own. The Gond state of Garha had elephants, reservoir
 
 Under the British the forest became property. The acts of 1865 and 1878 turned woods from which people had lived into land of the government, with guards and fines [@guha-1990; @milward-1949]. Traders, moneylenders and landlords moved in under the protection of the government, and large tracts changed hands [@dasgupta-2018]. From 1871 whole communities could be registered as criminal [@ciocca-2015].
 
-People left to find work. The first [[indentured-labour|labourers under contract]] who landed in Mauritius, in 1834, came from the hills of Chotanagpur. Many more went to the tea gardens of Assam [@tinker-1974].
+People left to find work. The first [[indentured-labour|labourers under contract]] who landed in Mauritius, in 1834, came from the hills of Chotanagpur. Many more went to the [[tea|tea gardens]] of Assam [@tinker-1974].
 
 And people fought. These are the risings that have a page here. There were many others.
 

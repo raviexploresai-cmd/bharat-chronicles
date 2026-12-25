@@ -25,11 +25,11 @@ It is a wide river valley with hills on three sides. In the valley people grew w
 
 ## Kamarupa
 
+![[unakoti|right]]
+
 [[kamarupa]] was known to Samudragupta as a frontier kingdom. In the seventh century its king Bhaskaravarman was an ally of [[harsha|Harsha]] and hosted the Chinese pilgrim [[xuanzang|Xuanzang]]. The shrine of the goddess at [[kamakhya]], near Guwahati, became a great centre of tantric worship. In the forest of Unakoti in [[tripura|Tripura]] somebody carved giant heads of Shiva into a hillside in the eighth or ninth century [@unesco-unakoti].
 
 ## Seven kingdoms
-
-![[unakoti|right]]
 
 After Kamarupa broke up in the twelfth century the region was never under one ruler again until the British came. Most of the new kings were chiefs from the hills or from beyond them. Again and again the same thing happened. A chief took the plain, struck coins, invited Brahmins, and was given a god for an ancestor.
 
@@ -57,4 +57,4 @@ The great [[earthquakes|earthquake]] of 1897 threw down every stone building fro
 
 In 1947 [[partition-1947|Partition]] cut the region off from its nearest port. What ties it to the rest of India is a corridor some twenty kilometres wide. Sylhet went to Pakistan by a vote, refugees came the other way, and in Tripura the hill peoples soon found themselves a minority. Tripura and Manipur joined India in October 1949.
 
-Some Nagas had declared themselves independent the day before India did, and fought for it for decades. [[gaidinliu|Gaidinliu]], who had risen against the British at sixteen, went underground again in 1960, against them. Assam, which had once included nearly all of this, was divided into the states of today between 1963 and 1987.
+The Naga National Council declared the Nagas independent on 14 August 1947, a day before India was, and the fighting over it went on for decades [@dadm-nagas]. [[gaidinliu|Gaidinliu]], who had risen against the British at sixteen, went underground again in 1960, against them. Assam, which had once included nearly all of this, was divided into the states of today between 1963 and 1987.

@@ -4,7 +4,7 @@ type: religious-tradition
 start: 630
 dates: from the seventh century
 period: [regional-kingdoms, sultanates-vijayanagara, mughal-age, company-age, raj-freedom, epilogue]
-regions: [kerala, sindh, punjab, bengal, gangetic-plains, kashmir, deccan]
+regions: [kerala, sindh, punjab, bengal, gangetic-plains, kashmir, deccan, maldives]
 summary: "About one Muslim in three lives in South Asia. Their ancestors came to the faith by sea trade, by the plough, through saints and at courts, over a thousand years."
 hero: badshahi
 images: [quran-bihari, moinuddin-chishti, sarkhej, adina]

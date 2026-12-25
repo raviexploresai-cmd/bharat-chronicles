@@ -9,7 +9,7 @@ period: [sultanates-vijayanagara, mughal-age, company-age, raj-freedom]
 regions: [northeast-india, bengal]
 summary: "The Manikya kings put lions and the names of their queens on silver coins, ruled the hills, collected rent in the plains, and took photographs."
 hero: tripura-manmohini
-images: [ujjayanta-palace, unakoti]
+images: [unakoti, ujjayanta-palace]
 facts:
   Dynasty: "Manikya"
   First dated coin: "1464, Ratna Manikya"
@@ -35,8 +35,6 @@ The dynasty itself claimed to be far older. Its chronicle, the *Rajmala*, was ke
 The coins tell their own story. Dhanya Manikya struck some to mark victories. Vijay Manikya struck others after bathing in holy rivers. And many carry two names, the king's and the queen's [@chowdhury-tripura].
 
 ## Older stones
-
-![[unakoti|left]]
 
 In the forest at Unakoti faces look out of the hillside. The largest image, Shiva with a tall headdress, is about nine metres high. The carvings date from the eighth or ninth century, to judge by their style. That is long before the first Manikya. The name means one less than ten million: Shiva is said to have turned to stone all the gods who slept too long [@unesco-unakoti].
 

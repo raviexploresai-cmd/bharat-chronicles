@@ -25,8 +25,6 @@ On 17 May 1852 a man from India was presented at the court of Queen Victoria. He
 
 He was the last [[coorg-rajas|raja of Coorg]]. The Company had taken his country and, as he said, his money. He had come to London to get it back. A daughter with a queen for a godmother could be a help in that.
 
-![[gouramma|right]]
-
 She was baptised at Buckingham Palace on 30 June, with the name Victoria. The court painter Winterhalter painted her in that same year. She wears Indian silk and jewels, and a Bible has been put into her hand [@rct-gouramma].
 
 ## The plan

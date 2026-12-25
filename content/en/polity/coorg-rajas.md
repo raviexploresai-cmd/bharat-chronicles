@@ -48,8 +48,8 @@ Vira Rajendra needed help against Tipu, and the Company needed a road from the c
 
 ## The last one
 
-He had no son. When he died in 1809 he left the kingdom to a daughter, and his brother took it from her. The brother's son, Chikka Vira Rajendra, became raja in 1820 and had relatives killed whom he feared. His sister fled to the British. In April 1834 four columns marched in. One of them was beaten back, but the raja gave up, and on 11 April he was deposed [@eb1911-coorg].
+He had no son. When he died in 1809 he left the kingdom to his daughter Devammaji, and in 1811 his brother took it from her. The brother's son, Chikka Vira Rajendra, became raja in 1820. He had relatives killed whom he feared, and Devammaji was one of them. In 1834 a British force marched in, and on 11 April the raja was deposed [@eb1911-coorg].
 
-In 1837 men from Coorg and the coast below it rose. The new government wanted the tax in money, where the raja had taken rice. They carried the flag of the Haleri house as far as Mangalore. Their leaders were hanged at Madikeri [@aivarnad-2020].
+In 1837 farmers of Coorg and the coast below it rose, most of them Gaudas. The new government wanted the tax in money, where the raja had taken it in kind [@eb1911-coorg]. They carried the flag of the Haleri house as far as Mangalore. Their leaders were hanged at Madikeri [@aivarnad-2020].
 
 The old raja lived in Benares on a pension. In 1852 he went to London to sue the Company for his money, and took his daughter with him ([[gouramma]]).

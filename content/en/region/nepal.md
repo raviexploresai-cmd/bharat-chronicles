@@ -46,10 +46,10 @@ Land was the pay of the army. Hill peoples such as the Limbus lost much of what 
 
 In one night in 1846 [[jang-bahadur-rana|Jang Bahadur]] became the strongest man in Kathmandu. He made the office of prime minister hereditary. For a century his family governed in the king's name, built palaces with chandeliers from Europe, and kept the country closed. A law of 1854 fixed the rank of every community by caste.
 
-Slavery was abolished in the 1920s. More than a hundred thousand men from Nepal went to the First World War in the British service. Some came back with ideas. Others lived in Benares, Calcutta and Darjeeling, where they could print what they liked.
+Slavery was abolished in the 1920s. More than a hundred thousand men from Nepal went to the First World War in the British service. Some came back with ideas. Others lived in Benares, Calcutta and Darjeeling, where they could print what they liked [@whelpton-2005].
 
 ## Kingdom and republic
 
 In 1951 the king, the exiles' party and independent India together brought the Ranas down. There was one elected government, until King Mahendra dismissed it in 1960 and banned the parties. A mass movement won elections back in 1990.
 
-A rising of Maoists that began in the western hills in 1996 cost some seventeen thousand lives. Many of those who joined came from the hill peoples, the Dalits and the poor farmers whom the histories of kings had left out. The peace of 2006 ended the war, and in 2008 an elected assembly ended the monarchy after 240 years [@whelpton-2005].
+A rising of Maoists that began in the western hills in 1996 cost more than seventeen thousand lives [@dadm-nepal]. Many of those who joined came from the hill peoples, the Dalits and the poor farmers whom the histories of kings had left out. The peace of 2006 ended the war, and in 2008 an elected assembly ended the monarchy after 240 years [@whelpton-2005].

@@ -31,7 +31,7 @@ The first were cut from a sheet of silver, clipped to weight and stamped with sm
 
 **Greek kings** in the north-west brought faces and names. Of some forty of them all but seven or eight are known from nothing but their coins. Since the same words stood on one side in Greek and on the other in an Indian script, coins [[decipherment-brahmi|gave Prinsep the key]] to Kharosthi. **Kushan** gold shows Greek, Iranian and Indian gods in turn.
 
-**Gupta** emperors are archers, lion slayers and musicians, and one coin has a king giving a ring to his bride. **Satavahanas** used lead. In between and afterwards there were centuries in which cowrie shells from the Maldives did for most purchases in Bengal.
+**Gupta** emperors are archers, lion slayers and musicians, and one coin has a king giving a ring to his bride. **Satavahanas** used lead. In between and afterwards there were centuries in which [[cowries|cowrie shells]] from the Maldives did for most purchases in Bengal.
 
 Islam disliked pictures. [[iltutmish|Iltutmish]]'s *tanka* of silver has a creed and a name. [[muhammad-bin-tughluq]], short of silver, ordered in 1329 that brass should pass at the same value. Every house became a mint, says the chronicler. He took it all back at full price, and the heaps of brass lay in front of the treasury for years.
 

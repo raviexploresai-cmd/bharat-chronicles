@@ -27,7 +27,7 @@ In November 1834 thirty-six people from the [[adivasi-peoples|hills of Chotanagp
 
 The passage to the Caribbean took three months, and crossing the black water cost one's caste. Those on board became *jahaji bhai* and *jahaji bahin*, brothers and sisters of the ship, for life. Four women had to be sent for every ten men, and never enough were. On the estates one worked by task. An absent day was fined, and leaving without a pass was a crime. In Fiji people called the barracks *narak*, hell.
 
-Another, larger stream went to the tea estates of Ceylon and Assam and to Burma and Malaya under foremen, with debts in place of contracts.
+Another, larger stream went to the [[tea|tea estates]] of Ceylon and Assam and to Burma and Malaya under foremen, with debts in place of contracts.
 
 [[gandhi|Gandhi]] first became a politician over this in Natal in 1894. A Tamil gardener named Balasundaram came to his office bleeding, with his turban in his hand. In India protests by women's associations over the abuse of women in Fiji finally brought the system down.
 

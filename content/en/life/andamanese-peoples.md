@@ -2,7 +2,7 @@
 title: The Peoples of the Andamans
 type: society
 alt: [Andamanese, Great Andamanese, Onge, Jarawa, Sentinelese, Boa Sr]
-period: [stone-age, company-age, raj-freedom, epilogue]
+period: [company-age, raj-freedom, epilogue]
 regions: [andaman-nicobar]
 summary: "They lived on their islands for longer than anyone can say. Within fifty years of the arrival of a British prison most of them were dead."
 hero: riala
