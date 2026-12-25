@@ -42,6 +42,7 @@ Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-
 ## 5. Collections
 
 - [ ] More objects from museums in South Asia. Most object records come from the Metropolitan Museum (125) and the Smithsonian (13), because those museums release data and pictures freely. This shapes what the site shows and should be balanced.
+- [ ] Ten pictures of 26 December are stored smaller than their originals, because Wikimedia Commons limits how many originals one computer may fetch: `tea-pickers`, `bhanubhakta-letter`, `kangra-1905`, `alchi-tara`, `hinglaj-pilgrims`, `male-harbour`, `fuvahmulah-stupa`, `cowrie-hoard`, `minicoy-boat`, `coorg-harvest`. They are 330 to 500 pixels wide, the originals 480 to 935.
 - [ ] Historic audio and film, if any can be found under an open licence
 - [ ] 3D scans of objects. The first edition has none. Its only 3D work is the relief model of the land.
 
