@@ -9237,3 +9237,581 @@
   retrieved: 2026-12-25
   verification: needs-check
 
+- id: manipur-kangla
+  folder: forts
+  period: mughal-age
+  title: "In the Kangla, Imphal"
+  alt: "Thick round pillars of red brick, some of them broken off, in a courtyard between brick buildings under a blue sky"
+  caption: "What is left of the palace of the kings of Manipur, inside the old fort. British and later Indian troops were quartered here from 1891 to 2004."
+  place: "Imphal, Manipur"
+  creator: "Meghroddur"
+  photographed: "7 November 2014"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Kangla_Fort,_imphal.JPG"
+  file: "Kangla Fort, imphal.JPG"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: manipur-residency-1891
+  folder: illustrations
+  period: raj-freedom
+  title: "The attack on the British residency, Manipur, 1891"
+  alt: "A dark engraving of men with long guns creeping through high grass at night towards a thatched house under trees"
+  caption: "A picture for English readers by William Barnes Wollen, who painted battles that he had not seen."
+  made: "About 1909"
+  creator: "William Barnes Wollen (1857–1936)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:William_Barnes_Wollen_-_Attack_on_the_British_residency_at_Manipur,_1891.jpg"
+  file: "William Barnes Wollen - Attack on the British residency at Manipur, 1891.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: rasa-lila
+  folder: regional-history
+  period: mughal-age
+  title: "The Rasa dance of Manipur"
+  alt: "Three dancers with white veils and stiff, round, embroidered skirts, and among them one in yellow with a peacock feather in the crown, on a dark stage"
+  caption: "Krishna, with the peacock feather, among the cowherd women. The skirts are as stiff as drums."
+  creator: "Matsukin"
+  photographed: "6 May 2007"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Rasa_Lila_in_Manipuri_dance_style.jpg"
+  file: "Rasa Lila in Manipuri dance style.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: cooch-behar-palace
+  folder: monuments
+  period: raj-freedom
+  title: "The palace of Cooch Behar"
+  alt: "A long two-storeyed palace of red and white brick with arcades and a high dome in the middle, at the end of a straight path between lawns"
+  caption: "Built in 1887 under Maharaja Nripendra Narayan."
+  place: "Cooch Behar, West Bengal"
+  creator: "Amartyabag"
+  photographed: "26 September 2009"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Cooch_Behar_Palace_in_Cooch_Behar.JPG"
+  file: "Cooch Behar Palace in Cooch Behar.JPG"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: suniti-devi
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Maharani Suniti Devi, 1887"
+  alt: "A black and white photograph of a young woman standing beside a chair in a light sari with embroidered shoulders, a dark choker and bracelets, looking to one side"
+  caption: "From her autobiography, which came out in London in 1921. In 1887 she had been at the Golden Jubilee of Queen Victoria."
+  made: "1887"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Maharani_Sunity_Devee,_1887.jpg"
+  file: "Maharani Sunity Devee, 1887.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: ujjayanta-palace
+  folder: monuments
+  period: raj-freedom
+  title: "The Ujjayanta palace, Agartala"
+  alt: "A white palace with a dome and corner towers behind palm trees, reflected in a wide pool"
+  caption: "The palace that Radha Kishore Manikya built after the earthquake of 1897. It is now the state museum."
+  place: "Agartala, Tripura"
+  creator: "Swarupskd.wiki"
+  photographed: "15 December 2012"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ujjayanta_Palace_as_seen_from_the_Rajbari_Lakes.jpg"
+  file: "Ujjayanta Palace as seen from the Rajbari Lakes.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: dimapur-ruins
+  folder: archaeology
+  period: sultanates-vijayanagara
+  title: "Pillars of the Kachari capital, Dimapur"
+  alt: "A row of short, thick stone pillars with round ribbed caps like mushrooms beside a path through high grass, in evening light"
+  caption: "Carved monoliths of the Kachari kings. What they were for is not known."
+  place: "Dimapur, Nagaland"
+  creator: "Mithun Katula"
+  photographed: "17 August 2018"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Kachari_Ruins_(a_piece_of_history_waiting_to_be_explored).jpg"
+  file: "Kachari Ruins (a piece of history waiting to be explored).jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: dimapur-pillar
+  folder: archaeology
+  period: sultanates-vijayanagara
+  title: "Mushroom pillars among the grass, Dimapur"
+  alt: "Several carved stone pillars with round caps stand here and there in a green field with trees behind"
+  caption: "The town was given up to the Ahoms in 1536."
+  place: "Dimapur, Nagaland"
+  creator: "Shyamal"
+  photographed: "13 December 2023"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Dimapur_Ruins_8.jpg"
+  file: "Dimapur Ruins 8.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: khasi-root-bridge
+  folder: illustrations
+  period: company-age
+  title: "A living bridge in the Khasi Hills, 1854"
+  alt: "A printed drawing of two big fig trees on the banks of a rocky stream, whose roots have been drawn across the water to make a bridge on which a person is walking"
+  caption: "From the Himalayan Journals of the botanist Joseph Hooker, who was in these hills in 1850."
+  made: "1854"
+  place: "Khasi Hills, Meghalaya"
+  creator: "Josiah Wood Whymper (1813–1903)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Living_bridge_formed_of_the_aërial_roots_(33071614871).jpg"
+  file: "Living bridge formed of the aërial roots (33071614871).jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: nartiang-stones
+  folder: archaeology
+  period: mughal-age
+  title: "The stones of Nartiang"
+  alt: "A path leads among old trees through a crowd of standing stones and flat stone tables, all of rough grey rock"
+  caption: "Upright stones and stone tables of the Jaintia Hills."
+  place: "Nartiang, Meghalaya"
+  creator: "Sreesarkar"
+  photographed: "27 August 2016"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Stone_Memorial_of_U-Maw_Thodur-Briew,_Nartiang,_West_Jaintia_Hills,_Meghalaya,_India.jpg"
+  file: "Stone Memorial of U-Maw Thodur-Briew, Nartiang, West Jaintia Hills, Meghalaya, India.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: vrindavani-vastra
+  folder: artefacts
+  period: mughal-age
+  title: "Silk with the avatars of Vishnu, Assam"
+  alt: "A long narrow hanging of dark red silk woven all over with rows of small yellow figures, animals and trees, and with bands of letters"
+  caption: "A figured silk of the kind that Shankaradeva had woven at Barpeta. The rows show the incarnations of Vishnu, over and over."
+  made: "About 1570"
+  place: "Assam"
+  material: "Figured silk, lampas weave"
+  dimensions: "231 x 79 cm"
+  collection: "Los Angeles County Museum of Art"
+  accession: "AC1995.94.1"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Narrative_Curtain_Depicting_Avatars_of_Vishnu_(Vrindavani_vastra)_LACMA_AC1995.94.1.jpg"
+  file: "Narrative Curtain Depicting Avatars of Vishnu (Vrindavani vastra) LACMA AC1995.94.1.jpg"
+  retrieved: 2026-12-25
+  verification: museum-record
+
+- id: majuli-masks
+  folder: artefacts
+  period: epilogue
+  title: "A mask from Majuli"
+  alt: "A large painted mask of a man with wide eyes, a black moustache, big ears and a high pointed crown of red and gold, hanging on a white wall"
+  caption: "Made at the Samaguri monastery on the river island of Majuli, for the plays that Shankaradeva began."
+  place: "Majuli, Assam"
+  creator: "Nayan J. Nath"
+  photographed: "24 November 2025"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:A_huge_mask_at_Samaguri_satra_Majuli.jpg"
+  file: "A huge mask at Samaguri satra Majuli.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: bhaona
+  folder: regional-history
+  period: epilogue
+  title: "A play by Shankaradeva on the stage"
+  alt: "Four women actors in white, red and gold Assamese silk with flowers in their hair stand close together on a dark stage, one of them with a serious face in the middle"
+  caption: "Ram Vijay, a play by Shankaradeva, performed by a company from Nagaon."
+  place: "Assam"
+  creator: "Diganta Talukdar"
+  photographed: "20 March 2024"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:RAM_BIJOY_ANKIA_NAAT7.jpg"
+  file: "RAM BIJOY ANKIA NAAT7.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: yandabo-talks
+  folder: illustrations
+  period: company-age
+  title: "British and Burmese commissioners, 1825"
+  alt: "A line drawing: men in white robes and turbans sit in a row facing two British officers, one of whom is speaking with a raised hand, while soldiers and a crowd look on"
+  caption: "Talks in the last months of the war, drawn for a history book more than fifty years later. The artist was not there."
+  made: "About 1879"
+  creator: "C. R."
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Negotiations_for_peace_meeting_of_the_British_and_Burmese_commissioners,_1825.jpg"
+  file: "Negotiations for peace meeting of the British and Burmese commissioners, 1825.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: burmese-1826
+  folder: illustrations
+  period: company-age
+  title: "The last battle of the Burmese war, 1826"
+  alt: "A line drawing of a cavalry charge: horsemen in plumed helmets ride down fleeing men with spears and round shields, with pagodas in the background"
+  caption: "The battle at Pagan on 9 February 1826, as an English book showed it about 1873."
+  made: "About 1873"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Defeat_of_the_Retrievers_of_the_kings_glory,_9th_February_1826.jpg"
+  file: "Defeat of the Retrievers of the kings glory, 9th February 1826.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: ima-market
+  folder: regional-history
+  period: epilogue
+  title: "The mothers’ market, Imphal"
+  alt: "A market hall seen from above: women sit on platforms among heaps of vegetables, fish and tins, and one walks along the aisle between them"
+  caption: "In the Ima Market only women keep stalls. It was from here that the women went out in 1904 and in 1939."
+  place: "Imphal, Manipur"
+  creator: "P. P. Yoonus"
+  photographed: "23 November 2013"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ima_Market,_imphal.jpeg"
+  file: "Ima Market, imphal.jpeg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: nupi-lan-statues
+  folder: sculptures
+  period: epilogue
+  title: "The Women’s War, a monument"
+  alt: "Life-size painted statues under a roof: two women in wrapped skirts and blouses face two soldiers in dark uniforms with bayonets, and one woman grips a rifle"
+  caption: "Statues of 1939 in a park at Khangabok."
+  place: "Khangabok, Manipur"
+  creator: "Haoreima"
+  photographed: "28 April 2023"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Life_size_statues_depicting_Nupi_Lan_(%22Women%27s_War%22_in_Meitei_language)_of_1939,_installed_in_the_Menjor_Multipurpose_Research_Centre_and_Unity_Park_(MMRC_and_Unity_Park)_in_Khangabok_town,_Thoubal_district,_Manipur.jpg"
+  file: "Life size statues depicting Nupi Lan (\"Women's War\" in Meitei language) of 1939, installed in the Menjor Multipurpose Research Centre and Unity Park (MMRC and Unity Park) in Khangabok town, Thoubal district, Manipur.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: garrison-hill
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Garrison Hill, Kohima, 1944"
+  alt: "A black and white photograph of a bare hillside in mist, with dead trees stripped of their branches and the ground torn up"
+  caption: "The hill that was held during the siege, photographed after the battle."
+  made: "1944"
+  place: "Kohima, Nagaland"
+  collection: "Imperial War Museums"
+  accession: "IND 3698"
+  creator: "No. 9 Army Film and Photographic Unit"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:IND_003698_Garrison_Hill_Kohima.jpg"
+  file: "IND 003698 Garrison Hill Kohima.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: kohima-cemetery
+  folder: monuments
+  period: epilogue
+  title: "The war cemetery, Kohima"
+  alt: "Terraces of cut grass with low rows of graves go down a hillside towards a town with a church on the far slope"
+  caption: "The cemetery lies on the terraces where the fighting was, the tennis court of the deputy commissioner among them."
+  place: "Kohima, Nagaland"
+  creator: "Ly.n0m"
+  photographed: "21 September 2024"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Kohima_War_Cemetery_(2024).jpg"
+  file: "Kohima War Cemetery (2024).jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: siva-singha
+  folder: manuscripts
+  period: mughal-age
+  title: "King Siva Singha, 1734"
+  alt: "A painting of a man in a red coat and gold cap sitting on a red throne in profile and holding a flower, with two attendants behind him, one of whom waves a white fly whisk"
+  caption: "From the Hastividyarnava, a book on elephants painted for his court by Dilbar and Dosai."
+  made: "1734"
+  place: "Assam"
+  creator: "Dilbar and Dosai"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Siva_Singha_in_throne.jpg"
+  file: "Siva Singha in throne.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: changu-narayan
+  folder: temples
+  period: mughal-age
+  title: "The temple of Changu Narayan"
+  alt: "A square temple of brick and dark carved wood with two sloping roofs, one above the other, in an empty paved courtyard under a cloudy sky"
+  caption: "The present building is from the years after a fire in 1702. The shrine is more than a thousand years older."
+  place: "Changu, Kathmandu Valley, Nepal"
+  creator: "Bstha"
+  photographed: "3 August 2019"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:ChanguNarayan_Temple.jpg"
+  file: "ChanguNarayan Temple.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: chabi
+  folder: paintings
+  period: sultanates-vijayanagara
+  title: "Empress Chabi, wife of Khubilai Khan"
+  alt: "A portrait of a woman in red with a calm round face, long strings of pearls beside her cheeks and a high red headdress sewn with flowers and pearls"
+  caption: "From the album of the Yuan empresses. One scholar has proposed Arniko as the painter, and others doubt it."
+  made: "13th or 14th century"
+  material: "Ink and colours on silk"
+  collection: "National Palace Museum, Taipei"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:YuanEmpressAlbumChabi.jpg"
+  file: "YuanEmpressAlbumChabi.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: bhanubhakta-ms
+  folder: manuscripts
+  period: company-age
+  title: "A manuscript of Bhanubhakta’s Ramayana"
+  alt: "An oblong leaf of brownish paper with nine lines of black Nagari writing between ruled margins, photographed with a colour scale below it"
+  caption: "An early copy of the poem. The verse numbers are touched with red."
+  made: "About 1850"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bhanubhakta_Ramayana_manuscript.png"
+  file: "Bhanubhakta Ramayana manuscript.png"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: jaithak
+  folder: paintings
+  period: company-age
+  title: "The ridge and fort of Jaithak"
+  alt: "A coloured print of steep green mountain ridges, with puffs of cannon smoke along one of them, small white tents on a spur and two men in red coats in the foreground"
+  caption: "The Gurkha fort lies on the highest ridge. James Baillie Fraser made the drawing, and it was printed in 1820."
+  made: "1820"
+  place: "Jaithak, Himachal Pradesh"
+  material: "Coloured aquatint"
+  creator: "James Baillie Fraser, engraved by Robert Havell and Son"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Ridge_and_Fort_of_Jytock.jpg"
+  file: "Ridge and Fort of Jytock.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: almora-1815
+  folder: paintings
+  period: company-age
+  title: "Almora in 1815"
+  alt: "A watercolour of terraced hillsides with a road, scattered houses and a low fort on a ridge under a wide sky"
+  caption: "By Hyder Young Hearsey, who had led troops into these hills and been taken prisoner."
+  made: "1815"
+  place: "Almora, Uttarakhand"
+  collection: "British Library, London"
+  creator: "Hyder Young Hearsey (1782–1840)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Fort_of_Lal_Mandi,_(Fort_Moira)_Almora,_1815.jpg"
+  file: "Fort of Lal Mandi, (Fort Moira) Almora, 1815.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: boudha
+  folder: temples
+  period: epilogue
+  title: "Boudha from the air, 2009"
+  alt: "A huge white stupa on stepped terraces seen from the air, with a ring of houses around it and the brick city reaching to the edge of the picture"
+  caption: "Fifty years earlier there were fields around it."
+  place: "Kathmandu, Nepal"
+  creator: "Etter Studio"
+  photographed: "11 May 2009"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bouddhanath,_2009.jpg"
+  file: "Bouddhanath, 2009.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: swayambhu
+  folder: temples
+  period: epilogue
+  title: "On the hill of Swayambhu"
+  alt: "The white dome of a stupa with a gilded cube on top, on which two eyes are painted, strings of prayer flags, a smaller white tower and gilded roofs, with the valley far below"
+  caption: "The eyes look out in all four directions."
+  place: "Kathmandu, Nepal"
+  creator: "Vyacheslav Argenberg"
+  photographed: "5 December 2007"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Swayambhu,_Kathmandu,_Nepal.jpg"
+  file: "Swayambhu, Kathmandu, Nepal.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: oldham-1897
+  folder: historical-photographs
+  period: raj-freedom
+  title: "All Saints’ Church, Shillong, 1897"
+  alt: "A sepia photograph of a heap of rubble with a piece of a roof and a broken pointed arch sticking out of it, trees behind, mounted on a page with printed titles"
+  caption: "The church after the earthquake of 12 June 1897. From the report of the geologist Richard Oldham."
+  made: "1897, printed 1899"
+  place: "Shillong, Meghalaya"
+  creator: "T. Kapp & Co."
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Oldham_1899_Plate_01_memoirsofgeologi29geol_0441.jpg"
+  file: "Oldham 1899 Plate 01 memoirsofgeologi29geol 0441.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: tamshing
+  folder: temples
+  period: sultanates-vijayanagara
+  title: "The temple of Tamshing, Bumthang"
+  alt: "A low white temple with a dark red band, wooden windows and a wide shingled roof with gilded ornaments; three people stand in front of it"
+  caption: "Pema Lingpa began to build it in 1501."
+  place: "Bumthang, Bhutan"
+  creator: "Gerd Eichmann"
+  photographed: "16 October 2015"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bumthang-Tamshing_Lhakhang-02-2015-gje.jpg"
+  file: "Bumthang-Tamshing Lhakhang-02-2015-gje.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: burning-lake
+  folder: regional-history
+  period: sultanates-vijayanagara
+  title: "The Burning Lake, Bumthang"
+  alt: "A narrow dark river between mossy rocks in a forest, with strings of prayer flags stretched across it"
+  caption: "The pool in the gorge into which Pema Lingpa is said to have dived with a burning lamp."
+  place: "Bumthang, Bhutan"
+  creator: "Prof Ranga Sai"
+  photographed: "6 September 2011"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Burning_lake_3_Bhutan.jpg"
+  file: "Burning lake 3 Bhutan.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: ugyen-1905
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Ugyen Wangchuck and his councillors, Punakha, 1905"
+  alt: "A black and white photograph of some thirty barefoot men and boys in striped and plain robes in front of a wooden hall; five of them are seated, the one in the middle in white"
+  caption: "Ugyen Wangchuck sits in the middle. Two years later he was the first king."
+  made: "1905"
+  place: "Punakha, Bhutan"
+  creator: "John Claude White"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Sir_Ugyen_Wangchuck_and_his_councillors_at_Punakha,_Bhutan,_1905.jpg"
+  file: "Sir Ugyen Wangchuck and his councillors at Punakha, Bhutan, 1905.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: dewangiri
+  folder: illustrations
+  period: raj-freedom
+  title: "Storming the stockade of Dewangiri, 1865"
+  alt: "An engraving of lines of tiny soldiers climbing two bare hills to long low buildings on the top, with a column marching among big trees in the foreground"
+  caption: "From an English illustrated paper. What happened after the storming is not in the picture."
+  made: "1865"
+  place: "Dewangiri, now Deothang, Bhutan"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Dewangiri_siege.jpg"
+  file: "Dewangiri siege.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: rabdentse
+  folder: archaeology
+  period: mughal-age
+  title: "Rabdentse, the old capital of Sikkim"
+  alt: "A small paved courtyard with a black stone stupa on a stepped base in one corner, ruined walls behind it and a wooded valley beyond"
+  caption: "The palace stood on this ridge until the Gurkhas came in the eighteenth century."
+  place: "Near Pelling, Sikkim"
+  creator: "Ayan Banerjee"
+  photographed: "14 May 2011"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Rabdentse_Palace_Ruins_01.jpg"
+  file: "Rabdentse Palace Ruins 01.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: sikkim-map
+  folder: historical-maps
+  period: raj-freedom
+  title: "Sikkim and its neighbours, 1898"
+  alt: "A folded printed map of mountains with Nepal at the left, Tibet at the top, Bhutan at the right and Bengal at the bottom; routes are marked in red"
+  caption: "From a travel book by Laurence Waddell. The way to Tibet leads through the middle."
+  made: "1898"
+  creator: "L. A. Waddell"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Sikkim_map_1898.jpg"
+  file: "Sikkim map 1898.jpg"
+  retrieved: 2026-12-25
+  verification: archive-record
+
+- id: leh-palace
+  folder: forts
+  period: mughal-age
+  title: "The palace of Leh"
+  alt: "A huge building of brown stone with sloping walls and rows of small windows rises in steps against a rocky hillside, above white houses and a red temple"
+  caption: "Built under Sengge Namgyal in the seventeenth century."
+  place: "Leh, Ladakh"
+  creator: "RPSkokie"
+  photographed: "25 September 2021"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Leh_Palace_Morning_View.jpg"
+  file: "Leh Palace Morning View.jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
+- id: basgo
+  folder: forts
+  period: mughal-age
+  title: "Basgo"
+  alt: "A green valley floor with poplars below red and yellow cliffs, on top of which stand white temples and the ruins of a castle"
+  caption: "The castle of Basgo, west of Leh, was besieged in the war with Tibet of 1679 to 1684."
+  place: "Basgo, Ladakh"
+  creator: "Fulvio Spada"
+  photographed: "31 August 2013"
+  licence: CC BY-SA 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Chamba_Gompa_-_Basgo_(10034419386).jpg"
+  file: "Chamba Gompa - Basgo (10034419386).jpg"
+  retrieved: 2026-12-25
+  verification: photographer-record
+
