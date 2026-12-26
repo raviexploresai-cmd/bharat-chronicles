@@ -22,7 +22,7 @@
 | Approximate | A date, number or size is an estimate | The exact figure is in a source |
 | Unknown | The evidence does not answer | Nobody has looked yet; say that instead |
 
-605 statements are marked in this edition: 180 documented, 26 archaeological, 53 agreed, 80 traditional, 202 disputed, 51 approximate and 13 unknown.
+644 statements are marked in this edition: 181 documented, 26 archaeological, 56 agreed, 81 traditional, 234 disputed, 53 approximate and 13 unknown.
 
 ## Which sources come first
 
@@ -49,7 +49,7 @@ For the Aryan question, conversions, temple destruction, caste, famines, 1857 an
 This matters, so it is stated plainly.
 
 - The articles were **drafted by an AI system** from published scholarship. The About page tells readers so.
-- **Each source was confirmed to exist.** [SOURCES_AND_BIBLIOGRAPHY](SOURCES_AND_BIBLIOGRAPHY.md) says how. That is not the same as reading each cited book again beside each sentence, which was not done. For the 34 biographies of 25 December 2026 and the 60 regional articles of 26 December every sentence was compared with what had been read of its sources. Often that was an extract, a review or a reference article and not the whole book. The register says which.
+- **Each source was confirmed to exist.** [SOURCES_AND_BIBLIOGRAPHY](SOURCES_AND_BIBLIOGRAPHY.md) says how. That is not the same as reading each cited book again beside each sentence, which was not done. For the 34 biographies of 25 December 2026 and the 60 regional articles of 26 December every sentence was compared with what had been read of its sources. Often that was an extract, a review or a reference article and not the whole book. The register says which. For the 26 articles on everyday life and work of 26 December the quotations, figures, names and dates that carry a note were compared in the same way. Statements without a note, such as how a weekly market or a school day went, are common knowledge in the literature and were not each traced to a page.
 - **No historian, archaeologist or community has reviewed the text.** This is the most valuable next step for the quality of the site.
 - Museum objects follow the museums' own records.
 - Software checks that dates are in order and fit the age an entry is filed under, and that links and notes lead somewhere. It cannot check whether a sentence is right.

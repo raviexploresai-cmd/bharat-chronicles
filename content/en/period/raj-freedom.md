@@ -46,7 +46,7 @@ Who gained is another question. Interest on the railway loans, pensions, and the
 
 ![[famine-1877]]
 
-More than a million labourers left under [[indentured-labour|indenture]] for sugar islands from Fiji to the Caribbean [@tinker-1974]. Between 1891 and 1921 the population hardly grew, because of plague, hunger and influenza. In the worst of those years a newborn child could expect to live about twenty years [@dyson-2018].
+More than a million labourers left under [[indentured-labour|indenture]] for sugar islands from Fiji to the Caribbean [@tinker-1974]. Between 1891 and 1921 the population hardly grew, because of [[plague-1896|plague]], hunger and influenza. In the worst of those years a newborn child could expect to live about twenty years [@dyson-2018].
 
 ## A new public
 
@@ -64,7 +64,7 @@ In 1905 the Viceroy, Lord Curzon, divided Bengal. [[partition-bengal-swadeshi|Th
 
 Some took up bombs. The Congress split over how far to go. In 1906 Muslim notables founded the [[muslim-league|Muslim League]], and in 1909 the government gave Muslims separate seats and separate voters, which made religion a matter of arithmetic.
 
-A million Indian soldiers and labourers served overseas in the First World War. What came back was influenza, high prices and a law that allowed prison without trial. On 13 April 1919 at [[jallianwala-bagh|Jallianwala Bagh]] in [[rowlatt-amritsar|Amritsar]] General Dyer had his men fire into an unarmed crowd in a walled garden until the ammunition ran low [@wagner-2019].
+A million Indian soldiers and labourers served overseas in the First World War. What came back was [[influenza-1918|influenza]], high prices and a law that allowed prison without trial. On 13 April 1919 at [[jallianwala-bagh|Jallianwala Bagh]] in [[rowlatt-amritsar|Amritsar]] General Dyer had his men fire into an unarmed crowd in a walled garden until the ammunition ran low [@wagner-2019].
 
 ![[crawling-order|left]]
 

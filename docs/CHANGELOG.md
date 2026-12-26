@@ -82,6 +82,20 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 106 pictures were added. Two of them show a part of the original, and their records say so. A few were freed from an empty margin or a colour scale.
 - On eight pages about states and cultures without a map at the top, the first picture stood there twice, once at the top and once below. It stands there once now.
 
+## Everyday life and work, 26 December 2026
+
+- 26 new articles of 370 to 800 words.
+  - **Everyday life:** houses, the farmer's year, marriage, childhood, schools, death, illness and healers, travel, slavery.
+  - **Trade and work:** markets, the Banjaras, cotton mills, coal, the post, lascars.
+  - **Knowledge:** calendars and clocks, smallpox and the needle.
+  - **Events:** the plague from 1896, the influenza of 1918.
+  - **People:** Waldemar Haffkine, Narayan Meghaji Lokhande, Anasuya Sarabhai, Banarasidas, Ananda Ranga Pillai, Dean Mahomed, the Jagat Seths.
+- 63 older articles now lead to the new ones.
+- 100 sources were added. Among them are John Zephaniah Holwell's report on inoculation in Bengal (1767), William Adam's reports on schools (1835 to 1838), the acts of 1843 on slavery and of 1856 on widows, debates of the House of Commons, Gandhi on third-class carriages (1917), and Mahadev Desai's account of the strike at Ahmedabad.
+- 55 pictures were added. No free picture was found of Lokhande, Anasuya Sarabhai or Banarasidas, of the influenza in India, or of a colliery. The first four pages say so, and the last one shows a map of 1867.
+- There is a new type of event, `epidemic`.
+- The picture of tea pickers in Assam is now larger. Its caption had given the number on the plate wrongly.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.

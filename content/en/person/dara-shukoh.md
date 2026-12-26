@@ -28,7 +28,7 @@ stream: religion
 weight: 3
 ---
 
-His father kept him at court and heaped him with honours. While his brothers governed provinces and learned to lead men, he talked with yogis, Sufis and a Jewish poet named Sarmad.
+His father kept him at court and heaped him with honours. There were fireworks and elephants at his [[marriage|wedding]]. While his brothers governed provinces and learned to lead men, he talked with yogis, Sufis and a Jewish poet named Sarmad.
 
 In *The Meeting of the Two Oceans* (1655) he compares the technical terms of Sufism and Vedanta, point by point, and finds little to separate them. Two years later, with pandits from Varanasi, he translated fifty [[upanishads|Upanishads]] into Persian. He explains that the Qur'an speaks of a hidden book which only the pure can touch, and that this must be it. Through a Latin version of his Persian the Upanishads reached Europe, where Schopenhauer read a few pages every night.
 

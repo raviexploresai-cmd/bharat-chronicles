@@ -35,6 +35,6 @@ On the day it came into force no fires were lit in Calcutta's kitchens. People w
 
 Sumit Sarkar's classic study also counts what went wrong. Indian cloth cost more, and poor buyers, many of them Muslim and low caste peasants, were threatened by landlords' men if they went on using Manchester cloth. Hindu imagery put Muslims off. In 1906 and 1907 there were riots in the eastern districts. Tagore turned away in disgust, and wrote *The Home and the World* [@sarkar-1973].
 
-At Surat in 1907 the Congress split between those who wanted to widen the boycott to all India and those who wanted to stop. A shoe was thrown. The next year [[tilak]] was sent to prison in Mandalay for six years, and Bombay's mill hands struck for six days, one for each.
+At Surat in 1907 the Congress split between those who wanted to widen the boycott to all India and those who wanted to stop. A shoe was thrown. The next year [[tilak]] was sent to prison in Mandalay for six years, and Bombay's [[mills|mill hands]] struck for six days, one for each.
 
 The king reversed the partition in 1911 and in the same breath moved the capital to Delhi [@bandyopadhyay-2004].

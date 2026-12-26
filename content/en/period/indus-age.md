@@ -47,7 +47,7 @@ Then, within perhaps a hundred years, came the new order. Some towns were burned
 
 ## How the cities worked
 
-At [[mohenjo-daro|Mohenjo-daro]] streets run close to the points of the compass. Houses turned blank walls to them and opened onto courtyards. Most had a bathing platform of closely fitted brick, and a drain that ran out under the wall to a covered channel in the street, with pits to catch the solids and slabs that could be lifted for cleaning. Hundreds of wells brought clean water within a few steps of every door [@kenoyer-1998].
+At [[mohenjo-daro|Mohenjo-daro]] streets run close to the points of the compass. [[houses|Houses]] turned blank walls to them and opened onto courtyards. Most had a bathing platform of closely fitted brick, and a drain that ran out under the wall to a covered channel in the street, with pits to catch the solids and slabs that could be lifted for cleaning. Hundreds of wells brought clean water within a few steps of every door [@kenoyer-1998].
 
 ![[great-bath]]
 

@@ -24,6 +24,6 @@ Pondicherry began in 1674 as a village granted by a local governor. François Ma
 
 Dupleix saw that a company with drilled troops could be paid in land revenue for deciding who ruled. In the [[arcot-carnatic|Carnatic wars]] he put allies on the thrones of Arcot and Hyderabad. The directors in Paris, who wanted dividends, recalled him in 1754. The British destroyed Pondicherry in 1761 and later gave it back without its walls.
 
-We know the town unusually well thanks to Ananda Ranga Pillai, Dupleix's Tamil agent, who kept a private diary for twenty-five years.
+We know the town unusually well thanks to [[ananda-ranga-pillai|Ananda Ranga Pillai]], Dupleix's Tamil agent, who kept a private diary for twenty-five years.
 
 French soldiers and gunsmiths went on to serve [[mysore|Tipu Sultan]], the Scindias and [[ranjit-singh|Ranjit Singh]]. The five settlements were transferred to India in 1954 [@markovits-2004].

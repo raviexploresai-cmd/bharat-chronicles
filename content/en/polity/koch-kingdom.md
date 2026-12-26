@@ -36,7 +36,7 @@ reviewed: 2026-12-26
 
 Early in the sixteenth century a chief from Chikina hill, on the edge of the Himalaya, brought the small lords of the plain below under his rule. When he wanted to be more than a chief, Brahmins found out for him that his father had been the god Shiva. He was crowned as Biswa Singha, and his people, the Koch, were on their way to becoming Hindus with a king [@barman-2014].
 
-His sons made the kingdom great. Nara Narayan sat on the throne. His brother Shukladhvaj led the army and struck so fast that he was called Chilarai, the kite king. The family chronicle has him beat Cachar, Jaintia, Tripura and Sylhet. When he came up the Brahmaputra the Ahom king left his capital, and sent hostages, silver and elephants. Only Bengal was too strong. Chilarai died of smallpox beside the Ganges [@gait-1893].
+His sons made the kingdom great. Nara Narayan sat on the throne. His brother Shukladhvaj led the army and struck so fast that he was called Chilarai, the kite king. The family chronicle has him beat Cachar, Jaintia, Tripura and Sylhet. When he came up the Brahmaputra the Ahom king left his capital, and sent hostages, silver and elephants. Only Bengal was too strong. Chilarai died of [[smallpox|smallpox]] beside the Ganges [@gait-1893].
 
 The brothers rebuilt the temple of [[kamakhya]] in 1565 and gave [[shankaradeva|Shankaradeva]] a refuge when the Ahoms and their priests made life hard for him. Their silver coins, the *Narayani*, said that the king was a bee at the lotus feet of Shiva [@barman-2014].
 
@@ -50,7 +50,7 @@ In 1772 Bhutanese troops held the capital, and one party at court asked [[warren
 
 ![[suniti-devi|right]]
 
-Maharaja Nripendra Narayan, a child when he inherited, was brought up under British officials. In 1878 he married Suniti, the daughter of the reformer Keshub Chunder Sen [@eb1911-kuch-behar]. Sen had campaigned against child marriage, and neither of the two was of age. His [[reform-movements|Brahmo Samaj]] broke apart over it.
+Maharaja Nripendra Narayan, a child when he inherited, was brought up under British officials. In 1878 he married Suniti, the daughter of the reformer Keshub Chunder Sen [@eb1911-kuch-behar]. Sen had campaigned against child [[marriage|marriage]], and neither of the two was of age. His [[reform-movements|Brahmo Samaj]] broke apart over it.
 
 The couple's palace, a long brick building of 1887 under a metal dome, is a museum now. The state joined India in 1949 and is a district of West Bengal.
 

@@ -26,4 +26,4 @@ Missionaries kept at it. At Tranquebar they printed a Tamil New Testament in 171
 
 After that it went fast. Almanacs, stories of Krishna, medical recipes, sensational murders and the Qur'an were sold for an anna or two. By 1870 there were several hundred newspapers in Indian languages. [[rammohun-roy|Rammohun Roy]] protested against censorship as early as 1823. When the government in 1878 required bonds from editors in Indian languages only, the *Amrita Bazar Patrika* of Calcutta turned itself into an English paper overnight.
 
-C. A. Bayly reminds us that news had always moved quickly in India, by runners, singers, wall posters and barbers. Print joined in and did not replace them. In 1857 nobody had printed anything, and everyone knew [@bayly-1996; @frykenberg-2008].
+C. A. Bayly reminds us that news had always moved quickly in India, by [[post|runners]], singers, wall posters and barbers. Print joined in and did not replace them. In 1857 nobody had printed anything, and everyone knew [@bayly-1996; @frykenberg-2008].

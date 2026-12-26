@@ -30,6 +30,6 @@ Written sources give no totals. Megasthenes counted cities and soldiers. For the
 
 Children died. In most periods of which something is known a woman who lived to the end of her childbearing years had six or seven, of whom two or three survived. One bad monsoon could undo the growth of a generation. Malaria shaped the map: the wet foothills stayed empty because of it.
 
-Between 1891 and 1921 the population of India hardly grew. Plague arrived at Bombay in 1896 and killed over ten million people in twenty years, mostly in the Punjab. Influenza killed at least twelve million more in a few months of 1918. In the decade of the influenza a newborn could expect about twenty years of life.
+Between 1891 and 1921 the population of India hardly grew. [[plague-1896|Plague]] arrived at Bombay in 1896 and killed over ten million people in twenty years, mostly in the Punjab. [[influenza-1918|Influenza]] killed at least twelve million more in a few months of 1918. In the decade of the influenza a newborn could expect about twenty years of life.
 
 After 1921 deaths fell, thanks to quinine, less famine, clean water and later DDT, while births did not. In 1951 the countries of the subcontinent together had about 450 million people. They have more than 1.9 billion now [@dyson-2018].

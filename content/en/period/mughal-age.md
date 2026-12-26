@@ -64,7 +64,7 @@ Under [[jahangir|Jahangir]] painters studied birds and flowers with a naturalist
 
 ## Fields, silver and cloth
 
-Peasants bore the cost, commonly paying a third to a half of the crop [@habib-1963]. When a collector asked for more they hid grain, bribed him, fought, or moved to land where someone else was glad to have them. A large part of Mughal history consists of zamindars with mud forts refusing to pay.
+[[farming|Peasants]] bore the cost, commonly paying a third to a half of the crop [@habib-1963]. When a collector asked for more they hid grain, bribed him, fought, or moved to land where someone else was glad to have them. A large part of Mughal history consists of zamindars with mud forts refusing to pay.
 
 They also grew more than their grandparents had: cotton, indigo, sugar cane, and, as they arrived from the Americas, chillies, tobacco and maize. Weavers in Gujarat, on the Coromandel coast and in Bengal supplied [[textiles|cloth]] to Java, Persia, East Africa and at last to London and Amsterdam. Europeans had little to sell that anyone wanted, so they paid in silver from Mexico, Peru and Japan. It was melted at the ports and struck into rupees of nearly pure metal [@prakash-1998; @haider-1996]. The French doctor François Bernier, who lived at court in the 1660s, wrote that gold and silver, after travelling round the whole world, were swallowed up in Hindustan. He noticed the poverty of the workmen too [@bernier].
 

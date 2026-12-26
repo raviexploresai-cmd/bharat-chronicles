@@ -42,7 +42,7 @@ Naganika ruled for her sons in the Deccan and recorded her sacrifices on a rock.
 
 ## Work
 
-Most women worked. They transplanted rice, spun, carried bricks, sold fish, and ground grain for two or three hours every day before dawn. There are thousands of songs for the grindstone. Temple women sang and danced for the god, owned land and could read. Courtesans such as [[mah-laqa-bai|Mah Laqa Bai]] of Hyderabad were trained in music and verse, and kept what they earned. Slaves of both sexes were bought and sold until the law of 1843, and in fact later [@chatterjee-eaton-2006].
+Most women worked. They transplanted rice, spun, carried bricks, sold fish, and ground grain for two or three hours every day before dawn. There are thousands of songs for the grindstone. Temple women sang and danced for the god, owned land and could read. Courtesans such as [[mah-laqa-bai|Mah Laqa Bai]] of Hyderabad were trained in music and verse, and kept what they earned. [[slavery|Slaves]] of both sexes were bought and sold until the law of 1843, and in fact later [@chatterjee-eaton-2006].
 
 ## Law and body
 

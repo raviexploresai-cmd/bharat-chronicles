@@ -23,12 +23,12 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Phase | Contents | State |
 | --- | --- | --- |
 | 1. Foundations | Architecture, content model, design system, projection and base maps | Done |
-| 2. First collection | 648 entries across 13 ages and 34 regions, bibliography, picture archive | Done |
+| 2. First collection | 674 entries across 13 ages and 34 regions, bibliography, picture archive | Done |
 | 3. Main experiences | Front page, atlas with its time machine, timeline, search, articles, collections | Done |
 | 4. Connected tools | Web of connections, comparison, family charts, road to 1947, relief model, six activities | Done |
 | 5. Quality | Tests, accessibility, speed, documents | Done for this edition |
 | 6. Publication | GitHub repository, free Cloudflare hosting | Done |
-| 7. Depth | Longer articles for the main subjects (done), more people and more regions (first rounds done), everyday life, communities, review by specialists | Under way |
+| 7. Depth | Longer articles for the main subjects (done), more people, more regions, everyday life and work (first rounds done), lived religion, communities, review by specialists | Under way |
 | 8. Languages | Hindi first, then others | Structure is ready, no translation yet |
 
 ## Measures
@@ -49,14 +49,14 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Ages | 13 |
 | Civilisations and archaeological cultures | 10 |
 | Empires, kingdoms and dynasties | 83 |
-| People | 155 |
+| People | 162 |
 | Sites and monuments | 98 |
-| Battles, movements and events | 60 |
+| Battles, movements and events | 62 |
 | Religion and philosophy | 15 |
-| Science and knowledge | 14 |
+| Science and knowledge | 16 |
 | Art and architecture | 14 |
-| Everyday life, language and society | 11 |
-| Trade and economy | 14 |
+| Everyday life, language and society | 20 |
+| Trade and economy | 20 |
 | Texts, inscriptions and documents | 31 |
 | Objects | 87 |
 | Regional histories | 34 |

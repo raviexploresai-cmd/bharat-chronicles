@@ -57,7 +57,7 @@ Akbar means "great", so that "Akbar the Great" says it twice. When his father di
 
 He was born in the desert of Sindh, at Umarkot, where a Hindu chief had given his homeless parents shelter. Before he was two they had to flee to Iran, and left him behind. His uncle Askari, from whom they were running away, took the baby to Kandahar, and there Askari's wife brought him up with affection [@sharma-2022]. He was then sent through the snow to Kabul and to another hostile uncle, Kamran. During one siege Kamran threatened to put the boy on the wall, in the line of [[humayun|Humayun]]'s guns. Abul Fazl says that he did so. Bayazid, who was present, does not mention it [@malleson-1890].
 
-He rode, hunted, flew pigeons and wore out his tutors. He did not learn to read.
+He rode, hunted, flew pigeons and wore out his [[childhood|tutors]]. He did not learn to read.
 
 ## The terrace at Agra
 

@@ -30,6 +30,6 @@ The Ahar people of south-east Rajasthan, from about 3000 BCE, smelted copper fro
 
 After 2000 BCE the Malwa culture covered central India and the northern Deccan with villages whose red pots carry deer, peacocks and dancing figures in black. At Navdatoli on the Narmada people grew an unusual range of crops, from wheat to lentils and linseed.
 
-Its successor, the Jorwe culture of Maharashtra (about 1400–700 BCE), is known best from **Inamgaon**, dug for twelve seasons from 1968. A canal and embankment held flood water. A chief lived near the public granary. Children were buried in two urns set mouth to mouth under the house floor, and adults were laid beside them with their feet cut off, perhaps to keep the dead from walking [@coningham-2015].
+Its successor, the Jorwe culture of Maharashtra (about 1400–700 BCE), is known best from **Inamgaon**, dug for twelve seasons from 1968. A canal and embankment held flood water. A chief lived near the public granary. Children were [[death|buried]] in two urns set mouth to mouth under the house floor, and adults were laid beside them with their feet cut off, perhaps to keep the dead from walking [@coningham-2015].
 
 About 1000 BCE rains weakened. Farmers there moved from wheat to barley and then to herding, square houses were replaced by small round huts, and by 700 BCE the village was empty.

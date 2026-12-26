@@ -21,7 +21,7 @@ weight: 3
 
 Megasthenes travelled on a royal road with a pillar at every ten *stadia*. Panini knows of goods "brought by the northern road". Ashoka in one of his edicts takes credit for banyan trees that give shade to men and animals, mango groves, wells and rest houses, and adds that kings before him had done such things as well.
 
-[[sher-shah|Sher Shah Suri]] in his five years drew it straight from Sonargaon in Bengal to the Indus, with some 1,700 *sarais*. Each had separate cooks and water carriers for Hindus and Muslims, a mosque, a well, and two horses for the royal post. The Mughals added *kos minars*, thick pillars about three kilometres apart. Some still stand in the fields near Delhi. Runners and riders carried letters from stage to stage, day and night.
+[[sher-shah|Sher Shah Suri]] in his five years drew it straight from Sonargaon in Bengal to the Indus, with some 1,700 *[[travel|sarais]]*. Each had separate cooks and water carriers for Hindus and Muslims, a mosque, a well, and two horses for the royal post. The Mughals added *kos minars*, thick pillars about three kilometres apart. Some still stand in the fields near Delhi. [[post|Runners]] and riders carried letters from stage to stage, day and night.
 
 The British straightened, metalled and bridged it from 1839. In 1857 soldiers in [[revolt-1857|both armies]] marched along it, and villagers were hanged from its trees.
 

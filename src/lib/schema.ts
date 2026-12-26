@@ -62,6 +62,7 @@ export const TYPES = {
   'social-movement': ['event', 'Social movement'],
   'political-movement': ['event', 'Political movement'],
   famine: ['event', 'Famine'],
+  epidemic: ['event', 'Epidemic'],
   discovery: ['event', 'Archaeological discovery'],
   // trade
   'trade-network': ['trade', 'Trade network'],

@@ -26,15 +26,15 @@ In May 1862 twelve hundred railway workers at Howrah stopped work. They asked fo
 
 ## In the mills
 
-A mill in Bombay ran from first to last light. Children started at seven. Men had a job through a *jobber*, whom they paid, and slept in shifts in one-room *chawls*. N. M. Lokhande, a follower of [[jyotirao-savitribai-phule|Phule]], collected over five thousand signatures in 1884 for a weekly holiday and got it six years later.
+A mill in Bombay ran from first to last light. Children started at seven. Men had a job through a *jobber*, whom they paid, and slept in shifts in one-room *chawls*. N. M. [[lokhande|Lokhande]], a follower of [[jyotirao-savitribai-phule|Phule]], collected over five thousand signatures in 1884 for a weekly holiday and got it six years later.
 
-When [[tilak]] was sentenced in July 1908 the mills stood still for six days, and soldiers fired on the crowd. Prices rose after 1914, and with them came strikes and unions. B. P. Wadia and the scholar Thiru. Vi. Kalyanasundaram founded the first regular one among textile workers in Madras. In 1928 Bombay's mill hands stayed out for six months, under communists, and forced the owners to withdraw their plan. The next year the government put thirty-one organisers on trial at Meerut and kept them there for four years.
+When [[tilak]] was sentenced in July 1908 the mills stood still for six days, and soldiers fired on the crowd. Prices rose after 1914, and with them came strikes and unions. B. P. Wadia and the scholar Thiru. Vi. Kalyanasundaram founded the first regular one among textile workers in Madras. In 1928 Bombay's [[mills|mill hands]] stayed out for six months, under communists, and forced the owners to withdraw their plan. The next year the government put thirty-one organisers on trial at Meerut and kept them there for four years.
 
 [[gandhi|Gandhi]] preferred arbitration. In Ahmedabad his union was the largest in the country, and hardly ever struck.
 
 ## On the land
 
-Deccan farmers burned the moneylenders' books in 1875. In Pabna in Bengal, tenants formed a league in 1873 and went to court. In 1920 Baba Ram Chandra, who had been an indentured worker in Fiji, went about Awadh with a copy of the *Ramayana* and drew crowds of tens of thousands against landlords who took a tax for the purchase of their motor cars.
+Deccan [[farming|farmers]] burned the moneylenders' books in 1875. In Pabna in Bengal, tenants formed a league in 1873 and went to court. In 1920 Baba Ram Chandra, who had been an indentured worker in Fiji, went about Awadh with a copy of the *Ramayana* and drew crowds of tens of thousands against landlords who took a tax for the purchase of their motor cars.
 
 Swami Sahajanand, a monk, started a peasant league in Bihar to keep the peace between tenants and landlords and changed his mind about the landlords. In 1936 he was the first president of the All-India Kisan Sabha. It wanted the abolition of the *zamindari* system and the cancellation of debts. The Congress accepted some of this on paper.
 

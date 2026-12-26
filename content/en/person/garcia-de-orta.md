@@ -40,7 +40,7 @@ He treated viceroys, and the sultan of Ahmadnagar too, and got the island of [[b
 
 The *Conversations on the simples and drugs of India* were printed in Goa in 1563, among the first books to come from the [[printing|press]] there. They are written as talks between Orta and a learned visitor who believes only what is in books. Aloe comes first, then on through the alphabet to cinnamon, coconut, ginger, hemp, mango, opium and pepper. What does it look like? Where does it grow? What do people here do with it?
 
-The conversation on cholera is interrupted by a messenger, because a man has fallen ill. Orta's description of the disease "became a standard reference" [@keller-orta]. Four years later the botanist Clusius in Antwerp made a short Latin version, left out the conversations, and all Europe used it.
+The conversation on [[illness|cholera]] is interrupted by a messenger, because a man has fallen ill. Orta's description of the disease "became a standard reference" [@keller-orta]. Four years later the botanist Clusius in Antwerp made a short Latin version, left out the conversations, and all Europe used it.
 
 ## Fire
 

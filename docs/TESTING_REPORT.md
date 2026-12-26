@@ -1,15 +1,15 @@
 # Testing report
 
-*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses, and run again the same day after the 13 ages, then ten large subjects, then ten biographies, and then three events, had been extended, on 25 December after 35 articles had been added, and that night again after 55 more. The figures are those of the last run. The section "The live site" gives the results online.*
+*Run on 24 December 2026 against the production build in `dist/`, served locally with the headers, redirects and error page that Cloudflare uses, and run again the same day after the 13 ages, then ten large subjects, then ten biographies, and then three events, had been extended, on 25 December after 35 articles had been added, that night again after 55 more, and on 26 December after 26 on everyday life and work. The figures are those of the last run. The section "The live site" gives the results online.*
 
 ## Summary
 
 | Test | Result |
 | --- | --- |
-| Data check (`npm run check:data`) | 648 entries, 2,849 relationships, 1,001 sources, 677 pictures: no problems |
+| Data check (`npm run check:data`) | 674 entries, 3,130 relationships, 1,101 sources, 732 pictures: no problems |
 | Unit tests (`npm test`) | 48 of 48 passed |
 | TypeScript (`npm run check:types`) | 96 files, 0 errors, 0 warnings |
-| Production build (`npm run build`) | Succeeds: 688 pages, 3,973 files, 210.6 MB, largest file 1.2 MB |
+| Production build (`npm run build`) | Succeeds: 714 pages, 4,209 files, 226.5 MB, largest file 1.2 MB |
 | Browser tests (`npm run test:e2e -- --all`) | 35 of 35 passed |
 
 ## What the unit tests cover
@@ -20,18 +20,18 @@ Dates in order and without a year 0. Unique titles. Summaries of a sensible leng
 
 | Area | Checked | Result |
 | --- | --- | --- |
-| Every built page, read as text | 688 pages, 71,916 links and their anchors, 5,203 pictures and their sizes and descriptions, doubled words, leftover marks of the text format, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
-| Every page, in the browser | 687 pages at 390 px: console errors, script errors, pages wider than the window | None |
+| Every built page, read as text | 714 pages, 75,991 links and their anchors, 5,425 pictures and their sizes and descriptions, doubled words, leftover marks of the text format, one main heading each, unique titles and descriptions, canonical address, structured data, sitemap | No problems |
+| Every page, in the browser | 713 pages at 390 px: console errors, script errors, pages wider than the window | None |
 | Sample of 41 pages | At 390, 820 and 1440 px, light and dark: errors, failed or outside requests, broken pictures, text running off the edge | None |
-| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, all 13 ages, the ten extended subjects, the ten extended biographies, the three extended events the 35 articles of 25 December and the 60 of the next night, 1280 px light and 390 px dark | No violations |
-| Blank strips beside pictures | The 115 pages with a picture beside the text, at 390, 700, 1024, 1280 and 1440 px | One of 83 pixels, in the article on Shivaji at 1440 px. No other above 80 |
+| Accessibility, axe-core, WCAG 2.2 A and AA | The same 41 pages, all 13 ages, the ten extended subjects, the ten extended biographies, the three extended events the 35 articles of 25 December, the 60 of the next night and the 26 on everyday life and work, 1280 px light and 390 px dark | No violations |
+| Blank strips beside pictures | The 117 pages with pictures in the text, at 390, 700, 1024, 1280 and 1440 px | One of 83 pixels, in the article on Shivaji at 1440 px. No other above 80 |
 | Navigation | Phone menu, Escape, skip link, focus ring, theme remembered, 404 page, redirects | Pass |
 | Search | Finds, filters, opens, and says when nothing matches | Pass |
-| Filters | Objects 87 → 16 by material, places 98 → 1 by faith, people 155 → 6 by age; text filter; clear; address keeps the filter | Pass |
+| Filters | Objects 87 → 16 by material, places 98 → 1 by faith, people 162 → 6 by age; text filter; clear; address keeps the filter | Pass |
 | Articles | Notes lead to sources, map, related entries, picture viewer with zoom, caption and return of focus | Pass |
 | Atlas | Keyboard on the slider, opening a state from its address, layers, phone layout | Pass |
 | Relief model | Draws, shows labels, turns to the view being read | Pass |
-| Timeline | 150 main events, 585 entries at full detail, a mark opens its entry | Pass |
+| Timeline | 166 main events, 611 entries at full detail, a mark opens its entry | Pass |
 | Connections, comparison, family charts, road to 1947 | List and network, path between two entries, swap, card and line of descent, tracks | Pass |
 | Six activities | Played to the end or to a right and a wrong answer | Pass |
 | Without JavaScript | Nine pages, tools included, still give readable text | Pass |
@@ -102,7 +102,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 
 ## Looked at by eye
 
-The front page, atlas, relief model, timeline, connections, comparison, families, road to 1947, all six activities, search, lists, and examples of every kind of article, on a wide screen and a phone, light and dark. The 35 articles of 25 December were looked at one by one, wide and light, narrow and dark. The 60 regional articles after them were looked at one by one on a wide screen, and one in four on a phone in the dark. All 677 pictures were compared with their descriptions. 26 descriptions of the first 482 were wrong, 8 of the next 23, and 2 of the next 16. They were rewritten. The last 146 were described from the pictures themselves. One of these was wrong: it counted eight Gurkhas where there are seven.
+The front page, atlas, relief model, timeline, connections, comparison, families, road to 1947, all six activities, search, lists, and examples of every kind of article, on a wide screen and a phone, light and dark. The 35 articles of 25 December were looked at one by one, wide and light, narrow and dark. The 60 regional articles after them were looked at one by one on a wide screen, and one in four on a phone in the dark. The 26 on everyday life and work were looked at in the same way. All 732 pictures were compared with their descriptions. 26 descriptions of the first 482 were wrong, 8 of the next 23, and 2 of the next 16. They were rewritten. The last 201 were described from the pictures themselves. One of these was wrong: it counted eight Gurkhas where there are seven.
 
 ## Not tested
 

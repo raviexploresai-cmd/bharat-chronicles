@@ -72,7 +72,7 @@ Indian soldiers did most of the fighting on both sides. By the 1820s the Company
 
 ![[muslin-woman]]
 
-The land tax was the backbone of everything. In 1793 Lord Cornwallis fixed the tax of Bengal [[permanent-settlement|for ever]] and made the zamindars owners of the land, in the hope of creating improving landlords on the English model. In the south and west officers assessed each peasant separately. Either way the tax was due in cash on a certain day, and land could be sold to recover it. Moneylenders and courts became part of village life [@bandyopadhyay-2004].
+The land tax was the backbone of everything. In 1793 Lord Cornwallis fixed the tax of Bengal [[permanent-settlement|for ever]] and made the zamindars owners of the land, in the hope of creating improving landlords on the English model. In the south and west officers assessed each peasant separately. Either way the tax was due in cash on a certain day, and land could be sold to recover it. Moneylenders and courts became part of [[farming|village life]] [@bandyopadhyay-2004].
 
 Dhaka had made muslin for emperors. After 1800 cotton spun by steam in Lancashire undersold it, first abroad and then at home, helped by duties that worked in one direction only. Millions of women who had spun thread in their houses lost that income. [[deindustrialisation|How large the damage was]] is debated. That India changed within two generations from an exporter of cloth to a buyer is not [@parthasarathi-2011].
 

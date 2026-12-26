@@ -28,7 +28,7 @@ A surgeon who knows only the theory, or only the practice, is like a bird with o
 
 Charaka's book is about medicine in the narrower sense. Health is a balance of three substances and depends on season, food, sleep and temper. A physician should talk with colleagues, look, listen, touch and taste, and not take on cases that he cannot cure.
 
-[[faxian|Faxian]] about 400 saw hospitals in Pataliputra, paid for by householders, where the poor were given food and medicine. Recipes travelled along the monastery road. Those in the [[bower-gilgit|Bower manuscript]], found in a stupa at Kucha, begin with praise of garlic. Under the sultans came Greek medicine in its Arab form, **Unani**, and *hakims* and *vaidyas* borrowed from each other.
+[[faxian|Faxian]] about 400 saw hospitals in Pataliputra, paid for by householders, where the poor were given food and medicine. Recipes travelled along the monastery road. Those in the [[bower-gilgit|Bower manuscript]], found in a stupa at Kucha, begin with praise of garlic. Under the sultans came Greek medicine in its Arab form, **Unani**, and *[[illness|hakims]]* and *vaidyas* borrowed from each other.
 
 In 1794 a London magazine printed a picture of a man called Cowasjee. His nose had been cut off in war, and a brickmaker near Pune had made him a new one out of a flap of skin from his forehead. The surgeon Joseph Carpue practised it on corpses for twenty years and did it in 1814. "The Indian method" is still in the textbooks.
 

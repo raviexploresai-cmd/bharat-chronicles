@@ -97,7 +97,7 @@ Raiders were followed by accountants. A district officer from Pune often paid pa
 
 Pune had perhaps 25,000 people in 1700 and 100,000 a century later. Its police office employed 118 men in six stations. A chief judge, Ramshastri Prabhune, once sentenced a man who had made himself Peshwa to death for the murder of his nephew [@pillai-peshwas; @pillai-judge]. The condemned man got away to the English, and that began the first of the wars with them.
 
-It was a government of Brahmins, and it took the rules of caste to be its business. People it counted as Shudras were kept out of certain temples. In 1789–90 leaders of the Kayasthas, a caste of clerks who were the Brahmins' rivals for office, were locked up until they signed a list of rites they would no longer perform [@ohanlon-2017]. Slave women, called *kunbini* or *batik*, worked in rich houses, and some of them had been sold as children in a famine [@kalb-2023].
+It was a government of Brahmins, and it took the rules of caste to be its business. People it counted as Shudras were kept out of certain temples. In 1789–90 leaders of the Kayasthas, a caste of clerks who were the Brahmins' rivals for office, were locked up until they signed a list of rites they would no longer perform [@ohanlon-2017]. [[slavery|Slave]] women, called *kunbini* or *batik*, worked in rich houses, and some of them had been sold as children in a famine [@kalb-2023].
 
 The painting shows the end of the story in one room. On the cushions sits Madhavrao II, born after his father was murdered and made Peshwa as a baby. Beside him is the man who governed for him, Nana Phadnavis.
 

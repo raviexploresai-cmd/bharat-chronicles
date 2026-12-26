@@ -28,7 +28,7 @@ weight: 2
 reviewed: 2026-12-25
 ---
 
-She was eleven when her grandfather married her to Dadaji Bhikaji, who was nineteen. She went on living with her mother and her stepfather, the doctor Sakharam Arjun, who let her read and kept the husband away. When she was twenty Dadaji wanted his wife. She said no. In 1884 he went to court for what English law called the restitution of conjugal rights.
+She was eleven when her grandfather [[marriage|married]] her to Dadaji Bhikaji, who was nineteen. She went on living with her mother and her stepfather, the doctor Sakharam Arjun, who let her read and kept the husband away. When she was twenty Dadaji wanted his wife. She said no. In 1884 he went to court for what English law called the restitution of conjugal rights.
 
 The first judge, Robert Pinhey, would not hear of it. On appeal the judges saw the matter differently. In March 1887 she was given a choice: go to him, or go to prison for up to six months. She answered that she would take the maximum penalty of the law [@tribune-rukhmabai; @krishnamoorthy-2024]. "They will now send Rukhmabai to jail," said the *Indian Spectator* [@malabari-1887].
 

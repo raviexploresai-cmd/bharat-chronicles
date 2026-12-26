@@ -29,4 +29,4 @@ North of the Ganga lay the Vajji confederacy and [[vaishali]], where clan elders
 
 ## The hills in the south
 
-Chotanagpur, south of the plain, is another country, of forest, iron and coal. The [[santal-hul|Santals]] rose in the hills to its east in 1855, and in 1899 the Mundas followed [[birsa-munda|Birsa Munda]]. In the twentieth century its [[adivasi-peoples|Adivasi peoples]] asked for a state of their own, with [[jaipal-singh-munda|Jaipal Singh]] as their speaker. In 2000 it became Jharkhand.
+Chotanagpur, south of the plain, is another country, of forest, iron and [[coal|coal]]. The [[santal-hul|Santals]] rose in the hills to its east in 1855, and in 1899 the Mundas followed [[birsa-munda|Birsa Munda]]. In the twentieth century its [[adivasi-peoples|Adivasi peoples]] asked for a state of their own, with [[jaipal-singh-munda|Jaipal Singh]] as their speaker. In 2000 it became Jharkhand.

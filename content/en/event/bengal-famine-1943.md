@@ -104,7 +104,7 @@ In August an official in Delhi had told the American mission that six shiploads 
 
 In October a new Viceroy, Lord Wavell, went to look for himself and set the army to distributing food [@spectator-1943]. Soon 5,500 kitchens were feeding more than two million people a day [@hansard-famine-1943]. An expert had been asked for a gruel with as little rice in it as possible [@ograda-wp-2010]. The winter crop was large, and prices fell.
 
-By then cholera, malaria and smallpox had taken hold, and more than half of the deaths came after the worst hunger. Malaria alone accounts for about seventy per cent of the additional deaths of 1944 [@maharatna-1992]. The photographs are from Calcutta. Nearly two thirds of the dead were in the east of Bengal [@ograda-wp-2010].
+By then [[illness|cholera]], malaria and [[smallpox|smallpox]] had taken hold, and more than half of the deaths came after the worst hunger. Malaria alone accounts for about seventy per cent of the additional deaths of 1944 [@maharatna-1992]. The photographs are from Calcutta. Nearly two thirds of the dead were in the east of Bengal [@ograda-wp-2010].
 
 ## Responsibility
 

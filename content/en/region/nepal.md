@@ -46,7 +46,7 @@ Land was the pay of the army. Hill peoples such as the Limbus lost much of what 
 
 In one night in 1846 [[jang-bahadur-rana|Jang Bahadur]] became the strongest man in Kathmandu. He made the office of prime minister hereditary. For a century his family governed in the king's name, built palaces with chandeliers from Europe, and kept the country closed. A law of 1854 fixed the rank of every community by caste.
 
-Slavery was abolished in the 1920s. More than a hundred thousand men from Nepal went to the First World War in the British service. Some came back with ideas. Others lived in Benares, Calcutta and Darjeeling, where they could print what they liked [@whelpton-2005].
+[[slavery|Slavery]] was abolished in the 1920s. More than a hundred thousand men from Nepal went to the First World War in the British service. Some came back with ideas. Others lived in Benares, Calcutta and Darjeeling, where they could print what they liked [@whelpton-2005].
 
 ## Kingdom and republic
 

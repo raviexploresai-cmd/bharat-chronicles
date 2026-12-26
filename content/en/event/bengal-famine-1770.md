@@ -31,7 +31,7 @@ stream: social
 weight: 2
 ---
 
-The harvest of December 1768 was poor. In 1769 the late rains did not come at all and the rice dried in the fields. By spring the Resident at Murshidabad was reporting that people ate leaves, sold their children, and in some places fed on the dead. Smallpox went through the survivors.
+The harvest of December 1768 was poor. In 1769 the late rains did not come at all and the rice dried in the fields. By spring the Resident at Murshidabad was reporting that people ate leaves, sold their children, and in some places fed on the dead. [[smallpox|Smallpox]] went through the survivors.
 
 Earlier governments had remitted taxes in a bad year, opened stores and forbidden the export of grain, not always, but as a matter of duty. The Company had been in charge of the revenue for four years. Its officers wrote home chiefly about receipts. A few organised relief. Others bought up rice for the army, or on their own account.
 

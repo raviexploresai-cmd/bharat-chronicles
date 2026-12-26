@@ -26,8 +26,8 @@ weight: 3
 
 After the Arab conquest of Iran in the seventh century those who kept to the religion of Zoroaster became a poor minority. Some sailed. They called their first settlement Sanjan, and the fire that they consecrated there is still burning, after several moves, at Udvada. It is never touched by sunlight.
 
-Fire, water and earth must not be polluted. That is why the dead were laid in round open towers for the vultures. Since a drug given to cattle killed nearly all the vultures of India in the 1990s, the community has had to think again.
+Fire, water and earth must not be polluted. That is why the [[death|dead]] were laid in round open towers for the vultures. Since a drug given to cattle killed nearly all the vultures of India in the 1990s, the community has had to think again.
 
-For centuries they were farmers, weavers and toddy tappers in Gujarat. European traders found them useful, since they had few rules about eating with others. Lovji Wadia moved from Surat to [[bombay|Bombay]] in 1736 to build ships for the Company. Jamsetjee Jejeebhoy, an orphan who sold empty bottles, made millions from opium and cotton, and gave hospitals. Dinshaw Petit and Jamsetji Tata built mills, and Tata planned the steel works that opened in Bihar after his death. [[dadabhai-naoroji|Naoroji]], Pherozeshah Mehta and Madam Cama were in politics, on different sides of it.
+For centuries they were farmers, weavers and toddy tappers in Gujarat. European traders found them useful, since they had few rules about eating with others. Lovji Wadia moved from Surat to [[bombay|Bombay]] in 1736 to build ships for the Company. Jamsetjee Jejeebhoy, an orphan who sold empty bottles, made millions from opium and cotton, and gave hospitals. Dinshaw Petit and Jamsetji Tata built [[mills|mills]], and Tata planned the steel works that opened in Bihar after his death. [[dadabhai-naoroji|Naoroji]], Pherozeshah Mehta and Madam Cama were in politics, on different sides of it.
 
 There are about as many of them as fit into a football stadium. Marriage outside the community and low birth rates bring the number down at every census [@hinnells-williams-2007].

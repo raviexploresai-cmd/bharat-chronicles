@@ -25,7 +25,7 @@ stream: literature
 weight: 3
 ---
 
-He crossed the Indus in September 1333. He noted the relay runners who carried mail across the country in days, with a cane hung with bells in one hand, faster than horsemen.
+He crossed the Indus in September 1333. He noted the [[post|relay runners]] who carried mail across the country in days, with a cane hung with bells in one hand, faster than horsemen.
 
 In Delhi the sultan made him a judge, although he did not know the language and followed a different school of law. He got deep into debt. He saw men thrown to elephants with blades on their tusks. When a holy man of his acquaintance was arrested he expected to be next, fasted for five days and gave away all he owned.
 

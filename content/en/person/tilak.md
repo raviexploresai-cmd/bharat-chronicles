@@ -23,7 +23,7 @@ weight: 2
 
 His weekly *Kesari*, the Lion, was read aloud in villages. In 1893 he turned the household worship of Ganesha into a public [[festivals|festival]] with songs and speeches, and in 1896 did the same for [[shivaji|Shivaji]]. It gave nationalism a crowd. It also gave it a Hindu, and to some extent a Brahmin, colouring that others noticed.
 
-During the plague of 1897 he attacked the brutality of the house searches at Pune. Two brothers shot the plague commissioner, and Tilak went to prison for sedition. In 1908 he was sentenced again, for defending young bomb-throwers in print, to six years in Mandalay. Bombay's mill workers struck for six days, one for each year. In his cell he wrote a commentary on the *Gita* that reads it as a call to action.
+During the [[plague-1896|plague]] of 1897 he attacked the brutality of the house searches at Pune. Two brothers shot the plague commissioner, and Tilak went to prison for sedition. In 1908 he was sentenced again, for defending young bomb-throwers in print, to six years in Mandalay. Bombay's mill workers struck for six days, one for each year. In his cell he wrote a commentary on the *Gita* that reads it as a call to action.
 
 He was conservative at home and opposed a law raising the age of consent, on the ground that foreigners should not make it. He could also compromise. In 1916 he and [[jinnah]] worked out the Lucknow Pact between the Congress and the [[muslim-league]].
 

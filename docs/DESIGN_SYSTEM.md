@@ -62,7 +62,7 @@ Movement explains or it is left out: the arches of the opening rise once, the at
 - Everything works by keyboard, with a visible focus ring and a link to skip the menu.
 - The atlas has a list beside it that names all it shows. The web of connections and the family charts have a list or a table.
 - Colour never carries a meaning alone. Lines also differ in dash, and marks in shape.
-- Pictures have descriptions. All 677 were compared with the pictures by eye.
+- Pictures have descriptions. All 732 were compared with the pictures by eye.
 
 ## Pictures
 

@@ -98,7 +98,7 @@ The forests it took. Acts of 1865 and 1878 turned woods that villagers and [[adi
 
 ![[famine-map|right]]
 
-[[famines-raj|Famine]] came in the 1870s and again in the 1890s, and in 1896 plague arrived in Bombay, probably from Hong Kong. Soldiers searched houses, burned bedding, and took the sick to hospital and their families to camps. There were riots, and in Pune the officer in charge was shot. After two years the government gave way, and turned to inoculation and to persuading local leaders [@arnold-1993]. By 1938 some twelve and a half million Indians had died of it. By the same count China, the next worst hit, lost about a quarter of a million [@harrison-plague].
+[[famines-raj|Famine]] came in the 1870s and again in the 1890s, and in 1896 [[plague-1896|plague]] arrived in Bombay, probably from Hong Kong. Soldiers searched houses, burned bedding, and took the sick to hospital and their families to camps. There were riots, and in Pune the officer in charge was shot. After two years the government gave way, and turned to inoculation and to persuading local leaders [@arnold-1993]. By 1938 some twelve and a half million Indians had died of it. By the same count China, the next worst hit, lost about a quarter of a million [@harrison-plague].
 
 ## Equal before the law
 

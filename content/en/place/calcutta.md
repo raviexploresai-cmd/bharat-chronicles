@@ -28,7 +28,7 @@ weight: 1
 
 There were villages of weavers on this bank, a market at Sutanuti and a shrine of Kali, before Job Charnock tied up his boat in the rain. After [[plassey|Plassey]] money from the whole of Bengal ran through it. Europeans built white houses with columns along Chowringhee. Bengali merchants built whiter ones in the north of the town, with courtyards for worshipping Durga, and gave parties to which the Governor-General came.
 
-It had a newspaper in 1780, the Asiatic Society in 1784, and a college in 1817 where boys read Tom Paine and scandalised their fathers. Bengali prose, the novel, the theatre and scientific research in the modern sense started here. So did the horse tram. The same port sent out opium, tea, jute and [[indentured-labour|indentured workers]].
+It had a newspaper in 1780, the Asiatic Society in 1784, and a college in 1817 where boys read Tom Paine and scandalised their fathers. Bengali prose, the novel, the theatre and scientific research in the modern sense started here. So did the horse tram. The same port sent out opium, tea, jute, [[lascars|seamen]] and [[indentured-labour|indentured workers]].
 
 In December 1911 the king announced that the capital would move to Delhi. The memorial to his grandmother, in the marble used for the Taj, was still being built.
 

@@ -35,6 +35,6 @@ In the mosque of Sidi Saiyyed, an African officer of the last sultan, the window
 
 South of the town is **Sarkhej**, where a holy man, a lake, royal tombs and a palace share one ground plan. North of it is the stepwell of Adalaj.
 
-The old town is made up of several hundred *pols*, lanes with a gate and houses of carved wood, each belonging to a caste or a trade. Weavers, dyers and bankers made it one of the largest cities in the world by 1600. In 1861 Ranchhodlal Chhotalal opened its first cotton mill. [[gandhi|Gandhi]] chose it for his ashram in 1915.
+The old town is made up of several hundred *pols*, lanes with a gate and houses of carved wood, each belonging to a caste or a trade. Weavers, dyers and bankers made it one of the largest cities in the world by 1600. In 1861 Ranchhodlal Chhotalal opened its first [[mills|cotton mill]]. [[gandhi|Gandhi]] chose it for his ashram in 1915.
 
 **Champaner**, at the foot of the Pavagadh hill, was a capital for only half a century. Its mosques stand complete in a forest, and hardly anyone goes there [@unesco-1551; @unesco-1101].

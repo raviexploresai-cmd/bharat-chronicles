@@ -27,7 +27,7 @@ stream: science
 weight: 2
 ---
 
-Jai Singh of Amber served one emperor after another and noticed that the tables used to fix festivals and horoscopes did not match the sky. He had Euclid, Ptolemy and the tables of Ulugh Beg put into Sanskrit. He sent a mission to Lisbon to fetch books and an astronomer. Brass instruments, he decided, were too small and shook, and so he built his in stone and plaster.
+Jai Singh of Amber served one emperor after another and noticed that the tables used to fix [[calendars|festivals]] and horoscopes did not match the sky. He had Euclid, Ptolemy and the tables of Ulugh Beg put into Sanskrit. He sent a mission to Lisbon to fetch books and an astronomer. Brass instruments, he decided, were too small and shook, and so he built his in stone and plaster.
 
 The largest sundial has a staircase for a pointer, parallel to the axis of the earth. The shadow travels six centimetres a minute along a marble scale, and time can be read to about two seconds. The *Jai Prakash* consists of two sunken bowls that are the sky turned inside out. One stands in it and reads the position of the sun from below.
 

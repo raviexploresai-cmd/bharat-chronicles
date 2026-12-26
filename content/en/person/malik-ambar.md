@@ -23,7 +23,7 @@ stream: political
 weight: 2
 ---
 
-He was born in southern Ethiopia, taken as a boy and sold in the markets of the Red Sea. A merchant in Baghdad had him educated and gave him the name Ambar, ambergris. He was brought to the Deccan, where the chief minister of [[deccan-sultanates|Ahmadnagar]], himself an African and a former slave, bought a thousand like him. At his master's death he was free.
+He was born in southern Ethiopia, taken as a boy and sold in the markets of the Red Sea. A merchant in Baghdad had him educated and gave him the name Ambar, ambergris. He was brought to the Deccan, where the chief minister of [[deccan-sultanates|Ahmadnagar]], himself an African and a former [[slavery|slave]], bought a thousand like him. At his master's death he was free.
 
 When the Mughals took the capital in 1600 he gathered horsemen, soon ten thousand, found a young prince of the royal house and married him to his own daughter. For a quarter of a century he governed in the prince's name.
 

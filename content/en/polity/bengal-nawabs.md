@@ -22,7 +22,7 @@ stream: political
 weight: 2
 ---
 
-Murshid Quli Khan, born a Brahmin, sold as a slave and brought up in Iran, was Aurangzeb's best revenue officer. He moved the treasury to a new city named after himself and sent ten million rupees a year to Delhi without fail.
+Murshid Quli Khan, born a Brahmin, sold as a [[slavery|slave]] and brought up in Iran, was Aurangzeb's best revenue officer. He moved the treasury to a new city named after himself and sent ten million rupees a year to Delhi without fail.
 
 Alivardi Khan (1740–56) seized power and spent a decade fighting off [[marathas|Maratha]] raids. The province still exported silk, saltpetre and [[textiles|muslin]] on an enormous scale. European companies paid in silver, and the Jagat Seths, a Jain banking family from Marwar, financed them all [@marshall-1987].
 

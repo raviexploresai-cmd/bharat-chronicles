@@ -31,6 +31,6 @@ More went to Iraq. An army marched on Baghdad with too few boats and hospitals. 
 
 Letters passed through a censor and have been kept for that reason. "Do not think that this is war," wrote a wounded man to a relative. "This is not war. It is the ending of the world."
 
-At home recruiting began as a chance of pay and ended in the Punjab as a quota that officials enforced. India paid £100 million towards the war as a gift. Food prices nearly doubled. Mill owners grew rich.
+At home recruiting began as a chance of pay and ended in the Punjab as a quota that officials enforced. India paid £100 million towards the war as a gift. Food prices nearly doubled. [[mills|Mill owners]] grew rich. More than 3,400 [[lascars|Indian seamen]] died on British ships [@stadtler-visram-2018]. In the last autumn the [[influenza-1918|influenza]] killed more people at home in three months than the war had killed Indians in four years.
 
 In August 1917 London promised "the gradual development of self-governing institutions". The reform of 1919 gave ministers education and roads, and left police and money with the governors. In the same months the government [[rowlatt-amritsar|extended its emergency powers]] into peacetime [@metcalf-2012; @bandyopadhyay-2004].

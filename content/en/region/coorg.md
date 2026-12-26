@@ -21,7 +21,7 @@ The river Kaveri, which waters the great rice plains of the Tamil country, begin
 
 The Kodavas, or Coorgs, about a fifth of the people in 1901, are the group that everybody has heard of. They live in big houses of whole clans, scattered among their rice fields and not in villages. Weddings are held without a Brahmin. At their autumn festival it is the weapons that are cleaned and garlanded. When the British disarmed India after 1857, the Coorgs were allowed to keep their guns, in 1861, and they still are [@eb1911-coorg].
 
-Others did the work. The Yeravas were slaves who belonged to the land and were sold with it [@eb1911-coorg].
+Others did the work. The Yeravas were [[slavery|slaves]] who belonged to the land and were sold with it [@eb1911-coorg].
 
 ![[madikeri-1801|right]]
 

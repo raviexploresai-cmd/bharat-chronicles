@@ -30,7 +30,7 @@ stream: culture
 weight: 2
 ---
 
-The old pattern was simple. A boy lived with a teacher, worked in his house, listened, repeated, and left after some years with a gift. It was for the upper castes, and for boys.
+The old pattern was simple. A [[schools|boy]] lived with a teacher, worked in his house, listened, repeated, and left after some years with a gift. It was for the upper castes, and for boys.
 
 Buddhist monasteries added scale. **[[nalanda|Nalanda]]** in Bihar had, on the lowest count of its Chinese visitors, three thousand residents, taxes from a hundred villages or more, a gatekeeper who examined those who wished to enter, and lectures on logic, grammar and medicine as well as doctrine. Vikramashila, Odantapuri and Somapura followed under the [[palas|Palas]]. They sent teachers to Tibet, Java and China. Few outlasted the attacks of about 1200, though a Tibetan pilgrim still found one old monk teaching seventy pupils at Nalanda in 1235.
 

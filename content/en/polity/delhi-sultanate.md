@@ -101,7 +101,7 @@ Most people had less to do with Delhi than either stone suggests. Village headme
 
 ![[catalan-delhi-city|right]]
 
-War fed a trade in human beings. Captives from Gujarat, Malwa and the Deccan were sold in Delhi or marched over the passes to Central Asia. Firuz Shah (1351–88) is said to have owned 180,000 slaves, of whom 12,000 were trained as craftsmen [@jackson-1999; @anooshahr-2021]. Slaves had been bought and sold in India [[cholas|long before]]. The scale was new. It fell again when the conquests stopped.
+War fed a trade in human beings. Captives from Gujarat, Malwa and the Deccan were sold in Delhi or marched over the passes to Central Asia. Firuz Shah (1351–88) is said to have owned 180,000 slaves, of whom 12,000 were trained as craftsmen [@jackson-1999; @anooshahr-2021]. [[slavery|Slaves]] had been bought and sold in India [[cholas|long before]]. The scale was new. It fell again when the conquests stopped.
 
 ## Weavers, poets and saints
 

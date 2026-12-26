@@ -42,7 +42,7 @@ In Bengal he is quoted at weddings, funerals and political meetings, and sung in
 
 ## A house full of people
 
-He was the youngest of thirteen surviving children in the family mansion at Jorasanko in north [[calcutta|Calcutta]]. His grandfather had made a fortune with the British and lost most of it. His father led the Brahmo Samaj, a reformed Hindu faith without images. Brothers and sisters wrote plays, composed, and edited a magazine. School bored him, and he had left by fourteen.
+He was the youngest of thirteen surviving children in the family mansion at Jorasanko in north [[calcutta|Calcutta]]. His grandfather had made a [[coal|fortune]] with the British and lost most of it. His father led the Brahmo Samaj, a reformed Hindu faith without images. Brothers and sisters wrote plays, composed, and edited a magazine. School bored him, and he had left by fourteen.
 
 At twenty-two he was married to a girl of ten. A few months later Kadambari, the wife of one of his brothers and his closest friend since childhood, took her own life. He was still writing about her in old age [@dutta-robinson-1995].
 

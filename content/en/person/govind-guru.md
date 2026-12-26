@@ -26,7 +26,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-The *dhuni* is a hearth on which a sacred fire burns. Govind, the son of a family of Banjara carriers from a village near Dungarpur, had the Bhils light one and pray in front of it. They were to give up meat and every kind of drink [@mahurkar-2012].
+The *dhuni* is a hearth on which a sacred fire burns. Govind, the son of a family of [[banjaras|Banjara]] carriers from a village near Dungarpur, had the Bhils light one and pray in front of it. They were to give up meat and every kind of drink [@mahurkar-2012].
 
 It sounds harmless. But people who prayed together also talked. By 1910 they had thirty-three demands, above all about forced labour, high taxes and the harassment of the guru's followers. In the autumn of 1913 he called them to a fair on the hill of Mangarh, in thick forest between several small states, and many thousands came. The rulers were frightened and turned to the British. On the hill the Bhils collected guns and swords and dug themselves in [@mahurkar-2012].
 

@@ -89,7 +89,7 @@ What the king meant by *dhamma*, and what his war in [[kalinga-war|Kalinga]] had
 
 Megasthenes, an envoy of Seleucus, saw the empire in its first generation. His book survives in quotations. He says that the land was the king's, that farmers paid a quarter of the crop besides a rent, and that soldiers left them alone at their ploughs. Officers measured fields, watched over sluices and set up stones along the roads to mark distances [@mccrindle-1877].
 
-He also says that no Indian kept slaves. Ashoka's edicts, which ask people to be kind to theirs, prove him wrong. A foreigner in a strange country can be a good witness for walls and roads and a poor one for what goes on inside a house.
+He also says that no Indian kept [[slavery|slaves]]. Ashoka's edicts, which ask people to be kind to theirs, prove him wrong. A foreigner in a strange country can be a good witness for walls and roads and a poor one for what goes on inside a house.
 
 At [[lumbini|Lumbini]], the village where the Buddha was born, Ashoka lowered the king's share to what is usually read as an eighth. A broken stone from Mahasthan in Bangladesh, written in the script of that time, orders help from the storehouse in a year of distress, with rice and small coins, to be put back when things are better [@singh-2008].
 

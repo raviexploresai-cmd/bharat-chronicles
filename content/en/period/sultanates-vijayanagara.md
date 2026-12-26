@@ -36,7 +36,7 @@ claims:
 reviewed: 2026-12-24
 ---
 
-In 1206 a Turkish slave commander, Qutb al-Din Aibak, was left in charge of the [[ghurids|Ghurid]] conquests in northern India. The state that grew from them, the [[delhi-sultanate|Delhi Sultanate]], lasted 320 years under five families. For less than fifty of those years did it rule most of the subcontinent. The rest of the time it was one power among many, and some of the others were richer, better governed and longer remembered.
+In 1206 a Turkish [[slavery|slave]] commander, Qutb al-Din Aibak, was left in charge of the [[ghurids|Ghurid]] conquests in northern India. The state that grew from them, the [[delhi-sultanate|Delhi Sultanate]], lasted 320 years under five families. For less than fifty of those years did it rule most of the subcontinent. The rest of the time it was one power among many, and some of the others were richer, better governed and longer remembered.
 
 ## A state of horsemen
 

@@ -30,7 +30,7 @@ stream: science
 weight: 1
 ---
 
-The moon passes through twenty-seven or twenty-eight groups of stars, the *nakshatras*, sleeping in a different one every night. The festivals of India still follow it. A month of thirty lunar days falls behind the sun, and about every thirty-three months an extra month is put in, in which it is better not to begin anything.
+The moon passes through twenty-seven or twenty-eight groups of stars, the *nakshatras*, sleeping in a different one every night. The festivals of India still follow it. A month of thirty lunar days falls behind the sun, and about every thirty-three months an [[calendars|extra month]] is put in, in which it is better not to begin anything.
 
 Around the fifth century astronomers built models with epicycles from which the place of each planet could be calculated for any day of a cycle of 4,320,000 years. [[aryabhata|Aryabhata]] said that eclipses are shadows and no demon swallows the sun. He also said that the earth turns. "Just as a man in a boat moving forward sees the stationary objects as moving backward," so the stars seem to move west. Most of his successors rejected that, for good reasons within the physics of their time.
 

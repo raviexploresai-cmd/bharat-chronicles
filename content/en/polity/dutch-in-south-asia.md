@@ -25,7 +25,7 @@ weight: 3
 
 The VOC came to India for cloth. Spice growers in the Moluccas wanted cotton from Coromandel more than they wanted silver, so the company opened a warehouse at Masulipatnam in 1606 and a fort at Pulicat. For most of the seventeenth century it traded more in India than the English did [@prakash-1998].
 
-It also bought people. Tens of thousands were shipped as slaves from Bengal, Arakan and Coromandel to Batavia and Ceylon, above all in years of famine.
+It also bought people. Tens of thousands were shipped as [[slavery|slaves]] from Bengal, Arakan and Coromandel to Batavia and Ceylon, above all in years of famine.
 
 At the invitation of [[kandy]] the Dutch drove the Portuguese from Sri Lanka by 1658 and then stayed. They made peeling cinnamon a forced duty of one caste, wrote down the customary law of Jaffna, and drew superb maps. In 1741 they lost to [[marthanda-varma]] at Kolachel, and their influence in Kerala faded.
 

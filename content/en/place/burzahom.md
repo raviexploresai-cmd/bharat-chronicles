@@ -24,7 +24,7 @@ stream: archaeology
 weight: 3
 ---
 
-On a terrace above the marshes of the Jhelum people dug pits up to four metres deep, narrow at the top and broad below, plastered the walls and roofed them with birch bark. They were probably winter shelters, though some archaeologists think that they were stores.
+On a terrace above the marshes of the Jhelum people dug pits up to four metres deep, narrow at the top and broad below, plastered the walls and roofed them with birch bark. They were probably winter [[houses|shelters]], though some archaeologists think that they were stores.
 
 They had polished axes, bone harpoons and needles, and rectangular knives with holes that look very like those of northern China. A pot with a horned head, and another holding 950 beads of agate and carnelian, came from the Indus plain.
 

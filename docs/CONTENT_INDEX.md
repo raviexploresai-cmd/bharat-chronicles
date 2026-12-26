@@ -1,6 +1,6 @@
 # Content index
 
-This file is written by `npm run docs`. It lists every entry on the site: 648 entries and 175,545 words, joined by 2,849 recorded relationships.
+This file is written by `npm run docs`. It lists every entry on the site: 674 entries and 190,542 words, joined by 3,130 recorded relationships.
 
 ## Ages (13)
 
@@ -34,20 +34,20 @@ This file is written by `npm run docs`. It lists every entry on the site: 648 en
 - **Political entity**: Cheras, Cholas and Pandyas in the Age of the Poems; The Khasi States and Jaintia; The Princely States; The Sixteen Great States.
 - **Confederacy**: The Khanate of Kalat; The Marathas; The Sikh Misls.
 
-## People (155)
+## People (162)
 
 - **Ruler**: Abbakka of Ullal; Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Hazrat Mahal; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Razia Sultan; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Tarabai; Tipu Sultan; Tirot Sing; Zhabdrung Ngawang Namgyal.
 - **Political leader**: Abdul Ghaffar Khan; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Dakshayani Velayudhan; Jaipal Singh Munda; Jang Bahadur Rana; Jawaharlal Nehru; Jogendranath Mandal; Komaram Bheem; Mangoo Ram; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
 - **Philosopher**: Abhinavagupta; Madhva; Nagarjuna; Ramanuja; Shankara.
-- **Writer**: Abul Fazl; Akka Mahadevi; Amir Khusrau; Andal; Bhanubhakta Acharya; Bhima Bhoi; Chokhamela and his family; Dara Shukoh; Faxian; Gulbadan Begum; Hemachandra; Ibn Battuta; Janabai; Kabir; Kalhana; Kalidasa; Khushal Khan Khattak; Lal Ded; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Rokeya Sakhawat Hossain; Tulsidas; Xuanzang.
-- **Scientist**: Al-Biruni; C. V. Raman; Panini.
+- **Writer**: Abul Fazl; Akka Mahadevi; Amir Khusrau; Ananda Ranga Pillai; Andal; Banarasidas; Bhanubhakta Acharya; Bhima Bhoi; Chokhamela and his family; Dara Shukoh; Faxian; Gulbadan Begum; Hemachandra; Ibn Battuta; Janabai; Kabir; Kalhana; Kalidasa; Khushal Khan Khattak; Lal Ded; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Rokeya Sakhawat Hossain; Tulsidas; Xuanzang.
+- **Scientist**: Al-Biruni; C. V. Raman; Panini; Waldemar Haffkine.
 - **Artisan**: Allahdad and the astrolabe makers of Lahore; Mallitamma; Panchanan Karmakar; Ustad Ahmad Lahori.
 - **Religious thinker**: Anagarika Dharmapala; Atisha; Birsa Munda; Chaitanya; Gaidinliu; Gautama Buddha; Ghasidas; Govind Guru; Guru Gobind Singh; Guru Nanak; Mahavira; Nizamuddin Auliya; Pema Lingpa; Shankaradeva; Swami Vivekananda.
-- **Reformer**: Annie Besant; Ayyankali; Basava; E. V. Ramasamy, called Periyar; Iyothee Thass; Jyotirao and Savitribai Phule; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan.
+- **Reformer**: Anasuya Sarabhai; Annie Besant; Ayyankali; Basava; E. V. Ramasamy, called Periyar; Iyothee Thass; Jyotirao and Savitribai Phule; Narayan Meghaji Lokhande; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan.
 - **Artist**: Arniko; Binodini Dasi; Daswanth; Gauhar Jaan; Mansur; Nainsukh; Tansen.
 - **Mathematician**: Aryabhata; Bhaskara II; Brahmagupta; Madhava of Sangamagrama; Srinivasa Ramanujan.
 - **Military leader**: Bajirao I; Lachit Borphukan; Malik Ambar; Robert Clive.
-- **Historical figure**: Chanakya, also called Kautilya; Gouramma; Jahanara Begum; James Prinsep; Sembiyan Mahadevi.
+- **Historical figure**: Chanakya, also called Kautilya; Dean Mahomed; Gouramma; Jahanara Begum; James Prinsep; Sembiyan Mahadevi; The Jagat Seths.
 - **Physician**: Garcia de Orta; Kadambini Ganguly; Rukhmabai.
 
 ## Sites and monuments (98)
@@ -67,7 +67,7 @@ This file is written by `npm run docs`. It lists every entry on the site: 648 en
 - **Monastery**: Lumbini; Nalanda; Sarnath; Somapura Mahavihara, Paharpur; Tabo and Alchi; Takht-i-Bahi; Taktsang and the Dzongs of Bhutan.
 - **Palace**: Sigiriya; Sivasagar and Charaideo.
 
-## Battles, movements and events (60)
+## Battles, movements and events (62)
 
 - **War**: Alexander in the Indus Valley; India in the First World War; Nadir Shah in Delhi; The Anglo-Maratha Wars; The Anglo-Mysore Wars; The Anglo-Nepalese War; The Anglo-Sikh Wars; The Burmese in Assam and Manipur; The Chola Raid on Srivijaya; The Duar War; The Kalinga War; The March to Lhasa; The Revolt of 1857; Timur Sacks Delhi.
 - **Battle**: Imphal and Kohima; The Battle of Buxar and the Diwani; The Battle of Haldighati; The Battle of Plassey; The Battle of Saraighat; The Battle of Talikota; The Battles of Tarain; The First Battle of Panipat; The Second Battle of Panipat; The Third Battle of Panipat.
@@ -76,6 +76,7 @@ This file is written by `npm run docs`. It lists every entry on the site: 648 en
 - **Social movement**: Champaran, Kheda and Bardoli; Nupi Lan, the Women's War; Tebhaga and Telangana; The Indigo Revolt; The Santal Hul; Vaikom and the Campaigns for Temple Entry; Workers and Peasants in the Freedom Struggle.
 - **Political movement**: Khilafat and Non-cooperation; Quit India; The All-India Muslim League; The Founding of the Congress; The Ghadar Movement; The Home Rule Leagues; The Indian National Army; The Partition of Bengal and the Swadeshi Movement; The Revolutionaries; The Salt March and Civil Disobedience; Women in the Freedom Movement.
 - **Archaeological discovery**: The Discovery of the Indus Civilisation; The Reading of Brahmi.
+- **Epidemic**: The Influenza of 1918; The Plague.
 
 ## Religion and philosophy (15)
 
@@ -83,9 +84,9 @@ This file is written by `npm run docs`. It lists every entry on the site: 648 en
 - **Religious tradition**: Buddhism in South Asia; Christianity in South Asia; Hindu Traditions: Vishnu, Shiva and the Goddess; Islam in South Asia; Jainism; Sikhism; The Bhutas of Tulunadu; The Jews of India; The Parsis; The Vedic Religion.
 - **Philosophical school**: Philosophy in India.
 
-## Science and knowledge (14)
+## Science and knowledge (16)
 
-- **Science**: Astronomy and the Calendar; Earthquakes; Grammar and the Study of Language; Mathematics in India; Medicine: Ayurveda, Unani and Surgery; Modern Science under the Raj; The Decimal Numbers and Zero; The Great Trigonometrical Survey; The Kerala School.
+- **Science**: Astronomy and the Calendar; Calendars and Clocks; Earthquakes; Grammar and the Study of Language; Mathematics in India; Medicine: Ayurveda, Unani and Surgery; Modern Science under the Raj; Smallpox and the Needle; The Decimal Numbers and Zero; The Great Trigonometrical Survey; The Kerala School.
 - **Technology**: Metals: Bronze, Iron, Steel and Zinc; Printing in India; Schools, Monasteries and Universities; Ships and Navigation; Tanks, Canals and Stepwells.
 
 ## Art and architecture (14)
@@ -93,17 +94,17 @@ This file is written by `npm run docs`. It lists every entry on the site: 648 en
 - **Art tradition**: Chola Bronzes; Company Painting; Gupta and Vakataka Art; Modern Painting and the Nation; Mughal Painting; Painted Books before the Mughals; Rajput and Pahari Painting; The Art of Gandhara; The Art of Mathura.
 - **Architectural style**: Architecture Cut from the Rock; Colonial Architecture; Indo-Islamic Architecture; The Hindu Temple; The Stupa.
 
-## Everyday life, language and society (11)
+## Everyday life, language and society (20)
 
-- **Society**: Adivasi Peoples; Caste; How Many People?; The Peoples of the Andamans; Women in South Asian History.
-- **Cultural practice**: Clothes; Festivals and the Year; Food and Cooking; Games; Music, Dance and Theatre.
+- **Society**: Adivasi Peoples; Caste; Childhood; How Many People?; Illness and Healers; Marriage; Schools and Schooling; Slavery; The Peoples of the Andamans; Women in South Asian History.
+- **Cultural practice**: Clothes; Death and the Dead; Festivals and the Year; Food and Cooking; Games; Houses and Homes; Music, Dance and Theatre; On the Road; The Farmer's Year.
 - **Language**: Languages and Scripts.
 
-## Trade and economy (14)
+## Trade and economy (20)
 
-- **Economic history**: Cowries; Indentured Labour and the Diaspora; Merchant Guilds and Bankers; Tea; Textiles: What India Sold to the World; The Mughal Economy; The Railways; The Ruin of the Weavers; Two and a Half Thousand Years of Coins.
+- **Trade network**: Lascars, Seamen of the Empire; Pepper and Spices; The Banjaras; The Indian Ocean World; The Post.
+- **Economic history**: Coal; Cotton Mills and Mill Hands; Cowries; Indentured Labour and the Diaspora; Markets and Bazaars; Merchant Guilds and Bankers; Tea; Textiles: What India Sold to the World; The Mughal Economy; The Railways; The Ruin of the Weavers; Two and a Half Thousand Years of Coins.
 - **Trade route**: The Grand Trunk Road; The Land Routes to Central Asia; The Roman Trade.
-- **Trade network**: Pepper and Spices; The Indian Ocean World.
 
 ## Texts, inscriptions and documents (31)
 

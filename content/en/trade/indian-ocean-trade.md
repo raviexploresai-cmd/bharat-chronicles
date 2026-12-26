@@ -44,4 +44,4 @@ Zheng He's great fleets from China put in at Calicut between 1405 and 1433, left
 
 The [[portuguese-india|Portuguese]] tried to turn the trade into tribute. They took Goa, Malacca and Hormuz and sold passes. Pepper still went to the Red Sea. The Dutch and English companies after 1600 were more serious competitors, since they bought more, kept proper books and stayed. K. N. Chaudhuri describes the ocean as one space of exchange, which lasted until steamships and the opening of the Suez Canal in 1869 made the wind unimportant [@chaudhuri-1985; @ray-2003; @pearson-1987].
 
-People were cargo as well. Africans came as slaves and soldiers, and some became [[malik-ambar|rulers]]. Indians were taken to the Cape and Batavia by the Dutch [@chatterjee-eaton-2006].
+People were cargo as well. Africans came as [[slavery|slaves]] and soldiers, and some became [[malik-ambar|rulers]]. Indians were taken to the Cape and Batavia by the Dutch [@chatterjee-eaton-2006].

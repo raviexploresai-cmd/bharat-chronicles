@@ -25,4 +25,4 @@ Under the [[chaulukyas|Chaulukyas]] of Patan (about 940–1244) came the sun tem
 
 ## Under the Mughals and after
 
-Surat was the port of the Mughal empire and of the pilgrimage to Mecca. Block-printed Gujarati cottons have been found in medieval rubbish heaps near Cairo. From 1861 Ahmedabad built cotton mills. [[gandhi|Gandhi]], born at Porbandar in 1869, set up his ashram beside the Sabarmati there, and from it began the [[civil-disobedience|walk to the sea]] in 1930.
+Surat was the port of the Mughal empire and of the pilgrimage to Mecca. Block-printed Gujarati cottons have been found in medieval rubbish heaps near Cairo. From 1861 Ahmedabad built cotton [[mills|mills]]. [[gandhi|Gandhi]], born at Porbandar in 1869, set up his ashram beside the Sabarmati there, and from it began the [[civil-disobedience|walk to the sea]] in 1930.

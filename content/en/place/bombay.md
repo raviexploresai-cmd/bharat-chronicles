@@ -30,6 +30,6 @@ The Company promised freedom of worship and trade in order to attract people to 
 
 Opium for China and then cotton made fortunes. When the American civil war cut off supplies to Lancashire in 1861 raw cotton tripled in price, land was reclaimed on paper, and in 1865 the boom burst. The money that was left built a university, a high court, a library and the terminus of the Great Indian Peninsula Railway, for which students of the local art school carved monkeys, peacocks and the heads of different Indian communities [@unesco-945].
 
-The first cotton mill opened in 1856. By 1900 there were more than eighty, and most of their workers slept several families to a room. They made the city the home of Indian trade unions. In 1896 bubonic plague came. In 1913 D. G. Phalke showed *Raja Harishchandra* here, the first Indian feature film.
+The first [[mills|cotton mill]] opened in 1856. By 1900 there were more than eighty, and most of their workers slept several families to a room. They made the city the home of Indian trade unions. In 1896 bubonic [[plague-1896|plague]] came. In 1913 D. G. Phalke showed *Raja Harishchandra* here, the first Indian feature film.
 
 It was in Bombay that the Congress first met in 1885 and called on the British to [[quit-india|quit India]] in 1942. In 1946 [[naval-mutiny-1946|the sailors]] in its harbour rose [@unesco-1480; @bandyopadhyay-2004].

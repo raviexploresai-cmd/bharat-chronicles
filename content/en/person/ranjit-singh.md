@@ -24,7 +24,7 @@ stream: political
 weight: 2
 ---
 
-Smallpox took his left eye in childhood. God had wanted him to look upon all religions with one eye, he is supposed to have told Fakir Azizuddin, and so had taken the light from the other. He first went to war at ten and had Lahore at eighteen. His mother-in-law, Sada Kaur, supplied most of the troops.
+[[smallpox|Smallpox]] took his left eye in childhood. God had wanted him to look upon all religions with one eye, he is supposed to have told Fakir Azizuddin, and so had taken the light from the other. He first went to war at ten and had Lahore at eighteen. His mother-in-law, Sada Kaur, supplied most of the troops.
 
 A French visitor, Victor Jacquemont, found his conversation "a nightmare": a hundred thousand questions about India, Europe, Bonaparte, hell, paradise, God and the devil. He looked like a mouse, others wrote, and became a hero as soon as he sat on a horse.
 

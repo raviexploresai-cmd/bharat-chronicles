@@ -19,7 +19,7 @@ stream: political
 weight: 2
 ---
 
-In Poona in 1897 the brothers Chapekar shot the official who had ordered rough house searches during the plague. In Bengal it started with gymnasiums, oaths before the goddess, and the *Gita*. On 30 April 1908 two boys threw a bomb into a carriage at Muzaffarpur. It was meant for a judge and killed two Englishwomen, a barrister's wife and daughter. Khudiram Bose was hanged for it at eighteen, smiling according to the newspapers. Weavers put his name into the borders of dhotis.
+In Poona in 1897 the brothers Chapekar shot the official who had ordered rough house searches during the [[plague-1896|plague]]. In Bengal it started with gymnasiums, oaths before the goddess, and the *Gita*. On 30 April 1908 two boys threw a bomb into a carriage at Muzaffarpur. It was meant for a judge and killed two Englishwomen, a barrister's wife and daughter. Khudiram Bose was hanged for it at eighteen, smiling according to the newspapers. Weavers put his name into the borders of dhotis.
 
 At his trial for conspiracy the poet and editor Aurobindo Ghose was acquitted, and turned to yoga. In London V. D. Savarkar's circle read Mazzini. One of its members, Madan Lal Dhingra, shot a senior official in 1909. In 1912 a bomb wounded the Viceroy as he entered Delhi on an elephant. Hundreds were sent across the "black water" to the Andamans, where the prison was built like a wheel so that no one could see another face.
 

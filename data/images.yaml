@@ -9856,7 +9856,7 @@
   period: raj-freedom
   title: "Plucking tea in Assam"
   alt: "A sepia photograph of women, children and men with baskets and wide hats standing among waist-high tea bushes that reach to the horizon"
-  caption: "A studio in Calcutta sold this view. The number 2830 stands on the plate."
+  caption: "A studio in Calcutta sold this view. Its title and a number stand on the plate."
   made: "1903 or earlier"
   place: "Assam"
   creator: "Bourne & Shepherd"
@@ -10955,4 +10955,937 @@
   file: "Castes and tribes of southern India. Assisted by K. Rangachari (1909) (14587481627).jpg"
   retrieved: 2026-12-25
   verification: archive-record
+
+- id: rania-village
+  folder: paintings
+  period: company-age
+  title: "A street in the village of Rania, about 1816"
+  alt: "A crowded village lane under a big tree: a woman at a spinning wheel, another pounding grain, cattle tied under a straw roof, two camels, clay storage jars taller than the people beside them, and a ruined tower behind"
+  caption: "Painted by an artist from Delhi, perhaps of the workshop of Ghulam Ali Khan, for the brothers James and William Fraser. The big round shapes are jars of clay in which the grain was kept."
+  made: "1816–1820"
+  place: "Rania, Haryana"
+  collection: "The British Library, London"
+  creator: "An artist of Delhi, name not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Painting_of_a_street_scene_in_the_village_of_Rania_(located_in_modern-day_Haryana),_circa_1816._Painted_by_the_company_artists_Ghulam_‘Ali_Khan_and_others.jpg"
+  file: "Painting of a street scene in the village of Rania (located in modern-day Haryana), circa 1816. Painted by the company artists Ghulam ‘Ali Khan and others.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: chettinad-house
+  folder: monuments
+  period: raj-freedom
+  title: "The courtyard of a Chettiar house"
+  alt: "A bright inner court with a polished yellow floor, seen past a thick red column between rows of green pillars, with a passage leading straight on into the next rooms"
+  caption: "One court opens behind the other, in a straight line from the street to the back."
+  place: "Chettinad, Tamil Nadu"
+  creator: "Yashima"
+  photographed: "29 November 2008"
+  licence: CC BY-SA 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Chettinad_house_courtyard.jpg"
+  file: "Chettinad house courtyard.jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: bungalow-1870
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A bungalow, 1870s"
+  alt: "An old photograph of a long white house on low arches with a verandah all along the front and wide steps, alone in a large bare field, with a group of servants at the right"
+  caption: "The house of a British official. The people at the right belong to it as well."
+  made: "1870s"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:British_bungalow_in_India_with_servants_in_the_1870s.jpg"
+  file: "British bungalow in India with servants in the 1870s.jpg"
+  retrieved: 2026-12-26
+  verification: needs-check
+
+- id: hut-1880
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A house of the 1880s"
+  alt: "An old photograph of a low house with a wide roof of small tiles over an open front, in which several men sit on a mud platform, with cloths hung up as walls"
+  caption: "The front is open. One lived on the raised floor of mud, and cloths were the walls."
+  made: "1880s"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_native_hut_in_India_in_the_1880s.jpg"
+  file: "A native hut in India in the 1880s.jpg"
+  retrieved: 2026-12-26
+  verification: needs-check
+
+- id: chawl-1925
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A chawl of the Improvement Trust, Bombay"
+  alt: "A black and white photograph of a long four-storeyed building with a gallery along every floor and a door to each room"
+  caption: "Built for policemen. A gallery runs along each floor, and every door is a home."
+  made: "1925 or earlier"
+  place: "Mumbai"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Improvement_Trust_Chawl_for_Policemen.jpg"
+  file: "Improvement Trust Chawl for Policemen.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: chawl-shed
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Sheds of corrugated iron, Bombay"
+  alt: "A black and white photograph of rows of low sheds round a wide bare yard with puddles, and mill chimneys behind them"
+  caption: "The Improvement Trust also put people into sheds of corrugated iron. Mill chimneys stand behind."
+  made: "1925 or earlier"
+  place: "Mumbai"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Improvement_Trust_Corrugated_Iron_Shed.jpg"
+  file: "Improvement Trust Corrugated Iron Shed.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: children-games
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Tug of war, about 1888"
+  alt: "A black and white photograph of three boys and four girls pulling at the two ends of a rope in front of palm trees"
+  caption: "Boys on one side, girls on the other. Taken by a missionary in the south, who had them pose for him."
+  made: "Between about 1887 and 1890"
+  place: "South India"
+  creator: "Hector Léveillé (1863–1918)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Hector_Leveillé_-_Inde_-_139-_Jeux_d_enfants.tif"
+  file: "Hector Leveillé - Inde - 139- Jeux d enfants.tif"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: children-seesaw
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A seesaw, about 1888"
+  alt: "A black and white photograph of a girl who stands with her hands on her hips on a board laid over a log, with a child sitting at each end"
+  caption: "A board, a log, and somebody to stand in the middle."
+  made: "Between about 1887 and 1890"
+  place: "South India"
+  credit: "Cropped for this site"
+  creator: "Hector Léveillé (1863–1918)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Hector_Leveillé_-_Inde_-_085-_jeu_de_bascule.tif"
+  file: "Hector Leveillé - Inde - 085- jeu de bascule.tif"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: toy-animals
+  folder: archaeology
+  period: indus-age
+  title: "Animals on wheels, from Ropar"
+  alt: "Two small clay animals in a museum case: a ram with four clay wheels and a creature like a bird with two"
+  caption: "Late Harappan, second millennium BCE. The clay wheels turn on wooden sticks. Children cannot be proved to have pulled them, but it is hard to think what else they were for."
+  place: "Ropar, Punjab"
+  material: "Terracotta"
+  creator: "Photograph by SpeakingArch"
+  photographed: "14 November 2026"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Animal_Figurines_with_wheels,_Late_Harappan_Period,_Ropar,_Punjab.jpg"
+  file: "Animal Figurines with wheels, Late Harappan Period, Ropar, Punjab.jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: village-school
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Schoolgirls and their teacher, about 1888"
+  alt: "A black and white photograph of six girls with flowers and jewels in their hair, who sit on the floor with slates and books around a young woman"
+  caption: "A mission school in the south, arranged for the camera in a studio."
+  made: "Between about 1887 and 1890"
+  place: "South India"
+  credit: "Cropped for this site"
+  creator: "Hector Léveillé (1863–1918)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Hector_Leveillé_-_Inde_-_029-_Ecole_indienne.tif"
+  file: "Hector Leveillé - Inde - 029- Ecole indienne.tif"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: bombay-pupils
+  folder: historical-photographs
+  period: company-age
+  title: "Pupils in front of a merchant’s house, Bombay"
+  alt: "A faded photograph of about fifty girls in long veils, standing and sitting in rows in front of a large house"
+  caption: "At the house of Mangaldas Nathubhai, a cloth merchant who paid for girls’ schools."
+  made: "About 1855–1862"
+  place: "Mumbai"
+  creator: "William Johnson"
+  collection: "KITLV, Leiden"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:KITLV_A653_-_Leerlingen_voor_het_huis_van_Shet_Mungaldass_Nathoobhoy_te_Bombay_in_Brits-India,_KITLV_50162.tiff"
+  file: "KITLV A653 - Leerlingen voor het huis van Shet Mungaldass Nathoobhoy te Bombay in Brits-India, KITLV 50162.tiff"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: dara-wedding
+  folder: paintings
+  period: mughal-age
+  title: "The wedding procession of Dara Shukoh"
+  alt: "A night scene in many colours: a prince with a veil of pearls before his face rides towards a crowd with lanterns and presents, his father with a halo behind him, and fireworks go up in the dark"
+  caption: "Dara rides ahead with a veil of pearls over his face. Shah Jahan, with the halo, follows him. The painting was made about a century after the wedding."
+  made: "1740s"
+  collection: "National Museum, New Delhi"
+  creator: "Signed by Haji Madni"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:The_marriage_procession_of_Dara_Shikoh_-_Google_Art_Project.jpg"
+  file: "The marriage procession of Dara Shikoh - Google Art Project.jpg"
+  retrieved: 2026-12-26
+  verification: museum-record
+
+- id: wedding-1860
+  folder: paintings
+  period: company-age
+  title: "A wedding procession in Punjab, about 1860"
+  alt: "A dense crowd of men in turbans, with a group of women in bright veils, camels, a drummer and a bridegroom on horseback under a tall parasol of three tiers"
+  caption: "The bridegroom rides under the parasol. Musicians on camels go with him."
+  made: "About 1860"
+  place: "Punjab"
+  collection: "Victoria and Albert Museum, London"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Painting_of_a_Sikh_marriage_procession_of_a_wedding,_ca.1860.jpg"
+  file: "Painting of a Sikh marriage procession of a wedding, ca.1860.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: burning-ghat
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The burning ghat at Benares, about 1890"
+  alt: "A tinted photograph of a steep earth bank between brick terraces and small temples with domes, on which men stand, sit and carry loads, with stacks of wood at the edge of the water"
+  caption: "A black and white photograph, printed in Zurich in colours that somebody chose there."
+  made: "About 1890–1900"
+  place: "Varanasi, Uttar Pradesh"
+  collection: "Library of Congress, Washington"
+  accession: "LCCN 2017658163"
+  creator: "Photoglob Co."
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Benares._Burning_Ghat._LCCN2017658163.jpg"
+  file: "Benares. Burning Ghat. LCCN2017658163.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: hero-stone
+  folder: sculptures
+  period: regional-kingdoms
+  title: "A hero stone at Balligavi"
+  alt: "A tall slab of grey stone carved in five bands: fighting men with shields below, women carrying figures upwards, dancers and musicians, and worshippers beside a shrine at the top"
+  caption: "Read it from the bottom up. The inscription is of 1286, under the Yadava king Ramachandra."
+  made: "1286"
+  place: "Kedareshvara temple, Balligavi, Karnataka"
+  creator: "Photograph by Dineshkannambadi"
+  photographed: "8 July 2012"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Virgal_(hero_stone)_in_Kedareshvara_temple_at_Balligavi_3.JPG"
+  file: "Virgal (hero stone) in Kedareshvara temple at Balligavi 3.JPG"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: tower-silence
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A Tower of Silence, Bombay, 1880s"
+  alt: "An old photograph of a low, round, windowless wall with one small door, on whose rim large birds are sitting"
+  caption: "The birds on the wall are vultures."
+  made: "1880s"
+  place: "Malabar Hill, Mumbai"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_Tower_of_Silence_in_Bombay_in_the_1880s.JPG"
+  file: "A Tower of Silence in Bombay in the 1880s.JPG"
+  retrieved: 2026-12-26
+  verification: needs-check
+
+- id: park-street
+  folder: monuments
+  period: company-age
+  title: "South Park Street Cemetery, Calcutta"
+  alt: "A straight path between trees, with grey tombs on both sides in the shape of pyramids, domes and small temples"
+  caption: "Tombs from the last third of the eighteenth century."
+  place: "Kolkata, West Bengal"
+  creator: "Ankur P"
+  photographed: "27 October 2017"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:South_Park_Street_Cemetery_Kolkata_(24455038378).jpg"
+  file: "South Park Street Cemetery Kolkata (24455038378).jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: medicine-seller
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A woman who sold medicines"
+  alt: "An old photograph of a woman in a sari who squats on the ground with her cheek in her hand, behind a cloth covered with roots, pods and nuts and a box with bottles"
+  caption: "The library that keeps the glass slide calls her a “woman doctor”. Her name, the place and the year are not recorded."
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Indian_woman_doctor,_selling_medicaments_by_the_roadside_Wellcome_M0005975.jpg"
+  file: "Indian woman doctor, selling medicaments by the roadside Wellcome M0005975.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+  focus: "50% 8%"
+
+- id: haffkine-1894
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Inoculation against cholera, Calcutta, March 1894"
+  alt: "A black and white photograph taken by the wall of a mud and reed hut: a man in a dark jacket sits on a chair and treats a small girl with a paper pinned to her chest, among a crowd of men, women and children and a table with a microscope"
+  caption: "Waldemar Haffkine is the man on the chair. The doctors with him were G. N. Mookerjee, Jogendra Nath Dutt, R. Sen and W. J. R. Simpson."
+  made: "March 1894"
+  place: "Kolkata, West Bengal"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Anti-cholera_inoculation,_Calcutta,_1894_Wellcome_L0037329.jpg"
+  file: "Anti-cholera inoculation, Calcutta, 1894 Wellcome L0037329.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: rajmahal-sarai
+  folder: illustrations
+  period: company-age
+  title: "The gate of the caravanserai at Rajmahal"
+  alt: "A coloured print of a huge brick gate with a high pointed arch and a slender turret, overgrown at the edges, with two tiny figures in the doorway and a windswept tree"
+  caption: "From William Hodges’s Select Views in India. The two figures show how high the gate was."
+  made: "1785"
+  place: "Rajmahal, Jharkhand"
+  material: "Coloured etching"
+  creator: "William Hodges (1744–1797)"
+  credit: "Cropped for this site"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gateway_to_the_caravanserai_at_Rajmahal,_Bihar._Coloured_etc_Wellcome_V0050431.jpg"
+  file: "Gateway to the caravanserai at Rajmahal, Bihar. Coloured etc Wellcome V0050431.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: nurmahal-sarai
+  folder: monuments
+  period: mughal-age
+  title: "The gate of Nur Jahan’s sarai, Nurmahal"
+  alt: "A high gate of red sandstone with a pointed arch, balconies, rows of carved panels and four slim turrets, and parked cars in front"
+  caption: "Built between 1618 and 1620 for travellers on the road between Agra and Lahore."
+  place: "Nurmahal, Punjab"
+  creator: "Gopal1035"
+  photographed: "12 January 2009"
+  licence: CC BY 2.5
+  licenceUrl: "https://creativecommons.org/licenses/by/2.5"
+  source: "https://commons.wikimedia.org/wiki/File:Nurmahal_Sarai_Mughal_Heritage_Punjab_India.JPG"
+  file: "Nurmahal Sarai Mughal Heritage Punjab India.JPG"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: travelling-cart
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A travelling cart, about 1888"
+  alt: "A black and white photograph of a two-wheeled cart with a round roof of matting and straw, two white oxen in front, a driver and a man standing beside it"
+  caption: "The coach of the south. One lay down inside on the straw, and travelled at night."
+  made: "Between about 1887 and 1890"
+  place: "South India"
+  credit: "Cropped for this site"
+  creator: "Hector Léveillé (1863–1918)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Hector_Leveillé_-_Inde_-_135-_Voiture_de_voyage_du_sud_de_l_Inde.tif"
+  file: "Hector Leveillé - Inde - 135- Voiture de voyage du sud de l Inde.tif"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: palanquin-bearers
+  folder: paintings
+  period: company-age
+  title: "A litter for the ladies of the palace, about 1840"
+  alt: "A watercolour of an open litter with a golden dome on long poles, carried by men in white coats with coloured sashes and red turbans, and a man with a large round sunshade"
+  caption: "From a set of pictures of the emperor’s procession at Id, in Delhi. It took nine men, and three to walk beside them."
+  made: "About 1840"
+  place: "Delhi"
+  collection: "The British Library, London"
+  creator: "Possibly Mazhar Ali Khan"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_covered_sedan_chair_being_carried_by_eight_or_nine_men,_wearing_white_with_various_coloured_sashes_and_turbans.jpg"
+  file: "A covered sedan chair being carried by eight or nine men, wearing white with various coloured sashes and turbans.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: harvest-1888
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Lifting water in the south, about 1888"
+  alt: "A black and white photograph of a long beam balanced on a high post, on which two men are standing and holding on to a rail, and women with pots below"
+  caption: "The two men walk to and fro on the beam, and their weight raises and lowers a bucket in the well."
+  made: "Between about 1887 and 1890"
+  place: "South India"
+  credit: "Cropped for this site"
+  creator: "Hector Léveillé (1863–1918)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Hector_Leveillé_-_Inde_-_031-_la_récolte.tif"
+  file: "Hector Leveillé - Inde - 031- la récolte.tif"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: ploughman
+  folder: paintings
+  period: raj-freedom
+  title: "A man ploughing, about 1870"
+  alt: "A small bright painting of a man in a red turban and a white loincloth, who guides a wooden plough behind one white and one brown ox through dark wet earth"
+  caption: "One of twenty pictures of village life, painted for sale to foreigners."
+  made: "About 1870"
+  collection: "The Walters Art Museum, Baltimore"
+  accession: "35.176A"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Indian_-_Leaf_from_Bound_Collection_of_20_Miniatures_Depicting_Village_Life_-_Walters_35176A.jpg"
+  file: "Indian - Leaf from Bound Collection of 20 Miniatures Depicting Village Life - Walters 35176A.jpg"
+  retrieved: 2026-12-26
+  verification: museum-record
+
+- id: dung-1880
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Women collecting dung for fuel, 1880s"
+  alt: "An old photograph of two women, one squatting beside a basket with her hand on the ground, the other standing with a basket on her head"
+  caption: "Mixed with straw, patted into cakes and dried on a wall, it burned slowly and evenly. The field went without."
+  made: "1880s"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Two_women_collecting_bullock_droppings_for_fuel,_India_in_the_1880s.JPG"
+  file: "Two women collecting bullock droppings for fuel, India in the 1880s.JPG"
+  retrieved: 2026-12-26
+  verification: needs-check
+
+- id: golas
+  folder: historical-photographs
+  period: company-age
+  title: "“Golas or Hereditary Slaves”, Kathiawar"
+  alt: "A black and white photograph of five men in white coats, large turbans and belts, two standing and three sitting, in front of a painted landscape"
+  caption: "The title is the photographer’s. The names of the men are not recorded."
+  made: "About 1855–1862"
+  place: "Kathiawar, Gujarat"
+  collection: "DeGolyer Library, Southern Methodist University"
+  creator: "William Johnson"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Golas_or_Hereditary_Slaves_of_Kattiawar_(9938197654).jpg"
+  file: "Golas or Hereditary Slaves of Kattiawar (9938197654).jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: bijapur-africans
+  folder: paintings
+  period: mughal-age
+  title: "Muhammad Adil Shah and his African nobles, about 1640"
+  alt: "A painting of a king with a shield, who sits under a canopy on a green carpet against a purple ground, with two Africans in coats of brocade at the left and other courtiers at the right"
+  caption: "The two men at the left are Habshis, Africans who had risen high at the court of Bijapur."
+  made: "About 1640"
+  place: "Bijapur, Karnataka"
+  collection: "The British Library, London"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Sultan_Muhammad_Adil_Shah_of_Bijapur_and_African_courtiers,_ca,_1640.jpg"
+  file: "Sultan Muhammad Adil Shah of Bijapur and African courtiers, ca, 1640.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: cloth-shop
+  folder: paintings
+  period: company-age
+  title: "A cloth merchant’s shop, about 1850"
+  alt: "A painting of an open shop under a striped awning: a merchant spreads white cloth over his knees, a customer with a gun and a sword sits opposite, a clerk writes, an assistant brings another bale, and two men share a water pipe in front"
+  caption: "The customer has brought his gun and his sword. The clerk is writing already."
+  made: "1848–1852"
+  place: "Punjab"
+  collection: "Brooklyn Museum, New York"
+  creator: "Basarat, son of Dutta"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Cloth_Merchant%27s_Shop_-_Basarat.jpg"
+  file: "Brooklyn Museum - Cloth Merchant's Shop - Basarat.jpg"
+  retrieved: 2026-12-26
+  verification: museum-record
+
+- id: our-bazaar
+  folder: illustrations
+  period: company-age
+  title: "“Our Bazaar”, 1858"
+  alt: "A pale print of a narrow market street with a buffalo, goats, a tall man in a white shawl, children, and a shopkeeper who weighs something on a pair of scales"
+  caption: "A market at a small British station in the north, from George Atkinson’s book Curry and Rice."
+  made: "1858"
+  creator: "George Franklin Atkinson (1822–1859), printed by Edmund Walker"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Plate_31._Our_Bazar,_%27Curry_and_Rice_(on_Forty_Plates)%27_(complete).jpg"
+  file: "Plate 31. Our Bazar, 'Curry and Rice (on Forty Plates)' (complete).jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: figures-stall
+  folder: paintings
+  period: company-age
+  title: "A stall of painted figures, Patna, about 1870"
+  alt: "A painting of a stall with five steps full of small clay gods, people, elephants and horses, a woman in a green sari who sells them to a boy, and a potter at his wheel behind her"
+  caption: "She sells the figures, and behind her somebody makes the next ones. By one of the last masters of the Patna school."
+  made: "About 1870"
+  place: "Patna, Bihar"
+  creator: "Shiva Dayal Lal (1820–1880)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Siva_Dyal_Lal_-_Stall_for_the_Sale_of_Painted_Figures_-_1870.jpg"
+  file: "Siva Dyal Lal - Stall for the Sale of Painted Figures - 1870.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: cotton-weighers
+  folder: historical-photographs
+  period: company-age
+  title: "Cotton weighers, Bombay"
+  alt: "A faded photograph of three men in turbans among huge sacks and bales of raw cotton, one of them leaning on a sack that hangs from a chain"
+  caption: "Raw cotton on its way to Lancashire, some years before the city had more than a few mills of its own."
+  made: "About 1855–1862"
+  place: "Mumbai"
+  creator: "William Johnson"
+  collection: "KITLV, Leiden"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:KITLV_A653_-_Katoenwegers_te_Bombay_in_Brits-India,_KITLV_50444.tiff"
+  file: "KITLV A653 - Katoenwegers te Bombay in Brits-India, KITLV 50444.tiff"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: lambani-women
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Two Lambani women, about 1900"
+  alt: "An old photograph of two women in wide skirts, embroidered blouses, veils edged with coins and many bangles, who hold hands and lift a bundle of tassels together"
+  caption: "A photograph from the time of the empire. The German note on it says only that they are women of the Lambani."
+  made: "Between 1885 and 1919"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Lambani_Women_1885-1919.jpg"
+  file: "Lambani Women 1885-1919.jpg"
+  retrieved: 2026-12-26
+  verification: needs-check
+
+- id: lambani-closeup
+  folder: regional-history
+  period: epilogue
+  title: "A Lambani woman, 2006"
+  alt: "A woman who looks down, in a veil embroidered in pink, green and yellow, sewn with small mirrors and edged with silver discs, with heavy earrings of silver chains"
+  caption: "Embroidery with mirrors and coins, at Bangalore."
+  place: "Bengaluru, Karnataka"
+  creator: "Rajesh Dangi"
+  photographed: "January 2006"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Lambani_Women_closeup.jpg"
+  file: "Lambani Women closeup.jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: mill-girls
+  folder: historical-photographs
+  period: raj-freedom
+  title: "In a Bombay mill during the Second World War"
+  alt: "A black and white photograph of two young women in checked and striped saris, each with an armful of large bobbins, in front of rows of machines"
+  caption: "The American Office of War Information, which kept the photograph, noted that 35 per cent of India’s cotton cloth now went to the war."
+  made: "1941–1943"
+  place: "Mumbai"
+  collection: "Library of Congress, Washington"
+  accession: "LC-USE6-D-008634"
+  creator: "Office of War Information, USA"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Girl_workers_in_a_booming_Bombay_textile_mill_8b09843v.jpg"
+  file: "Girl workers in a booming Bombay textile mill 8b09843v.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+  focus: "50% 0%"
+
+- id: lascars-viceroy
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Three lascars on the Viceroy of India"
+  alt: "A black and white photograph of three barefoot seamen in high-collared jackets, belts and round caps, who stand behind a small steering wheel on the deck of a ship"
+  caption: "On the P&O liner Viceroy of India, which sailed between London and Bombay. Their names are not on the photograph."
+  made: "1930s"
+  collection: "National Maritime Museum, Greenwich"
+  accession: "P85233"
+  creator: "Marine Photo Service"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Three_Lascars_on_the_Viceroy_of_India.jpg"
+  file: "Three Lascars on the Viceroy of India.jpg"
+  retrieved: 2026-12-26
+  verification: museum-record
+
+- id: lascar-1903
+  folder: illustrations
+  period: raj-freedom
+  title: "“Lascar”, a postcard of 1903"
+  alt: "A coloured postcard of a barefoot seaman in a blue tunic and round cap, with a white cord round his neck, a bucket and a coil of chain, on a quay in front of a steamer"
+  caption: "By the Bombay painter M. V. Dhurandhar, from a series of the city’s types. Somebody has signed off across the pavement."
+  made: "1903"
+  place: "Mumbai"
+  creator: "M. V. Dhurandhar (1867–1944)"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Lascar,_Mumbai.jpg"
+  file: "Lascar, Mumbai.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: raniganj-map
+  folder: historical-maps
+  period: raj-freedom
+  title: "The Raniganj coal field, 1867"
+  alt: "A printed map with rivers in fine lines, the names of many mines, and two railway lines in red and black that run across it from corner to corner"
+  caption: "An outline map of the collieries, from a report to the government by Thomas Oldham, the head of the Geological Survey. The railway cuts through the middle."
+  made: "1867"
+  place: "Raniganj, West Bengal"
+  collection: "The British Library, London"
+  creator: "Thomas Oldham, Geological Survey of India"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Raniganj_Coalfield_1867.jpg"
+  file: "Raniganj Coalfield 1867.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: postal-workers
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Postal workers of Bombay"
+  alt: "A black and white photograph of six men in uniforms with belts and badges, five of them in shorts, in a row before a stone building"
+  caption: "Six men of the Bombay post, about 1925."
+  made: "1925 or earlier"
+  place: "Mumbai"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Types_of_Bombay_Postal_Workers.jpg"
+  file: "Types of Bombay Postal Workers.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: scinde-dawk
+  folder: artefacts
+  period: company-age
+  title: "The Scinde Dawk, 1852"
+  alt: "A round stamp pressed in red sealing wax on a piece of brown paper, with a heart-shaped sign in the middle and the words Scinde District Dawk around it"
+  caption: "The first postage stamp of Asia, half an anna. The sign in the middle is the merchant’s mark of the East India Company."
+  made: "1 July 1852"
+  place: "Karachi"
+  material: "Sealing wax on paper"
+  creator: "The post of Sindh under Bartle Frere"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Red_Scinde_Dawk_stamp.jpg"
+  file: "Red Scinde Dawk stamp.jpg"
+  retrieved: 2026-12-26
+  verification: needs-check
+
+- id: almanac-1871
+  folder: manuscripts
+  period: raj-freedom
+  title: "An almanac on cloth, 1871–72"
+  alt: "A long narrow strip of cloth painted in red, yellow and green, with columns of small writing in the middle and tiny pictures of gods and signs of the zodiac down both sides"
+  caption: "From Rajasthan. The ten avatars of Vishnu run down the left side and the signs of the zodiac down the right. The writing in the middle gives the days."
+  made: "1871"
+  place: "Rajasthan"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Hindu_calendar_1871-72.jpg"
+  file: "Hindu calendar 1871-72.jpg"
+  retrieved: 2026-12-26
+  verification: needs-check
+
+- id: rajabai-tower
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Bombay University with its clock tower, 1870s"
+  alt: "An old photograph of two long Gothic buildings by the sea, and beside the farther one a tower covered with scaffolding"
+  caption: "The Rajabai Tower beside the library is still in its scaffolding. Library and tower were finished in 1878."
+  made: "1870s"
+  place: "Mumbai"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bombay_University_buildings_in_the_1870s.jpg"
+  file: "Bombay University buildings in the 1870s.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: peshwa-horoscope
+  folder: manuscripts
+  period: company-age
+  title: "The horoscope of a Peshwa"
+  alt: "An open book under glass with a page of writing in a gold frame on the left and on the right a painting of figures in a red boat on blue water"
+  caption: "Whoever could afford it had the hour of his birth worked out and bound."
+  made: "About the 19th century"
+  collection: "INHCRF Collections, Nashik"
+  creator: "Photograph by SpeakingArch"
+  photographed: "22 July 2026"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Horoscope_of_a_Peshwa,_circa_19th_century_CE,_INHCRF_Collections,_Nashik,_Maharashtra.jpg"
+  file: "Horoscope of a Peshwa, circa 19th century CE, INHCRF Collections, Nashik, Maharashtra.jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: shitala
+  folder: paintings
+  period: company-age
+  title: "Shitala, the Cool One"
+  alt: "A painting in strong colours of a many-armed goddess in red with a halo of feathers, who sits sideways on a brown donkey under a green curtain"
+  caption: "A picture for pilgrims from Kalighat in Calcutta. The donkey is her mount."
+  made: "19th century"
+  place: "Kolkata, West Bengal"
+  collection: "The Cleveland Museum of Art"
+  accession: "2003.157.a"
+  creator: "Not recorded"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:India,_Calcutta,_Kalighat_painting,_19th_century_-_Sheetaladevi-_The_Smallpox_Goddess_-_2003.157.a_-_Cleveland_Museum_of_Art.tif"
+  file: "India, Calcutta, Kalighat painting, 19th century - Sheetaladevi- The Smallpox Goddess - 2003.157.a - Cleveland Museum of Art.tif"
+  retrieved: 2026-12-26
+  verification: museum-record
+
+- id: plague-house
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A plague house in Kalbadevi Road, Bombay"
+  alt: "A sepia photograph of a tall corner house in an empty street, with rows of small circles painted on the white wall beside the door, a man in a long coat and another who sits with his hand to his face"
+  caption: "Each plain circle on the wall stands for one death from plague. A circle with a cross means a death that was put down to something else."
+  made: "1896–1897"
+  place: "Mumbai"
+  creator: "Not recorded"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:A_plague_house_in_Bombay;_the_wall_has_been_marked_with_circ_Wellcome_V0029850.jpg"
+  file: "A plague house in Bombay; the wall has been marked with circ Wellcome V0029850.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: plague-hospital
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A plague hospital, Bombay"
+  alt: "A photograph of a long shed with an open wooden roof, rows of beds with people under dark blankets, and nurses in white aprons"
+  caption: "A temporary hospital of the first plague winter."
+  made: "1896–1897"
+  place: "Mumbai"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Interior_of_a_temporary_hospital_for_plague_victims,_Bombay_Wellcome_L0034493.jpg"
+  file: "Interior of a temporary hospital for plague victims, Bombay Wellcome L0034493.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: plague-camp
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A camp of people who had left Bombay"
+  alt: "A sepia photograph of a wide ploughed field with a line of small huts of bamboo and matting under a grey sky"
+  caption: "Huts of bamboo and matting outside the city."
+  made: "1896–1897"
+  place: "Near Mumbai"
+  creator: "Not recorded"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:A_camp_of_huts_made_out_of_bamboo_and_matting,_where_refugee_Wellcome_V0029858.jpg"
+  file: "A camp of huts made out of bamboo and matting, where refugee Wellcome V0029858.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: plague-family
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A family in a plague camp"
+  alt: "A sepia photograph of a well-dressed family of about a dozen, who sit on chairs, a deck chair and carpets in front of huts of matting under trees"
+  caption: "They had been told to leave their house because there was plague next door. They brought the furniture."
+  made: "1896–1897"
+  place: "Mumbai"
+  creator: "Not recorded"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:An_affluent_family_forced_to_leave_their_home_due_to_plague_Wellcome_V0029866.jpg"
+  file: "An affluent family forced to leave their home due to plague Wellcome V0029866.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: pillai-portrait
+  folder: paintings
+  period: company-age
+  title: "Ananda Ranga Pillai"
+  alt: "A dark reproduction of a painted portrait of a heavy man with a moustache, a white turban, large earrings and a white coat, with two daggers in his sash"
+  caption: "From a portrait that belonged to his family."
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Portrait_of_ANANDA_RANGA_PILLAI.jpg"
+  file: "Portrait of ANANDA RANGA PILLAI.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: pillai-house
+  folder: artefacts
+  period: company-age
+  title: "Pillai’s house, in a model"
+  alt: "A wooden model of a town house on a table in a museum, with green pillars on the ground floor and a white balcony with a balustrade above"
+  caption: "A model of his house in the museum of Pondicherry. The ground floor is Tamil and the upper one French."
+  place: "Puducherry"
+  collection: "Puducherry Museum"
+  creator: "Photograph by Satdeep Gill"
+  photographed: "20 January 2022"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ananda_Ranga_Pillai_House_at_Pondicherry_Museum.jpg"
+  file: "Ananda Ranga Pillai House at Pondicherry Museum.jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: mahomed-litho
+  folder: illustrations
+  period: company-age
+  title: "Sake Deen Mahomed, shampooing surgeon"
+  alt: "A coloured print of a tall man with a turban, a dark red velvet jacket, a long patterned white coat and red shoes, who stands in a landscape with a domed building behind him"
+  caption: "Sold at his baths in Brighton. The costume was what customers expected."
+  made: "1820s"
+  material: "Coloured lithograph"
+  creator: "Thomas Mann Baynes (1794–1876)"
+  credit: "Cropped for this site"
+  collection: "Wellcome Collection, London"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Sake_Deen_Mahomed._Coloured_lithograph_by_T._M._Baynes_after_Wellcome_V0003787.jpg"
+  file: "Sake Deen Mahomed. Coloured lithograph by T. M. Baynes after Wellcome V0003787.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: mahomed-travels
+  folder: illustrations
+  period: company-age
+  title: "“Dean Mahomet, an East Indian”, 1794"
+  alt: "An oval engraved portrait of a young man with shoulder-length dark hair, a frilled collar and a European coat, with his name below in ornamental letters"
+  caption: "The picture at the front of his book. He was thirty-five and had lived in Cork for ten years."
+  made: "1794"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Travels_1794.jpg"
+  file: "Travels 1794.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: mahomed-baths
+  folder: illustrations
+  period: company-age
+  title: "Mahomed’s Baths, Brighton, 1826"
+  alt: "A print of a large house on the sea front with the words Mahomed’s Baths across it, a covered balcony over the beach, carriages and walkers in the street"
+  caption: "The signboard promises medicated shampooing baths, hot, cold, douche and shower."
+  made: "1826"
+  place: "Brighton, England"
+  collection: "The British Library, London"
+  creator: "Maddocks"
+  credit: "Cropped for this site"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Mahomed%27s_Baths_-_Shampooing_(1826)_-_BL.jpg"
+  file: "Mahomed's Baths - Shampooing (1826) - BL.jpg"
+  retrieved: 2026-12-26
+  verification: archive-record
+
+- id: jagat-seth-house
+  folder: monuments
+  period: company-age
+  title: "The house of the Jagat Seths, Mahimapur"
+  alt: "A low white building with pairs of columns, green blinds and a crest with two lions on the roof edge, behind a blue fence and flower beds"
+  caption: "What stands at Mahimapur today is a small museum on the old ground."
+  place: "Mahimapur, Murshidabad, West Bengal"
+  creator: "Amitabha Gupta"
+  photographed: "13 March 2009"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Office_Premises_of_Jagat_Seth_at_Mahimapur.jpg"
+  file: "Office Premises of Jagat Seth at Mahimapur.jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
+
+- id: jagat-seth-temple
+  folder: temples
+  period: company-age
+  title: "A temple in the grounds, Mahimapur"
+  alt: "A white temple with six columns and two small ribbed spires touched with gold, behind a courtyard paved in grey and white"
+  caption: "A Jain temple beside the house."
+  place: "Mahimapur, Murshidabad, West Bengal"
+  creator: "Pratyutpannamati"
+  photographed: "4 July 2023"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jagat_Sheth.jpg"
+  file: "Jagat Sheth.jpg"
+  retrieved: 2026-12-26
+  verification: photographer-record
 

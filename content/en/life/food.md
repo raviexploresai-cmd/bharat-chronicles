@@ -35,4 +35,4 @@ Then came the ships. The Portuguese planted chillies on the west coast in the si
 
 *Curry* is an English word for a hundred dishes with their own names. [[tea|Tea]] was grown in Assam from the 1830s, for export. Only after 1900 did companies send out vans to give free cups and teach people to brew it, and Indians put in milk, sugar and ginger, against the advice of the experts [@achaya-2003].
 
-Most people in most centuries ate one grain, some lentils, a green leaf and salt, and thought themselves lucky.
+[[farming|Most people]] in most centuries ate one grain, some lentils, a green leaf and salt, and thought themselves lucky.

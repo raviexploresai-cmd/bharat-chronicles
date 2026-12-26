@@ -35,7 +35,7 @@ weight: 1
 
 [[bengal-nawabs|Siraj ud-Daula]] was in his early twenties and had been nawab for a year. He had quarrelled with his army, with his bankers and with the English, who were adding to the walls of [[calcutta|Calcutta]] without his leave. In June 1756 he took the town in four days. Clive came from Madras by sea and got it back.
 
-The scheme to replace him began at court in Murshidabad. The Jagat Seths, who minted the coins and lent to everybody, wanted a nawab they could work with. The Company's men joined in and named a price.
+The scheme to replace him began at court in Murshidabad. The [[jagat-seths|Jagat Seths]], who minted the coins and lent to everybody, wanted a nawab they could work with. The Company's men joined in and named a price.
 
 At Plassey Clive placed his soldiers in a mango orchard by the river. There was an exchange of cannon fire in the morning. At noon it rained. The English covered their powder, and the other side did not. The nawab's one loyal commander, Mir Madan, was killed. Mir Jafar advised retreat, and his own wing never moved. By five o'clock Clive had the camp. A few days later Siraj was caught in disguise and murdered.
 

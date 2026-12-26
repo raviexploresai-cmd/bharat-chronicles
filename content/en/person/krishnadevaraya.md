@@ -23,7 +23,7 @@ stream: political
 weight: 2
 ---
 
-Domingo Paes, a Portuguese horse trader, saw him about 1520: of medium height, fair, "rather fat than thin", with the marks of smallpox on his face, "gallant and perfect in all things". Every day before dawn he drank three-quarters of a pint of sesame oil, exercised with weights and a sword until he had sweated it all out, wrestled and rode [@sewell-1900].
+Domingo Paes, a Portuguese horse trader, saw him about 1520: of medium height, fair, "rather fat than thin", with the marks of [[smallpox|smallpox]] on his face, "gallant and perfect in all things". Every day before dawn he drank three-quarters of a pint of sesame oil, exercised with weights and a sword until he had sweated it all out, wrestled and rode [@sewell-1900].
 
 He defeated the Gajapati of Odisha in five campaigns, married his daughter and gave the land beyond the Krishna back. In 1520 he took Raichur from Bijapur in a battle in which Portuguese musketeers helped him.
 

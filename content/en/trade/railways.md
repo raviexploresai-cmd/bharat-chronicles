@@ -30,6 +30,6 @@ Lord Dalhousie, the Governor-General, had written in his minute that year what h
 
 Private companies in London raised the money. The government promised their shareholders five per cent whatever happened, so there was no need to be careful with costs, and Indian taxpayers made up the difference. On the line up the Bhor Ghat above Bombay historians estimate that more than 20,000 labourers died in eight years, of cholera, falls and blasting. Their names are not recorded.
 
-Experts had been sure that Hindus would never sit next to strangers. They came in such numbers that the third class was always overfull. For decades it had no lavatories. [[gandhi|Gandhi]] in *Hind Swaraj* blamed the railways for spreading plague and famine, and then spent much of his life in third-class carriages. Pilgrims, students, labourers, newspapers and lice got about as never before. People found out that they lived in one country.
+Experts had been sure that Hindus would never sit next to strangers. They came in such numbers that the third class was always overfull. For decades it had no lavatories. [[gandhi|Gandhi]] in *Hind Swaraj* blamed the railways for spreading [[plague-1896|plague]] and famine, and then spent much of his life in [[travel|third-class carriages]]. Pilgrims, students, labourers, newspapers and lice got about as never before. People found out that they lived in one country.
 
 In 1947 they carried refugees [@kerr-2007; @metcalf-2012].
