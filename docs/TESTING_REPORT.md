@@ -69,6 +69,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - On 25 December 2026, after 35 articles had been added: 817 files were compared, among them every page, the programs, the atlas data and the new pictures, and all were identical. 14 of 14 browser checks passed. The 35 new pages and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - On 26 December 2026 (Indian time), after 55 more: 1,138 files were compared, among them every page, the programs, the atlas data and the new pictures, and all were identical. 14 of 14 browser checks passed. The 60 regional articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - On 26 December 2026, after 26 more on everyday life and work: 933 files were compared, among them every page, the programs, the atlas data and the new pictures, and all were identical. 14 of 14 browser checks passed. The 26 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
+- On 28 December 2026 (Indian time), after 37 more on lived religion: 1,062 files were compared, among them every page, the programs, the atlas data and the new pictures. Half a minute after publication 48 pages still came in their old form. A minute later all 1,062 were identical. 14 of 14 browser checks passed. The 37 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -98,6 +99,10 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Work (Cotton mills), added 26 December | 100 | 100 | 100 | 100 | 1.4 s |
 | Event (The plague), added 26 December | 100 | 100 | 100 | 100 | 1.8 s |
 | Person (Dean Mahomed), added 26 December | 94 | 100 | 100 | 100 | 3.1 s |
+| Everyday life (Pilgrimage), added 28 December | 100 | 100 | 100 | 100 | 1.9 s |
+| Person (Guru Arjan), added 28 December | 97 | 100 | 100 | 100 | 1.9 s |
+| Place (Varanasi), added 28 December | 99 | 100 | 100 | 100 | 2.0 s |
+| Religion (Village Gods), added 28 December | 100 | 100 | 100 | 100 | 1.4 s |
 
 ## Outside links
 
