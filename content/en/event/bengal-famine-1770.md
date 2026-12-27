@@ -37,4 +37,4 @@ Earlier governments had remitted taxes in a bad year, opened stores and forbidde
 
 In November 1772 [[warren-hastings|Hastings]] told the directors that, although at least a third of the inhabitants had been lost, collections in 1771 were higher than in 1768. This was, he explained, "owing to its being violently kept up to its former standard".
 
-Fields went back to jungle, and tigers were seen in former villages. Bands of armed ascetics and discharged soldiers plundered the north for thirty years. The Company's shares fell. It asked the government in London for a loan, and in exchange Parliament passed its first law to supervise it, in 1773 [@marshall-1987; @dalrymple-2019].
+Fields went back to jungle, and tigers were seen in former villages. Bands of [[ascetics|armed ascetics]] and discharged soldiers plundered the north for thirty years. The Company's shares fell. It asked the government in London for a loan, and in exchange Parliament passed its first law to supervise it, in 1773 [@marshall-1987; @dalrymple-2019].

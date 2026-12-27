@@ -20,7 +20,7 @@ People lived in dwelling pits at [[burzahom]] about 3000 BCE. Under the Kushans 
 
 ## Thinkers
 
-Between the ninth and eleventh centuries Kashmiri writers reshaped Indian aesthetics and religion. [[abhinavagupta|Abhinavagupta]] explained how drama moves an audience and gave Shaiva tantra its most subtle philosophy. The poet [[lal-ded|Lal Ded]] put related ideas into Kashmiri in the fourteenth century.
+Between the ninth and eleventh centuries Kashmiri writers reshaped Indian aesthetics and religion. [[abhinavagupta|Abhinavagupta]] explained how drama moves an audience and gave Shaiva [[tantra|tantra]] its most subtle philosophy. The poet [[lal-ded|Lal Ded]] put related ideas into Kashmiri in the fourteenth century.
 
 ## Sultans and saints
 

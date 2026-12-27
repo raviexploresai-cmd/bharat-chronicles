@@ -45,6 +45,6 @@ The people of the Deccan knew both and combined them. The Hoysalas gave their te
 
 Kings, queens, ministers, merchants' associations, sometimes a village. The master mason had manuals in Sanskrit and yardsticks of his own. Inscriptions at Thanjavur give the names of four hundred dancers, with their house numbers, brought in from other temples. Cooks, goldsmiths, accountants and garland makers were on the list as well. A great temple was a landlord, a bank, an employer and a theatre.
 
-What about the couples making love at Khajuraho and [[konark]]? They have been explained as auspicious, as Tantric, as protection against lightning. They make up perhaps a tenth of the figures. Inscriptions give no reason.
+What about the couples making love at Khajuraho and [[konark]]? They have been explained as auspicious, as [[tantra|Tantric]], as protection against lightning. They make up perhaps a tenth of the figures. Inscriptions give no reason.
 
 And who was let in? The answer was limited until 1936 in the south, and until laws of the 1940s and 50s elsewhere. The towers could at least be seen from outside [@michell-1977; @dehejia-1990; @orr-2000].

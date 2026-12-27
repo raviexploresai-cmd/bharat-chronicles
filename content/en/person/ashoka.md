@@ -106,7 +106,7 @@ There was a stern side to it. No animal was to be sacrificed "here", by which he
 
 ## King and Buddhist
 
-He gave to several sects and told them all to stop abusing one another. To the Buddhists he also wrote as one of them. He recommended seven texts to the monks and nuns, and to laypeople too. He threatened to expel from their monasteries those who split the community, in white clothes, that is as laymen again. He went to the places of the [[gautama-buddha|Buddha]]'s life and marked them [@olivelle-2024; @lahiri-2015].
+He gave to several sects and told them all to stop abusing one another. To the Buddhists he also wrote as one of them. He recommended seven texts to the monks and [[buddhist-nuns|nuns]], and to laypeople too. He threatened to expel from their monasteries those who split the community, in white clothes, that is as laymen again. He went to the places of the [[gautama-buddha|Buddha]]'s life and marked them [@olivelle-2024; @lahiri-2015].
 
 Whether politics or faith came first is an old question. Romila Thapar sees a king who needed something to hold together an empire of many peoples. Others hear a convert. The edicts allow both [@thapar-2012].
 

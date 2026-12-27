@@ -34,4 +34,4 @@ Silver was short. He issued brass and copper coins with the face value of silver
 
 He raised taxes in the Doab just before a famine. When he saw the result he gave loans, dug wells and moved the court to a camp on the Ganga where food was cheaper.
 
-He took part in Hindu festivals and debated with Jain monks and yogis. Rebellion followed rebellion for sixteen years. He died of fever in Sindh, chasing a rebel. A historian wrote that the sultan was freed from the people and the people from the sultan [@jackson-1999].
+He took part in Hindu festivals and debated with [[jain-ascetics|Jain monks]] and [[ascetics|yogis]]. Rebellion followed rebellion for sixteen years. He died of fever in Sindh, chasing a rebel. A historian wrote that the sultan was freed from the people and the people from the sultan [@jackson-1999].

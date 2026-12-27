@@ -56,7 +56,7 @@ The early reciters cared more for what he had taught than for who he was. They k
 
 ## What the discourses remember
 
-He was born among the Shakyas, a people at the foot of the Himalaya who were governed by an assembly of clan heads. Gautama was the name of his family line. Siddhartha, the name by which the world knows him, is missing from the earliest texts [@almond-2023]. In one of them he looks back on a comfortable youth, with lotus ponds, cloth from Varanasi, and a house for each of the three seasons [@an-3-38].
+He was born among the Shakyas, a people at the foot of the Himalaya who were governed by an assembly of clan heads. Gautama was the name of his family line. Siddhartha, the name by which the world knows him, is missing from the earliest texts [@almond-2023]. In one of them he looks back on a comfortable youth, with lotus ponds, cloth from [[varanasi|Varanasi]], and a house for each of the three seasons [@an-3-38].
 
 ![[fasting-buddha|right]]
 

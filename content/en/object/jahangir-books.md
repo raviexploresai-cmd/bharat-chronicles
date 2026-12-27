@@ -16,6 +16,6 @@ stream: art
 weight: 3
 ---
 
-Jahangir owed his birth to a Sufi. His father had walked to the hermitage of Shaykh Salim at Sikri to ask for a son, and gave the boy the saint's name. He lived in Ajmer for almost three years, visited the shrine there again and again, had his ears pierced as its slave and gave its attendants money and books.
+Jahangir owed his birth to a Sufi. His father had walked to the hermitage of Shaykh Salim at Sikri to ask for a son, and gave the boy the saint's name. He lived in [[ajmer|Ajmer]] for almost three years, visited the shrine there again and again, had his ears pierced as its slave and gave its attendants money and books.
 
 In another painting of these years, by Bichitr, he sits on an hourglass and gives a book to a white-bearded shaykh, while a sultan and King James I of England have to wait. The inscription says that although kings stand before him, he looks towards dervishes. It is a pose of humility on a very high throne [@rec-jahangir-books; @moin-2012; @schimmel-2004].

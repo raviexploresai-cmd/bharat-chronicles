@@ -27,7 +27,7 @@ stream: art
 weight: 2
 ---
 
-Caravans climbing from the ports to the plateau had to use a few passes. At each of them the rock is honeycombed with monasteries. Monks lived where travellers would stop, and travellers gave.
+Caravans climbing from the ports to the plateau had to use a few passes. At each of them the rock is honeycombed with monasteries. [[monastery-life|Monks]] lived where travellers would stop, and travellers gave.
 
 **Bhaja** is the older. Its hall, of the second century BCE, imitates a timber building so closely that the pillars lean inwards as wooden posts must, though rock has no need of it. Real curved beams were fastened to the ceiling. In a veranda near by a god drives a chariot over demons, a very early piece of narrative carving.
 

@@ -31,7 +31,7 @@ weight: 1
 reviewed: 2026-12-26
 ---
 
-She rides a donkey, with a broom in one hand and a pot of water in the other. Her name is Shitala, the Cool One, and she brings the fever. When a child came out in pustules, people in north India and Bengal said that the goddess was visiting. One hung up *neem* leaves, cooked nothing hot, spoke gently, and hoped that she would soon go home.
+She rides a donkey, with a broom in one hand and a pot of water in the other. Her name is Shitala, the Cool One, and she brings the fever. When a child came out in pustules, people in north India and Bengal said that [[village-gods|the goddess]] was visiting. One hung up *neem* leaves, cooked nothing hot, spoke gently, and hoped that she would soon go home.
 
 ## Before the season
 

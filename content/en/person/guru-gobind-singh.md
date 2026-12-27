@@ -26,7 +26,7 @@ stream: religion
 weight: 2
 ---
 
-He was nine when his father's head was brought to Anandpur from Delhi. He was educated in Persian, Sanskrit, Braj and the use of weapons.
+He was nine when [[guru-tegh-bahadur|his father's]] head was brought to Anandpur from Delhi. He was educated in Persian, Sanskrit, Braj and the use of weapons.
 
 On the spring festival of 1699 he initiated the first members of the *Khalsa*, the Guru's own. They drank sweetened water stirred with a sword, from one bowl, whatever their caste, and he then asked them to initiate him in the same way. Men took the name Singh and women, in later practice, Kaur. Uncut hair was the first of the signs by which they would be recognised.
 

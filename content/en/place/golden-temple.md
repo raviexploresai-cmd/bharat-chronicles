@@ -34,12 +34,12 @@ stream: religion
 weight: 1
 ---
 
-In August 1604 Guru Arjan had the newly compiled scripture carried in and seated under a canopy. It is brought out before dawn every day and put to rest every night. In between its hymns are sung without a pause.
+In August 1604 [[guru-arjan|Guru Arjan]] had the newly compiled scripture carried in and seated under a canopy. It is brought out before dawn every day and put to rest every night. In between its hymns are sung without a pause.
 
-His successor Hargobind built a throne opposite, the Akal Takht, for worldly matters. Two swords stood for the two sorts of authority.
+His successor [[guru-hargobind|Hargobind]] built a throne opposite, the Akal Takht, for worldly matters. Two swords stood for the two sorts of authority.
 
 During the eighteenth century Afghan armies blew up the temple several times and filled the pool with rubbish and dead cattle. Each time it was cleaned and rebuilt. [[ranjit-singh|Ranjit Singh]] gave it marble with inlaid flowers and birds, and a skin of gold on copper.
 
-Mahants who treated the shrines as private property were removed by a mass movement between 1920 and 1925. In June 1984 the Indian army stormed the complex against armed militants. Hundreds died, pilgrims included, and the Akal Takht was wrecked. Volunteers rebuilt it.
+Mahants who treated the shrines as private property were removed by [[gurdwara-reform|a mass movement]] between 1920 and 1925. In June 1984 the Indian army stormed the complex against armed militants. Hundreds died, pilgrims included, and the Akal Takht was wrecked. Volunteers rebuilt it.
 
 Anyone may enter, with covered head and bare feet, and sit down in a line for a meal [@grewal-1998; @singh-fenech-2014].

@@ -28,8 +28,8 @@ weight: 1
 
 "One, whose name is truth, maker, without fear, without hate": the first lines are by [[guru-nanak|Nanak]]. Every Sikh knows them by heart, and many recite the thirty-eight stanzas that follow each morning.
 
-Hymns were being sung long before they were collected. By 1600 there were rival gurus and doubtful verses. **Guru Arjan** sent people out to gather what was genuine, sat down with his uncle Bhai Gurdas as the scribe, and gave the finished volume a place of honour in the new temple at Amritsar.
+Hymns were being sung long before they were collected. By 1600 there were rival gurus and doubtful verses. **[[guru-arjan|Guru Arjan]]** sent people out to gather what was genuine, sat down with his uncle Bhai Gurdas as the scribe, and gave the finished volume a place of honour in the new temple at Amritsar.
 
 The order is that of music: thirty-one *ragas*, and within each the gurus one after the other, all signing themselves "Nanak". After them come fifteen holy men who were not Sikhs. Farid was a Sufi. [[kabir|Kabir]] belonged to a caste of Muslim weavers. [[ravidas|Ravidas]] worked leather, and there are temples that would not have let him in. God in these pages has a Muslim name on one line and a Hindu one on the next.
 
-[[guru-gobind-singh|Gobind Singh]], the tenth, added the hymns of his father. Before he died in 1708 he declared, according to tradition, that there would be no further human guru. The book is therefore treated as a ruler would be. It is woken in the morning, fanned, carried on the head, and laid to rest at night. Anyone, of any faith, may sit before it and then eat with the others [@mann-2001; @grewal-1998; @singh-fenech-2014].
+[[guru-gobind-singh|Gobind Singh]], the tenth, added the hymns of [[guru-tegh-bahadur|his father]]. Before he died in 1708 he declared, according to tradition, that there would be no further human guru. The book is therefore treated as a ruler would be. It is woken in the morning, fanned, carried on the head, and laid to rest at night. Anyone, of any faith, may sit before it and then eat with the others [@mann-2001; @grewal-1998; @singh-fenech-2014].

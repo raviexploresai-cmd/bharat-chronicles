@@ -26,7 +26,7 @@ stream: archaeology
 weight: 3
 ---
 
-He designed a balance sensitive to a few thousandths of a grain, drew exact views of Varanasi, drained a lake there and restored the minarets of a mosque. In the evenings he worked on old scripts.
+He designed a balance sensitive to a few thousandths of a grain, drew exact views of [[varanasi|Varanasi]], drained a lake there and restored the minarets of a mosque. In the evenings he worked on old scripts.
 
 Several people had read parts of the later alphabets by going backwards step by step from modern Nagari. The oldest one, cut on the great pillars, still resisted. Christian Lassen had identified a few letters from the coins of the Greek king Agathocles, which carry both scripts. In 1837 Prinsep was arranging copies of brief texts from [[sanchi]] when he noticed that nearly all ended in the same two signs. On such a building they would be records of donations. *Danam* gave him D and N, and within weeks he had the entire alphabet.
 

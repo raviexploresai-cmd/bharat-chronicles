@@ -25,4 +25,4 @@ Tamil and Sinhala kingdoms fought, traded and intermarried. The [[cholas]] conqu
 
 ## Cinnamon and tea
 
-The Portuguese, the [[dutch-in-south-asia|Dutch]] and the British each came for cinnamon. The highland [[kandy|kingdom of Kandy]] held out until 1815. British planters cleared the hills for coffee and then tea, and brought in Tamil labourers from India. In the 1890s [[anagarika-dharmapala|Anagarika Dharmapala]] led a Buddhist revival that reached as far as Bodh Gaya. Independence came in February 1948.
+The Portuguese, the [[dutch-in-south-asia|Dutch]] and the British each came for cinnamon. The highland [[kandy|kingdom of Kandy]], to which the holy mountain of [[sri-pada|Sri Pada]] belonged, held out until 1815. British planters cleared the hills for coffee and then tea, and brought in Tamil labourers from India. In the 1890s [[anagarika-dharmapala|Anagarika Dharmapala]] led a Buddhist revival that reached as far as Bodh Gaya. Independence came in February 1948.

@@ -88,7 +88,7 @@ He kept quiet for three years. In 1670 he took back his forts, and plundered Sur
 
 The Brahmins of his own country made difficulties, since they did not count his family as warriors by birth. A scholar from Varanasi, Gaga Bhatt, found a descent from the Rajput house of Mewar. At forty-four Shivaji was given the sacred thread that boys receive, and married his wives again with the proper verses. On 6 June at [[raigad|Raigad]] he was bathed with water from holy rivers and seated under the royal umbrella as *Chhatrapati*. The English envoy, Henry Oxinden, was there and gave him a diamond ring [@sarkar-shivaji].
 
-Persian titles gave way to Sanskrit ones, a new era was counted from that day, and scholars made a dictionary of Sanskrit words for office use. Three and a half months later he was crowned a second time, with Tantric rites, for those who had found the first unlucky [@gordon-1993; @laine-2003].
+Persian titles gave way to Sanskrit ones, a new era was counted from that day, and scholars made a dictionary of Sanskrit words for office use. Three and a half months later he was crowned a second time, with [[tantra|Tantric]] rites, for those who had found the first unlucky [@gordon-1993; @laine-2003].
 
 ::map 1680 marathas mughal-empire deccan-sultanates
 

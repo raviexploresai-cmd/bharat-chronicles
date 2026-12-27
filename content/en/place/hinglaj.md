@@ -40,7 +40,7 @@ Then the way leads through a country without shade to a gorge of the river Hingo
 
 When the god Vishnu cut the body of Sati to pieces to free Shiva of his grief, parts of it fell all over India. Wherever one fell there is a seat of the goddess. [[kamakhya|Kamakhya]] in Assam is one, at the other end of the subcontinent, and Hinglaj is another. Sanskrit books have known its name since some time between the ninth and the fifteenth century [@joffrey-2019].
 
-It used to be one of the hardest of the great pilgrimages. From Karachi it was a march of more than 250 kilometres through the desert [@khan-hinglaj-2019].
+It used to be one of the hardest of the great [[pilgrimage|pilgrimages]]. From Karachi it was a march of more than 250 kilometres through the desert [@khan-hinglaj-2019].
 
 ## After 1947
 

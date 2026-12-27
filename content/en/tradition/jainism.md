@@ -32,12 +32,12 @@ weight: 1
 
 Every living thing has a soul, not only people and animals but plants, and even earth, water, fire and wind. Actions, above all violent ones, make a kind of fine matter stick to the soul and weigh it down. Whoever stops the inflow and burns off the rest rises to the top of the universe and stays there, all-knowing and alone. No god can help. The saints whose images stand in the temples do not answer prayers.
 
-Monks and nuns sweep the ground before them, and some cover their mouths. They pull out their hair by hand, and own next to nothing. Digambara monks go naked. That, and whether a woman can reach release in her present body, divides the two main groups since the early centuries CE.
+[[jain-ascetics|Monks and nuns]] sweep the ground before them, and some cover their mouths. They pull out their hair by hand, and own next to nothing. Digambara monks go naked. That, and whether a woman can reach release in her present body, divides the two main groups since the early centuries CE.
 
-Lay Jains cannot farm without killing, and took to trade, [[jagat-seths|banking]] and [[banarasidas|jewels]]. Thrift, literacy and a reputation for honesty did the rest. Their gifts paid for temples like carved ivory at [[dilwara|Dilwara]] and Ranakpur, for animal hospitals and for libraries. A great deal of Indian literature of every kind survives because it was copied by Jains in Patan and Jaisalmer. Many of the earliest texts in Kannada, Gujarati and Apabhramsha are theirs. They wrote on [[mathematics|mathematics]], and thought about different kinds of infinity [@plofker-2009].
+Lay Jains cannot farm without killing, and took to trade, [[jagat-seths|banking]] and [[banarasidas|jewels]]. Thrift, literacy and a reputation for honesty did the rest. Their gifts paid for temples like carved ivory at [[dilwara|Dilwara]], Ranakpur and [[shatrunjaya|Shatrunjaya]], for animal hospitals and for libraries. A great deal of Indian literature of every kind survives because it was copied by Jains in Patan and Jaisalmer. Many of the earliest texts in Kannada, Gujarati and Apabhramsha are theirs. They wrote on [[mathematics|mathematics]], and thought about different kinds of infinity [@plofker-2009].
 
 A statement, their philosophers say, is true only from some point of view. Seven formulas, each beginning with "in a certain way", take care of the possibilities.
 
-At Shravanabelagola in Karnataka the minister Chamundaraya had a naked figure more than seventeen metres high carved from a hilltop about 981. It shows Bahubali, who stood in meditation so long that vines grew up his legs. Every twelve years or so he is bathed in milk, saffron and flowers.
+At [[shravanabelagola|Shravanabelagola]] in Karnataka the minister Chamundaraya had a naked figure more than seventeen metres high carved from a hilltop about 981. It shows Bahubali, who stood in meditation so long that vines grew up his legs. Every twelve years or so he is bathed in milk, saffron and flowers.
 
 [[gandhi|Gandhi]], who grew up among Jains in Gujarat, took fasting and *ahimsa* from them and turned both into politics [@dundas-2002].

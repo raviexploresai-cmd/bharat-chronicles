@@ -21,7 +21,7 @@ Iron-using people buried their dead in urns at Adichanallur. Excavation at [[kee
 
 ## Three crowned kings
 
-[[early-tamil-polities|Cheras, Cholas and Pandyas]] are named by Ashoka, by Greek traders and in the poems. Later the [[pallavas]] of [[kanchipuram]] carved the shore at [[mahabalipuram]], and Tamil saints, Shaiva and Vaishnava, walked from shrine to shrine and created the [[bhakti|poetry of devotion]]. Under [[rajaraja-i|Rajaraja]] and [[rajendra-i|Rajendra Chola]] the Kaveri delta was the centre of an empire with fleets. Hindu images cast by the lost-wax process in their time, above all the dancing Shiva, are known around the world.
+[[early-tamil-polities|Cheras, Cholas and Pandyas]] are named by Ashoka, by Greek traders and in the poems. Later the [[pallavas]] of [[kanchipuram]] carved the shore at [[mahabalipuram]], and Tamil saints, Shaiva and Vaishnava, walked from [[pilgrimage|shrine to shrine]] and created the [[bhakti|poetry of devotion]]. Under [[rajaraja-i|Rajaraja]] and [[rajendra-i|Rajendra Chola]] the Kaveri delta was the centre of an empire with fleets. Hindu images cast by the lost-wax process in their time, above all the dancing Shiva, are known around the world.
 
 ## Towers, companies and self-respect
 

@@ -37,4 +37,4 @@ After years of travel he settled at Kartarpur and farmed. Morning and evening pe
 
 His hymns call God the True One, creator, without form, beyond birth. Human beings are ruled by *haumai*, self-centredness. Remembering the divine name, in the company of others and in the middle of ordinary life, frees them. He had no use for fasting, pilgrimage or withdrawal from the world. He spoke against the pollution attached to women: "Why call her bad, from whom kings are born?" [@singh-fenech-2014]
 
-Before he died he passed over his sons and chose a disciple, Lehna, whom he named Angad, "part of my own body". Because of this act there was a succession, and because of the succession a [[sikhism|community]].
+Before he died he passed over his sons and chose a disciple, Lehna, whom he named [[guru-angad|Angad]], "part of my own body". Because of this act there was a succession, and because of the succession a [[sikhism|community]].

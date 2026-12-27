@@ -20,7 +20,7 @@ The poets of the [[rigveda|Rigveda]] knew these rivers by name. In the first mil
 
 ## Shrines and Gurus
 
-Sufi shrines at Pakpattan and Multan drew farming clans who slowly came to think of themselves as Muslim. In the same countryside [[guru-nanak|Guru Nanak]] (1469–1539) founded the community that became [[sikhism|Sikhism]]. After the Mughals executed two of its Gurus it armed itself, and in the eighteenth century its [[sikh-misls|misls]] took control. [[ranjit-singh|Ranjit Singh]] joined them into a [[sikh-empire|kingdom]] that employed Muslims, Hindus, Sikhs and Europeans [@grewal-1998].
+Sufi shrines at Pakpattan and Multan drew farming clans who slowly came to think of themselves as Muslim. In the same countryside [[guru-nanak|Guru Nanak]] (1469–1539) founded the community that became [[sikhism|Sikhism]]. After the Mughals executed two of its Gurus, [[guru-arjan|Arjan]] and [[guru-tegh-bahadur|Tegh Bahadur]], it armed itself, and in the eighteenth century its [[sikh-misls|misls]] took control. [[ranjit-singh|Ranjit Singh]] joined them into a [[sikh-empire|kingdom]] that employed Muslims, Hindus, Sikhs and Europeans [@grewal-1998]. In the worst years of that century [[bulleh-shah|Bulleh Shah]] of Kasur wrote the Punjabi verses that everybody still knows.
 
 ## Soldiers, canals and a border
 

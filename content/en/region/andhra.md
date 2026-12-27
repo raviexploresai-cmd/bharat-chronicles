@@ -20,7 +20,7 @@ The [[amaravati|great stupa at Amaravati]] was begun in or near the time of Asho
 
 ## Telugu courts
 
-The Eastern Chalukyas of Vengi, a branch of the [[badami-chalukyas|Badami line]], ruled the delta from the seventh century. At their court in the eleventh, Nannaya began a Telugu version of the Mahabharata. Marriage alliances with the [[cholas]] produced Kulottunga I, who inherited both thrones in 1070.
+The Eastern Chalukyas of Vengi, a branch of the [[badami-chalukyas|Badami line]], ruled the delta from the seventh century. At their court in the eleventh, Nannaya began a Telugu version of the Mahabharata. Marriage alliances with the [[cholas]] produced Kulottunga I, who inherited both thrones in 1070. Far to the south, on the edge of the Tamil country, the god of [[tirupati|Tirupati]] grew rich under the kings of Vijayanagara.
 
 ## Painted cloth and Company forts
 

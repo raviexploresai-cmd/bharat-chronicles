@@ -24,7 +24,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-She was baptised Angelina in the Methodist church at Azamgarh. Her father, William Robert Yeoward, was an engineer in an ice factory. The marriage broke up. Her mother, Victoria Hemming, went to Benares, became a Muslim, a singer and Malka Jan. The daughter became Gauhar, and the two moved on to Calcutta.
+She was baptised Angelina in the Methodist church at Azamgarh. Her father, William Robert Yeoward, was an engineer in an ice factory. The marriage broke up. Her mother, Victoria Hemming, went to [[varanasi|Benares]], became a Muslim, a singer and Malka Jan. The daughter became Gauhar, and the two moved on to Calcutta.
 
 On 14 November 1902 a hotel room there was made into a studio. Fred Gaisberg had come from London for the Gramophone Company, with a horn and thick plates of wax. She arrived at nine in the morning, heavy with jewellery, with her relations and her musicians, and had asked for three thousand rupees. She sang into the horn, and at the end she called out in English: "My name is Gauhar Jan!" The plates were pressed in Hanover, and the workers there had to know what to print on the label [@chandvankar-2002].
 

@@ -70,7 +70,7 @@ At [[sanchi|Sanchi]], [[bharhut|Bharhut]] and [[amaravati|Amaravati]] mounds tha
 
 ![[karla-chaitya|right]]
 
-No king paid for most of this. Donors had their names inscribed on the piece they had given: a gardener, a weaver, a nun and her pupils, the mother of a merchant, the ivory workers of Vidisha. These short texts are the nearest thing we have to a census of the period [@salomon-1998; @fogelin-2015]. They show women disposing of their own money, families moving between towns, and monks and nuns who had kept some property, which the rules did not foresee.
+No king paid for most of this. Donors had their names inscribed on the piece they had given: a gardener, a weaver, a [[buddhist-nuns|nun]] and her pupils, the mother of a merchant, the ivory workers of Vidisha. These short texts are the nearest thing we have to a census of the period [@salomon-1998; @fogelin-2015]. They show women disposing of their own money, families moving between towns, and monks and nuns who had kept some property, which the rules did not foresee.
 
 Some gifts were investments. At Nashik a Shaka prince deposited money with two guilds of weavers, and the interest was to clothe the monks for ever.
 

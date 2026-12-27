@@ -109,4 +109,4 @@ Judith Brown has called him "the main architect of the new democratic nation-sta
 
 ## A handful of ashes
 
-He died on 27 May 1964. In his will, written ten years before, he had asked for a handful of his ashes to be thrown into the Ganga at Allahabad. That had no religious meaning, he wrote. The river was a symbol of India's long past, and he had been fond of it since he was a child. The rest was to be carried up in an aeroplane "and scattered from that height over the fields where the peasants of India toil" [@nehru-will-1954].
+He died on 27 May 1964. In his will, written ten years before, he had asked for a handful of his ashes to be thrown into the Ganga at [[prayag|Allahabad]]. That had no religious meaning, he wrote. The river was a symbol of India's long past, and he had been fond of it since he was a child. The rest was to be carried up in an aeroplane "and scattered from that height over the fields where the peasants of India toil" [@nehru-will-1954].

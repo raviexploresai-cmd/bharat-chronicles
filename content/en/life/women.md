@@ -34,7 +34,7 @@ weight: 1
 
 ## Voices
 
-The *Therigatha* contains verses by Buddhist nuns, some very old. Mutta is glad to be free from three crooked things: her mortar, her pestle and her crooked husband. In the Upanishads Gargi asks what the world is woven on, and is told to stop asking or her head will burst. Tamil anthologies have about thirty women poets. Avvaiyar went to war councils and drank with a chief. In the twelfth century [[akka-mahadevi|Akka Mahadevi]] left her husband for a god, and [[janabai|Janabai]], a maid, had hers help her with the grinding.
+The *[[therigatha|Therigatha]]* contains verses by [[buddhist-nuns|Buddhist nuns]], some very old. Mutta is glad to be free from three crooked things: her mortar, her pestle and her crooked husband. In the Upanishads Gargi asks what the world is woven on, and is told to stop asking or her head will burst. Tamil anthologies have about thirty women poets. Avvaiyar went to war councils and drank with a chief. In the twelfth century [[akka-mahadevi|Akka Mahadevi]] left her husband for a god, and [[janabai|Janabai]], a maid, had hers help her with the grinding.
 
 ## Power
 
@@ -42,7 +42,7 @@ Naganika ruled for her sons in the Deccan and recorded her sacrifices on a rock.
 
 ## Work
 
-Most women worked. They transplanted rice, spun, carried bricks, sold fish, and ground grain for two or three hours every day before dawn. There are thousands of songs for the grindstone. Temple women sang and danced for the god, owned land and could read. Courtesans such as [[mah-laqa-bai|Mah Laqa Bai]] of Hyderabad were trained in music and verse, and kept what they earned. [[slavery|Slaves]] of both sexes were bought and sold until the law of 1843, and in fact later [@chatterjee-eaton-2006].
+Most women worked. They transplanted rice, spun, carried bricks, sold fish, and ground grain for two or three hours every day before dawn. There are thousands of songs for the grindstone. [[devadasis|Temple women]] sang and danced for the god, owned land and could read. Courtesans such as [[mah-laqa-bai|Mah Laqa Bai]] of Hyderabad were trained in music and verse, and kept what they earned. [[slavery|Slaves]] of both sexes were bought and sold until the law of 1843, and in fact later [@chatterjee-eaton-2006].
 
 ## Law and body
 

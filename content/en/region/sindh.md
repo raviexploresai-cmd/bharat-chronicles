@@ -25,4 +25,4 @@ In 711–713 the young general Muhammad bin Qasim conquered the kingdom of Raja 
 
 ## Poets, amirs and generals
 
-Shah Abdul Latif of Bhit (1689–1752) set the folk tales of Sindh to music as an image of the soul's search for God. The Talpur amirs lost their country to Sir Charles Napier in 1843 in a war that many British officials thought unjustified. Sindh was part of Bombay until 1936. In 1947 most of its Hindu trading families left for India, and Karachi filled with refugees from it.
+[[shah-abdul-latif|Shah Abdul Latif]] of Bhit (1689–1752) set the folk tales of Sindh to music as an image of the soul's search for God. The Talpur amirs lost their country to Sir Charles Napier in 1843 in a war that many British officials thought unjustified. Sindh was part of Bombay until 1936. In 1947 most of its Hindu trading families left for India, and Karachi filled with refugees from it.

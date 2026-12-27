@@ -50,9 +50,9 @@ Its army was open to anyone useful. Turks, Iranians, Afghans, Indian Muslims and
 
 ![[jahangir-akbar|right]]
 
-Akbar could probably not read, and had books read to him every night. In a hall at [[fatehpur-sikri|Fatehpur Sikri]] he listened to Sunni and Shia scholars, Jains, Brahmins, Jesuits and Parsis quarrel about the truth, and concluded that none of them had all of it. He ended the tax on pilgrims and the poll tax on non-Muslims. He had the [[mahabharata|Mahabharata]] put into Persian, so that, as [[abul-fazl|Abul Fazl]] explained, people would stop quarrelling out of ignorance [@truschke-2016].
+Akbar could probably not read, and had books read to him every night. In a hall at [[fatehpur-sikri|Fatehpur Sikri]] he listened to Sunni and Shia scholars, Jains, Brahmins, Jesuits and Parsis quarrel about the truth, and concluded that none of them had all of it. He ended the tax on [[pilgrimage|pilgrims]] and the poll tax on non-Muslims. He had the [[mahabharata|Mahabharata]] put into Persian, so that, as [[abul-fazl|Abul Fazl]] explained, people would stop quarrelling out of ignorance [@truschke-2016].
 
-It was a policy as well as a taste. A few hundred thousand soldiers could not hold a hundred million people who thought of the emperor as an enemy. His son and grandson for the most part kept to it, and painted portraits show them seated with yogis and shaykhs. In 1657 his great-grandson [[dara-shukoh|Dara Shikoh]] had the Upanishads translated and argued that they agreed with the Qur'an.
+It was a policy as well as a taste. A few hundred thousand soldiers could not hold a hundred million people who thought of the emperor as an enemy. His son and grandson for the most part kept to it, and painted portraits show them seated with [[ascetics|yogis]] and shaykhs. In 1657 his great-grandson [[dara-shukoh|Dara Shikoh]] had the Upanishads translated and argued that they agreed with the Qur'an.
 
 ## Splendour
 

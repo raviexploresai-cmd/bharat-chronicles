@@ -26,7 +26,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-The temple of Vithoba at Pandharpur has a flight of steps, and at the foot of it is a small shrine for a man who was never let in. Everybody who goes up passes him [@mokashi-chokhamela; @conway-2017].
+The temple of Vithoba at [[pandharpur|Pandharpur]] has a flight of steps, and at the foot of it is a small shrine for a man who was never let in. Everybody who goes up passes him [@mokashi-chokhamela; @conway-2017].
 
 Chokhamela was a Mahar. A Mahar kept the village clean and was paid in leftover food. In his songs he offers the god the same service, and calls himself "the Mahar of your Mahars" [@conway-2017].
 

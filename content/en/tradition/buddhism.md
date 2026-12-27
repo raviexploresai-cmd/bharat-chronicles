@@ -32,19 +32,19 @@ weight: 1
 
 Life as people normally live it does not satisfy. The cause is wanting. It can stop. There is a way to do this, by conduct, concentration and insight. These four statements are given in all traditions as the [[gautama-buddha|Buddha]]'s first sermon at [[sarnath|Sarnath]].
 
-What set his followers apart from other wanderers was organisation. Men, and after some hesitation women, could join a community that lived by fixed rules, recited together twice a month. Laypeople fed it and gained merit. Anyone could join, whatever his birth.
+What set his followers apart from other wanderers was organisation. Men, and after some hesitation women, could join a [[monastery-life|community that lived by fixed rules]], recited together twice a month. Laypeople fed it and gained merit. Anyone could join, whatever his birth.
 
 ## The first centuries
 
 Pilgrims walked round mounds of earth and brick, [[stupa-architecture|stupas]], in which relics lay. [[ashoka|Ashoka]] enlarged and visited them, and sent missions out. According to the chronicles his son Mahinda took the teaching to [[sri-lanka|Sri Lanka]], where the [[pali-canon|Pali canon]] was written down in the first century BCE.
 
-Donors' names on the stones of [[bharhut|Bharhut]] and [[sanchi|Sanchi]] are those of weavers, merchants, gardeners, and nuns. For several centuries artists did not show the Buddha as a man but by a tree, a wheel, an empty seat or footprints. Around the first century CE the first images appear, in [[gandhara-art|Gandhara]] and [[mathura-art|Mathura]].
+Donors' names on the stones of [[bharhut|Bharhut]] and [[sanchi|Sanchi]] are those of weavers, merchants, gardeners, and [[buddhist-nuns|nuns]]. For several centuries artists did not show the Buddha as a man but by a tree, a wheel, an empty seat or footprints. Around the first century CE the first images appear, in [[gandhara-art|Gandhara]] and [[mathura-art|Mathura]].
 
 ## New paths
 
-About the same time some monks began to say that one should aim at becoming a Buddha oneself, for the sake of all beings, and not just at one's own release. They called this the Great Vehicle, *Mahayana*. New scriptures were written. The philosopher [[nagarjuna]] argued that all things are empty of an existence of their own.
+About the same time some monks began to say that one should aim at becoming a Buddha oneself, for the sake of all beings, and not just at one's own release. They called this the Great Vehicle, *Mahayana*. It was not a separate church. The old [[buddhist-schools|schools]] went on, and both kinds of monk could live in one house. New scriptures were written. The philosopher [[nagarjuna]] argued that all things are empty of an existence of their own.
 
-Along the [[silk-road|roads through Bamiyan]] the religion walked to China, and from there to Korea and Japan. [[faxian|Faxian]] and [[xuanzang|Xuanzang]] came the other way to find better texts. From the seventh century on a third form developed in Bengal, Odisha and Kashmir. It used mantras, diagrams and visualised deities, and was carried from there to Tibet [@davidson-2002; @harvey-2013].
+Along the [[silk-road|roads through Bamiyan]] the religion walked to China, and from there to Korea and Japan. [[faxian|Faxian]] and [[xuanzang|Xuanzang]] came the other way to find better texts. From the seventh century on a third form, [[tantra|tantric Buddhism]], developed in Bengal, Odisha and Kashmir. It used mantras, diagrams and visualised deities, and was carried from there to Tibet [@davidson-2002; @harvey-2013].
 
 ## Decline
 

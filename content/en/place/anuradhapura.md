@@ -38,7 +38,7 @@ Deep below the citadel are round huts of iron-using farmers of the ninth century
 
 The Jetavana stupa, begun by King Mahasena about 300 CE, was about 120 metres high. When it was finished only two of the pyramids at Giza were taller. It took some ninety million bricks.
 
-Each of the three great monasteries was a town in itself, with refectories, hospitals, bathing pools and stone troughs that hold rice for a thousand. Abhayagiri was open to Mahayana and other new ideas, and [[faxian]] stayed there. The Mahavihara was strict and wrote the [[mahavamsa|history]].
+Each of the three great monasteries was a town in itself, with refectories, hospitals, bathing pools and stone troughs that hold rice for a thousand. Abhayagiri was open to [[buddhist-schools|Mahayana]] and other new ideas, and [[faxian]] stayed there. The Mahavihara was strict and wrote the [[mahavamsa|history]].
 
 The bodhi tree, according to the chronicle, came from [[bodh-gaya]] in the third century BCE. If that is right, it is the oldest planted tree in the world with a recorded date [@unesco-200].
 

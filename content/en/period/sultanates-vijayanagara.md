@@ -70,7 +70,7 @@ With the new rulers came Persian, a language of administration and poetry shared
 
 ![[trade-cotton|right]]
 
-[[sufism|Sufi]] teachers such as [[nizamuddin-auliya|Nizamuddin Auliya]] kept open kitchens and listened to music. People of every kind came to them for advice, amulets and hope. When they died their graves became places of pilgrimage. Conversion to [[islam-in-south-asia|Islam]] came about in this way more than by decree, over many generations, and most of all in regions where forest was being turned into fields, such as eastern Bengal [@eaton-1993].
+[[sufism|Sufi]] teachers such as [[nizamuddin-auliya|Nizamuddin Auliya]] kept open kitchens and listened to music. People of every kind came to them for advice, amulets and hope. When they died their graves became places of [[pilgrimage|pilgrimage]]. Conversion to [[islam-in-south-asia|Islam]] came about in this way more than by decree, over many generations, and most of all in regions where forest was being turned into fields, such as eastern Bengal [@eaton-1993].
 
 Other novelties needed no belief. Paper, the spinning wheel, the true arch and dome in lime mortar, and better gearing for the water wheel all spread in these centuries [@habib-2011]. More thread meant more cloth. Pieces printed in Gujarat have been dug out of rubbish heaps in Egypt.
 

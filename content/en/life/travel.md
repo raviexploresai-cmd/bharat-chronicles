@@ -49,9 +49,9 @@ Those who could pay went by *palki*, a bed or box on a pole. The bearers got fou
 
 ## Pilgrims and others
 
-Most of those on the road were on foot. Pilgrims went to Varanasi, Puri, Ajmer or Tirupati in parties, singing, for weeks, and brought Ganga water home in sealed pots. Buddhist monks had come all the way [[xuanzang|from China]]. [[ibn-battuta|Ibn Battuta]] was robbed near Aligarh of everything but his trousers.
+Most of those on the road were on foot. [[pilgrimage|Pilgrims]] went to [[varanasi|Varanasi]], Puri, [[ajmer|Ajmer]] or [[tirupati|Tirupati]] in parties, singing, for weeks, and brought Ganga water home in sealed pots. Buddhist monks had come all the way [[xuanzang|from China]]. [[ibn-battuta|Ibn Battuta]] was robbed near Aligarh of everything but his trousers.
 
-Merchants travelled in caravans, and at every border somebody wanted a toll. With them went jugglers, horse dealers, brides, wrestlers, soldiers out of work, and Gosains, who were holy men and bankers and heavily armed.
+Merchants travelled in caravans, and at every border somebody wanted a toll. With them went jugglers, horse dealers, brides, wrestlers, soldiers out of work, and [[ascetics|Gosains]], who were holy men and bankers and heavily armed.
 
 ## Third class
 

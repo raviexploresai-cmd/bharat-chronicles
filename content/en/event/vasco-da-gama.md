@@ -34,6 +34,6 @@ They found spices. For three months they also believed that they had found Chris
 
 The king, called Samudri or Zamorin, sat on a green couch chewing betel. The gifts for him were striped cloth, hats, coral, hand basins, sugar, oil and honey. His officers laughed: the poorest merchant from Mecca gave more. Business was slow.
 
-The sea the Portuguese had entered was old, busy and in no one's possession. What they added was artillery on ships, and the claim that nobody else might sail without their permission. On his second voyage da Gama stopped a vessel with pilgrims coming home from Mecca, took its goods, and burned it with hundreds of men, women and children on board. He then bombarded Calicut.
+The sea the Portuguese had entered was old, busy and in no one's possession. What they added was artillery on ships, and the claim that nobody else might sail without their permission. On his second voyage da Gama stopped a vessel with [[hajj|pilgrims coming home from Mecca]], took its goods, and burned it with hundreds of men, women and children on board. He then bombarded Calicut.
 
 Kochi, a rival port, welcomed him. He died there on Christmas Eve 1524, and his first grave can be seen in the church of St Francis [@pearson-1987].

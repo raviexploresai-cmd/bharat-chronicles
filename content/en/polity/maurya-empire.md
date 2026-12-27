@@ -117,7 +117,7 @@ Builders at [[dholavira|Dholavira]] had dressed and polished stone two thousand 
 
 ## Which gods?
 
-Jains hold that Chandragupta gave up his throne and starved himself to death as a monk at Shravanabelagola in Karnataka, and Buddhists hold that Ashoka's son converted Sri Lanka. Both stories were written down long afterwards. The kings' own inscriptions show gifts to Buddhists and Ajivikas, and politeness to Brahmins. It is a curious fact that the family is praised in the books of the religions that did not accept the Vedas, while the *Puranas* give it a few lines.
+Jains hold that Chandragupta gave up his throne and starved himself to death as a monk at [[shravanabelagola|Shravanabelagola]] in Karnataka, and Buddhists hold that Ashoka's son converted Sri Lanka. Both stories were written down long afterwards. The kings' own inscriptions show gifts to Buddhists and Ajivikas, and politeness to Brahmins. It is a curious fact that the family is praised in the books of the religions that did not accept the Vedas, while the *Puranas* give it a few lines.
 
 ## The end, and a second life
 

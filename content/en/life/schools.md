@@ -54,7 +54,7 @@ Older boys taught the younger. Andrew Bell, chaplain at Madras, saw it, called i
 
 In 1822 Thomas Munro, governor of Madras, wanted to know how many schools there were. The answer that came in over four years was 11,575, with 157,195 pupils. That was about one boy in four, Munro reckoned, and more if those taught at home were added. He found it better than most countries of Europe not long before, and in decay. The collector of Bellary knew why. Village after village had once given grain or land to its school, under rulers who took less, and "not one now derives any support from the state" [@krishnan-1984].
 
-Girls were 3,923 of the total. Among them were the daughters of temple dancers, who had to know their songs. A respectable girl who could read, people said, would be a widow soon. [[rashsundari-debi|Rassundari Debi]] learned in secret, in the kitchen.
+Girls were 3,923 of the total. Among them were the daughters of [[devadasis|temple dancers]], who had to know their songs. A respectable girl who could read, people said, would be a widow soon. [[rashsundari-debi|Rassundari Debi]] learned in secret, in the kitchen.
 
 ## English
 

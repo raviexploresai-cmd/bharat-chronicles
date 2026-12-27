@@ -28,7 +28,7 @@ weight: 2
 
 "Thus have I heard": each discourse opens with the witness. The voice is said to be that of Ananda, the Buddha's cousin and attendant, who had been near him for twenty-five years and forgot nothing.
 
-There are three baskets of texts. One has the **rules** of the order, each with a story of who did what so that a rule was needed. One has the **discourses**, long and short, among them the birth stories, the *Dhammapada* and the poems of early monks and nuns. The third, dry and brilliant, takes experience apart into its elements.
+There are three baskets of texts. One has the **rules** of the order, each with a story of who did what so that a rule was needed. One has the **discourses**, long and short, among them the birth stories, the *Dhammapada* and the poems of early monks and [[therigatha|nuns]]. The third, dry and brilliant, takes experience apart into its elements.
 
 Groups of monks each knew a share by heart. Repetition, lists and set phrases, which make it tiring to read, were there to help them. According to the chronicles, Sri Lanka in the reign of Vattagamani suffered famine and war, and so many reciters were dying that the rest gathered at Aluvihara and wrote it all down.
 

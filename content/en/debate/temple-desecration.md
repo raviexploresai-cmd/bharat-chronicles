@@ -30,7 +30,7 @@ At the [[qutb-complex|first mosque in Delhi]] an inscription over the gate says 
 
 It would be just as wrong to make one story of it. Temples were tied to kings. The god of the royal temple was the lord of the land, and to take him was to take the kingdom. Rajendra Chola's capital was full of such trophies. When Turkish armies came they had a scripture against images as well as this reason, and chroniclers who liked to dwell on the first.
 
-Once an area had been conquered things changed. Its temples then stood under the sultan's protection, as property of his subjects. A Sanskrit inscription of 1326 tells how Muhammad bin Tughluq's officers had a Shiva temple at Kalyana repaired. [[aurangzeb|Aurangzeb]] ordered temples in Benares and Mathura to be pulled down in 1669 and 1670 after revolts, and issued grants of land to others. Most of the thousands within his empire he left alone. A tax on pilgrims was levied, abolished and levied again.
+Once an area had been conquered things changed. Its temples then stood under the sultan's protection, as property of his subjects. A Sanskrit inscription of 1326 tells how Muhammad bin Tughluq's officers had a Shiva temple at Kalyana repaired. [[aurangzeb|Aurangzeb]] ordered temples in [[varanasi|Benares]] and Mathura to be pulled down in 1669 and 1670 after revolts, and issued grants of land to others. Most of the thousands within his empire he left alone. A tax on pilgrims was levied, abolished and levied again.
 
 What did it mean to those who prayed there? Chronicles of priests tell of images buried at night, carried through forests, and brought back after sixty years. There was grief and defiance, and often a new temple beside the old.
 

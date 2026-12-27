@@ -41,4 +41,4 @@ The dancer belongs to a caste that was not allowed into the temples. The hosts a
 
 In the morning he is a poor man again, with sore feet.
 
-It has been a village court, a theatre, a harvest festival and a contract with the forest. It is not a relic. New temples are built for the bhutas, and people who work in Mumbai or Dubai come home for the night. In 2022 a film about it, *Kantara*, was seen all over India.
+Many villages have [[village-gods|a goddess or a guardian]] of their own. The bhutas do more. It has been a village court, a theatre, a harvest festival and a contract with the forest. It is not a relic. New temples are built for the bhutas, and people who work in Mumbai or Dubai come home for the night. In 2022 a film about it, *Kantara*, was seen all over India.

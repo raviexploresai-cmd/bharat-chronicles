@@ -27,6 +27,6 @@ Domingo Paes, a Portuguese horse trader, saw him about 1520: of medium height, f
 
 He defeated the Gajapati of Odisha in five campaigns, married his daughter and gave the land beyond the Krishna back. In 1520 he took Raichur from Bijapur in a battle in which Portuguese musketeers helped him.
 
-Towers and halls went up at [[hampi]], Tirupati, Srisailam and Chidambaram. Bronze figures of him with two queens stand with folded hands inside the temple at Tirupati, one of the few certain portraits of an Indian king of that period.
+Towers and halls went up at [[hampi]], Tirupati, Srisailam and Chidambaram. Bronze figures of him with two queens stand with folded hands inside the temple at [[tirupati|Tirupati]], one of the few certain portraits of an Indian king of that period.
 
 The *Amuktamalyada* tells the story of the poet [[andal|Andal]]. He says that the god appeared in a dream and told him to use Telugu, "the best among the languages of the land." A chapter on government advises kings to trust Brahmins with forts, to keep forest people content since they cannot be controlled, and to improve harbours so that horses, elephants and pearls come to them and not to their enemies.

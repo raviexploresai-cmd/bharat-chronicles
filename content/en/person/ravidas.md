@@ -34,7 +34,7 @@ reviewed: 2026-12-25
 
 "O humble townspeople, I am obviously just a shoemaker." So begins one of his hymns. He cuts leather, he goes on, and carries the carcasses out of the city, and now the important Brahmins of Varanasi bow down before him [@ravidas-1293].
 
-Little can be proved about the man. He lived in Varanasi around 1500 and was a Chamar, a leather-worker. No trade was more despised, because it handles the skin of dead cows. The rest comes from lives of the saints that were written a century later and more.
+Little can be proved about the man. He lived in [[varanasi|Varanasi]] around 1500 and was a Chamar, a leather-worker. No trade was more despised, because it handles the skin of dead cows. The rest comes from lives of the saints that were written a century later and more.
 
 The songs are older than the stories. Eight are in a manuscript copied at Fatehpur in 1582, and thirty-nine stand in the [[guru-granth-sahib|Sikh scripture]] of 1604 [@lochtefeld-1998]. They are short and dry. The god he sings to has no form, and bathing, rites and rank do not bring anyone closer to him.
 

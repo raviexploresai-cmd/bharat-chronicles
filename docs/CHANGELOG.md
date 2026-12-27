@@ -96,6 +96,19 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - There is a new type of event, `epidemic`.
 - The picture of tea pickers in Assam is now larger. Its caption had given the number on the plate wrongly.
 
+## Religion as people lived it, 28 December 2026
+
+- 37 new articles of 180 to 570 words.
+  - **Religion:** the Buddhist schools, tantra, village gods, the religion of the Adivasis, yogis and ascetics.
+  - **Everyday life:** pilgrimage, worship at home and in the temple, a day in a monastery, Buddhist nuns, Jain monks and nuns, the devadasis, Muharram, the Hajj from India, fasts and vows.
+  - **Holy places:** Varanasi, Prayag and the Kumbh Mela, Tirupati, Pandharpur, Ajmer, Shravanabelagola, Shatrunjaya, Sri Pada.
+  - **People:** the eight Sikh Gurus between Nanak and Gobind Singh; Jnaneshwar, Tukaram, Bulleh Shah, Shah Abdul Latif, Lalon.
+  - **Also:** the Therigatha, poems of the first Buddhist nuns, and the Gurdwara Reform Movement of 1920 to 1925.
+- 74 older articles now lead to the new ones.
+- 73 sources were added. Among them are the poems of the nuns in the English of Caroline Rhys Davids (1909), Henry Whitehead's book on the village gods of South India (1921), the inscriptions of Shravanabelagola in the edition of B. Lewis Rice, Kama Maclean's study of how the Kumbh Mela of Allahabad got its name, and Pashaura Singh and Louis Fenech on the deaths of Guru Arjan and Guru Tegh Bahadur.
+- 66 pictures were added. The article on the Therigatha has none. A photograph of a carved panel that is said there to show the monk Ananda with the nuns was left out, because the records of the British Museum that were found do not say so.
+- Where believers and historians tell a story differently, the articles say which is which. 37 more statements are marked "disputed" or "unknown", and 17 "traditional".
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.

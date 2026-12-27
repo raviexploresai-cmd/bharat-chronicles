@@ -40,7 +40,7 @@ In November 1858 Queen Victoria promised her Indian subjects equal protection, r
 
 ## An empire of iron and paper
 
-[[railways|Railways]] carried grain, troops and pilgrims, 40,000 kilometres of them by 1900. Canals turned dry plains in the Punjab into wheat fields. Letters went from Madras to Lahore for half an anna. Census officers sorted people into castes and religions, and people began to organise under those headings, to petition about them and to compare numbers [@cohn-1996; @dirks-2001].
+[[railways|Railways]] carried grain, troops and [[pilgrimage|pilgrims]], 40,000 kilometres of them by 1900. Canals turned dry plains in the Punjab into wheat fields. Letters went from Madras to Lahore for half an anna. Census officers sorted people into castes and religions, and people began to organise under those headings, to petition about them and to compare numbers [@cohn-1996; @dirks-2001].
 
 Who gained is another question. Interest on the railway loans, pensions, and the cost of an army that fought in Egypt and China were paid out of Indian taxes [@bandyopadhyay-2004]. In the [[famines-raj|famines]] of the 1870s and 1890s millions died while grain was exported. The Viceroy in 1877 forbade interference with the price of food.
 

@@ -63,7 +63,7 @@ He rode, hunted, flew pigeons and wore out his [[childhood|tutors]]. He did not 
 
 ![[akbar-adham-khan|right]]
 
-For four years an Iranian noble, Bairam Khan, governed in his name and won back Delhi for him at [[second-panipat|Panipat]]. In 1560 Akbar sent him off to Mecca. The family of his foster-mother, Maham Anaga, moved into the space.
+For four years an Iranian noble, Bairam Khan, governed in his name and won back Delhi for him at [[second-panipat|Panipat]]. In 1560 Akbar sent him off to [[hajj|Mecca]]. The family of his foster-mother, Maham Anaga, moved into the space.
 
 In May 1562 her son Adham Khan walked into the palace at Agra with armed men and had the chief minister killed. The noise woke the emperor. He came out with a sword, knocked his foster-brother down with his fist, and ordered him to be thrown off the terrace. As Adham Khan was still breathing, he was dragged up by the hair and thrown down again [@vam-adham-khan; @akbarnama-beveridge]. Akbar was nineteen. After that nobody governed for him.
 

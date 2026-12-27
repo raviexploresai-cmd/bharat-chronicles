@@ -22,6 +22,6 @@ weight: 3
 
 Before she ever saw India Annie Besant had left a clergyman husband, been tried for publishing a pamphlet on birth control, and led the match girls of London in their strike of 1888. Then she read a book on theosophy, and in 1893 she landed at Madras.
 
-She believed that ancient India had possessed a wisdom the West had lost. In Benares she founded the Central Hindu College, from which the Banaras Hindu University grew. As president of the Theosophical Society from 1907 she lived at Adyar.
+She believed that ancient India had possessed a wisdom the West had lost. In [[varanasi|Benares]] she founded the Central Hindu College, from which the Banaras Hindu University grew. As president of the Theosophical Society from 1907 she lived at Adyar.
 
 In the First World War she demanded self-government for India in her newspaper *New India*, and set up a [[home-rule|Home Rule League]] on the Irish pattern. When the government interned her in June 1917 it made her a heroine, and in December the Congress elected her president, the first woman to hold the post. Two years later her influence was gone. She thought [[gandhi|Gandhi]]'s non-cooperation dangerous, and said so to the crowds that had come for him [@bandyopadhyay-2004; @kumar-1993].

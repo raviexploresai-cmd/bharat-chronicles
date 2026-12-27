@@ -104,7 +104,7 @@ The Buddhists knew him as Nigantha Nataputta and gave him a bad press. In their 
 
 ## What he taught
 
-Everything lives, he said, even earth, water and wind. Every act that hurts binds matter to the soul and keeps it in the round of births. Complete non-violence, truth, taking nothing that is not given, celibacy and owning nothing are the way out. Monks and nuns follow these vows strictly and laypeople as far as they can. He spoke in the language of the people and not in Sanskrit.
+Everything lives, he said, even earth, water and wind. Every act that hurts binds matter to the soul and keeps it in the round of births. Complete non-violence, truth, taking nothing that is not given, celibacy and owning nothing are the way out. [[jain-ascetics|Monks and nuns]] follow these vows strictly and laypeople as far as they can. He spoke in the language of the people and not in Sanskrit.
 
 He organised his followers in four groups, of monks, nuns, laymen and laywomen, and this is a good part of the reason why there are still Jains and no Ajivikas. What they made of his teaching is described in [[jainism|the article on Jainism]].
 

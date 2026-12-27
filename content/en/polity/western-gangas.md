@@ -23,6 +23,6 @@ weight: 3
 
 The Gangas ruled the upper Kaveri for some six and a half centuries by knowing which larger neighbour to support. Their records are among the earliest long texts in Kannada.
 
-Many of their kings and officers were [[jainism|Jains]], though they gave to temples of every kind. About 981 the minister and general Chavundaraya commissioned the statue of Bahubali at Shravanabelagola. It is cut from a single granite outcrop, stands over seventeen metres high, and shows the prince so deep in meditation that creepers have climbed his limbs. Every twelve years it is bathed in milk, saffron and flowers. Chavundaraya also wrote one of the oldest prose works in Kannada.
+Many of their kings and officers were [[jainism|Jains]], though they gave to temples of every kind. About 981 the minister and general Chavundaraya commissioned the statue of Bahubali at [[shravanabelagola|Shravanabelagola]]. It is cut from a single granite outcrop, stands over seventeen metres high, and shows the prince so deep in meditation that creepers have climbed his limbs. Every twelve years it is bathed in milk, saffron and flowers. Chavundaraya also wrote one of the oldest prose works in Kannada.
 
 The [[cholas]] took Talakad in 1004 [@sastri-1976].

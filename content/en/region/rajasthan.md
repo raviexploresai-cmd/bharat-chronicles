@@ -21,7 +21,7 @@ The Aravalli hills hold copper, and the desert held the caravan roads between th
 
 ## Who were the Rajputs?
 
-Between the seventh and twelfth centuries local chiefs across western India took up royal titles, Brahmin genealogists and fort building. Over time the word *rajaputra*, a king's son, became the name of a class of warrior clans. Historians now see an open process in which pastoralists, soldiers and landholders could rise. The idea of an unchanging race is a later one [@chattopadhyaya-1994; @kolff-1990]. The [[rajput-kingdoms|kingdoms]] they founded include the Chahamanas of Ajmer and the Guhilas of Mewar.
+Between the seventh and twelfth centuries local chiefs across western India took up royal titles, Brahmin genealogists and fort building. Over time the word *rajaputra*, a king's son, became the name of a class of warrior clans. Historians now see an open process in which pastoralists, soldiers and landholders could rise. The idea of an unchanging race is a later one [@chattopadhyaya-1994; @kolff-1990]. The [[rajput-kingdoms|kingdoms]] they founded include the Chahamanas of [[ajmer|Ajmer]] and the Guhilas of Mewar.
 
 ## Courts and colonels
 

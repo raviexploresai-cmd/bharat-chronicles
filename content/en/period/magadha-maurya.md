@@ -59,7 +59,7 @@ These towns were the setting for a remarkable argument about how to live. Many m
 
 [[gautama-buddha|The Buddha]] taught a middle way between comfort and self-torture, and said that there is no lasting self to be saved. [[mahavira|Mahavira]] taught that every living thing has a soul and that harm to any of them binds the one who does it. [[ajivikas|Ajivikas]] held that everything is fixed by destiny. Others denied that anything survives death. What they had in common was that none of them accepted the Vedas as the last word, or birth as a measure of worth [@bronkhorst-2007].
 
-The followers of the first two founded orders of monks and nuns that lasted, and their scriptures are our main window on the period. They were written down only centuries later, by people who revered the men they wrote about. That is one reason why even the century in which the Buddha died is [[buddha-dates|still debated]].
+The followers of the first two founded orders of [[monastery-life|monks]] and [[buddhist-nuns|nuns]] that lasted, and their scriptures are our main window on the period. They were written down only centuries later, by people who revered the men they wrote about. That is one reason why even the century in which the Buddha died is [[buddha-dates|still debated]].
 
 ## Persians and Greeks
 

@@ -27,7 +27,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-Ghasidas worked for a man of the gardeners' caste called Gopal. He came from a family of Chamars at the edge of the forest near Sonakhan. One day he went alone into the woods and let it be known that he would be back in six months with a revelation. He came out with a message of a few sentences. There is one god, whose name is Satnam, the true name. The gods and goddesses of the villages belong on the rubbish heap. All who believe are equal.
+Ghasidas worked for a man of the gardeners' caste called Gopal. He came from a family of Chamars at the edge of the forest near Sonakhan. One day he went alone into the woods and let it be known that he would be back in six months with a revelation. He came out with a message of a few sentences. There is one god, whose name is Satnam, the true name. The [[village-gods|gods and goddesses of the villages]] belong on the rubbish heap. All who believe are equal.
 
 He gave them rules. No meat, no spirits, no tobacco, and none of certain vegetables and pulses. Cows were not to be put to the plough after the midday meal. For people who were despised because they handled dead cattle this was more than a diet. It took away the reason [@dube-2002].
 

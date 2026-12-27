@@ -27,7 +27,7 @@ It is a wide river valley with hills on three sides. In the valley people grew w
 
 ![[unakoti|right]]
 
-[[kamarupa]] was known to Samudragupta as a frontier kingdom. In the seventh century its king Bhaskaravarman was an ally of [[harsha|Harsha]] and hosted the Chinese pilgrim [[xuanzang|Xuanzang]]. The shrine of the goddess at [[kamakhya]], near Guwahati, became a great centre of tantric worship. In the forest of Unakoti in [[tripura|Tripura]] somebody carved giant heads of Shiva into a hillside in the eighth or ninth century [@unesco-unakoti].
+[[kamarupa]] was known to Samudragupta as a frontier kingdom. In the seventh century its king Bhaskaravarman was an ally of [[harsha|Harsha]] and hosted the Chinese pilgrim [[xuanzang|Xuanzang]]. The shrine of the goddess at [[kamakhya]], near Guwahati, became a great centre of [[tantra|tantric]] worship. In the forest of Unakoti in [[tripura|Tripura]] somebody carved giant heads of Shiva into a hillside in the eighth or ninth century [@unesco-unakoti].
 
 ## Seven kingdoms
 

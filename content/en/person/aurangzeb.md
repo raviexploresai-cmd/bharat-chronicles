@@ -50,7 +50,7 @@ He was forty when he won the throne, after a two-year war against his brothers. 
 
 ## Religion and rule
 
-He thought of himself as a just Muslim king. That meant legal scholars compiling a great digest, the *Fatawa-i Alamgiri*, the end of taxes not found in holy law, and censors of public morals. It meant the poll tax in 1679. When temples were linked with rebels or offended his idea of order, he had them pulled down, most famously the Vishvanath at Varanasi in 1669 and the Keshava Deva at Mathura in 1670. Many thousands of others were left alone, and some received gifts.
+He thought of himself as a just Muslim king. That meant legal scholars compiling a great digest, the *Fatawa-i Alamgiri*, the end of taxes not found in holy law, and censors of public morals. It meant the poll tax in 1679. When temples were linked with rebels or offended his idea of order, he had them pulled down, most famously the Vishvanath at [[varanasi|Varanasi]] in 1669 and the Keshava Deva at Mathura in 1670. Many thousands of others were left alone, and some received gifts.
 
 He executed the ninth Sikh Guru, Tegh Bahadur, in Delhi in 1675. War with the Rathors and Sisodias after 1679 cost him the easy friendship of the Rajputs. To later nationalists he stood for intolerance, and to others for piety. Audrey Truschke suggests that he is better understood by the standard he set himself, which was justice, and by how often he fell short of it [@truschke-2017].
 

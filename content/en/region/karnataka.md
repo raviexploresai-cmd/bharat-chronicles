@@ -17,7 +17,7 @@ Karnataka has been the seat of more imperial dynasties than any other part of th
 
 ## Herders, edicts and Jain hills
 
-Neolithic [[southern-neolithic|cattle keepers]] left ash mounds in Bellary and Raichur. At Maski one of Ashoka's edicts gives the king's name as well as his titles, and in 1915 that settled who the author was. [[chandragupta-maurya|Chandragupta Maurya]] is said to have fasted to death at Shravanabelagola, although the oldest inscription that speaks of it is nine centuries later. In 981 or thereabouts a minister of the [[western-gangas|Western Gangas]] had a 17-metre figure of the Jain saint Bahubali carved there from the living rock.
+Neolithic [[southern-neolithic|cattle keepers]] left ash mounds in Bellary and Raichur. At Maski one of Ashoka's edicts gives the king's name as well as his titles, and in 1915 that settled who the author was. [[chandragupta-maurya|Chandragupta Maurya]] is said to have fasted to death at [[shravanabelagola|Shravanabelagola]], although the oldest inscription that speaks of it is nine centuries later. In 981 or thereabouts a minister of the [[western-gangas|Western Gangas]] had a 17-metre figure of the Jain saint Bahubali carved there from the living rock.
 
 ## Chalukyas to Hoysalas
 

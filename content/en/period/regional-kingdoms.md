@@ -95,7 +95,7 @@ An Arab army took Sindh in 712, and [[sind-arabs|Muslim rulers]] governed there 
 
 His contemporary [[al-biruni|al-Biruni]] learned Sanskrit and wrote the most careful outsider's account of Indian learning before modern times. Hindus and Muslims, he observed, misunderstood each other in almost everything, and Mahmud's raids had made it worse [@sachau-1888].
 
-In 1192 the Ghurid sultan Muhammad defeated Prithviraj of Ajmer at [[battles-of-tarain|Tarain]]. Raids had come and gone before. This time garrisons stayed. Within fifteen years Turkish officers held forts from Lahore to Bengal, the last great monasteries of Bihar had been sacked, and Delhi was about to become [[sultanates-vijayanagara|a capital]].
+In 1192 the Ghurid sultan Muhammad defeated Prithviraj of [[ajmer|Ajmer]] at [[battles-of-tarain|Tarain]]. Raids had come and gone before. This time garrisons stayed. Within fifteen years Turkish officers held forts from Lahore to Bengal, the last great monasteries of Bihar had been sacked, and Delhi was about to become [[sultanates-vijayanagara|a capital]].
 
 ## Those who did the work
 
