@@ -70,6 +70,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - On 26 December 2026 (Indian time), after 55 more: 1,138 files were compared, among them every page, the programs, the atlas data and the new pictures, and all were identical. 14 of 14 browser checks passed. The 60 regional articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - On 26 December 2026, after 26 more on everyday life and work: 933 files were compared, among them every page, the programs, the atlas data and the new pictures, and all were identical. 14 of 14 browser checks passed. The 26 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - On 28 December 2026 (Indian time), after 37 more on lived religion: 1,062 files were compared, among them every page, the programs, the atlas data and the new pictures. Half a minute after publication 48 pages still came in their old form. A minute later all 1,062 were identical. 14 of 14 browser checks passed. The 37 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
+- Later on 28 December 2026, after 42 more on artists, craftspeople and people from Bangladesh and Sri Lanka: 1,079 files were compared and all were identical. 14 of 14 browser checks passed. The 42 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -103,6 +104,10 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Person (Guru Arjan), added 28 December | 97 | 100 | 100 | 100 | 1.9 s |
 | Place (Varanasi), added 28 December | 99 | 100 | 100 | 100 | 2.0 s |
 | Religion (Village Gods), added 28 December | 100 | 100 | 100 | 100 | 1.4 s |
+| Person (Kazi Nazrul Islam), added 28 December | 100 | 100 | 100 | 100 | 1.1 s |
+| Person (Balasaraswati), added 28 December | 100 | 100 | 100 | 100 | 1.6 s |
+| Everyday life (The Veddas), added 28 December | 100 | 100 | 100 | 100 | 1.7 s |
+| Art (Kalighat Painting), added 28 December | 99 | 100 | 100 | 100 | 2.0 s |
 
 ## Outside links
 
