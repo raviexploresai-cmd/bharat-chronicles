@@ -24,7 +24,7 @@ At home in Rangpur the daughters of the house were allowed to learn Arabic, to r
 
 "Sultana's Dream" appeared in English in a Madras magazine in 1905. In Ladyland the men, defeated in war, stay in the *mardana* and mind the babies. There is no crime. Women scientists collect sunshine in pipes and water from the clouds. "Why do you allow yourselves to be shut up?" the guide asks the visitor.
 
-She lost her husband in 1909 and used his legacy to open a school with five pupils at Bhagalpur, and two years later another in Calcutta. She went from house to house to persuade parents and had to promise curtained carriages. She never dared to appear without a covering herself, for the sake of the school.
+She lost her husband in 1909 and used his legacy to open a school with five pupils at Bhagalpur, and two years later another in Calcutta. In the east of Bengal the landowner [[faizunnesa|Faizunnesa]] had founded one already in 1873. She went from house to house to persuade parents and had to promise curtained carriages. She never dared to appear without a covering herself, for the sake of the school.
 
 *The Secluded Ones* (1931) collects short true reports about purdah. One tells of a woman who fell on a railway line in her burqa. Her maid would not let any man touch her, and the train came. She presents them without comment, many of them as jokes [@forbes-1996; @minault-1982].
 

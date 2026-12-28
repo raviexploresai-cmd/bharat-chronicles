@@ -51,8 +51,8 @@ In 1947 dedication became a crime in Madras.
 
 ## What was taken over
 
-The dance they had handed down was given a new, Sanskrit-sounding name, Bharatanatyam, and was learned by the daughters of Brahmins. Some of the old dancers taught them. Most stopped dancing. Davesh Soneji visited the last ones in Andhra and Tamil villages, who still knew the songs and performed them for him indoors, with the door closed [@soneji-2012].
+The dance they had handed down was given a new, Sanskrit-sounding name, Bharatanatyam, and was learned by [[rukmini-devi|the daughters of Brahmins]]. Some of the old dancers taught them. Most stopped dancing. Davesh Soneji visited the last ones in Andhra and Tamil villages, who still knew the songs and performed them for him indoors, with the door closed [@soneji-2012].
 
-One of them had bought herself a place. Nagarathnamma, a singer from Bangalore and a rich woman, found the grave of the composer Tyagaraja at Tiruvaiyaru neglected. In 1925 she bought the land and built a shrine over it with her own money. The musicians who held the yearly festival there did not let women sing. So she sat down behind the shrine with a group of women and sang there. Since 1941 all have performed together. She lies buried near it, and her will demands that no woman may ever be hindered from singing there [@sriram-nagarathnamma-2017].
+One of them had bought herself a place. [[nagarathnamma|Nagarathnamma]], a singer from Bangalore and a rich woman, found the grave of the composer [[tyagaraja|Tyagaraja]] at Tiruvaiyaru neglected. In 1925 she bought the land and built a shrine over it with her own money. The musicians who held the yearly festival there did not let women sing. So she sat down behind the shrine with a group of women and sang there. Since 1941 all have performed together. She lies buried near it, and her will demands that no woman may ever be hindered from singing there [@sriram-nagarathnamma-2017].
 
 The practice has not ended everywhere. In northern Karnataka and Telangana poor families still, against the law, give a daughter to the goddess Yellamma.

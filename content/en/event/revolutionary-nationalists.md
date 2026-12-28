@@ -25,6 +25,6 @@ At his trial for conspiracy the poet and editor Aurobindo Ghose was acquitted, a
 
 A second generation came after the collapse of [[khilafat-noncooperation|Non-cooperation]]. In August 1925 Ram Prasad Bismil and Ashfaqulla Khan, close friends, a devout Arya Samajist and a devout Muslim, stopped a train at Kakori to take the government's cash. They were hanged in the same week. [[bhagat-singh]] brought in socialism, books and a sense of publicity.
 
-On 18 April 1930 a schoolmaster, Surya Sen, and some sixty followers captured the armouries at Chittagong and proclaimed a republic for one night. They held out in the villages for three years. [[women-freedom-movement|Women]] fought in this group as equals.
+On 18 April 1930 a schoolmaster, Surya Sen, and some sixty followers captured the armouries at Chittagong and proclaimed a republic for one night. [[pritilata|Pritilata Waddedar]] joined them two years later. They held out in the villages for three years. [[women-freedom-movement|Women]] fought in this group as equals.
 
 Kama Maclean has shown that the line between these people and the Congress was thinner than either side admitted. Lawyers, money and hiding places were shared [@maclean-2015; @sarkar-1989].

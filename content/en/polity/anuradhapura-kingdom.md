@@ -32,7 +32,7 @@ weight: 2
 
 King Devanampiya Tissa, a friend of Ashoka, became a Buddhist in the mid-third century BCE. That is the chronicle's account, and early rock inscriptions in Brahmi letters recording gifts of caves to monks agree with it.
 
-In the second century BCE Dutthagamani defeated Elara, a Tamil ruler of the city. The [[mahavamsa|Mahavamsa]] made this its central heroic episode and yet praises Elara's justice. Read closely, the war looks like a contest among many local rulers and not a war of two peoples [@de-silva-2005].
+In the second century BCE [[dutthagamani|Dutthagamani]] defeated Elara, a Tamil ruler of the city. The [[mahavamsa|Mahavamsa]] made this its central heroic episode and yet praises Elara's justice. Read closely, the war looks like a contest among many local rulers and not a war of two peoples [@de-silva-2005].
 
 The real achievement was water. Kings and local lords linked tanks, canals and sluices across a dry plain. The channel called Jaya Ganga runs for 87 kilometres and falls by only about ten centimetres per kilometre in its first stretch. It fed cities of monks. Three great monasteries, Mahavihara, Abhayagiri and Jetavana, competed for royal favour.
 

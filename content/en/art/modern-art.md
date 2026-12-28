@@ -24,10 +24,10 @@ stream: art
 weight: 3
 ---
 
-**Raja Ravi Varma**, a nobleman from Travancore, learned oils largely by watching other painters at court. He painted Shakuntala looking back over her shoulder and Lakshmi on her lotus as if they were women one might meet. His press near Bombay sold them as cheap colour prints. The way in which most Hindus picture the goddesses goes back to him.
+**[[ravi-varma|Raja Ravi Varma]]**, a nobleman from Travancore, learned oils largely by watching other painters at court. He painted Shakuntala looking back over her shoulder and Lakshmi on her lotus as if they were women one might meet. His press near Bombay sold them as cheap colour prints. The way in which most Hindus picture the goddesses goes back to him.
 
 For **Abanindranath Tagore** and E. B. Havell, the English head of the art school in Calcutta, that was exactly the trouble. In 1905, during the [[partition-bengal-swadeshi|Swadeshi]] agitation, Abanindranath painted a woman in saffron with four arms who holds a book, rice, cloth and beads. Mother India was to be carried on a banner. His pupils copied the murals at [[ajanta]], and learned from Japanese visitors how to let colour sink into wet paper.
 
-At Santiniketan **Nandalal Bose** and Benode Behari Mukherjee looked at villagers, trees and ink. Nandalal made posters for the Congress session at Haripura in 1938 and later illustrated the [[indian-constitution|constitution]]. Jamini Roy turned to the scroll painters of Bengal. [[rabindranath-tagore]] began in his sixties with the crossings-out in his manuscripts.
+At Santiniketan **Nandalal Bose** and Benode Behari Mukherjee looked at villagers, trees and ink. Nandalal made posters for the Congress session at Haripura in 1938 and later illustrated the [[indian-constitution|constitution]]. Jamini Roy turned to the scroll painters of Bengal and to [[kalighat-painting|Kalighat]]. [[rabindranath-tagore]] began in his sixties with the crossings-out in his manuscripts.
 
-**Amrita Sher-Gil**, half Hungarian, was trained in Paris and found her subject in the silence of village women in the Punjab. She died in Lahore at twenty-eight. Partha Mitter's books trace how artists dealt with being Indian and modern at once [@mitter-1994].
+**[[amrita-sher-gil|Amrita Sher-Gil]]**, half Hungarian, was trained in Paris and found her subject in the silence of village women in the Punjab. She died in Lahore at twenty-eight. Partha Mitter's books trace how artists dealt with being Indian and modern at once [@mitter-1994].

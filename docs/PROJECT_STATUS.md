@@ -4,7 +4,7 @@
 
 ## Where it stands
 
-The first edition is built and tested. It has every section and tool in the plan, 711 articles, 798 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
+The first edition is built and tested. It has every section and tool in the plan, 753 articles, 863 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ The first edition is built and tested. It has every section and tool in the plan
 
 ## Next task
 
-Go on with the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md). The next one is singers, dancers, craftspeople and workers with a name, and people from what are now Bangladesh and Sri Lanka. Done so far: the main subjects (24 December 2026), 34 women, artisans, Dalit and Adivasi leaders (25 December), the thin regions, everyday life and work (both 26 December), and religion as people lived it (28 December).
+Go on with the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md). The next one is work and migration: jute and dock workers, the railways as a workplace, servants, and Indians in Burma, Malaya and East Africa. Done so far: the main subjects (24 December 2026), 34 women, artisans, Dalit and Adivasi leaders (25 December), the thin regions, everyday life and work (both 26 December), religion as people lived it, and singers, dancers, craftspeople and people from Bangladesh and Sri Lanka (both 28 December).
 
 ## Continue the work
 
@@ -34,7 +34,7 @@ Read first: [CONTENT_SCHEMA](CONTENT_SCHEMA.md) to write, [HISTORICAL_RESEARCH_S
 ## Unfinished and known limits
 
 - **No specialist has reviewed the text.** It was drafted by an AI system. The site says so.
-- **Most articles are short**, 100 to 300 words. The 55 on the regions have 180 to 530, the 26 on everyday life and work 370 to 800, and the 37 on lived religion 180 to 570. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, ten biographies 1,080 to 1,480, and three events 1,060 to 1,470.
+- **Most articles are short**, 100 to 300 words. The 55 on the regions have 180 to 530, the 26 on everyday life and work 370 to 800, the 37 on lived religion 180 to 570, and the 42 on artists, craftspeople, Bangladesh and Sri Lanka 260 to 490. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, ten biographies 1,080 to 1,480, and three events 1,060 to 1,470.
 - **Citations have no page numbers.**
 - **Only English.** The structure for other languages exists. Some templates still hold English sentences.
 - **Balance of the pictures.** Most museum objects come from two American museums that share their data openly.

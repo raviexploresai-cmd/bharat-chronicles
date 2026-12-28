@@ -49,7 +49,7 @@ Even in play everyone had a place. Viramma, a Dalit girl, remembered a game with
 
 ## Work
 
-There was no line between play and work. A girl of six carried her little brother about on her hip all day. Boys of seven grazed the goats. Children learned the loom, the wheel or the plough by standing next to somebody. In the [[mills|cotton mills]] they were employed from the start, being cheap, and quick at tying broken threads. The first factory law, in 1881, allowed them to begin at seven [@remesh-2008].
+There was no line between play and work. A girl of six carried her little brother about on her hip all day. Boys of seven grazed the goats. Children learned the loom, the wheel or the plough by standing next to somebody. A [[bakshiram|weaver of nine]] was shown in London in 1886. In the [[mills|cotton mills]] they were employed from the start, being cheap, and quick at tying broken threads. The first factory law, in 1881, allowed them to begin at seven [@remesh-2008].
 
 For girls it ended early. In the memoirs [[marriage|marriage]] comes like a door that shuts: at ten, eleven, twelve, and no more running about [@ellis-childhood-2019].
 

@@ -31,7 +31,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-Every visitor asks who built the [[taj-mahal|Taj Mahal]]. The official history of [[shah-jahan|Shah Jahan]]'s reign gives the length of the platform, the price and the name of the calligrapher. It says who supervised the money and the men: Makramat Khan and Mir Abd al-Karim. Of an architect it says nothing.
+Every visitor asks who built the [[taj-mahal|Taj Mahal]]. The official history of [[shah-jahan|Shah Jahan]]'s reign gives the length of the platform, the price and the name of [[amanat-khan|the calligrapher]]. It says who supervised the money and the men: Makramat Khan and Mir Abd al-Karim. Of an architect it says nothing.
 
 The answer is in a book of verse. Its author, Lutfullah, called himself Muhandis, "the engineer". In one poem he praises his father Ahmad. The emperor, he says, had given him the title Wonder of the Age, and he had designed both the tomb of Mumtaz Mahal and the fort of Delhi [@safvi-2024].
 

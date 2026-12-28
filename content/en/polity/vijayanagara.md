@@ -95,7 +95,7 @@ The kings signed their deeds with the name of the god Virupaksha, as if he ruled
 
 Among those who took part were thousands of women in the king's service. Nunes lists dancers and bearers, but also wrestlers, astrologers, watchmen, judges, and clerks who kept the accounts of the palace [@sewell-1900].
 
-Temples received much of the wealth of war, put it into irrigation and fed pilgrims. Weavers, potters and smiths worked for them and for the market more than for the court, and some grew rich enough to demand the right to ride in a palanquin or have a conch blown at their weddings [@sinopoli-2003; @karashima-2014]. In the bazaar sang Purandara Dasa, whose exercises every student of southern classical music still begins with.
+Temples received much of the wealth of war, put it into irrigation and fed pilgrims. Weavers, potters and smiths worked for them and for the market more than for the court, and some grew rich enough to demand the right to ride in a palanquin or have a conch blown at their weddings [@sinopoli-2003; @karashima-2014]. In the bazaar sang [[purandaradasa|Purandara Dasa]], whose exercises every student of southern classical music still begins with.
 
 ## 1565 and after
 

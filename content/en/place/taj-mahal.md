@@ -54,7 +54,7 @@ The four minarets lean outwards very slightly, so that they would fall away from
 
 ## The work
 
-Marble came from Makrana, some 400 kilometres away, on carts drawn by teams of up to thirty bullocks. Masons left more than 250 different marks on the stone. Flowers were made from jasper, jade, turquoise, lapis lazuli and coral, some of them with sixty pieces in a single blossom. The black letters of the Qur'an round the doors get larger as they go up, in order to look even from below. They promise paradise to the righteous. Many of the verses are concerned with the Day of Judgement.
+Marble came from Makrana, some 400 kilometres away, on carts drawn by teams of up to thirty bullocks. Masons left more than 250 different marks on the stone. Flowers were made from jasper, jade, turquoise, lapis lazuli and coral, some of them with sixty pieces in a single blossom. The black letters of the Qur'an round the doors, drawn by [[amanat-khan|Amanat Khan]], get larger as they go up, in order to look even from below. They promise paradise to the righteous. Many of the verses are concerned with the Day of Judgement.
 
 ## Afterwards
 

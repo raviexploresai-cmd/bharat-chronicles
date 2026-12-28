@@ -14,7 +14,7 @@ stream: art
 weight: 2
 ---
 
-In [[kalidasa|Kalidasa]]'s play a girl of the forest falls in love with a king and wants one more look at him. Raja Ravi Varma took the story from Sanskrit and the way of painting, with oil, shadows and depth, from Europe, which he had never visited. He is said to have learned it from watching a European portrait painter at the court, who would not explain anything.
+In [[kalidasa|Kalidasa]]'s play a girl of the forest falls in love with a king and wants one more look at him. [[ravi-varma|Raja Ravi Varma]] took the story from Sanskrit and the way of painting, with oil, shadows and depth, from Europe, which he had never visited. He is said to have learned it from watching a European portrait painter at the court, who would not explain anything.
 
 In 1894 he set up a lithographic press near Bombay with German machines. From then on Lakshmi and Sarasvati hung in kitchens where no painting had ever been, in saris, with the faces of Marathi singers. Calendars and films have kept them so.
 

@@ -19,4 +19,4 @@ In one right hand is a drum, whose beat is the beginning. In one left hand is a 
 
 Poets had sung of the dancer at Chidambaram since the seventh century. The Cholas made him their family god, and from the time of [[sembiyan-mahadevi]] on bronze casters worked out this form, with the ring of fire and everything held in balance by a single ankle.
 
-In 1912 Ananda Coomaraswamy's essay on the dance of Shiva made it known in the West. A two-metre copy, a gift from India, stands at the CERN laboratory in Geneva, where physicists take matter apart [@rec-nataraja; @dehejia-1990; @harle-1994].
+In 1912 [[coomaraswamy|Ananda Coomaraswamy]]'s essay on the dance of Shiva made it known in the West. A two-metre copy, a gift from India, stands at the CERN laboratory in Geneva, where physicists take matter apart [@rec-nataraja; @dehejia-1990; @harle-1994].

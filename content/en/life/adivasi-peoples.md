@@ -33,7 +33,7 @@ reviewed: 2026-12-25
 
 "I am proud to be a Jungli," [[jaipal-singh-munda|Jaipal Singh]] told the assembly that was writing the constitution of India, "that is the name by which we are known in my part of the country" [@cad-1946]. A *jungli* is somebody from the woods, and the word was an insult. The other name, *adivasi*, first inhabitant, was new. It appeared in Chotanagpur in the 1930s, and in 1938 a political association took it for its own [@ciocca-2015; @damodaran-2022].
 
-It covers hundreds of peoples who had not thought of themselves as one: Santals, Mundas, Gonds, Bhils, Khasis, Nagas. Their [[languages-scripts|languages]] belong to all four of the great families of the subcontinent. Their gods live in [[adivasi-religion|groves and houses]] more often than in temples. What they have in common is mostly what others thought of them and did to them.
+It covers hundreds of peoples who had not thought of themselves as one: Santals, Mundas, Gonds, Bhils, Khasis, Nagas. In Sri Lanka the [[veddas|Veddas]] are in the same position. Their [[languages-scripts|languages]] belong to all four of the great families of the subcontinent. Their gods live in [[adivasi-religion|groves and houses]] more often than in temples. What they have in common is mostly what others thought of them and did to them.
 
 The picture above shows it. Court painters loved to paint Bhils who hunt by torchlight. The museum suspects that the woman with the torch is a lady of the palace, dressed up in leaves.
 

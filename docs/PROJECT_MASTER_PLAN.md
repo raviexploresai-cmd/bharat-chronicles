@@ -23,7 +23,7 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Phase | Contents | State |
 | --- | --- | --- |
 | 1. Foundations | Architecture, content model, design system, projection and base maps | Done |
-| 2. First collection | 711 entries across 13 ages and 34 regions, bibliography, picture archive | Done |
+| 2. First collection | 753 entries across 13 ages and 34 regions, bibliography, picture archive | Done |
 | 3. Main experiences | Front page, atlas with its time machine, timeline, search, articles, collections | Done |
 | 4. Connected tools | Web of connections, comparison, family charts, road to 1947, relief model, six activities | Done |
 | 5. Quality | Tests, accessibility, speed, documents | Done for this edition |
@@ -49,13 +49,13 @@ A free, lasting, public encyclopaedia and historical atlas of the Indian subcont
 | Ages | 13 |
 | Civilisations and archaeological cultures | 10 |
 | Empires, kingdoms and dynasties | 83 |
-| People | 175 |
+| People | 215 |
 | Sites and monuments | 106 |
 | Battles, movements and events | 63 |
 | Religion and philosophy | 20 |
 | Science and knowledge | 16 |
-| Art and architecture | 14 |
-| Everyday life, language and society | 29 |
+| Art and architecture | 15 |
+| Everyday life, language and society | 30 |
 | Trade and economy | 20 |
 | Texts, inscriptions and documents | 32 |
 | Objects | 87 |

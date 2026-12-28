@@ -5,9 +5,9 @@ In order of importance. "Planned" means that nothing about it is on the site as 
 ## 1. Review
 
 - [ ] Have a specialist read each of the 13 ages, the ten long articles on large subjects, the ten long biographies, the three long articles on events, and the nine open questions.
-- [ ] Compare the 268 statements marked "disputed" with recent literature.
+- [ ] Compare the 293 statements marked "disputed" with recent literature.
 - [ ] Add page numbers to notes as sources are read again.
-- [ ] Have the articles on religious traditions and communities, and the lives of Dalit and Adivasi leaders, read by people who belong to them. The same goes for the articles on lived religion of 28 December 2026, above all those on the Sikh Gurus, Adivasi religion and the devadasis, and for those on the peoples of the Andamans, the hills of the north-east, Balochistan and Lakshadweep.
+- [ ] Have the articles on religious traditions and communities, and the lives of Dalit and Adivasi leaders, read by people who belong to them. The same goes for the 42 biographies and articles on artists, craftspeople, Bangladesh and Sri Lanka of 28 December 2026, many of which rest on newspaper articles and encyclopedias; for the articles on lived religion of the same day, above all those on the Sikh Gurus, Adivasi religion and the devadasis, and for those on the peoples of the Andamans, the hills of the north-east, Balochistan and Lakshadweep.
 
 ## 2. Depth for the main subjects
 
@@ -21,8 +21,9 @@ Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-
 ## 3. Gaps in coverage
 
 - [x] **People, first round** (25 December 2026): 34 biographies of women, artisans, Dalit and Adivasi leaders, and an article on the Adivasi peoples.
-- [ ] **People, still thin.** Of 175 biographies most are of men, and most of those ruled or led. Planned: singers and dancers, farmers and workers with a name, more nuns and women teachers, and people from what are now Bangladesh and Sri Lanka.
-- [ ] **Adivasi peoples outside India.** The article keeps to India. The Chittagong hills, Nepal and the Vedda of Sri Lanka are missing.
+- [x] **People, second round** (28 December 2026): 13 musicians and dancers, nine craftspeople and painters, ten people from what is now Bangladesh and eight from Sri Lanka, with articles on Kalighat painting and the Veddas.
+- [ ] **People, still thin.** Of 215 biographies most are of men, and most of those ruled or led. Planned: farmers and workers with a name, actors and film makers, sportsmen, cooks, more nuns and women teachers, and more people from Nepal, Bhutan, the Maldives and what is now Pakistan.
+- [ ] **Adivasi peoples outside India.** The article keeps to India. The Veddas of Sri Lanka have had their own since 28 December 2026. The Chittagong hills and Nepal are missing.
 - [x] **Regions, first round** (26 December 2026): five regional histories written again, seven new ones, and 48 articles for the north-east, Nepal, Bhutan, the Himalaya, Balochistan, the islands, Goa, Coorg and Tulunadu.
 - [ ] **Regions, still thin.** The Naga, Mizo and Arunachal hills and the Chittagong hills have no articles of their own. Neither have the Tharu and the peoples of eastern Nepal, the Nicobarese, Gilgit and Baltistan, and Chhattisgarh. Kutch, the Konkan and Malwa stand inside larger regions.
 - [x] **Lived religion, first round** (28 December 2026): pilgrimage, worship, monks and nuns, ascetics, village gods, Adivasi religion, tantra, the Buddhist schools, devadasis, Muharram, the Hajj, fasts, eight holy places, the Sikh Gurus after Nanak, five poet-saints, the reform of the gurdwaras.
@@ -44,7 +45,7 @@ Most articles have 100 to 300 words. These deserve 800 to 1,500 words, with sub-
 ## 5. Collections
 
 - [ ] More objects from museums in South Asia. Most object records come from the Metropolitan Museum (125) and the Smithsonian (13), because those museums release data and pictures freely. This shapes what the site shows and should be balanced.
-- [ ] 21 pictures of 26 December are stored smaller than their originals, because Wikimedia Commons limits how many originals one computer may fetch: `bhanubhakta-letter`, `kangra-1905`, `alchi-tara`, `hinglaj-pilgrims`, `male-harbour`, `fuvahmulah-stupa`, `cowrie-hoard`, `minicoy-boat`, `coorg-harvest`, `bungalow-1870`, `hut-1880`, `children-seesaw`, `village-school`, `tower-silence`, `harvest-1888`, `dung-1880`, `lascars-viceroy`, `lascar-1903`, `rajabai-tower`, `pillai-portrait`, `mahomed-baths`. Most are 280 to 500 pixels wide, and most originals 430 to 930. The same is true of seven pictures of lived religion, 500 pixels wide: `daniell-puja`, `gnyana`, `muharram-1795`, `guru-angad-1685`, `tegh-bahadur-drawing`, `tukaram-print`, `belagola-1806`.
+- [ ] 21 pictures of 26 December are stored smaller than their originals, because Wikimedia Commons limits how many originals one computer may fetch: `bhanubhakta-letter`, `kangra-1905`, `alchi-tara`, `hinglaj-pilgrims`, `male-harbour`, `fuvahmulah-stupa`, `cowrie-hoard`, `minicoy-boat`, `coorg-harvest`, `bungalow-1870`, `hut-1880`, `children-seesaw`, `village-school`, `tower-silence`, `harvest-1888`, `dung-1880`, `lascars-viceroy`, `lascar-1903`, `rajabai-tower`, `pillai-portrait`, `mahomed-baths`. Most are 280 to 500 pixels wide, and most originals 430 to 930. The same is true of seven pictures of lived religion, 500 pixels wide: `daniell-puja`, `gnyana`, `muharram-1795`, `guru-angad-1685`, `tegh-bahadur-drawing`, `tukaram-print`, `belagola-1806`. And of 19 pictures of the artists and people added the same day, 250 to 500 pixels wide: `tyagaraja-portrait`, `nagarathnamma-portrait`, `paluskar-portrait`, `abbasuddin-1940`, `devadasis-1920s`, `balasaraswati-stamp`, `dhanammal`, `kalighat-broom`, `nazrul-1923`, `bose-horn`, `bose-1926`, `pritilata-portrait`, `pahartali-club`, `anuradhapura-steps`, `spilbergen-kandy`, `knox-map`, `sri-vikrama-portrait`, `navalar-portrait`, `coomaraswamy-1907`.
 - [ ] Historic audio and film, if any can be found under an open licence
 - [ ] 3D scans of objects. The first edition has none. Its only 3D work is the relief model of the land.
 

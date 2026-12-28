@@ -28,4 +28,4 @@ Hiraman the parrot knows the Vedas. He tells King Ratansen of Chittor about a wo
 
 Jayasi was a Sufi with one eye and a scarred face. His listeners knew that the body is a fortress with nine gates and that love burns. Verses at the end that explain who stands for what were probably added by someone else.
 
-Ramya Sreenivasan has followed the queen through five centuries. Rajput houses made her an ancestress. James Tod in 1829 gave her to the British, Bengali playwrights turned her into a heroine of the nation. Each teller had an idea of what a woman's honour should be [@sreenivasan-2007].
+Ramya Sreenivasan has followed the queen through five centuries. Rajput houses made her an ancestress. In the seventeenth century [[alaol|Alaol]] put the poem into Bengali for the court of Arakan. James Tod in 1829 gave her to the British, Bengali playwrights turned her into a heroine of the nation. Each teller had an idea of what a woman's honour should be [@sreenivasan-2007].

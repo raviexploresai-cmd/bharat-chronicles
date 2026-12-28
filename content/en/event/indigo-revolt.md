@@ -22,7 +22,7 @@ weight: 3
 
 A planter lent a cultivator two rupees a *bigha* and wrote down in his book that the best land would be sown with indigo. The price that he paid did not cover the cost of growing it. The loan was never cleared, and sons inherited it. Those who objected were locked up in the factory's store or beaten with a leather-covered stick known as "Shyamchand".
 
-In early 1859 whole villages took an oath not to sow. The magistrate of Barasat, Ashley Eden, had announced that the choice was theirs. They pooled money for court cases, boycotted the planters' servants, and met the hired clubmen with brass pots thrown by the women.
+The followers of [[titumir|Titumir]] and [[dudu-miyan|Dudu Miyan]] had fought the planters before. In early 1859 whole villages took an oath not to sow. The magistrate of Barasat, Ashley Eden, had announced that the choice was theirs. They pooled money for court cases, boycotted the planters' servants, and met the hired clubmen with brass pots thrown by the women.
 
 An official commission in 1860 heard 134 witnesses. One magistrate told it that not a chest of indigo reached England without being stained with human blood. The report found the system vicious in theory and injurious in practice. Planting moved to Bihar, where Gandhi would [[champaran-kheda|meet it again]] in 1917.
 

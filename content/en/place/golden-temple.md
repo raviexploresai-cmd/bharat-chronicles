@@ -34,7 +34,7 @@ stream: religion
 weight: 1
 ---
 
-In August 1604 [[guru-arjan|Guru Arjan]] had the newly compiled scripture carried in and seated under a canopy. It is brought out before dawn every day and put to rest every night. In between its hymns are sung without a pause.
+In August 1604 [[guru-arjan|Guru Arjan]] had the newly compiled scripture carried in and seated under a canopy. It is brought out before dawn every day and put to rest every night. In between its hymns are sung without a pause. Until 1947 some of the singers were [[mardana|Muslims, the rababis]].
 
 His successor [[guru-hargobind|Hargobind]] built a throne opposite, the Akal Takht, for worldly matters. Two swords stood for the two sorts of authority.
 

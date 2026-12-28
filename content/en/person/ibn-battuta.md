@@ -31,4 +31,4 @@ In Delhi the sultan made him a judge, although he did not know the language and 
 
 Then he was sent to China as ambassador. Robbers took him near Aligarh, and in Calicut harbour a storm wrecked the ship with the presents while he was on shore at Friday prayers. Not daring to go back, he went to the [[maldives-sultanate|Maldives]], married into the ruling family and tried in vain to make women cover themselves.
 
-He describes the ports of Malabar, the great Chinese junks lying there, a visit to [[sri-pada|Adam's Peak]], and Bengal, "a hell full of good things", as people from Khurasan called it because of its damp [@gibb-ibn-battuta].
+He describes the ports of Malabar, the great Chinese junks lying there, a visit to [[sri-pada|Adam's Peak]], and Bengal, "a hell full of good things", as people from Khurasan called it because of its damp. In the hills beyond he looked for a hermit, [[shah-jalal|Shah Jalal]] of Sylhet, and stayed with him for three days [@gibb-ibn-battuta].

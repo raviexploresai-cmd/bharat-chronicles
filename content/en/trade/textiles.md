@@ -32,7 +32,7 @@ weight: 1
 
 Cotton does not take dye. Plant colours wash out unless the cloth has first been treated with a metal salt, alum for red, iron for black. Indians had worked this out by the third millennium BCE, since a scrap from Mohenjo-daro was dyed with madder. For the next four thousand years no one else could do it nearly as well.
 
-**Gujarat** printed with wooden blocks. Pieces with rows of geese and trees, made there in the thirteenth to fifteenth century, have been found in the rubbish of old Cairo. On the **Coromandel** coast patterns were drawn with a bamboo pen, waxed, dipped, washed, bleached with goat dung in the sun, and drawn again, up to seventeen steps for one hanging. **Bengal** had [[dhaka|muslin]] and silk. The **Punjab and Kashmir** had shawls, for which one loom might be busy for eighteen months.
+**Gujarat** printed with wooden blocks. Pieces with rows of geese and trees, made there in the thirteenth to fifteenth century, have been found in the rubbish of old Cairo. On the **Coromandel** coast patterns were drawn with a bamboo pen, waxed, dipped, washed, bleached with goat dung in the sun, and drawn again, up to seventeen steps for one hanging. **Bengal** had [[dhaka|muslin]] and [[dubraj-das|silk]]. The **Punjab and Kashmir** had shawls, for which one loom might be busy for eighteen months.
 
 In South-East Asia this cloth served as money. In West Africa it bought slaves. In the later seventeenth century it reached ordinary households in London and Paris, and caused something like a fever. People wore dressing gowns, curtains and bedcovers printed with flowers that did not exist. Wool and silk weavers rioted. France forbade it in 1686, England in 1700 and 1721.
 

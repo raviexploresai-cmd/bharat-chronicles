@@ -53,4 +53,4 @@ He walked to Badrinath in the Himalaya at least twice [@potter-madhva], and is s
 
 Eight monks, his pupils, were to look after it in turn. Their eight monasteries still do. Every two years on a January night the service passes from one to the next, and the great wooden cars are pulled around the square.
 
-Later teachers of his school, Jayatirtha and Vyasatirtha at [[vijayanagara|Vijayanagara]], were among the sharpest logicians of India. The singers of Kannada, Purandaradasa and Kanakadasa, took his God out on to the road.
+Later teachers of his school, Jayatirtha and Vyasatirtha at [[vijayanagara|Vijayanagara]], were among the sharpest logicians of India. The singers of Kannada, [[purandaradasa|Purandaradasa]] and Kanakadasa, took his God out on to the road.

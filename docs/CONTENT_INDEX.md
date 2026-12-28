@@ -1,6 +1,6 @@
 # Content index
 
-This file is written by `npm run docs`. It lists every entry on the site: 711 entries and 207,590 words, joined by 3,477 recorded relationships.
+This file is written by `npm run docs`. It lists every entry on the site: 753 entries and 221,814 words, joined by 3,753 recorded relationships.
 
 ## Ages (13)
 
@@ -34,17 +34,17 @@ This file is written by `npm run docs`. It lists every entry on the site: 711 en
 - **Political entity**: Cheras, Cholas and Pandyas in the Age of the Poems; The Khasi States and Jaintia; The Princely States; The Sixteen Great States.
 - **Confederacy**: The Khanate of Kalat; The Marathas; The Sikh Misls.
 
-## People (175)
+## People (215)
 
-- **Ruler**: Abbakka of Ullal; Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Hazrat Mahal; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Razia Sultan; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Tarabai; Tipu Sultan; Tirot Sing; Zhabdrung Ngawang Namgyal.
-- **Political leader**: Abdul Ghaffar Khan; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Dakshayani Velayudhan; Jaipal Singh Munda; Jang Bahadur Rana; Jawaharlal Nehru; Jogendranath Mandal; Komaram Bheem; Mangoo Ram; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
+- **Ruler**: Abbakka of Ullal; Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Hazrat Mahal; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Dona Catherina of Kandy; Dutthagamani; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Razia Sultan; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Sri Vikrama Rajasinha; Tarabai; Tipu Sultan; Tirot Sing; Zhabdrung Ngawang Namgyal.
+- **Artist**: Abbasuddin Ahmed; Abdul Karim Khan; Allauddin Khan; Amany and the Dancers of 1838; Amrita Sher-Gil; Arniko; Balasaraswati; Bangalore Nagarathnamma; Binodini Dasi; Daswanth; Gauhar Jaan; Mansur; Mardana; Nainsukh; Raja Ravi Varma; Rukmini Devi Arundale; Tansen; The Thanjavur Quartet; Tyagaraja.
+- **Political leader**: A. K. Fazlul Huq; Abdul Ghaffar Khan; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Dakshayani Velayudhan; Jaipal Singh Munda; Jang Bahadur Rana; Jawaharlal Nehru; Jogendranath Mandal; Komaram Bheem; Mangoo Ram; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Pritilata Waddedar; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
 - **Philosopher**: Abhinavagupta; Madhva; Nagarjuna; Ramanuja; Shankara.
-- **Writer**: Abul Fazl; Akka Mahadevi; Amir Khusrau; Ananda Ranga Pillai; Andal; Banarasidas; Bhanubhakta Acharya; Bhima Bhoi; Bulleh Shah; Chokhamela and his family; Dara Shukoh; Faxian; Gulbadan Begum; Hemachandra; Ibn Battuta; Janabai; Jnaneshwar; Kabir; Kalhana; Kalidasa; Khushal Khan Khattak; Lal Ded; Lalon; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Rokeya Sakhawat Hossain; Shah Abdul Latif; Tukaram; Tulsidas; Xuanzang.
-- **Scientist**: Al-Biruni; C. V. Raman; Panini; Waldemar Haffkine.
-- **Artisan**: Allahdad and the astrolabe makers of Lahore; Mallitamma; Panchanan Karmakar; Ustad Ahmad Lahori.
-- **Religious thinker**: Anagarika Dharmapala; Atisha; Birsa Munda; Chaitanya; Gaidinliu; Gautama Buddha; Ghasidas; Govind Guru; Guru Amar Das; Guru Angad; Guru Arjan; Guru Gobind Singh; Guru Har Krishan; Guru Har Rai; Guru Hargobind; Guru Nanak; Guru Ram Das; Guru Tegh Bahadur; Mahavira; Nizamuddin Auliya; Pema Lingpa; Shankaradeva; Swami Vivekananda.
-- **Reformer**: Anasuya Sarabhai; Annie Besant; Ayyankali; Basava; E. V. Ramasamy, called Periyar; Iyothee Thass; Jyotirao and Savitribai Phule; Narayan Meghaji Lokhande; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan.
-- **Artist**: Arniko; Binodini Dasi; Daswanth; Gauhar Jaan; Mansur; Nainsukh; Tansen.
+- **Writer**: Abul Fazl; Akka Mahadevi; Alaol; Amir Khusrau; Ananda Coomaraswamy; Ananda Ranga Pillai; Andal; Banarasidas; Bhanubhakta Acharya; Bhima Bhoi; Bulleh Shah; Chandravati; Chokhamela and his family; Dara Shukoh; Faxian; Gajaman Nona; Gulbadan Begum; Hason Raja; Hemachandra; Ibn Battuta; Janabai; Jnaneshwar; Kabir; Kalhana; Kalidasa; Kazi Nazrul Islam; Khushal Khan Khattak; Lal Ded; Lalon; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Purandaradasa; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Robert Knox; Rokeya Sakhawat Hossain; Shah Abdul Latif; Tukaram; Tulsidas; Xuanzang.
+- **Scientist**: Al-Biruni; C. V. Raman; Jagadish Chandra Bose; Panini; Waldemar Haffkine.
+- **Artisan**: Allahdad and the astrolabe makers of Lahore; Amanat Khan; Bakshiram and the Artisans of 1886; Bhai Ram Singh; Devendra Mulachari; Dubraj Das; Jadunath Pal; Mallitamma; Manadasundari Dasi; Panchanan Karmakar; Ustad Ahmad Lahori.
+- **Religious thinker**: Anagarika Dharmapala; Atisha; Birsa Munda; Buddhaghosa; Chaitanya; Gaidinliu; Gautama Buddha; Ghasidas; Govind Guru; Guru Amar Das; Guru Angad; Guru Arjan; Guru Gobind Singh; Guru Har Krishan; Guru Har Rai; Guru Hargobind; Guru Nanak; Guru Ram Das; Guru Tegh Bahadur; Mahavira; Nizamuddin Auliya; Pema Lingpa; Shah Jalal; Shankaradeva; Swami Vivekananda.
+- **Reformer**: Anasuya Sarabhai; Annie Besant; Arumuka Navalar; Ayyankali; Basava; Bhatkhande and Paluskar; Dudu Miyan and the Faraizis; E. V. Ramasamy, called Periyar; Iyothee Thass; Jyotirao and Savitribai Phule; Narayan Meghaji Lokhande; Nawab Faizunnesa; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan; Titumir.
 - **Mathematician**: Aryabhata; Bhaskara II; Brahmagupta; Madhava of Sangamagrama; Srinivasa Ramanujan.
 - **Military leader**: Bajirao I; Lachit Borphukan; Malik Ambar; Robert Clive.
 - **Historical figure**: Chanakya, also called Kautilya; Dean Mahomed; Gouramma; Jahanara Begum; James Prinsep; Sembiyan Mahadevi; The Jagat Seths.
@@ -89,14 +89,14 @@ This file is written by `npm run docs`. It lists every entry on the site: 711 en
 - **Science**: Astronomy and the Calendar; Calendars and Clocks; Earthquakes; Grammar and the Study of Language; Mathematics in India; Medicine: Ayurveda, Unani and Surgery; Modern Science under the Raj; Smallpox and the Needle; The Decimal Numbers and Zero; The Great Trigonometrical Survey; The Kerala School.
 - **Technology**: Metals: Bronze, Iron, Steel and Zinc; Printing in India; Schools, Monasteries and Universities; Ships and Navigation; Tanks, Canals and Stepwells.
 
-## Art and architecture (14)
+## Art and architecture (15)
 
-- **Art tradition**: Chola Bronzes; Company Painting; Gupta and Vakataka Art; Modern Painting and the Nation; Mughal Painting; Painted Books before the Mughals; Rajput and Pahari Painting; The Art of Gandhara; The Art of Mathura.
+- **Art tradition**: Chola Bronzes; Company Painting; Gupta and Vakataka Art; Kalighat Painting; Modern Painting and the Nation; Mughal Painting; Painted Books before the Mughals; Rajput and Pahari Painting; The Art of Gandhara; The Art of Mathura.
 - **Architectural style**: Architecture Cut from the Rock; Colonial Architecture; Indo-Islamic Architecture; The Hindu Temple; The Stupa.
 
-## Everyday life, language and society (29)
+## Everyday life, language and society (30)
 
-- **Society**: Adivasi Peoples; Buddhist Nuns; Caste; Childhood; How Many People?; Illness and Healers; Jain Monks and Nuns; Marriage; Schools and Schooling; Slavery; Temple Women: the Devadasis; The Peoples of the Andamans; Women in South Asian History.
+- **Society**: Adivasi Peoples; Buddhist Nuns; Caste; Childhood; How Many People?; Illness and Healers; Jain Monks and Nuns; Marriage; Schools and Schooling; Slavery; Temple Women: the Devadasis; The Peoples of the Andamans; The Veddas; Women in South Asian History.
 - **Cultural practice**: A Day in a Monastery; Clothes; Death and the Dead; Fasts and Vows; Festivals and the Year; Food and Cooking; Games; Houses and Homes; Muharram; Music, Dance and Theatre; On the Road; Pilgrimage; The Farmer's Year; The Hajj from India; Worship at Home and in the Temple.
 - **Language**: Languages and Scripts.
 

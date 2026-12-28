@@ -34,7 +34,7 @@ weight: 1
 
 In October 1906 thirty-five Muslim notables, led by the Aga Khan, asked the Viceroy for separate representation. The reforms of 1909 granted it: Muslims would elect Muslims. Historians still argue over whether officials planned this or were glad to be asked. It lasted until 1947 and rewarded candidates who spoke for one community only.
 
-The League and the Congress nevertheless made a pact at Lucknow in 1916. In the 1920s the [[khilafat-noncooperation|Khilafat movement]] left the League almost empty. Most Muslim politicians worked in provincial parties, such as the Unionists in the Punjab and Fazlul Huq's peasant party in Bengal.
+The League and the Congress nevertheless made a pact at Lucknow in 1916. In the 1920s the [[khilafat-noncooperation|Khilafat movement]] left the League almost empty. Most Muslim politicians worked in provincial parties, such as the Unionists in the Punjab and [[fazlul-huq|Fazlul Huq]]'s peasant party in Bengal.
 
 After 1937 the Congress, flushed with success, formed governments without the League. Stories of Hindu insensitivity in these provinces, some true, some not, gave [[jinnah|Jinnah]] an audience. In March 1940 the League asked at Lahore for "independent states" in the areas where Muslims were a majority. The word Pakistan is not in [[lahore-resolution|the text]].
 

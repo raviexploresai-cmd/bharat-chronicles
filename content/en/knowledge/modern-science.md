@@ -21,7 +21,7 @@ weight: 2
 
 Mahendralal Sircar, a doctor in Calcutta, collected money for years so that Indians should have a laboratory that did not belong to the government. It opened in 1876. For three decades it was mostly empty. In 1907 a young official of the finance department saw the sign from a tram. He had a key made and worked there before and after office hours. In 1928 [[c-v-raman|Raman]] and his student K. S. Krishnan discovered on its workbench how light changes colour when molecules scatter it. The equipment cost about two hundred rupees.
 
-Jagadish Chandra Bose sent radio waves through walls in Calcutta in 1895, with a spark transmitter that he had made himself, and would not hear of a patent. Later he measured how plants respond to injury. His friend P. C. Ray set up the first Indian chemical and drug factory. In 1920 Meghnad Saha, the son of a village shopkeeper, explained what the lines in the spectra of stars say about their temperature. In 1924 Satyendra Nath Bose, in Dhaka, sent Einstein a new derivation of Planck's law. One of the two great classes of particles, the bosons, is called after him.
+[[j-c-bose|Jagadish Chandra Bose]] sent radio waves through walls in Calcutta in 1895, with a spark transmitter that he had made himself, and did not want a patent. Later he measured how plants respond to injury. His friend P. C. Ray set up the first Indian chemical and drug factory. In 1920 Meghnad Saha, the son of a village shopkeeper, explained what the lines in the spectra of stars say about their temperature. In 1924 Satyendra Nath Bose, in Dhaka, sent Einstein a new derivation of Planck's law. One of the two great classes of particles, the bosons, is called after him.
 
 [[ramanujan|Ramanujan]] had no laboratory at all, only a slate.
 

@@ -109,6 +109,19 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 66 pictures were added. The article on the Therigatha has none. A photograph of a carved panel that is said there to show the monk Ananda with the nuns was left out, because the records of the British Museum that were found do not say so.
 - Where believers and historians tell a story differently, the articles say which is which. 37 more statements are marked "disputed" or "unknown", and 17 "traditional".
 
+## Singers, dancers, craftspeople, and people from Bangladesh and Sri Lanka, 28 December 2026
+
+- 42 new articles of 260 to 490 words.
+  - **Music:** Mardana, Purandaradasa, Tyagaraja, Bangalore Nagarathnamma, Abdul Karim Khan, Bhatkhande and Paluskar, Allauddin Khan, Hason Raja, Abbasuddin Ahmed.
+  - **Dance:** the Thanjavur Quartet, Amany and the dancers who were taken to Paris and London in 1838, Rukmini Devi Arundale, Balasaraswati.
+  - **Craft and painting:** Amanat Khan, who wrote the letters on the Taj Mahal; the architect Bhai Ram Singh; Bakshiram and the artisans shown in London in 1886; the embroiderer Manadasundari; the weaver Dubraj Das; the clay modeller Jadunath Pal; Devendra Mulachari of Kandy; Raja Ravi Varma; Amrita Sher-Gil; and an article on Kalighat painting.
+  - **Bangladesh:** Shah Jalal, Chandravati, Alaol, Nawab Faizunnesa, Nazrul, Titumir, Dudu Miyan, Jagadish Chandra Bose, Pritilata Waddedar, A. K. Fazlul Huq.
+  - **Sri Lanka:** Dutthagamani, Buddhaghosa, Dona Catherina, Robert Knox, Sri Vikrama Rajasinha, Gajaman Nona, Arumuka Navalar, Ananda Coomaraswamy, and an article on the Veddas.
+- 36 older articles now lead to the new ones.
+- 111 sources were added. Among them are Robert Knox's book of 1681, the Kandyan Convention of 1815, a newspaper report of September 1932 on the attack at Pahartali, the speech of Warige Wanniya at the United Nations in 1996, Ranjini Nair's search for the voices of the dancers of 1838, and many entries of Banglapedia, the national encyclopedia of Bangladesh.
+- 65 pictures were added. For Rukmini Devi, Faizunnesa, Titumir and Dudu Miyan no picture was found whose licence is certain. They have none.
+- Well-known stories that no source could be found for were left out. 25 more statements are marked "disputed", 10 "traditional" and 2 "unknown".
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.

@@ -29,7 +29,7 @@ In [[calcutta|Calcutta]] around 1800 brick covered with *chunam*, polished lime 
 
 Bombay after 1860 preferred Gothic. At the [[bombay|Victoria Terminus]] F. W. Stevens put a dome on a cathedral for trains, and pupils of the local art school filled it with squirrels and parrots.
 
-After 1857 the British saw themselves as the heirs of the Mughals. Architects such as Robert Chisholm, William Emerson and Samuel Swinton Jacob measured old buildings and drew their arches and *chhatris* on to courts, colleges and palaces with modern plans. Thomas Metcalf calls this **Indo-Saracenic** style a way of claiming to know what was truly Indian, and to keep it in its place. Maharajas liked it too.
+After 1857 the British saw themselves as the heirs of the Mughals. Architects such as Robert Chisholm, William Emerson and Samuel Swinton Jacob measured old buildings and drew their arches and *chhatris* on to courts, colleges and palaces with modern plans. Thomas Metcalf calls this **Indo-Saracenic** style a way of claiming to know what was truly Indian, and to keep it in its place. Maharajas liked it too. In Lahore the builder was often a carpenter's son, [[bhai-ram-singh|Ram Singh]].
 
 In 1911 the capital was moved to Delhi. Edwin Lutyens despised Indian architecture and yet, under pressure, took a railing and a dome from Sanchi for the Viceroy's House. The city of avenues was opened in 1931 and served its makers for sixteen years.
 

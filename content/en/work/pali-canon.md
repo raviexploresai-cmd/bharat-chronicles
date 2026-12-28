@@ -30,6 +30,6 @@ weight: 2
 
 There are three baskets of texts. One has the **rules** of the order, each with a story of who did what so that a rule was needed. One has the **discourses**, long and short, among them the birth stories, the *Dhammapada* and the poems of early monks and [[therigatha|nuns]]. The third, dry and brilliant, takes experience apart into its elements.
 
-Groups of monks each knew a share by heart. Repetition, lists and set phrases, which make it tiring to read, were there to help them. According to the chronicles, Sri Lanka in the reign of Vattagamani suffered famine and war, and so many reciters were dying that the rest gathered at Aluvihara and wrote it all down.
+Groups of monks each knew a share by heart. Repetition, lists and set phrases, which make it tiring to read, were there to help them. According to the chronicles, Sri Lanka in the reign of Vattagamani suffered famine and war, and so many reciters were dying that the rest gathered at Aluvihara and wrote it all down. About five hundred years later [[buddhaghosa|Buddhaghosa]] wrote the commentaries that are still read beside it.
 
 Other schools had canons as well. Parts exist in Chinese, Sanskrit and Tibetan. In the 1990s birch-bark rolls in Gandhari from the first centuries turned up in clay jars. They are the oldest Buddhist manuscripts, and indeed the oldest of any Indian text [@hinuber-1997; @salomon-1998; @gethin-1998].
