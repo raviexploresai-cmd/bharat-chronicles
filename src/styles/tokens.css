@@ -2,7 +2,9 @@
 /* System fonts stretched to the measure of the real ones, so that nothing jumps when those arrive. */
 @font-face { font-family: 'Eczar Stand-in'; src: local('Times New Roman Bold'), local('Liberation Serif Bold'), local('Noto Serif Bold'); size-adjust: 107.6%; ascent-override: 105.9%; descent-override: 58.5%; line-gap-override: 0%; font-weight: 400 800; }
 @font-face { font-family: 'Tiro Stand-in'; src: local('Times New Roman'), local('Liberation Serif'), local('Noto Serif'); size-adjust: 110.6%; ascent-override: 68.7%; descent-override: 22.6%; line-gap-override: 0%; }
-@font-face { font-family: 'Anek Stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 92.8%; ascent-override: 96.9%; descent-override: 21.6%; line-gap-override: 0%; font-weight: 100 800; }
+@font-face { font-family: 'Anek Stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 92.8%; ascent-override: 96.9%; descent-override: 21.6%; line-gap-override: 0%; font-weight: 100 800; font-stretch: 98.1% 125%; }
+@font-face { font-family: 'Anek Stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 86.7%; ascent-override: 103.7%; descent-override: 23.1%; line-gap-override: 0%; font-weight: 100 800; font-stretch: 95.1% 98%; }
+@font-face { font-family: 'Anek Stand-in'; src: local('Arial'), local('Liberation Sans'), local('Roboto'); size-adjust: 83.8%; ascent-override: 107.3%; descent-override: 23.9%; line-gap-override: 0%; font-weight: 100 800; font-stretch: 75% 95%; }
 
 :root {
   color-scheme: light;

@@ -133,6 +133,7 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 117 sources were added. Among them are Totaram Sanadhya's own account, three exchanges in the House of Commons between 1899 and 1950, Brij Lal's studies of indenture in Fiji, and articles from Modern Asian Studies and the International Review of Social History. Many of the articles and books were read only as abstracts, extracts or chapters. The records say which.
 - 49 pictures were added. For Kunti, Totaram Sanadhya, Munshi Rahman Khan, Makhan Singh, the Sindhworkis, the women of the strikes and the walk from Burma no picture was found whose licence is certain. They have none.
 - Where counts of the dead differ, both are given: San Fernando in 1884, the Bhor Ghat, the walk from Burma, the Death Railway.
+- On a slow phone the credit under a picture could take two lines until the site's own font arrived, and then one, so that the text below jumped. The system font that stands in for it now has the same width in captions.
 
 ## Corrections
 
