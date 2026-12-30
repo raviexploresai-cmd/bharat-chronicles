@@ -71,7 +71,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - On 26 December 2026, after 26 more on everyday life and work: 933 files were compared, among them every page, the programs, the atlas data and the new pictures, and all were identical. 14 of 14 browser checks passed. The 26 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - On 28 December 2026 (Indian time), after 37 more on lived religion: 1,062 files were compared, among them every page, the programs, the atlas data and the new pictures. Half a minute after publication 48 pages still came in their old form. A minute later all 1,062 were identical. 14 of 14 browser checks passed. The 37 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - Later on 28 December 2026, after 42 more on artists, craftspeople and people from Bangladesh and Sri Lanka: 1,079 files were compared and all were identical. 14 of 14 browser checks passed. The 42 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
-- On 30 December 2026, after 41 more on work and migration: 1,049 files were compared and all were identical. 14 of 14 browser checks passed. The 41 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge. Lighthouse gave the article on servants 92 points on a phone, because the text moved when the fonts arrived (layout shift 0.178). The stand-in font was corrected the same day.
+- On 30 December 2026, after 41 more on work and migration: 1,049 files were compared and all were identical. 14 of 14 browser checks passed. The 41 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge. Lighthouse gave the article on servants 92 points on a phone, because the text moved when the fonts arrived (layout shift 0.178). The stand-in font was corrected the same day, and the same article then had 100 points and no shift. After that second publication 910 files were compared: 4 pages still came in their old form at first, and one of the 14 browser checks met an old page without its style sheet. A minute later all 910 were identical and 14 of 14 checks passed.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -109,6 +109,11 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Person (Balasaraswati), added 28 December | 100 | 100 | 100 | 100 | 1.6 s |
 | Everyday life (The Veddas), added 28 December | 100 | 100 | 100 | 100 | 1.7 s |
 | Art (Kalighat Painting), added 28 December | 99 | 100 | 100 | 100 | 2.0 s |
+| Trade (Jute), added 30 December | 100 | 100 | 100 | 100 | 1.4 s |
+| Everyday life (Indians in Burma), added 30 December | 100 | 100 | 100 | 100 | 1.4 s |
+| Everyday life (Servants), added 30 December, after the repair of the stand-in font | 100 | 100 | 100 | 100 | 1.8 s |
+| Person (Abdul Karim), added 30 December, after the repair | 100 | 100 | 100 | 100 | 1.2 s |
+| Place (Kolar Gold Fields), added 30 December, after the repair | 99 | 100 | 100 | 100 | 2.2 s |
 
 ## Outside links
 
