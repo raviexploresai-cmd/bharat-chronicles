@@ -49,7 +49,7 @@ He was a shy boy, a mediocre student in London, and a barrister who could not op
 
 ![[gandhi-1908|right]]
 
-Within weeks he was thrown off a train at Pietermaritzburg, although he had a first-class ticket. He had meant to stay for a year. He stayed until 1914, did well as a lawyer, and organised Indian traders and indentured miners against taxes, passes and a law that did not recognise their marriages.
+Within weeks he was thrown off a train at Pietermaritzburg, although he had a first-class ticket. He had meant to stay for a year. He stayed until 1914, did well as a lawyer, and organised [[indians-south-africa|Indian traders and indentured miners]] against taxes, passes and a law that did not recognise their marriages.
 
 Out of this came *satyagraha*, "holding firmly to truth". Break an unjust law openly, take the punishment without hitting back, and try to win over the opponent. It began with a mass meeting in Johannesburg in September 1906 [@guha-gandhi-2014].
 

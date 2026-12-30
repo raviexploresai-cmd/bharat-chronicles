@@ -56,7 +56,7 @@ A maund of coarse rice, about thirty-seven kilos, cost eight rupees in Calcutta 
 
 It did not come out of a clear sky. For a century holdings in Bengal had been getting smaller, and debts larger. In a normal year many families were already short of food in the months before the harvest.
 
-In March 1942 Rangoon fell, and Burmese rice stopped coming. Expecting an invasion, the government bought up rice on the coast, and took away the country boats by which people in the delta lived, fished and moved grain. The Famine Commission later counted what had become of the larger ones, those that could carry more than ten people [@famine-commission-1945].
+In March 1942 Rangoon [[burma-trek-1942|fell]], and Burmese rice stopped coming. Expecting an invasion, the government bought up rice on the coast, and took away the country boats by which people in the delta lived, fished and moved grain. The Famine Commission later counted what had become of the larger ones, those that could carry more than ten people [@famine-commission-1945].
 
 | Larger boats of the delta, November 1942 | |
 |---|---|

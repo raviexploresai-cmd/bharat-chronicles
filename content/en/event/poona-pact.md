@@ -30,7 +30,7 @@ weight: 2
 
 At the Round Table Conference [[ambedkar]] had asked that the Depressed Classes should choose their own representatives, as Muslims and Sikhs did. In August 1932 the British prime minister granted it. [[gandhi]] announced that he would resist with his life. Separate electorates, he said, would divide Hindus for ever and let them keep untouchability with a good conscience.
 
-The fast began on 20 September. Temples and wells were opened in a hurry. In Allahabad and Calcutta Brahmins ate with sweepers. In every newspaper there were bulletins on the old man's blood pressure. If he died, villages all over India would take revenge on those who were weakest, and Ambedkar knew it.
+The fast began on 20 September. Temples and wells were opened in a hurry. In Allahabad and Calcutta Brahmins ate with [[sweepers|sweepers]]. In every newspaper there were bulletins on the old man's blood pressure. If he died, villages all over India would take revenge on those who were weakest, and Ambedkar knew it.
 
 They met under a mango tree in the prison yard. "Mahatmaji, you have been very unfair to us," he began. Four days of bargaining over numbers followed. The two stages of the election that they agreed on favoured candidates whom caste Hindus could accept.
 

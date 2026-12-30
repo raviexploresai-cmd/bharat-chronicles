@@ -22,7 +22,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-At school he had to sit in the last row, or outside. His father supplied leather goods to the army and had some money. In 1909 the son talked him into paying for a passage to California, where he picked fruit in the orchards of the San Joaquin valley. He was one of two Chamars in a gang of Jats, the caste that owned the land at home [@gill-2019].
+At school he had to sit in the last row, or outside. His father supplied leather goods to the army and had some money. In 1909 the son talked him into paying for a passage to [[punjabis-pacific|California]], where he picked fruit in the orchards of the San Joaquin valley. He was one of two Chamars in a gang of Jats, the caste that owned the land at home [@gill-2019].
 
 In 1913 he joined the [[ghadar|Ghadar]] party and found that among its fighters nobody asked. Two years later he volunteered to bring weapons to Punjab for a rising. The plan was discovered on the way. He was in jail and then in hiding in Manila for years [@gill-2019; @ramnath-2011].
 

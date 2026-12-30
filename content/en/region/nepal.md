@@ -38,7 +38,7 @@ The people of the valley, the Newars, speak a Tibeto-Burman language. Their wood
 
 ## The Gorkha conquest
 
-From 1743 [[prithvi-narayan-shah|Prithvi Narayan Shah]] and his successors joined some sixty small states into [[gorkha-nepal|one kingdom]], and marched on to the Sutlej and the Tista. The [[anglo-nepalese-war|war with the East India Company]] in 1814–16 cost it a third of its land. The winners then began to recruit its soldiers, who are known to the world as Gurkhas.
+From 1743 [[prithvi-narayan-shah|Prithvi Narayan Shah]] and his successors joined some sixty small states into [[gorkha-nepal|one kingdom]], and marched on to the Sutlej and the Tista. The [[anglo-nepalese-war|war with the East India Company]] in 1814–16 cost it a third of its land. The winners then began to recruit its soldiers, who are known to the world as [[gurkhas|Gurkhas]].
 
 Land was the pay of the army. Hill peoples such as the Limbus lost much of what they had held in common. Nepali, the language of Gorkha, became that of the state. Out of it came the Ramayana of [[bhanubhakta-acharya|Bhanubhakta Acharya]], the first book that nearly everybody in the country knew.
 
@@ -46,7 +46,7 @@ Land was the pay of the army. Hill peoples such as the Limbus lost much of what 
 
 In one night in 1846 [[jang-bahadur-rana|Jang Bahadur]] became the strongest man in Kathmandu. He made the office of prime minister hereditary. For a century his family governed in the king's name, built palaces with chandeliers from Europe, and kept the country closed. A law of 1854 fixed the rank of every community by caste.
 
-[[slavery|Slavery]] was abolished in the 1920s. More than a hundred thousand men from Nepal went to the First World War in the British service. Some came back with ideas. Others lived in Benares, Calcutta and Darjeeling, where they could print what they liked [@whelpton-2005].
+[[slavery|Slavery]] was abolished in the 1920s. More than a hundred thousand men from Nepal went to the First World War in the British service. Some came back with ideas. From 1921 [[sherpas|Sherpas]] carried the loads of the expeditions to Everest. Others lived in Benares, Calcutta and Darjeeling, where they could print what they liked [@whelpton-2005].
 
 ## Kingdom and republic
 

@@ -52,7 +52,7 @@ The emperor [[babur|Babur]] was surprised at how quickly a village could vanish.
 
 The rich of Delhi lived otherwise. "A good house has its courtyards, gardens, trees, basins of water," wrote the French doctor François Bernier in the 1660s. It had cellars with large fans for the worst of the heat, and on the roof a terrace, "on which the family may sleep during the night" [@bernier].
 
-Far to the south, the Chettiars, bankers with business from Ceylon to Burma, built more than ten thousand mansions in the villages from which they came, between the 1850s and the 1940s. The teak was from Burma, the marble from Italy, the tiles from Japan or England. The plan was the old one: one court behind the other, for shade, air and family feasts [@unesco-chettinad].
+Far to the south, the [[chettiars|Chettiars]], bankers with business from Ceylon to Burma, built more than ten thousand mansions in the villages from which they came, between the 1850s and the 1940s. The teak was from Burma, the marble from Italy, the tiles from Japan or England. The plan was the old one: one court behind the other, for shade, air and family feasts [@unesco-chettinad].
 
 ![[chettinad-house|wide]]
 
@@ -60,7 +60,7 @@ Far to the south, the Chettiars, bankers with business from Ceylon to Burma, bui
 
 ![[bungalow-1870|right]]
 
-*Bungalow* means a thing from Bengal. English officials in small towns took the peasant's hut, with its one core of rooms and its overhanging roof, crossed it with a Palladian villa, and set it down in a compound of five or ten acres. There were three rows of three rooms, a verandah all round, and doors in every wall for the air. Privacy there was none. The architect Tania Sengupta calls it a "highly porous, low-privacy environment". Somebody was always coming in, to pull the fan, bring a letter or carry out the bath water [@sengupta-2013]. The word went round the world, and the servants stayed behind.
+*Bungalow* means a thing from Bengal. English officials in small towns took the peasant's hut, with its one core of rooms and its overhanging roof, crossed it with a Palladian villa, and set it down in a compound of five or ten acres. There were three rows of three rooms, a verandah all round, and doors in every wall for the air. Privacy there was none. The architect Tania Sengupta calls it a "highly porous, low-privacy environment". Somebody was always coming in, to pull the fan, bring a letter or carry out the bath water [@sengupta-2013]. The word went round the world, and the [[servants|servants]] stayed behind.
 
 ## Sixteen to a room
 

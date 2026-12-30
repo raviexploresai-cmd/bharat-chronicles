@@ -32,4 +32,4 @@ Opium for China and then cotton made fortunes. When the American civil war cut o
 
 The first [[mills|cotton mill]] opened in 1856. By 1900 there were more than eighty, and most of their workers slept several families to a room. They made the city the home of Indian trade unions. In 1896 bubonic [[plague-1896|plague]] came. In 1913 D. G. Phalke showed *Raja Harishchandra* here, the first Indian feature film.
 
-It was in Bombay that the Congress first met in 1885 and called on the British to [[quit-india|quit India]] in 1942. In 1946 [[naval-mutiny-1946|the sailors]] in its harbour rose [@unesco-1480; @bandyopadhyay-2004].
+It was in Bombay that the Congress first met in 1885 and called on the British to [[quit-india|quit India]] in 1942. In April 1944 a ship full of explosives blew up [[dock-workers|in the docks]]. In 1946 [[naval-mutiny-1946|the sailors]] in its harbour rose [@unesco-1480; @bandyopadhyay-2004].

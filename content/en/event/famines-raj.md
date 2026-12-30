@@ -34,7 +34,7 @@ The monsoon depends on the temperature of the Pacific. In 1876, 1896 and 1899 it
 
 In 1877 grain was sent by rail out of the hungry districts to where people could pay for it, and wheat was shipped to England. The Viceroy, Lord Lytton, forbade interference with prices. He was occupied with a durbar in Delhi, at which 68,000 guests dined for a week. His commissioner Sir Richard Temple had been blamed for spending too much on saving Bihar in 1874, when hardly anyone had died. In Madras he cut the ration for a day's heavy labour to one pound of rice. A medical officer, W. R. Cornish, showed that this was less than what prisoners got, and that people on it were starving to death at work.
 
-The survivors left for [[indentured-labour|Ceylon, Burma and Mauritius]] by the hundred thousand.
+The survivors left for [[leaving-home|Ceylon, Burma and Mauritius]] by the hundred thousand.
 
 A commission in 1880 laid down what was to be done in future: watch the signs, start public works early, feed those who cannot work. These famine codes were sensible, cautious and mean, and when they were applied in time they worked. In 1899 they were not enough. In Gujarat, which had not seen a famine for generations, farmers lost first their cattle and then their families [@davis-2001; @dyson-2018].
 

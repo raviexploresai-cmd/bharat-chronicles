@@ -33,7 +33,7 @@ weight: 2
 
 She was brought up at the court of the exiled Peshwa and learned to ride and fence with the boys. Her only child died at four months. The raja adopted a cousin's son on the day before his own death. Lord Dalhousie refused to accept him, under the "doctrine of lapse". "I will not give up my Jhansi," she is said to have replied.
 
-When the sepoys mutinied in June 1857 and marched off to Delhi, she took over the town at the request of the British commissioner of the division. Two neighbouring states attacked, and she beat them. By the time Sir Hugh Rose arrived in March 1858 he regarded her as a rebel, and she had decided to be one.
+When the [[sepoys|sepoys]] mutinied in June 1857 and marched off to Delhi, she took over the town at the request of the British commissioner of the division. Two neighbouring states attacked, and she beat them. By the time Sir Hugh Rose arrived in March 1858 he regarded her as a rebel, and she had decided to be one.
 
 The siege lasted two weeks. She left by night on horseback, with her adopted son tied to her back according to the story, rode more than 150 kilometres to Kalpi and joined Tatya Tope. They seized the fort of Gwalior. A few days later she was killed in a cavalry fight, dressed as a trooper.
 

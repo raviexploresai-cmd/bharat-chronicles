@@ -14056,3 +14056,815 @@
   retrieved: 2026-12-28
   verification: photographer-record
 
+- id: jute-mill-1911
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Inside a jute mill, Calcutta, 1911"
+  alt: "A black and white photograph of a mill hall with pulleys and belts under the roof; visitors in sun helmets look at the machines, and in front of them stand workers with heaps of raw fibre"
+  caption: "The German Crown Prince visits a jute mill. The London weekly The Graphic called the industry a rival to that of Scotland."
+  made: "1911"
+  place: "Kolkata, West Bengal"
+  creator: "Printed in The Graphic, London"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:*%22An_Indian_rival_to_a_Scottish_industry_the_German_Crown_Prince_visiting_a_Calcutta_jute_mill,%22_from_The_Graphic,_1911*.jpg"
+  file: "*\"An Indian rival to a Scottish industry the German Crown Prince visiting a Calcutta jute mill,\" from The Graphic, 1911*.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: jute-works-1908
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Raw jute arrives at a mill, Calcutta"
+  alt: "An old postcard of a long brick building with a row of ox carts in front of it, each piled high with bundles of fibre"
+  caption: "Raw jute on its way into the mill, on a postcard of about 1908."
+  made: "About 1908"
+  place: "Kolkata, West Bengal"
+  creator: "Thacker, Spink & Co., publishers"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Raw_Jute_Mill_-_Calcutta.jpg"
+  file: "Raw Jute Mill - Calcutta.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: dock-women
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Women who worked at the docks, about 1925"
+  alt: "A black and white photograph of a dozen women in a row before a brick building, each with a crate on her head, and a man in white in the middle"
+  caption: "The man in the middle is the mukadam, the foreman who hired them."
+  made: "About 1925"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Woman_dock_labourers,_with_mohammedan_mukadam_in_centre.jpg"
+  file: "Woman dock labourers, with mohammedan mukadam in centre.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: dock-rations
+  folder: historical-photographs
+  period: raj-freedom
+  title: "At the docks of Calcutta, 1945"
+  alt: "A brownish photograph of a high crane beside a ship, and below it men who carry boxes on their heads past an American soldier"
+  caption: "Loads went on the head even under a crane. Photographed by an American soldier at the end of the war."
+  made: "1945"
+  place: "Kolkata, West Bengal"
+  creator: "Clyde Waddell"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Coolies_carry_rations_at_Calcutta_Docks_in_1945.jpg"
+  file: "Coolies carry rations at Calcutta Docks in 1945.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: bhor-viaduct
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A viaduct on the Bhor Ghat before it was finished"
+  alt: "A yellowed photograph of tall stone piers across a wooded ravine, joined by round arches on which wooden scaffolding still stands"
+  caption: "One of eight viaducts on the line up the mountains between Bombay and Poona."
+  made: "About 1855–1862"
+  place: "Bhor Ghat, Maharashtra"
+  creator: "William Johnson"
+  collection: "DeGolyer Library, Southern Methodist University, Dallas"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:On_the_Bhore_Ghaut_-_5._Viaduct,_unfinished_(12599701493).jpg"
+  file: "On the Bhore Ghaut - 5. Viaduct, unfinished (12599701493).jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: bhor-tunnel
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A tunnel on the Bhor Ghat"
+  alt: "A yellowed photograph of a steep rock face with the dark mouth of a tunnel, and rails on loose stones that lead to it"
+  caption: "The rock was drilled by hand and blown out with gunpowder."
+  made: "About 1855–1862"
+  place: "Bhor Ghat, Maharashtra"
+  creator: "William Johnson"
+  collection: "DeGolyer Library, Southern Methodist University, Dallas"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:On_the_Bhore_Ghaut_-_Tunnelling_(12599537603).jpg"
+  file: "On the Bhore Ghaut - Tunnelling (12599537603).jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: jamalpur-leaving
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Going home from the Jamalpur workshops, 1897"
+  alt: "A yellowed photograph of a wide yard with rails, along which hundreds of men walk past large iron boilers and brick buildings"
+  caption: "The end of a working day at the engine works of the East Indian Railway."
+  made: "1897"
+  place: "Jamalpur, Bihar"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Native_Workmen_leaving_the_Jamalpur_Railway_Workshops_after_work_in_1897.jpg"
+  file: "Native Workmen leaving the Jamalpur Railway Workshops after work in 1897.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: jamalpur-boilers
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The boiler shop at Jamalpur, 1897"
+  alt: "A brown photograph of a high hall with cranes, hooks and heavy machines, and an iron boiler on its side"
+  caption: "Here the boilers of the engines were made."
+  made: "1897"
+  place: "Jamalpur, Bihar"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Boiler_Shop_-_West_Bay_Jamalpur_Railway_Workshops_-_1897.jpg"
+  file: "Boiler Shop - West Bay Jamalpur Railway Workshops - 1897.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: servant-tea
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Tea on the lawn"
+  alt: "A black and white photograph of a woman in a wide sun hat who sits at a small table in a garden; a tall man with a white beard, turban and white coat stands beside her and holds out a plate"
+  caption: "Neither of the two is named on the picture."
+  made: "About 1910–1930"
+  creator: "Underwood & Underwood"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Indian_servant_serving_tea_to_a_European_colonial_woman.jpg"
+  file: "Indian servant serving tea to a European colonial woman.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: punkah-room
+  folder: paintings
+  period: raj-freedom
+  title: "A drawing room with a punkah, Berhampore, 1863"
+  alt: "A watercolour of a room with a blue patterned carpet, round tables and chairs; a woman in white sits and reads under a long cloth fan that hangs from the ceiling"
+  caption: "Mrs Lingham reads under the punkah. The rope runs to somebody whom the painter has left out."
+  made: "1863"
+  place: "Berhampore, West Bengal"
+  collection: "The British Library, London"
+  accession: "WD 2904"
+  creator: "Painter not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_woman_reading_under_a_punkah,_1863_-_BL_WD_2904.jpg"
+  file: "A woman reading under a punkah, 1863 - BL WD 2904.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: ayahs-home-1901
+  folder: historical-photographs
+  period: raj-freedom
+  title: "In the Ayahs’ Home, Hackney, about 1901"
+  alt: "A black and white photograph of a dozen Indian and Chinese women who sit round a large table in a papered room and sew or read"
+  caption: "Ayahs from India and amahs from China wait for a family that is going East."
+  made: "1901"
+  place: "Hackney, London"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Ayahs%27_Home,_Hackney.jpg"
+  file: "Ayahs' Home, Hackney.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+  focus: "50% 30%"
+
+- id: ayahs-1860s
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Five ayahs, 1860s"
+  alt: "A yellowed studio photograph of five women in saris, four on the ground and one on a chair or stool behind them, before a painted wall"
+  caption: "Their names were not recorded."
+  made: "1860s"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_group_of_female_Ayahs_in_India_in_the_1860s.jpg"
+  file: "A group of female Ayahs in India in the 1860s.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: reynolds-hancock
+  folder: paintings
+  period: company-age
+  title: "Tysoe Hancock and his family with an ayah"
+  alt: "An oil painting of a man in a brown coat, a woman in silver silk, and between them a small girl whom an Indian woman, kneeling, holds by the waist"
+  caption: "The Hancocks had come back from Calcutta with their daughter Eliza. The title tells us the name of everyone but the woman who holds the child."
+  made: "About 1765"
+  collection: "Gemäldegalerie, Berlin"
+  material: "Oil on canvas"
+  creator: "Joshua Reynolds (1723–1792)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Joshua_Reynolds_-_Tysoe_Hancock_and_his_Family_with_an_Indian_Maid_-_WGA19338.jpg"
+  file: "Joshua Reynolds - Tysoe Hancock and his Family with an Indian Maid - WGA19338.jpg"
+  retrieved: 2026-12-30
+  verification: museum-record
+
+- id: kolar-1905
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The Champion Reef mine, about 1905"
+  alt: "A coloured postcard of a tall smoking chimney, low yellow buildings, and the iron frame over a mine shaft under a pale sky"
+  caption: "One of the mines of Kolar, on a postcard sold at Madras and Bangalore."
+  made: "About 1905"
+  place: "Kolar Gold Fields, Karnataka"
+  creator: "Higginbotham & Co., publishers"
+  credit: "Cropped for this site"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Kolar-gold-field-2-3_0.jpg"
+  file: "Kolar-gold-field-2-3 0.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: kolar-champion
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The shaft of the Champion Reef mine, about 1900"
+  alt: "A black and white photograph of a high steel tower with a wheel on top over a mine shaft, with two or three people at its foot"
+  caption: "The cage hung from the wheel at the top."
+  made: "About 1900"
+  place: "Kolar Gold Fields, Karnataka"
+  creator: "Mr Del Tufo; printed in a report by F. H. Hatch"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Champion_Reef.jpg"
+  file: "Champion Reef.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: uganda-railhead
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Building the Uganda Railway, 1896"
+  alt: "A brown photograph of a cutting in thick bush where many small figures dig in rows on heaps of earth"
+  caption: "Workers move earth for the line that was to run from the coast to Lake Victoria."
+  made: "1896"
+  place: "Kenya"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bahnbau_in_Railhead.jpg"
+  file: "Bahnbau in Railhead.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: uganda-first-day
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The first day of the Uganda Railway, 30 May 1896"
+  alt: "A photograph of a large group of people in white clothes and sun helmets who sit and stand under palm trees by the sea"
+  caption: "The guests on the day on which work began."
+  made: "30 May 1896"
+  place: "Kenya"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Uganda_railway_first_work.jpg"
+  file: "Uganda railway first work.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: east-africa-indians
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Indians and Swahili in German East Africa"
+  alt: "A black and white photograph of five men in long robes and caps before a dark open shop with baskets and tins, and beside them a man on a bench with small children"
+  caption: "A shop in the colony that is now Tanzania."
+  made: "1906–1918"
+  place: "Tanzania"
+  creator: "Walther Dobbertin, Bundesarchiv, Bild 105-DOA0592"
+  licence: CC BY-SA 3.0 de
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/"
+  source: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_105-DOA0592,_Deutsch-Ostafrika,_Inder_und_Wasuahelis.jpg"
+  file: "Bundesarchiv Bild 105-DOA0592, Deutsch-Ostafrika, Inder und Wasuahelis.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: jeevanjee-portrait
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A. M. Jeevanjee"
+  alt: "A black and white photograph of an old man with a white beard in a long patterned robe and a white and gold turban, with one hand on a stick"
+  caption: "From the National Museum in Nairobi."
+  made: "Before 1927"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Alibhai_Mulla_Jeevanjee.jpg"
+  file: "Alibhai Mulla Jeevanjee.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+  focus: "50% 0%"
+
+- id: sweepers-1880s
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Sweepers with their cart, 1880s"
+  alt: "A reddish photograph of an ox cart full of rubbish in a street, with men and women around it, one with a broom of twigs"
+  caption: "Neither the town nor the people are named."
+  made: "1880s"
+  creator: "Not recorded"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Sweepers_clearing_away_refuse;_an_albumen_photo,_1880%27s.jpg"
+  file: "Sweepers clearing away refuse; an albumen photo, 1880's.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: bengal-army-1785
+  folder: paintings
+  period: company-age
+  title: "Three soldiers of the Bengal Army, 1785"
+  alt: "A watercolour of three soldiers in a row on a plain: one in a blue coat, one in a red coat and white shorts with a musket, and one in red with a sabre and trousers"
+  caption: "A gunner, a sepoy and a subedar, the highest rank to which an Indian could rise."
+  made: "1785"
+  material: "Watercolour on paper"
+  creator: "Painter not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bengal_Army_Troops,_1785.jpg"
+  file: "Bengal Army Troops, 1785.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: sepoy-1810
+  folder: paintings
+  period: company-age
+  title: "A sepoy of Madras and his wife, about 1810"
+  alt: "A painting with a red border of a soldier in a red jacket, white shorts and a black hat, with a musket on his shoulder, and a woman in a white sari who points at him"
+  caption: "The mark on his forehead shows that he is a Hindu. The tight coat and the hat were British ideas."
+  made: "About 1810"
+  material: "Watercolour on paper"
+  creator: "Painter not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Sepoy_of_Madras_Native_Infantry_and_his_wife,_1810.jpg"
+  file: "Sepoy of Madras Native Infantry and his wife, 1810.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: komagata-deck
+  folder: historical-photographs
+  period: raj-freedom
+  title: "On board the Komagata Maru, 1914"
+  alt: "A black and white photograph of dozens of men in turbans who lean over the rail of a ship under an awning, and in front of them a man in a straw hat in a boat"
+  caption: "The passengers at anchor off Vancouver, where they were kept on the ship for two months."
+  made: "1914"
+  place: "Vancouver, Canada"
+  creator: "Canadian Photo Company; Vancouver Public Library"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Komagata_Maru_incident_VPL_121_(11326294563).jpg"
+  file: "Komagata Maru incident VPL 121 (11326294563).jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: cameleers-1891
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Cameleers with visitors, about 1891"
+  alt: "A black and white photograph of several camels before a wooden mill building with the words J. Cook & Sons; people in European clothes sit on them, and men in turbans hold the ropes"
+  caption: "White visitors have been put on the camels for the photographer."
+  made: "About 1891"
+  place: "Australia"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:%22Afghan%22_cameleers_with_visitors,_Australia,_c_1891.jpeg"
+  file: "\"Afghan\" cameleers with visitors, Australia, c 1891.jpeg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: cameleer-1901
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A cameleer and his camel, about 1901"
+  alt: "A yellowed photograph of a man in a turban high on a camel hung with cloths and tassels, with people watching by a fence"
+  caption: "A camel in its best harness, in South Australia."
+  made: "About 1901"
+  place: "South Australia"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Afghan_and_Decorated_Camel_1901.jpg"
+  file: "Afghan and Decorated Camel 1901.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: gurkhas-cooking
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Gurkhas cooking, France, 1915"
+  alt: "A black and white photograph of soldiers in slouch hats who sit and squat around pots and boxes under trees"
+  caption: "Men of the 9th Gurkha Rifles near the front at St Floris."
+  made: "23 July 1915"
+  place: "Saint-Floris, France"
+  creator: "H. D. Girdwood"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Gurkhas_preparing_and_cooking_food_St_Floris,_France_(Photo_24-61).jpg"
+  file: "Gurkhas preparing and cooking food St Floris, France (Photo 24-61).jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: gurkhas-rations
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Gurkhas draw their rations, France, 1915"
+  alt: "A black and white photograph of a long row of soldiers in slouch hats before a brick farmhouse, with sacks and boxes on the ground"
+  caption: "A French farmyard in the first summer of the war in the trenches."
+  made: "23 July 1915"
+  place: "Saint-Floris, France"
+  creator: "H. D. Girdwood"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:9th_Gurkhas_drawing_rations_at_a_French_farm_house_St_Floris,_France_(Photo_24-54).jpg"
+  file: "9th Gurkhas drawing rations at a French farm house St Floris, France (Photo 24-54).jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: everest-porters
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The porters who went highest, 1924"
+  alt: "A printed photograph of six men with walking sticks on stony ground, in thick clothes, caps and puttees"
+  caption: "Bom, Narboo Yishay, Semchumbi, Lobsang, Lhakpa Chedi and Angtenjin, as the expedition’s book spells their names."
+  made: "1924"
+  place: "Mount Everest, from the Tibetan side"
+  creator: "Printed in The Epic of Mount Everest, 1926"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:The_porters_who_went_highest_on_Everest_in_1924.jpg"
+  file: "The porters who went highest on Everest in 1924.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: fiji-women
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Women in Fiji"
+  alt: "A worn glass slide of seven Indian women and girls in light saris and long skirts who stand in a row before trees"
+  caption: "From a box of glass slides now at a university in Australia. The women are not named."
+  place: "Fiji"
+  creator: "Not recorded; Williamson Collection, University of Newcastle, Australia"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Indian_women,_Fiji_(9623242291).jpg"
+  file: "Indian women, Fiji (9623242291).jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+  focus: "50% 22%"
+
+- id: fiji-family
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Four women and a dog, Fiji"
+  alt: "A brown photograph of three women who stand and an older one who sits before a wooden house, all in light printed dresses and headscarves, with a small dog at their feet"
+  caption: "A glass slide from the same collection."
+  place: "Fiji"
+  creator: "Not recorded; Williamson Collection, University of Newcastle, Australia"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Indian_Women,_Fiji_(9626470524).jpg"
+  file: "Indian Women, Fiji (9626470524).jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: demerara-depot
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The immigration depot, Demerara, about 1890"
+  alt: "A brown photograph of a low white building among palm trees behind a wide sheet of water with a dam across it"
+  caption: "The depot for immigrants in British Guiana."
+  made: "About 1890"
+  place: "Guyana"
+  collection: "Houghton Library, Harvard University"
+  accession: "MS Am 2211 (11)"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Houghton_MS_Am_2211_(11)_-_Demerara,_immigration_depot.jpg"
+  file: "Houghton MS Am 2211 (11) - Demerara, immigration depot.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: trinidad-milk
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A seller of milk, Trinidad"
+  alt: "A brown studio photograph of a woman in a light sari and bracelets, one hand on her hip, who carries a tin can on her head"
+  caption: "Photographed in Port of Spain in the 1890s."
+  made: "About 1890–1896"
+  place: "Port of Spain, Trinidad"
+  creator: "Attributed to Felix Morin"
+  collection: "DeGolyer Library, Southern Methodist University, Dallas"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:East_Indian_Milk_Seller,_Trinidad_(13226769535).jpg"
+  file: "East Indian Milk Seller, Trinidad (13226769535).jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: trinidad-family
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Indians in Trinidad, 1890s"
+  alt: "A brown photograph of some fifty men, women and children in rows under trees, many of the women with headscarves and jewellery"
+  caption: "Women, men and children, photographed in Trinidad."
+  made: "About 1890–1896"
+  place: "Trinidad"
+  creator: "Felix Morin"
+  collection: "DeGolyer Library, Southern Methodist University, Dallas"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:East_Indian_Women,_Men_and_Children_(13227675614).jpg"
+  file: "East Indian Women, Men and Children (13227675614).jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+  focus: "50% 45%"
+
+- id: aapravasi-gate
+  folder: monuments
+  period: epilogue
+  title: "Aapravasi Ghat, Port Louis"
+  alt: "A street corner with a stone wall, an iron fence, low buildings under a big tree, and a sign"
+  caption: "The entrance to the site today."
+  place: "Port Louis, Mauritius"
+  creator: "Z thomas"
+  photographed: "27 September 2019"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Aapravasi_Ghat_2019-09-27_(4).jpg"
+  file: "Aapravasi Ghat 2019-09-27 (4).jpg"
+  retrieved: 2026-12-30
+  verification: photographer-record
+
+- id: chettiars-1920s
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Chettiars in the 1920s"
+  alt: "A brown studio photograph of four young men in long white cloths and shawls, two sitting and two on the arms of a bench, with a small dog in the middle"
+  caption: "A studio portrait. The dog came along."
+  made: "1920s"
+  creator: "Nachiappa Chettiar"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_portrait_of_Chettiars_in_traditional_vesthi_and_thundu_in_the_1920s.jpg"
+  file: "A portrait of Chettiars in traditional vesthi and thundu in the 1920s.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: rubber-tapping
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Tapping an old rubber tree, about 1910"
+  alt: "A yellowed photograph of a huge tree with a scaffold of poles around the trunk, on which men stand and cut the bark in slanting lines, with one man in a hat below"
+  caption: "The tree was twenty-three years old. The milk runs down the slanting cuts."
+  made: "About 1910"
+  place: "Malaysia"
+  creator: "C. J. Kleingrothe"
+  collection: "KITLV, Leiden University Libraries"
+  accession: "79940"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:KITLV_-_79940_-_Kleingrothe,_C.J._-_Medan_-_Tapping_of_a_23-year-old_rubber_tree_on_a_plantation_in_Malaysia_-_circa_1910.tif"
+  file: "KITLV - 79940 - Kleingrothe, C.J. - Medan - Tapping of a 23-year-old rubber tree on a plantation in Malaysia - circa 1910.tif"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: wang-po
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The railway at Wang Po"
+  alt: "A greyish photograph of a single railway track on a wooden trestle that bends along a rock face above a river valley"
+  caption: "The viaduct at Wang Po in Thailand, looking towards Burma."
+  made: "Date not recorded"
+  place: "Wang Pho, Kanchanaburi, Thailand"
+  collection: "KITLV, Leiden University Libraries"
+  accession: "25517"
+  creator: "Not recorded"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:De_spoorbrug_bij_Wang_Po_in_Siam_langs_de_Birma-Siamspoorweg,_gezien_in_de_richting_van_Birma,_KITLV_25517.tiff"
+  file: "De spoorbrug bij Wang Po in Siam langs de Birma-Siamspoorweg, gezien in de richting van Birma, KITLV 25517.tiff"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: ceylon-estate
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A tea estate in Ceylon, 1880s"
+  alt: "A black and white photograph of a white bungalow in a valley, with bare slopes all around on which thousands of small tea bushes stand in rows"
+  caption: "The slopes have been cleared and planted."
+  made: "1880s"
+  place: "Sri Lanka"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Ceylon_tea_estate_albumen_print_c.1880.jpg"
+  file: "Ceylon tea estate albumen print c.1880.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: transvaal-march
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The march through Volksrust, November 1913"
+  alt: "A black and white photograph of a long crowd of men with bundles and sticks on a dusty road past trees and a house, with the words On march through Volksrust"
+  caption: "Strikers from Natal on their way into the Transvaal, to be arrested."
+  made: "November 1913"
+  place: "Volksrust, South Africa"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Transvaal_Protest_March_1913.jpg"
+  file: "Transvaal Protest March 1913.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: valliammai-stamp
+  folder: documents
+  period: epilogue
+  title: "Valliammai on a stamp, 2008"
+  alt: "A postage stamp with the drawn face of a girl with parted dark hair against green and blue, and her name in English and Hindi"
+  caption: "Issued by the post of India in 2008."
+  made: "31 December 2008"
+  creator: "India Post, Government of India"
+  licence: GODL-India
+  licenceUrl: "https://www.data.gov.in/government-open-data-license-india"
+  source: "https://commons.wikimedia.org/wiki/File:Thillaiaadi_Valliammai_2008_stamp_of_India.jpg"
+  file: "Thillaiaadi Valliammai 2008 stamp of India.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: bhikhari-portrait
+  folder: historical-photographs
+  period: epilogue
+  title: "Bhikhari Thakur"
+  alt: "A dark black and white picture of an old man in glasses and a light turban with a garland, seen from the front, before branches"
+  caption: "Bhikhari Thakur sings."
+  creator: "Indira Gandhi National Centre for the Arts, Delhi"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bhikhari_Thakur.jpg"
+  file: "Bhikhari Thakur.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: singaravelar-stamp
+  folder: documents
+  period: epilogue
+  title: "Singaravelar on a stamp, 2006"
+  alt: "A postage stamp with a portrait of a man with a moustache, a cream turban and a blue coat in an ornamental frame"
+  caption: "Issued by the post of India in 2006."
+  made: "2 March 2006"
+  creator: "India Post, Government of India"
+  licence: GODL-India
+  licenceUrl: "https://www.data.gov.in/government-open-data-license-india"
+  source: "https://commons.wikimedia.org/wiki/File:Malayapuram_Singaravelu_Chettiar_2006_stamp_of_India.jpg"
+  file: "Malayapuram Singaravelu Chettiar 2006 stamp of India.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: andrews-1920
+  folder: historical-photographs
+  period: raj-freedom
+  title: "C. F. Andrews, 1920"
+  alt: "A grainy black and white photograph of a man with a full dark beard in a light jacket who looks straight at the camera"
+  caption: "Andrews at forty-nine."
+  made: "1920"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:C_F_Andrews_1920.jpg"
+  file: "C F Andrews 1920.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: munshi-swoboda
+  folder: paintings
+  period: raj-freedom
+  title: "The Munshi Abdul Karim, 1888"
+  alt: "An oil portrait of a young man with a dark beard, a large gold and white turban and a cream coat over red, who looks down at a book in his hand"
+  caption: "Queen Victoria had him painted a year after he came."
+  made: "1888"
+  collection: "Royal Collection Trust"
+  accession: "RCIN 403831"
+  creator: "Rudolf Swoboda (1859–1914)"
+  material: "Oil on canvas"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Rudolf_Swoboda_(1859-1914)_-_The_Munshi_Abdul_Karim_(1863-1909)_-_RCIN_403831_-_Royal_Collection.jpg"
+  file: "Rudolf Swoboda (1859-1914) - The Munshi Abdul Karim (1863-1909) - RCIN 403831 - Royal Collection.jpg"
+  retrieved: 2026-12-30
+  verification: museum-record
+
+- id: munshi-victoria
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Queen Victoria and Abdul Karim, 1897"
+  alt: "A black and white photograph of a small old woman in a dark dress and hat who writes at a table with papers, a dog beside her, and a tall man in a turban who stands behind the table"
+  caption: "At Balmoral, with the dog Noble. The picture was printed in The Graphic."
+  made: "1897"
+  place: "Balmoral, Scotland"
+  creator: "Robert Milne"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Queen_Victoria_and_Abdul_Karim.jpg"
+  file: "Queen Victoria and Abdul Karim.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: angel-island
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Sikhs at Angel Island, about 1916"
+  alt: "A black and white photograph of twelve men in turbans and worn jackets in three rows, who look into the camera"
+  caption: "At the immigration station in San Francisco Bay."
+  made: "1910s"
+  place: "Angel Island, San Francisco Bay, California"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Photograph_of_a_group_of_Punjabi_Sikh_immigrants_at_Angel_Island,_San_Fransico_Bay,_California,_ca.1916.jpg"
+  file: "Photograph of a group of Punjabi Sikh immigrants at Angel Island, San Fransico Bay, California, ca.1916.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+  focus: "50% 25%"
+
+- id: sikhs-lumber
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Sikhs load timber, British Columbia, 1919"
+  alt: "A black and white photograph of a sawmill yard with a high wooden frame and stacks of boards, and a man in a turban on a pile of long beams"
+  caption: "At the B.C. Mills, Timber and Trading Company."
+  made: "1919"
+  place: "British Columbia, Canada"
+  creator: "Leonard Frank"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Sikhs_loading_lumber_at_B.C._Mills,_Timber_and_Trading_Co.,_taken_by_Leonard_Frank,_British_Columbia,_Canada,_1919.jpg"
+  file: "Sikhs loading lumber at B.C. Mills, Timber and Trading Co., taken by Leonard Frank, British Columbia, Canada, 1919.jpg"
+  retrieved: 2026-12-30
+  verification: archive-record
+
+- id: rangoon-harbour
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The harbour of Rangoon, 1890s"
+  alt: "A yellowed photograph of a muddy river bank with small boats, sailing ships and a steamer in the stream, and logs or goods piled along the shore"
+  caption: "Sailing ships, a steamer and rowing boats on the river."
+  made: "1890s"
+  place: "Yangon, Myanmar"
+  creator: "Probably Philip Adolphe Klier"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Rangoon_Harbour.jpg"
+  file: "Rangoon Harbour.jpg"
+  retrieved: 2026-12-30
+  verification: needs-check
+
+- id: salt-kutch
+  folder: regional-history
+  period: epilogue
+  title: "A salt worker in the Rann of Kutch"
+  alt: "A woman in brown clothes and a headscarf stands with a wide wooden rake in a shallow sheet of water that reaches to the horizon, with a white heap of salt in front"
+  caption: "She rakes the crystals together."
+  place: "Rann of Kutch, Gujarat"
+  creator: "Vinod Panicker"
+  licence: CC BY-SA 2.5
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.5/"
+  source: "https://commons.wikimedia.org/wiki/File:Salt_worker_in_Rann_of_Kutch.jpg"
+  file: "Salt worker in Rann of Kutch.jpg"
+  retrieved: 2026-12-30
+  verification: photographer-record
+

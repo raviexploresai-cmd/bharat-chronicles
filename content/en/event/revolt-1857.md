@@ -71,7 +71,7 @@ The blank parts of the north are the districts that slipped from the Company's h
 
 ![[sepoys|right]]
 
-The Bengal Army had about 135,000 Indian soldiers and 24,000 European ones [@nam-1857]. Most of the Indians came from landowning Brahmin and Rajput families in Awadh and Bihar. An infantryman's pay was seven rupees a month. It had not changed for decades, while prices rose [@david-2001].
+The [[sepoys|Bengal Army]] had about 135,000 Indian soldiers and 24,000 European ones [@nam-1857]. Most of the Indians came from landowning Brahmin and Rajput families in Awadh and Bihar. An infantryman's pay was seven rupees a month. It had not changed for decades, while prices rose [@david-2001].
 
 They were not alone. A proclamation issued in the emperor's name in August 1857 went through the grievances one by one. It promised landlords light taxes, merchants the whole trade of the country, and craftsmen work for "the kings, the rajahas, and the rich". Indians in the Company's service, civil and military, had "little respect, low pay, and no manner of influence" [@azamgarh-1857].
 

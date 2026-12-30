@@ -44,7 +44,7 @@ On 9 April Hindus and Muslims in Amritsar celebrated a festival together, drinki
 
 Dyer arrived on the 11th. On the 13th he had it announced in some streets that meetings were forbidden. It was the spring festival of Baisakhi. In the late afternoon fifteen to twenty thousand people were in [[jallianwala-bagh|Jallianwala Bagh]], some for a protest meeting and many just resting before the walk home to their villages.
 
-He marched in with ninety soldiers, Gurkhas, Sikhs and others, and had fifty of them kneel and shoot. There was no order to disperse. He directed the fire to where people were thickest, at the few narrow exits. Many jumped into a well. Afterwards he left. There was a curfew, and the wounded lay there through the night.
+He marched in with ninety soldiers, [[gurkhas|Gurkhas]], Sikhs and others, and had fifty of them kneel and shoot. There was no order to disperse. He directed the fire to where people were thickest, at the few narrow exits. Many jumped into a well. Afterwards he left. There was a curfew, and the wounded lay there through the night.
 
 ## Afterwards
 

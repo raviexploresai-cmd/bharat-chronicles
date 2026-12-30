@@ -52,4 +52,4 @@ At the end of the eighteenth century a visitor from Iran noted with some astonis
 
 From the end of the nineteenth century this changed. In Bombay and Poona Hindu leaders created [[tilak|a festival of their own for Ganesha]] and called Hindus away from Muharram. In Lucknow Sunnis and Shias came to blows about what might be said in the street. The police drew up routes, hours and maximum heights.
 
-Workers from Bihar and Awadh took it with them on the ships to the sugar islands. In Trinidad it is called Hosay. The towers there still go down into the sea.
+Workers from Bihar and Awadh took it with them on the ships to the sugar islands. In [[indians-caribbean|Trinidad]] it is called Hosay. The towers there still go down into the sea.

@@ -25,7 +25,7 @@ North of the Ganga lay the Vajji confederacy and [[vaishali]], where clan elders
 
 ## Later centuries
 
-[[sher-shah|Sher Shah]], who took the empire from Humayun in 1540, is buried in a tomb set in a lake at Sasaram. Under the Company, Bihar's farmers were pressed into growing opium and indigo. [[gandhi|Gandhi's]] first campaign in India, in 1917, was for the indigo growers of Champaran.
+[[sher-shah|Sher Shah]], who took the empire from Humayun in 1540, is buried in a tomb set in a lake at Sasaram. Under the Company, Bihar's farmers were pressed into growing opium and indigo. [[gandhi|Gandhi's]] first campaign in India, in 1917, was for the indigo growers of Champaran. Many men left to work in the [[jute|jute mills]] of Calcutta or [[leaving-home|across the sea]], and [[bhikhari-thakur|Bhikhari Thakur]] wrote plays about the wives who waited.
 
 ## The hills in the south
 

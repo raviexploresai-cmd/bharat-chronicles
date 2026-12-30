@@ -55,6 +55,6 @@ At the other end was the village moneylender with his red ledger. He gave seed, 
 
 ## Bazaar and godown
 
-From about 1850 the [[railways|railways]] took wheat, cotton and jute out of the village and brought in cloth from Lancashire. Prices were made in Liverpool and Karachi. The men in the picture are weighing raw cotton in Bombay, about 1856, for export. The bazaar did not die. It learned to sell bicycles, bangles from Bohemia and dye from Germany, and went on giving credit to people whom no bank would let in.
+From about 1850 the [[railways|railways]] took wheat, cotton and [[jute|jute]] out of the village and brought in cloth from Lancashire. Prices were made in Liverpool and Karachi. The men in the picture are weighing raw cotton in Bombay, about 1856, for export. The bazaar did not die. It learned to sell bicycles, bangles from Bohemia and dye from Germany, and went on giving credit to people whom no bank would let in.
 
 ![[our-bazaar|wide]]

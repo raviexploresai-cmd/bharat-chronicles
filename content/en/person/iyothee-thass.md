@@ -31,7 +31,7 @@ In April 1892 the Madras Mahajana Sabha, an association of the leading men of th
 
 He took the answer at its word. If the gods were not theirs, whose people had they been? He was a doctor of Siddha medicine and at home in old Tamil books, and he looked. In his reading the Paraiyars had been Buddhists, and had been made outcastes when the Brahmins won.
 
-In 1898 he went to Ceylon with the American Colonel Olcott and took the vows of a lay Buddhist. The society that he founded in Madras had branches in Bangalore, in the gold fields of Kolar and as far off as South Africa [@narasimhan-2022].
+In 1898 he went to Ceylon with the American Colonel Olcott and took the vows of a lay Buddhist. The society that he founded in Madras had branches in Bangalore, in the [[kolar-gold-fields|gold fields of Kolar]] and as far off as [[indians-south-africa|South Africa]] [@narasimhan-2022].
 
 From 19 June 1907 he brought out a weekly of four pages. It cost one paisa, and that was its name. He wrote the leading articles and a history of India in instalments. There were also news, a column for women, and pieces on farming and trade. The last number is dated 29 April 1914 [@ayyathurai-2011]. He died a few days later.
 

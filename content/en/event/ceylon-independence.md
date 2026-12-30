@@ -27,4 +27,4 @@ A commission under Lord Donoughmore came in 1927 to hear requests from the educa
 
 Leaders of the Tamil minority asked for guarantees. Half of the seats should go to minorities together, G. G. Ponnambalam proposed. He did not get it.
 
-The transfer in February 1948 was so quiet that some people doubted that it had taken place. Within a year the new parliament refused citizenship to most of the workers of Indian origin on the tea estates, about one in ten of the population. In 1956 Sinhala became the only official language. The long war that began in 1983 has its roots there [@de-silva-2005].
+The transfer in February 1948 was so quiet that some people doubted that it had taken place. Within a year the new parliament refused citizenship to most of the [[plantation-tamils|workers of Indian origin on the tea estates]], about one in ten of the population. [[natesa-iyer|Natesa Iyer and Meenachi Ammal]] had founded the first union for them in 1931. In 1956 Sinhala became the only official language. The long war that began in 1983 has its roots there [@de-silva-2005].

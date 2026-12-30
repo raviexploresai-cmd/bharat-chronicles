@@ -33,7 +33,7 @@ weight: 1
 reviewed: 2026-12-26
 ---
 
-First the rats died. In the grain stores of Mandvi, behind the docks of [[bombay|Bombay]], they came out into the open and fell over. In August and September 1896 people in the quarter had fever, and then a swelling in the groin or under the arm. A Goan doctor, Acacio Viegas, said what it was. The newspapers and the officials took some weeks to agree.
+First the rats died. In the grain stores of Mandvi, behind the [[dock-workers|docks]] of [[bombay|Bombay]], they came out into the open and fell over. In August and September 1896 people in the quarter had fever, and then a swelling in the groin or under the arm. A Goan doctor, Acacio Viegas, said what it was. The newspapers and the officials took some weeks to agree.
 
 By the end of the year there were 2,544 cases and 1,936 of them were dead [@sarkar-plague-2014]. By March there were 20,000 [@nam-plague].
 

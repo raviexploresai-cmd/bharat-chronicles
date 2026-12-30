@@ -34,7 +34,7 @@ stream: political
 weight: 1
 ---
 
-At midnight on the last day of 1929, on the bank of the Ravi in Lahore, the Congress under [[nehru|Nehru]] declared that its goal was complete independence. How to get it was left to [[gandhi|Gandhi]]. He thought for six weeks, and chose salt.
+At midnight on the last day of 1929, on the bank of the Ravi in Lahore, the Congress under [[nehru|Nehru]] declared that its goal was complete independence. How to get it was left to [[gandhi|Gandhi]]. He thought for six weeks, and chose [[salt|salt]].
 
 His colleagues were taken aback. The tax came to a few annas a head per year. But it fell on every person in the country, most heavily on the poorest, and making salt from sea water was a crime. Anybody who lived by the sea could commit it.
 

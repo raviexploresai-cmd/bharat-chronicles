@@ -40,7 +40,7 @@ So recruiters went to Chotanagpur, Bihar and further. Between 1870 and 1900 at l
 
 ## Walking out
 
-In May 1921, in the days of [[khilafat-noncooperation|non-cooperation]], thousands of labourers in the Chargola valley of Sylhet put down their baskets and set off for home. They got as far as the river port of Chandpur and were stranded there. On 21 May fifty Gurkha soldiers attacked them in the railway station [@turner-tea].
+In May 1921, in the days of [[khilafat-noncooperation|non-cooperation]], thousands of labourers in the Chargola valley of Sylhet put down their baskets and set off for home. They got as far as the river port of Chandpur and were stranded there. On 21 May fifty [[gurkhas|Gurkha]] soldiers attacked them in the railway station [@turner-tea].
 
 The penal clauses were struck out in 1926. When a royal commission went round in 1930 it met workers who still believed that a planter could put them in prison [@sharma-j-2009].
 

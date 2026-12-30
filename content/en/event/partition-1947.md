@@ -116,7 +116,7 @@ Tens of thousands of women were raped, abducted, sold or taken as wives. From De
 
 ## Those who could not leave
 
-The sweepers of Karachi were Dalits, and many of them wanted to go to India. Pakistan declared their work an essential service and did not let them. Who would clean the streets and latrines, the prime minister asked the Indian envoy, if they did not come back? "The Pakistan Government are preventing in every possible way the evacuation of the Scheduled Castes", [[ambedkar|Ambedkar]] wrote to Nehru in December 1947. In October 1949 the police stopped a steamer that was about to sail and took some two hundred people off it. In the end all but six were let go. The six were sweepers [@shahani-2025].
+The [[sweepers|sweepers]] of Karachi were Dalits, and many of them wanted to go to India. Pakistan declared their work an essential service and did not let them. Who would clean the streets and latrines, the prime minister asked the Indian envoy, if they did not come back? "The Pakistan Government are preventing in every possible way the evacuation of the Scheduled Castes", [[ambedkar|Ambedkar]] wrote to Nehru in December 1947. In October 1949 the police stopped a steamer that was about to sail and took some two hundred people off it. In the end all but six were let go. The six were sweepers [@shahani-2025].
 
 ## Things, papers, scraps of land
 

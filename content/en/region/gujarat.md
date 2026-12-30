@@ -13,7 +13,7 @@ place: { lat: 22.6, lon: 71.6, name: "Gujarat", country: "India" }
 refs: [pearson-1987, chaudhuri-1985, wink-1997]
 ---
 
-Whoever has ruled Gujarat, its merchants have usually mattered more. They traded with the Gulf and East Africa in antiquity, with Malacca and Mocha in the fifteenth century, and with Zanzibar and Natal in the nineteenth.
+Whoever has ruled Gujarat, its merchants have usually mattered more. They traded with the Gulf and East Africa in antiquity, with Malacca and Mocha in the fifteenth century, and with [[indians-east-africa|Zanzibar]] and [[indians-south-africa|Natal]] in the nineteenth.
 
 ## Salt flats and sea lanes
 

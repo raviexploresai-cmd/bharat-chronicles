@@ -122,6 +122,18 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 65 pictures were added. For Rukmini Devi, Faizunnesa, Titumir and Dudu Miyan no picture was found whose licence is certain. They have none.
 - Well-known stories that no source could be found for were left out. 25 more statements are marked "disputed", 10 "traditional" and 2 "unknown".
 
+## Work and migration, 30 December 2026
+
+- 41 new articles of 200 to 520 words.
+  - **Work in India:** jute and the mills on the Hooghly, the dock workers of Calcutta and Bombay, the people who built the railways, railway workers, salt and the people who made it, the gold miners of Kolar, women who led strikes in Calcutta, servants, sweepers, sepoys.
+  - **Going away:** an overview of leaving home for work, ayahs, Gurkhas, the Sherpas of Darjeeling, the cameleers of Australia, the Chettiars, the Sindhworkis, and Indians in Burma, Malaya, Ceylon, Fiji, the Caribbean, East Africa, South Africa, California and Canada.
+  - **Events and places:** the Uganda Railway, the Komagata Maru, the walk from Burma in 1942, the Death Railway, Aapravasi Ghat in Mauritius.
+  - **People:** Singaravelar, Bhikhari Thakur, Abdul Karim (the Queen's Munshi), C. F. Andrews, Totaram Sanadhya, Kunti of Fiji, Munshi Rahman Khan, Valliammai, A. M. Jeevanjee, Makhan Singh, K. Natesa Iyer and Meenachi Ammal.
+- 32 older articles now lead to the new ones.
+- 117 sources were added. Among them are Totaram Sanadhya's own account, three exchanges in the House of Commons between 1899 and 1950, Brij Lal's studies of indenture in Fiji, and articles from Modern Asian Studies and the International Review of Social History. Many of the articles and books were read only as abstracts, extracts or chapters. The records say which.
+- 49 pictures were added. For Kunti, Totaram Sanadhya, Munshi Rahman Khan, Makhan Singh, the Sindhworkis, the women of the strikes and the walk from Burma no picture was found whose licence is certain. They have none.
+- Where counts of the dead differ, both are given: San Fernando in 1884, the Bhor Ghat, the walk from Burma, the Death Railway.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
@@ -148,3 +160,4 @@ Mistakes of fact found after publication are recorded here: date, page, what was
 | 24 December 2026 | The atlas | Hyderabad, Mysore and Awadh disappeared about 1800, and Kashmir between 1885 and 1946 | They went on as states under British protection, Awadh until 1856 | *Imperial Gazetteer of India* |
 | 25 December 2026 | The Raj and the Struggle for Freedom | Birsa Munda died in prison at twenty-five | At twenty-four. He was born in November 1875 and died on 9 June 1900 | The article on Birsa Munda and its sources |
 | 25 December 2026 | Modern Science in India | Kadambini Ganguly took a medical degree in 1886 | She missed the degree by one mark. The college gave her a licence of its own, with which she could practise | Royal College of Physicians, London |
+| 30 December 2026 | Railways | More than 20,000 labourers died on the line up the Bhor Ghat | Some 25,000, by the estimate of the historian who has studied it. The article on the builders says why the number is uncertain | Kerr, "The building of the Bhor Ghat railway incline" (2011) |

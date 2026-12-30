@@ -27,7 +27,7 @@ weight: 2
 
 When Singapore surrendered in February 1942 some 60,000 Indian soldiers were taken prisoner. Their British officers had handed them over. Many joined out of conviction, others to escape labour camps, and about a third refused and suffered for it. The first army broke up within a year because its commander, Captain Mohan Singh, saw that the Japanese would not treat it as an ally.
 
-[[subhas-chandra-bose|Bose]] arrived by submarine in 1943. "Give me blood and I promise you freedom," he told crowds in Burma. In October he proclaimed a Provisional Government of Free India. Its regiments were named after Gandhi, Nehru and Azad, and one of women after the Rani of Jhansi. Hindus, Muslims and Sikhs ate together. Tamil plantation workers in Malaya gave their savings.
+[[subhas-chandra-bose|Bose]] arrived by submarine in 1943. "Give me blood and I promise you freedom," he told crowds in Burma. In October he proclaimed a Provisional Government of Free India. Its regiments were named after Gandhi, Nehru and Azad, and one of women after the Rani of Jhansi. Hindus, Muslims and Sikhs ate together. Tamil [[indians-malaya|plantation workers in Malaya]] gave their savings.
 
 In spring 1944 a few thousand INA men took part in the attack on Imphal and Kohima. They were poorly armed and had almost no supplies. Hunger, malaria and the monsoon killed far more than bullets did. On the other side stood a much larger Indian army under British command.
 

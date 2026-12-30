@@ -45,7 +45,7 @@ In the autumn of 1920 Sikhs of low caste, newly baptised, were refused at the te
 
 At Guru ka Bagh, twenty kilometres from Amritsar, the mahant had given up the shrine but claimed the trees. In August 1922 five Akalis were sent to prison for cutting firewood for the common kitchen. Next day others came to cut wood. When the prisons were filling up, the police began to beat them instead.
 
-Every day a hundred men took an oath at Amritsar not to resist by word or deed, and walked there. A line went forward and was struck down with brass-bound sticks, and the next line stepped over it. C. F. Andrews, an English missionary and a friend of [[gandhi|Gandhi]], went to see for himself. He wrote of "hundreds of Christs being crucified". And: "It was true martyrdom for them as they went forward." Many of the men had been soldiers in the World War [@rajinder-gurukabagh].
+Every day a hundred men took an oath at Amritsar not to resist by word or deed, and walked there. A line went forward and was struck down with brass-bound sticks, and the next line stepped over it. [[c-f-andrews|C. F. Andrews]], an English missionary and a friend of [[gandhi|Gandhi]], went to see for himself. He wrote of "hundreds of Christs being crucified". And: "It was true martyrdom for them as they went forward." Many of the men had been soldiers in the World War [@rajinder-gurukabagh].
 
 On 13 September the governor came, and the beatings ended. In November a rich engineer rented the garden and let the Akalis cut their wood. By then 5,605 were in prison [@rajinder-gurukabagh].
 

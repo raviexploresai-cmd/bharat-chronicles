@@ -22,9 +22,9 @@ stream: political
 weight: 2
 ---
 
-Many of them had served in the British army. In Oregon and British Columbia they were beaten by white mobs and barred from bringing wives, and concluded that a people without a country of its own would be treated so everywhere. A notice in the paper asked for brave soldiers to raise rebellion in India. The pay was death, the prize martyrdom and the pension liberty.
+Many of them had served in the British army. In [[punjabis-pacific|Oregon and British Columbia]] they were beaten by white mobs and barred from bringing wives, and concluded that a people without a country of its own would be treated so everywhere. A notice in the paper asked for brave soldiers to raise rebellion in India. The pay was death, the prize martyrdom and the pension liberty.
 
-In May 1914 the steamer Komagata Maru arrived at Vancouver with 376 passengers, almost all of them Sikhs. They were kept on board for two months and then sent back. When they landed near Calcutta the police opened fire and about twenty were killed.
+In May 1914 the steamer [[komagata-maru|Komagata Maru]] arrived at Vancouver with 376 passengers, almost all of them Sikhs. They were kept on board for two months and then sent back. When they landed near Calcutta the police opened fire and about twenty were killed.
 
 War broke out in August. Several thousand emigrants went home to raise the army in revolt. Village elders reported them to the authorities. An informer gave away the date. In special courts without appeal over forty were sentenced to death and some two hundred to the Andamans or prison. Kartar Singh Sarabha was nineteen when he was hanged. [[bhagat-singh|Bhagat Singh]] carried his picture. [[mangoo-ram|Mangoo Ram]], a leather dealer's son sent to bring a shipload of rifles, never got further than the Philippines.
 

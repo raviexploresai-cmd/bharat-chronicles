@@ -28,7 +28,7 @@ Fourteen carriages, three engines called *Sahib*, *Sindh* and *Sultan*, 400 gues
 
 Lord Dalhousie, the Governor-General, had written in his minute that year what he wanted from it: to move an army in days instead of months, to bring cotton to the ports, and to carry English goods inland. After [[revolt-1857|1857]] stations were built like forts.
 
-Private companies in London raised the money. The government promised their shareholders five per cent whatever happened, so there was no need to be careful with costs, and Indian taxpayers made up the difference. On the line up the Bhor Ghat above Bombay historians estimate that more than 20,000 labourers died in eight years, of cholera, falls and blasting. Their names are not recorded.
+Private companies in London raised the money. The government promised their shareholders five per cent whatever happened, so there was no need to be careful with costs, and Indian taxpayers made up the difference. On the line up the Bhor Ghat above Bombay some 25,000 [[railway-builders|labourers]] died in eight years by the estimate of the historian Ian Kerr, most of them of cholera and other diseases. Their names are not recorded.
 
 Experts had been sure that Hindus would never sit next to strangers. They came in such numbers that the third class was always overfull. For decades it had no lavatories. [[gandhi|Gandhi]] in *Hind Swaraj* blamed the railways for spreading [[plague-1896|plague]] and famine, and then spent much of his life in [[travel|third-class carriages]]. Pilgrims, students, labourers, newspapers and lice got about as never before. People found out that they lived in one country.
 

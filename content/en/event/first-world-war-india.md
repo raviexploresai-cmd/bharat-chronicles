@@ -29,7 +29,7 @@ In October 1914 men from the Punjab, Garhwal, Nepal and the Frontier stood in co
 
 More went to Iraq. An army marched on Baghdad with too few boats and hospitals. Some thirteen thousand men, followers included, were starved into surrender at Kut in April 1916, and many of the Indians died in captivity.
 
-Letters passed through a censor and have been kept for that reason. "Do not think that this is war," wrote a wounded man to a relative. "This is not war. It is the ending of the world."
+Letters passed through [[sepoys|a censor]] and have been kept for that reason. "Do not think that this is war," wrote a wounded man to a relative. "This is not war. It is the ending of the world."
 
 At home recruiting began as a chance of pay and ended in the Punjab as a quota that officials enforced. India paid £100 million towards the war as a gift. Food prices nearly doubled. [[mills|Mill owners]] grew rich. More than 3,400 [[lascars|Indian seamen]] died on British ships [@stadtler-visram-2018]. In the last autumn the [[influenza-1918|influenza]] killed more people at home in three months than the war had killed Indians in four years.
 
