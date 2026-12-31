@@ -1,10 +1,10 @@
 # Project status
 
-*Last updated 30 December 2026.*
+*Last updated 31 December 2026.*
 
 ## Where it stands
 
-The first edition is built and tested. It has every section and tool in the plan, 794 articles, 912 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
+The first edition is built and tested. It has every section and tool in the plan, 839 articles, 976 licensed pictures and a tested production build. It is live at <https://bharat-chronicles.bharat-equity-intelligence.workers.dev>.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ The first edition is built and tested. It has every section and tool in the plan
 
 ## Next task
 
-Go on with the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md). The next one is film, theatre, sport and the press. Done so far: the main subjects (24 December 2026), 34 women, artisans, Dalit and Adivasi leaders (25 December), the thin regions, everyday life and work (both 26 December), religion as people lived it, singers, dancers, craftspeople and people from Bangladesh and Sri Lanka (both 28 December), and work and migration (30 December).
+Go on with the gaps in coverage listed in section 3 of [CONTENT_BACKLOG](CONTENT_BACKLOG.md). The next one is the hill and border peoples that have no article yet: Nagas, Mizos, the peoples of Arunachal, the Chittagong hills, eastern Nepal, the Nicobars, Gilgit and Baltistan. Done so far: the main subjects (24 December 2026), 34 women, artisans, Dalit and Adivasi leaders (25 December), the thin regions, everyday life and work (both 26 December), religion as people lived it, singers, dancers, craftspeople and people from Bangladesh and Sri Lanka (both 28 December), work and migration (30 December), and film, theatre, sport and the press (31 December).
 
 ## Continue the work
 
@@ -34,7 +34,7 @@ Read first: [CONTENT_SCHEMA](CONTENT_SCHEMA.md) to write, [HISTORICAL_RESEARCH_S
 ## Unfinished and known limits
 
 - **No specialist has reviewed the text.** It was drafted by an AI system. The site says so.
-- **Most articles are short**, 100 to 300 words. The 55 on the regions have 180 to 530, the 26 on everyday life and work 370 to 800, the 37 on lived religion 180 to 570, the 42 on artists, craftspeople, Bangladesh and Sri Lanka 260 to 490, and the 41 on work and migration 200 to 520. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, ten biographies 1,080 to 1,480, and three events 1,060 to 1,470.
+- **Most articles are short**, 100 to 300 words. The 55 on the regions have 180 to 530, the 26 on everyday life and work 370 to 800, the 37 on lived religion 180 to 570, the 42 on artists, craftspeople, Bangladesh and Sri Lanka 260 to 490, the 41 on work and migration 200 to 520, and the 45 on film, theatre, sport and the press 180 to 440. The 13 ages have about 950 to 1,300 words each, ten large subjects have 1,150 to 1,450, ten biographies 1,080 to 1,480, and three events 1,060 to 1,470.
 - **Citations have no page numbers.**
 - **Only English.** The structure for other languages exists. Some templates still hold English sentences.
 - **Balance of the pictures.** Most museum objects come from two American museums that share their data openly.

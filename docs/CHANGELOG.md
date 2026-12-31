@@ -135,6 +135,18 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - Where counts of the dead differ, both are given: San Fernando in 1884, the Bhor Ghat, the walk from Burma, the Death Railway.
 - On a slow phone the credit under a picture could take two lines until the site's own font arrived, and then one, so that the text below jumped. The system font that stands in for it now has the same width in captions.
 
+## Film, theatre, sport and the press, 31 December 2026
+
+- 45 new articles of 180 to 440 words.
+  - **Film:** the cinema to 1947, Hiralal Sen, Dadasaheb and Saraswatibai Phalke, Fatma Begum, P. K. Rosy, Devika Rani and Himanshu Rai, Fearless Nadia, K. L. Saigal.
+  - **Theatre:** an overview, the Natyashastra, Kutiyattam, Kathakali, the Ramlila, village theatre (Jatra, Nautanki, Tamasha, Yakshagana), puppets and shadow plays, the Parsi theatre, Nil Darpan, Bal Gandharva, the People's Theatre and Nabanna, the circus.
+  - **Sport:** wrestling, Gama, cricket, Palwankar Baloo, Ranjitsinhji, football and the Shield of 1911, Dhyan Chand and hockey, polo, Kalaripayattu, hunting.
+  - **The press:** newspapers, the news writers of the Mughals, Hicky, Muhammad Baqir, Naval Kishore, censors and press laws, Ganesh Shankar Vidyarthi, Subramania Bharati, Abul Kalam Azad, Premchand, magazines for women, cartoons, photography, Homai Vyarawalla, radio.
+- 25 older articles now lead to the new ones.
+- 112 sources were added. Among them are Dhyan Chand's own memoir, Manomohan Ghosh's translation of the Natyashastra, Joseph Alter's study of wrestlers, Stuart Blackburn's of the shadow play, and essays by Ramachandra Guha, Richard Schechner and Munis Faruqui. Many are newspaper articles, encyclopedias, abstracts or extracts. The records say which.
+- 64 pictures were added. For Hiralal Sen, P. K. Rosy, Palwankar Baloo, Muhammad Baqir, football, the Mughal news writers and the press laws no suitable picture with a certain licence was found. They have none.
+- Stories that are told everywhere and that no source of the time confirms are marked, such as Hitler's offer to Dhyan Chand and the wager behind the first Indian circus.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
