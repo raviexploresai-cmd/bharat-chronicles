@@ -26,4 +26,4 @@ The followers of [[titumir|Titumir]] and [[dudu-miyan|Dudu Miyan]] had fought th
 
 An official commission in 1860 heard 134 witnesses. One magistrate told it that not a chest of indigo reached England without being stained with human blood. The report found the system vicious in theory and injurious in practice. Planting moved to Bihar, where Gandhi would [[champaran-kheda|meet it again]] in 1917.
 
-*Nil Darpan*, "The Indigo Mirror", put all this on stage. The missionary James Long published an English version and was fined a thousand rupees and jailed for a month. A Bengali writer, Kaliprasanna Singha, paid the fine on the spot [@bandyopadhyay-2004].
+*[[nil-darpan|Nil Darpan]]*, "The Indigo Mirror", put all this on stage. The missionary James Long published an English version and was fined a thousand rupees and jailed for a month. A Bengali writer, Kaliprasanna Singha, paid the fine on the spot [@bandyopadhyay-2004].

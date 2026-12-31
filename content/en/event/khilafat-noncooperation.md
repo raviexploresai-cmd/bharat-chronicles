@@ -30,7 +30,7 @@ stream: political
 weight: 1
 ---
 
-The Sultan of Turkey was also the Caliph, the nominal head of Sunni Islam. The Allies were dividing up his empire. Many Indian Muslims, led by the brothers Muhammad and Shaukat Ali, felt this as an injury to their faith. [[gandhi]] saw the chance of a century to join two grievances. Gail Minault has shown that for the Muslim leaders the Caliph was above all a symbol round which scattered Indian Muslims could be brought together [@minault-1982].
+The Sultan of Turkey was also the Caliph, the nominal head of Sunni Islam. The Allies were dividing up his empire. Many Indian Muslims, led by the brothers Muhammad and Shaukat Ali and by [[azad|Abul Kalam Azad]], felt this as an injury to their faith. [[gandhi]] saw the chance of a century to join two grievances. Gail Minault has shown that for the Muslim leaders the Caliph was above all a symbol round which scattered Indian Muslims could be brought together [@minault-1982].
 
 The programme was to return titles, leave government schools, courts and councils, and wear homespun cloth. If all did it, British rule would stop like a clock. In 1920 the Congress gave itself a proper organisation, with members who paid four annas a year, village committees, and provinces drawn by language. From now on it was no longer a Christmas meeting.
 

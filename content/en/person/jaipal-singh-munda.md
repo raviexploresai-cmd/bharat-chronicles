@@ -21,7 +21,7 @@ weight: 2
 reviewed: 2026-12-25
 ---
 
-In May 1928 the hockey team of India won all five of its games at the Olympic Games of Amsterdam, and nobody scored a goal against it. The captain was being trained for the Indian Civil Service. He had been refused leave to play and had gone all the same. After the third game he fell out with the English manager and left, and India won the final without him [@olympics-1928; @sjc-jaipal].
+In May 1928 the hockey team of India won all five of its games at the Olympic Games of Amsterdam, and nobody scored a goal against it. The captain was being trained for the Indian Civil Service. He had been refused leave to play and had gone all the same. After the third game he fell out with the English manager and left, and India won the final without him, with three goals by a team in which [[dhyan-chand|Dhyan Chand]] played with a fever [@olympics-1928; @sjc-jaipal].
 
 He came from the village of Takra, where his family were the priests of the Mundas. A chaplain took him from the mission school at Ranchi to England in 1918, and he studied at Oxford. After the Olympic Games he gave up the civil service, sold oil for Shell, and taught in the Gold Coast and at Raipur. In 1938 the governor of Bihar gave him a piece of advice: "Don't waste your time with Congressmen. Go to Ranchi" [@shah-2026].
 

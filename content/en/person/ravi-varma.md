@@ -40,6 +40,6 @@ He painted portraits of rajas and their wives, and travelled for them from court
 
 A minister had advised him in 1884 to have his pictures printed. In 1894 he bought steam presses from Germany, hired German printers and began in Bombay [@map-ravivarma-press-2026]. *The Birth of Shakuntala* came out on 12 July and cost six rupees. Cheaper ones followed, on calendars, matchboxes and tins of baby food. A person who was not allowed into a temple because of his [[caste|caste]] could now have the god at home [@nanditha-ravivarma-2019].
 
-As a business it was a failure. There was plague in the city, the press moved to the hills, and in the early 1900s his German manager bought it, with the right to over a hundred pictures. It went on until a fire in 1972 [@map-ravivarma-press-2026].
+As a business it was a failure. There was plague in the city, the press moved to the hills, and in the early 1900s his German manager bought it, with the right to over a hundred pictures. It went on until a fire in 1972 [@map-ravivarma-press-2026]. One of the men who worked there was Dadasaheb [[phalke|Phalke]], who later made the gods move, in [[cinema|films]] [@pezarkar-saraswatibai-2018].
 
 A younger generation, the Bengal School, thought his gods theatrical and European [@mitter-1994]. They won in the museums. He won everywhere else.

@@ -31,6 +31,6 @@ His first book, in Persian, attacked the priests of all religions. He then trans
 
 He had seen a sister-in-law burned, it is said. From 1818 he wrote pamphlets in the form of dialogues between an advocate and an opponent of [[women|widow-burning]]. The scriptures, he shows, prefer a life of chastity. He adds in plain words what men do to women: they deny them education, and then say that they lack understanding.
 
-He protested against press censorship in 1823, against the jury law that discriminated by religion, and for lower rents. He closed his Persian newspaper before he would submit to a licence. He gave a dinner when he heard of the constitution in Spain.
+He protested against press censorship in 1823, against the jury law that discriminated by religion, and for lower rents. He closed his Persian newspaper before he would submit to a [[press-laws|licence]]. He gave a dinner when he heard of the constitution in Spain.
 
 In 1830 he crossed the sea, which orthodox Hindus forbade, to speak for the Mughal emperor in London. He died in Bristol, where his tomb is in the shape of a Bengali temple. His followers became the Brahmo Samaj, the first of the modern reform societies [@bandyopadhyay-2004].

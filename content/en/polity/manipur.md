@@ -53,7 +53,7 @@ The Burmese came back under a stronger dynasty. King Bhagyachandra (1759–1798)
 
 From 1819 to 1826 Burmese troops held the valley. They took people away by the thousand. In Burma the captives served as horsemen, boatmen, weavers and astrologers. Others fled to Cachar, Sylhet and Assam, and three quarters of the fields lay waste for years [@ningthoujam-2021]. The kingdom came back with British help, and from then on it had the British for neighbours.
 
-The refugees had taken their ponies along. Tea planters in Cachar saw them play a sort of hockey on horseback, joined in, and founded a club at Silchar in 1859 [@narain-polo]. It is from here that the English got polo [@eb1911-manipur].
+The refugees had taken their ponies along. Tea planters in Cachar saw them play a sort of [[polo|hockey on horseback]], joined in, and founded a club at Silchar in 1859 [@narain-polo]. It is from here that the English got polo [@eb1911-manipur].
 
 ## 1891
 

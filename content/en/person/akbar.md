@@ -57,7 +57,7 @@ Akbar means "great", so that "Akbar the Great" says it twice. When his father di
 
 He was born in the desert of Sindh, at Umarkot, where a Hindu chief had given his homeless parents shelter. Before he was two they had to flee to Iran, and left him behind. His uncle Askari, from whom they were running away, took the baby to Kandahar, and there Askari's wife brought him up with affection [@sharma-2022]. He was then sent through the snow to Kabul and to another hostile uncle, Kamran. During one siege Kamran threatened to put the boy on the wall, in the line of [[humayun|Humayun]]'s guns. Abul Fazl says that he did so. Bayazid, who was present, does not mention it [@malleson-1890].
 
-He rode, hunted, flew pigeons and wore out his [[childhood|tutors]]. He did not learn to read.
+He rode, [[hunting|hunted]], flew pigeons and wore out his [[childhood|tutors]]. He did not learn to read.
 
 ## The terrace at Agra
 
@@ -103,7 +103,7 @@ When he died his library was listed: 24,000 volumes, worth about six and a half 
 
 He set up an office for translation. The [[mahabharata]], the Ramayana and the Atharvaveda were put into Persian so that, says [[abul-fazl|Abul Fazl]], each side could look at the sources of the other and stop fighting [@truschke-2016]. Much of the work fell to Badauni, a strict Muslim, who loathed it.
 
-He liked to work with his hands. He quarried stone beside his labourers, designed his own boots, and had a machine built that cleaned sixteen gun barrels at once. He played polo at night with balls of smouldering wood. And he rode elephants that had killed their keepers. He later told Abul Fazl why. If he had knowingly displeased God, "may that elephant finish us, for we cannot support the burden of life under God's displeasure" [@akbarnama-beveridge; @vam-hawai].
+He liked to work with his hands. He quarried stone beside his labourers, designed his own boots, and had a machine built that cleaned sixteen gun barrels at once. He played [[polo|polo]] at night with balls of smouldering wood. And he rode elephants that had killed their keepers. He later told Abul Fazl why. If he had knowingly displeased God, "may that elephant finish us, for we cannot support the burden of life under God's displeasure" [@akbarnama-beveridge; @vam-hawai].
 
 ## Five witnesses
 

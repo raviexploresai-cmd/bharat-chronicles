@@ -25,7 +25,7 @@ stream: culture
 weight: 1
 ---
 
-The *Natyashastra*, ascribed to a sage called Bharata, is about theatre, and therefore about everything: the shape of the stage, make-up, thirty-two movements of the feet, metre, tuning. Its lasting idea is *rasa*, "flavour". Actors show grief, but what the audience tastes is not grief. It is something that can be enjoyed. There are eight such flavours, or nine.
+The *[[natyashastra|Natyashastra]]*, ascribed to a sage called Bharata, is about theatre, and therefore about everything: the shape of the stage, make-up, thirty-two movements of the feet, metre, tuning. Its lasting idea is *rasa*, "flavour". Actors show grief, but what the audience tastes is not grief. It is something that can be enjoyed. There are eight such flavours, or nine.
 
 On a rock at Kudumiyanmalai in Tamil Nadu someone in the seventh century had exercises for the *vina* carved in notation.
 

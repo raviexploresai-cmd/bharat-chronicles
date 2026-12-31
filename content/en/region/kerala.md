@@ -27,6 +27,10 @@ About 1400 [[madhava|Madhava]] of Sangamagrama found series for the circle and t
 
 Calicut under the Zamorins welcomed all merchants. [[vasco-da-gama|Vasco da Gama]] landed near it in 1498 and was politely told that his gifts were too poor for a king. A century of violence followed as the Portuguese tried to control the pepper trade. In 1741 [[marthanda-varma|Marthanda Varma]] of [[travancore]] defeated the Dutch at Kolachel. At Cannanore the [[arakkal|Arakkal family]], Muslims with a queen or a king according to age, ruled a town and the Laccadive islands.
 
+## On the stage
+
+The Sanskrit theatre of the temples, [[kutiyattam|Kutiyattam]], is still played, and beside it [[kathakali|Kathakali]]. In sunken pits children learn [[kalaripayattu|Kalaripayattu]], the art of fighting. The first film in Malayalam was shown around 1930. [[p-k-rosy|P. K. Rosy]], who played a lady of high caste in it, was a Dalit, and had to leave Travancore [@rajendran-rosy-2019].
+
 ## Caste and reform
 
 Caste rules here were among the harshest anywhere, down to the distance that people had to keep from one another. Narayana Guru, [[ayyankali|Ayyankali]] and the [[temple-entry-vaikom|Vaikom satyagraha]] of 1924–25 fought them, and Travancore opened its temples to all Hindus in 1936.

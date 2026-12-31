@@ -37,7 +37,7 @@ On a walk from Kashmir to Kanyakumari one would pass through some twenty languag
 
 People around 300 BCE spoke Prakrits, and [[ashoka|Ashoka]] wrote in them. From the second century CE something surprising happened. Sanskrit, until then a language of ritual and scholarship, became that of kings, from Afghanistan to Java. For a thousand years anybody who wished to be taken seriously praised his ruler in it. After about 900 poets turned to the languages of their regions, Kannada, Telugu, Marathi, Bengali, and invented literatures. Sheldon Pollock has described both movements [@pollock-2006]. Tamil had not waited for either.
 
-Persian was the language of government from 1200 to 1837. Out of its contact with the speech around Delhi grew a common tongue called Hindavi, Rekhta or Hindustani. Written in Persian letters it is Urdu, in Nagari Hindi. How far they are one language became, after 1860, a political quarrel.
+Persian was the language of government from 1200 to 1837. Out of its contact with the speech around Delhi grew a common tongue called Hindavi, Rekhta or Hindustani. Written in Persian letters it is Urdu, in Nagari Hindi. [[premchand|Premchand]] wrote in both. How far they are one language became, after 1860, a political quarrel.
 
 ## Scripts
 

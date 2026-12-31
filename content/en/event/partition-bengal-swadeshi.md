@@ -37,4 +37,4 @@ Sumit Sarkar's classic study also counts what went wrong. Indian cloth cost more
 
 At Surat in 1907 the Congress split between those who wanted to widen the boycott to all India and those who wanted to stop. A shoe was thrown. The next year [[tilak]] was sent to prison in Mandalay for six years, and Bombay's [[mills|mill hands]] struck for six days, one for each.
 
-The king reversed the partition in 1911 and in the same breath moved the capital to Delhi [@bandyopadhyay-2004].
+In July 1911 a barefoot [[football|football team]] of Bengalis beat an English regiment in Calcutta [@scroll-mohunbagan]. The king reversed the partition in the same year and in the same breath moved the capital to Delhi [@bandyopadhyay-2004].

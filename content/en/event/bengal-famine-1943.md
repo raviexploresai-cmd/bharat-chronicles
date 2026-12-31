@@ -118,6 +118,6 @@ Historians now speak of several failures at once: war priorities, a divided prov
 
 ![[bengal-speaks-cover|left]]
 
-Zainul Abedin drew what he saw in home-made ink on cheap packing paper [@bm-abedin]. Chittaprosad's drawings came out as a book, *Hungry Bengal*, in five thousand copies. All but one were seized and destroyed [@documenta-chittaprosad]. In November 1944 Kalyani Bhattacharyee published a volume of photographs, *Bengal Speaks*. Out of three hundred she had picked fifty that were, she wrote, "somewhat presentable to the public eyes" [@bengal-speaks-1944].
+Zainul Abedin drew what he saw in home-made ink on cheap packing paper [@bm-abedin]. Chittaprosad's drawings came out as a book, *Hungry Bengal*, in five thousand copies. All but one were seized and destroyed [@documenta-chittaprosad]. In November 1944 Kalyani Bhattacharyee published a volume of photographs, *Bengal Speaks*. In October the [[ipta|People's Theatre]] had put the famine on the stage in Calcutta. Out of three hundred she had picked fifty that were, she wrote, "somewhat presentable to the public eyes" [@bengal-speaks-1944].
 
 Kavita Puri has recorded some of the last survivors. She found no memorial, no museum and no plaque to the dead, in India, in Bangladesh or in Britain [@puri-2024].

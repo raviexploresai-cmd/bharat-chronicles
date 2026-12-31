@@ -30,4 +30,6 @@ Fire, water and earth must not be polluted. That is why the [[death|dead]] were 
 
 For centuries they were farmers, weavers and toddy tappers in Gujarat. European traders found them useful, since they had few rules about eating with others. Lovji Wadia moved from Surat to [[bombay|Bombay]] in 1736 to build ships for the Company. Jamsetjee Jejeebhoy, an orphan who sold empty bottles, made millions from opium and cotton, and gave hospitals. Dinshaw Petit and Jamsetji Tata built [[mills|mills]], and Tata planned the steel works that opened in Bihar after his death. [[dadabhai-naoroji|Naoroji]], Pherozeshah Mehta and Madam Cama were in politics, on different sides of it.
 
+They were the first Indians to play [[cricket|cricket]], and their [[parsi-theatre|theatre companies]] toured the whole country.
+
 There are about as many of them as fit into a football stadium. Marriage outside the community and low birth rates bring the number down at every census [@hinnells-williams-2007].

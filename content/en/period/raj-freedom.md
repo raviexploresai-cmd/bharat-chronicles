@@ -50,7 +50,7 @@ More than a million labourers left under [[indentured-labour|indenture]] for sug
 
 ## A new public
 
-People who had been to the same colleges and read the same newspapers began to think of themselves as Indians with something in common. The [[congress-founding|Indian National Congress]] first met in Bombay in 1885, a gathering of 72 lawyers, teachers and editors who proposed resolutions and cheered the Queen.
+People who had been to the same colleges and read the same [[newspapers|newspapers]] began to think of themselves as Indians with something in common. The [[congress-founding|Indian National Congress]] first met in Bombay in 1885, a gathering of 72 lawyers, teachers and editors who proposed resolutions and cheered the Queen.
 
 ![[inc-1885]]
 
