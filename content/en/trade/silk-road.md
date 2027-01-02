@@ -30,7 +30,7 @@ In 128 BCE the Chinese envoy Zhang Qian saw bamboo and cloth from Sichuan on sal
 
 When the [[kushan-empire|Kushans]] ruled from the Oxus to the Ganga one could travel from [[taxila]] to Bactra without leaving their lands. They sat between China and Rome, struck gold coins and favoured everyone's gods.
 
-On cliffs along the upper Indus, where the Karakoram Highway runs now, travellers scratched thousands of drawings and names over fifteen centuries: stupas, ibexes, a merchant from Samarkand, a monk who gives thanks for a safe crossing. Jason Neelis has shown how much religion and trade depended on each other here. Monasteries lent money and gave shelter. Merchants paid for monasteries [@neelis-2010].
+On [[chilas-carvings|cliffs along the upper Indus]], where the Karakoram Highway runs now, travellers scratched thousands of drawings and names over fifteen centuries: stupas, ibexes, a merchant from Samarkand, a monk who gives thanks for a safe crossing. Jason Neelis has shown how much religion and trade depended on each other here. Monasteries lent money and gave shelter. Merchants paid for monasteries [@neelis-2010].
 
 [[buddhism|Buddhism]] went to China this way from the first century on, and with it medicine, music and the making of sugar. Tansen Sen traces how after 600 the diplomats took over from the monks, and how after 900 Buddhist China no longer needed India [@sen-2015].
 

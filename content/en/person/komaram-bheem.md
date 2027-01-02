@@ -28,7 +28,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-For the Gonds the forest was the farm. They cleared a patch, sowed millet, and moved on after a few years. In the twentieth century the government of [[hyderabad-state|Hyderabad]] declared the hills of Adilabad its own forest, "with scant regard for the needs of the tribal forest dwellers". A Gond had no paper for his field, and could be turned out of it at any time [@haimendorf-1982].
+For the [[gonds|Gonds]] the forest was the farm. They cleared a patch, sowed millet, and moved on after a few years. In the twentieth century the government of [[hyderabad-state|Hyderabad]] declared the hills of Adilabad its own forest, "with scant regard for the needs of the tribal forest dwellers". A Gond had no paper for his field, and could be turned out of it at any time [@haimendorf-1982].
 
 Of Bheem's early life there are only stories. A man of the landlord class had taken the family's fields, and Bheem killed him. He fled to Assam, worked on the tea estates, and learned there to read and write [@telangana360-bheem].
 

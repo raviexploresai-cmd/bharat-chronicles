@@ -45,7 +45,7 @@ The hills to the east had kings, first heard of about 1500 [@islam-jaintia]. The
 
 In 1835 the Company took the kingdom. For a while little changed in the hills, where village heads called *dolloi* went on as before. In 1860 came a tax on houses, and a year later one on incomes. Soldiers broke up a dance and carried off the swords [@mohrmen-2012; @nangbah-2020].
 
-On 20 January 1862 men with bows, led by U Kiang Nangbah, burned the police station at Jowai. It took several regiments with elephants and guns most of a year to find him. He was betrayed, and was hanged on the market place of Jowai on 30 December 1862. It is told that he asked the crowd to watch which way his face would turn. If it was to the east, they would be free within a hundred years [@nangbah-2020; @mohrmen-2012].
+On 20 January 1862 men with bows, led by [[kiang-nangbah|U Kiang Nangbah]], burned the police station at Jowai. It took several regiments with elephants and guns most of a year to find him. He was betrayed, and was hanged on the market place of Jowai on 30 December 1862. It is told that he asked the crowd to watch which way his face would turn. If it was to the east, they would be free within a hundred years [@nangbah-2020; @mohrmen-2012].
 
 ## The Khasi states
 

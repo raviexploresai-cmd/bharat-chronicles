@@ -29,7 +29,7 @@ reviewed: 2026-12-25
 
 "A girl named Gaidiliu", says the administration report of Assam for 1931–32, was at the head of "a kind of semi-religious semi-martial movement" among the Nagas west of Imphal. She was sixteen. The government offered guns and money for her. A village that gave her away would pay no house tax for ten years [@assam-1932].
 
-The movement is called Heraka, which is usually explained as "pure". Her cousin Jadonang had started it. He had done away with sacrifices to the lesser spirits, and spoke of a Naga kingdom to come. In 1931 the British hanged him on a charge of human sacrifice [@longkumer-2008; @longkumer-2022].
+The movement is called Heraka, which is usually explained as "pure". Her cousin [[jadonang|Jadonang]] had started it. He had done away with sacrifices to the lesser spirits, and spoke of a Naga kingdom to come. In 1931 the British hanged him on a charge of human sacrifice [@longkumer-2008; @longkumer-2022].
 
 Ursula Graham Bower, who lived in these hills soon afterwards, wrote down what was told there, without much sympathy. Agents sold "Gaidiliu water" at ten rupees a bottle. The men of Hangrum charged a post of the Assam Rifles in broad daylight, because she had told them that the bullets would be water. Many did not come back. On 17 October 1932 soldiers climbed over the palisade round her house and pulled her out. She bit one of them in the thumb [@bower-1950; @assam-1933].
 

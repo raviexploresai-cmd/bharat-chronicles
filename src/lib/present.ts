@@ -28,7 +28,7 @@ export function factsOf(lib: Library, e: Entry): [string, string][] {
     if (a?.verification === 'museum-record') { add('Accession number', a.accession); add('Acquired', a.credit); }
     if (!e.facts['Found'] && a?.verification === 'museum-record' && !e.place) add('Findspot', 'Not recorded by the museum');
   } else {
-    if (e.start !== undefined && e.kind !== 'region') add(e.kind === 'person' ? 'Life' : 'Dates', datesOf(e));
+    if ((e.start !== undefined || e.dates) && e.kind !== 'region') add(e.kind === 'person' ? 'Life' : 'Dates', datesOf(e));
     for (const [k, v] of Object.entries(e.facts)) add(k, v);
   }
   if (e.place?.name) add('Place', [e.place.name, e.place.country && !e.place.name.includes(e.place.country) ? `in today’s ${e.place.country}` : ''].filter(Boolean).join(', '));

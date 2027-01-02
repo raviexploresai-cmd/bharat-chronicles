@@ -27,7 +27,7 @@ const sizes = look === 'panorama' ? '(min-width: 84rem) 84rem, 100vw' : '(min-wi
       </nav>
       <h1 data-pagefind-meta="title">{e.title}</h1>
       {e.alt.length > 0 && <p class="aka">Also {e.alt.join(', ')}</p>}
-      <p class="dates">{typeLabel(e)}{e.start !== undefined && e.kind !== 'region' && <>, {inline(datesOf(e))}</>}</p>
+      <p class="dates">{typeLabel(e)}{(e.start !== undefined || e.dates) && e.kind !== 'region' && <>, {inline(datesOf(e))}</>}</p>
       <p class="lead" data-pagefind-meta="summary">{e.summary}</p>
     </div>
     {map ? (

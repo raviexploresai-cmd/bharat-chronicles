@@ -12245,7 +12245,7 @@
   file: "Khalili Collection Hajj and Arts of Pilgrimage MSS 1025 f3b.jpg"
   retrieved: 2026-12-26
   verification: archive-record
-  focus: "50% 12%"
+  focus: "50% 0%"
 
 - id: hajj-camp
   folder: manuscripts
@@ -15880,4 +15880,1113 @@
   file: "A selection from the illustrations which have appeared in the Oudh Punch from 1877 to 1881. (IA selectionfromill00unse).pdf"
   retrieved: 2026-12-31
   verification: archive-record
+
+- id: naga-butler
+  folder: paintings
+  period: raj-freedom
+  title: "Captain Butler among the Nagas, 1875"
+  alt: "A painting of a crowd under a great tree: three Europeans sit or stand in the middle, around them men with tall shields, spears and feathers, and a small dog in front"
+  caption: "Painted by an officer of the survey, R. G. Woodthorpe. Captain Butler sits in the middle. The others are soldiers, surveyors and Angami Nagas."
+  made: "1875"
+  creator: "Robert Gosset Woodthorpe (1844–1898)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Capt._Butler_and_assembled_Nagas.jpg"
+  file: "Capt. Butler and assembled Nagas.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+  focus: "50% 60%"
+- id: angami-1875
+  folder: illustrations
+  period: raj-freedom
+  title: "An Angami warrior, 1875"
+  alt: "An ink drawing of a man in full dress with a spear in each hand, feathers in his hair and a shield taller than himself with a plume on top"
+  caption: "Woodthorpe drew the spear, the shield and the feathers with care. He was there to make maps."
+  made: "1875"
+  creator: "Robert Gosset Woodthorpe (1844–1898)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Angami_Naga_1875.JPG"
+  file: "Angami Naga 1875.JPG"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: rengma-man
+  folder: historical-photographs
+  period: company-age
+  title: "A Rengma Naga, about 1868"
+  alt: "An oval brown photograph of a man with a bare chest, a white band and feathers on his head and strings of beads, who holds two spears"
+  caption: "His name was not written down."
+  made: "About 1868"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_Rengma_man_from_the_Naga_hill_tribes_in_Assam.jpg"
+  file: "A Rengma man from the Naga hill tribes in Assam.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: khonoma-village
+  folder: regional-history
+  period: epilogue
+  title: "Khonoma, 2023"
+  alt: "A village of grey and blue roofs that covers a round hill, among wooded mountains under a blue sky"
+  caption: "The houses stand on the back of the ridge, as they did in 1879."
+  place: "Khonoma, Nagaland"
+  creator: "Joli Rumi"
+  photographed: "19 December 2023"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Khonoma_village,_Nagaland,_India.jpg"
+  file: "Khonoma village, Nagaland, India.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: khonoma-morung
+  folder: regional-history
+  period: epilogue
+  title: "Morungs at Khonoma, 2024"
+  alt: "An open grassy place between wooden houses, whose gables end in crossed horns, next to a round platform of stones"
+  caption: "The long houses were the sleeping halls of the young men. The round stone platform is a place to sit and talk."
+  place: "Khonoma, Nagaland"
+  creator: "Ly.n0m"
+  photographed: "23 September 2024"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Morungs_at_Khonoma_Square_(2024).jpg"
+  file: "Morungs at Khonoma Square (2024).jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: heraka-temple
+  folder: regional-history
+  period: epilogue
+  title: "After the morning prayer, 1992"
+  alt: "People in red, black and white shawls who walk down a path between bamboo fences and red flowers, from a house with a thatched roof"
+  caption: "A Heraka temple in the Naga hills."
+  creator: "Babul Roy"
+  photographed: "22 October 1992"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Heraka_temple,_people_returning_after_morning_prayer.jpeg"
+  file: "Heraka temple, people returning after morning prayer.jpeg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: cotton-bazaar-aizawl
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Cotton market at Aizawl"
+  alt: "A grainy black and white photograph of women and children behind tables with goods before a thatched building, and a heap of raw cotton on the ground"
+  caption: "Printed in 1949 in a book by Anthony McCall, who had been superintendent of the Lushai hills."
+  made: "1930s or 1940s"
+  place: "Aizawl, Mizoram"
+  creator: "Printed in a book by Anthony Gilchrist McCall"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Cotton_bazaar_at_Aizawl.jpg"
+  file: "Cotton bazaar at Aizawl.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: zawlbuk-reiek
+  folder: regional-history
+  period: epilogue
+  title: "A zawlbuk at Reiek, 2023"
+  alt: "A hut with a thick roof of straw and walls of plaited bamboo, open in front, with a low platform of logs inside"
+  caption: "A rebuilt house of the young men, in a model village."
+  place: "Reiek, Mizoram"
+  creator: "Ajit Kumar Tiwari"
+  photographed: "5 November 2023"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Zawlbuk_in_Reiek.jpg"
+  file: "Zawlbuk in Reiek.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: howsata-shell-1889
+  folder: illustrations
+  period: raj-freedom
+  title: "Shelling a Lushai village, 1889"
+  alt: "A newspaper engraving: soldiers on a wooded slope look across a valley, where smoke rises near a village on the next ridge"
+  caption: "The first shell on the village of the chief Howsata. Printed in the Illustrated London News."
+  made: "11 May 1889"
+  creator: "William Barnes Wollen (1857–1936), after a sketch by Lieutenant Cole"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:First_Shell_Fired_At_Howsatta%27s_Village_-_ILN_1889.jpg"
+  file: "First Shell Fired At Howsatta's Village - ILN 1889.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: vonolel-tomb
+  folder: illustrations
+  period: raj-freedom
+  title: "The tomb of a Lushai chief, 1873"
+  alt: "A grey engraving of a tall dark post before a fence of poles, on which skulls of mithan, deer and other animals hang"
+  caption: "The grave of Vonolel. The skulls are those of the animals that he had killed."
+  made: "1873"
+  creator: "After a drawing by Robert Gosset Woodthorpe"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Illustration_of_Vonolel%27s_tomb_-_Lushai_Expedition.jpg"
+  file: "Illustration of Vonolel's tomb - Lushai Expedition.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: lushai-village
+  folder: illustrations
+  period: raj-freedom
+  title: "A group from the Lushai hills, 1873"
+  alt: "An engraving of four men with knotted hair and wide cloths before a village and hills: two stand together, two sit"
+  caption: "From the book that an officer wrote about the first expedition. The line below it names a Lushai, a Poi, another Lushai and a Sokte."
+  made: "1873"
+  creator: "After a drawing by Lieutenant Pearson"
+  material: "Engraving"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Lushai_expedition.png"
+  file: "Lushai expedition.png"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: jhum-morning
+  folder: historical-photographs
+  period: raj-freedom
+  title: "On the way to the field"
+  alt: "A dark photograph of a person with a big basket on the back, seen against the light before a mountain"
+  caption: "A Lushai with the day’s load. Printed in 1949."
+  made: "1930s or 1940s"
+  place: "Mizoram"
+  creator: "Printed in a book by Anthony Gilchrist McCall"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Early_morning_Jhumming_labourer.jpg"
+  file: "Early morning Jhumming labourer.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: kuki-column
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A column in the Chin hills, 1917 to 1919"
+  alt: "A grainy photograph of a long line of men with loads on their heads who wade through a wide river below a forest"
+  caption: "Most of the people in such a column were carriers."
+  made: "1917 to 1919"
+  creator: "Printed in L. W. Shakespear’s history of the Assam Rifles"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Kuki_Rebellion_-_Chin_Hills_Column.jpg"
+  file: "Kuki Rebellion - Chin Hills Column.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: apatani-valley
+  folder: regional-history
+  period: epilogue
+  title: "The Apatani valley, 2020"
+  alt: "Bright green rice fields with low banks between them, a strip of fence on the left, and a wood of pines behind"
+  caption: "Rice fields in the valley of Ziro. Behind them stands a planted wood."
+  place: "Ziro, Arunachal Pradesh"
+  creator: "Mainaksinghabarma"
+  photographed: "1 September 2020"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Apatani-Cultural-Landscape.jpg"
+  file: "Apatani-Cultural-Landscape.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: apatani-1954
+  folder: historical-photographs
+  period: epilogue
+  title: "An Apatani woman, about 1954"
+  alt: "A black and white portrait of a very old woman with deep wrinkles, lines tattooed on her chin and a round plug in each side of her nose"
+  caption: "She was said to be 109 years old. Her name was not written down."
+  made: "About 1954"
+  place: "Arunachal Pradesh"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:109_year_old_Apatani_woman_with_nose_plugs_in_Subansiri_Frontier_district,_India_(c._1954).jpg"
+  file: "109 year old Apatani woman with nose plugs in Subansiri Frontier district, India (c. 1954).jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: adi-war-dance
+  folder: regional-history
+  period: epilogue
+  title: "War dance at Rungmong, 2021"
+  alt: "A long row of men in red and black waistcoats with swords in their hands and hats with boar’s teeth and feathers, in a hall of wood"
+  caption: "Adi men in the mosup, the hall of their village."
+  place: "Rungmong, Upper Siang, Arunachal Pradesh"
+  creator: "RIWATCH"
+  photographed: "26 January 2021"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:A_group_of_Adi_men_performing_war_dance,_Rungmong_village,_Upper_Siang_district.jpg"
+  file: "A group of Adi men performing war dance, Rungmong village, Upper Siang district.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: nefa-map-1959
+  folder: documents
+  period: epilogue
+  title: "The North-East Frontier Agency, 1959"
+  alt: "A drawn map with mountains, bison heads for the towns, and small figures of people, a monastery and a mask round the edge"
+  caption: "From Verrier Elwin’s book A Philosophy for NEFA."
+  made: "1959"
+  creator: "Printed in a book by Verrier Elwin"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:1959_North-East_Frontier_Agency_by_Elwin_from_Philosophy_for_NEFA.jpg"
+  file: "1959 North-East Frontier Agency by Elwin from Philosophy for NEFA.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: tawang-hall
+  folder: regional-history
+  period: epilogue
+  title: "The assembly hall, 2006"
+  alt: "A hall with red painted pillars and walls full of pictures, with long red and yellow mats on the floor and a big green drum"
+  caption: "After the prayer."
+  place: "Tawang, Arunachal Pradesh"
+  creator: "Giridhar Appaji Nag Y"
+  photographed: "20 October 2006"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Tawang_Monastery_assembly_hall.jpg"
+  file: "Tawang Monastery assembly hall.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: tawang-view
+  folder: regional-history
+  period: epilogue
+  title: "Tawang, the main temple, 2021"
+  alt: "A white building with three painted galleries under flat roofs, on a wide paved court, with snow mountains behind"
+  caption: "The assembly hall from outside."
+  place: "Tawang, Arunachal Pradesh"
+  creator: "Yatrika"
+  photographed: "19 March 2021"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Tawang_Monastery.jpg"
+  file: "Exterior view of the Tawang Monastery.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: mcmahon-map
+  folder: documents
+  period: raj-freedom
+  title: "The map of March 1914, first sheet"
+  alt: "A large map with many names printed in red, mountains in fine lines, and a red line across it, with two red seals at the right edge"
+  caption: "The red line runs from lower left to upper right. At the edge are the seal and the signature of the Tibetan minister."
+  made: "March 1914"
+  creator: "Survey of India, for the Simla conference"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:McMahon_Line_Simla_Accord_Treaty_1914_Map1.jpg"
+  file: "McMahon Line Simla Accord Treaty 1914 Map1.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: simla-conference-1913
+  folder: historical-photographs
+  period: raj-freedom
+  title: "The conference at Simla, October 1913"
+  alt: "A black and white photograph of some thirty men in two rows under tall trees: British officials in uniform or suits, Tibetans in silk robes and Chinese in caps and suits"
+  caption: "In the front row sit McMahon, in uniform, and next to him the envoys of Tibet and China."
+  made: "October 1913"
+  place: "Shimla, Himachal Pradesh"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Simla_Conference_1913.jpg"
+  file: "Simla Conference 1913.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: garo-drums
+  folder: artefacts
+  period: epilogue
+  title: "Instruments of the Garos, 2024"
+  alt: "Wooden instruments on a white cloth: two carved lutes, a bamboo zither, a fiddle with its bow, and some others"
+  caption: "Shown at a festival in Assam."
+  place: "Goalpara, Assam"
+  creator: "Medhi Jyoti"
+  photographed: "9 February 2024"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ancient_instruments_from_Garo_Tribe.jpg"
+  file: "Ancient instruments from Garo Tribe.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: garo-woman
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A Garo woman, about 1912"
+  alt: "A black and white photograph of a woman with a cloth round her head, a white wrap under the arms, and a great bunch of heavy rings in each ear"
+  caption: "The book in which it was printed says that a woman might wear fifty brass rings in each ear."
+  made: "Before 1912"
+  creator: "Printed in Customs of the World"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_Garo_woman.jpg"
+  file: "A Garo woman.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: bodo-weaver
+  folder: regional-history
+  period: epilogue
+  title: "A Bodo woman winds yarn, 2025"
+  alt: "A smiling woman in a yellow blouse and a red wrap who crouches between a spinning wheel and a frame for the yarn"
+  caption: "She winds yarn for the loom."
+  place: "Baksa, Assam"
+  creator: "Paban Barman"
+  photographed: "2 March 2025"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:A_Bodo_woman_is_busy_taking_yarn_in_her_traditional_weaving_loom.jpg"
+  file: "A Bodo woman is busy taking yarn in her traditional weaving loom.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: bathou-altar
+  folder: regional-history
+  period: epilogue
+  title: "The altar of Bathou, 2006"
+  alt: "A small round place in a yard, fenced with split bamboo, with a cactus-like bush, posts and yellow flowers"
+  caption: "The plant in the middle is holy. It stands for the god Bathou."
+  creator: "Chandrashekhar"
+  photographed: "19 December 2006"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bathow.jpg"
+  file: "Bathow.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: jhum-field
+  folder: regional-history
+  period: epilogue
+  title: "Cleared slopes in the Garo hills, 2004"
+  alt: "A wooded hillside with light green patches on which the forest has been cut"
+  caption: "The light patches are fields of a year or two. On the dark slopes the forest stands."
+  place: "Nokrek, Meghalaya"
+  creator: "Baharul Choudhury"
+  photographed: "3 January 2004"
+  licence: CC BY 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:Jhum_cultivation_in_Nokrek_Biosphere_Reserve_Meghalaya_India_Northeast_India_2004.jpg"
+  file: "Jhum cultivation in Nokrek Biosphere Reserve Meghalaya India Northeast India 2004.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: abor-barber
+  folder: historical-photographs
+  period: raj-freedom
+  title: "An Adi has his hair cut, about 1912"
+  alt: "A printed photograph of two men who squat on tree stumps before a house of bamboo: one trims the other’s hair with two sticks while that one smokes a pipe, and a third looks out of the window"
+  caption: "Printed with the title “An Abor Barber”. The customer smokes his pipe meanwhile."
+  credit: "Cropped for this site"
+  collection: "Wellcome Collection, London"
+  creator: "Not recorded"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:An_Abor_barber_dressing_a_man%27s_hair._Halftone._Wellcome_V0019813.jpg"
+  file: "An Abor barber dressing a man's hair. Halftone. Wellcome V0019813.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: adi-warrior
+  folder: regional-history
+  period: epilogue
+  title: "An old Adi with a shield, 2021"
+  alt: "A man in a brown woven coat, with a cane cap, a sword at his side and a large dark shield of hide"
+  caption: "At Gete in the valley of the Siang."
+  place: "Gete, Upper Siang, Arunachal Pradesh"
+  creator: "RIWATCH"
+  photographed: "23 January 2021"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:An_elderly_Adi_warrior,_Gete_village,_Yingkiong_district_01.jpg"
+  file: "An elderly Adi warrior, Gete village, Yingkiong district 01.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: potala-tibet
+  folder: illustrations
+  period: epilogue
+  title: "The Potala in Lhasa, 1902"
+  alt: "A coloured drawing of a hill covered with a huge palace of white and red walls, many windows and stairs, with trees around its foot"
+  caption: "From the travel book of Sarat Chandra Das. In the time of the sixth Dalai Lama the palace was almost new."
+  made: "1902"
+  creator: "Printed in Journey to Lhasa and Central Tibet"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_Journey_to_Lhasa_and_Central_Tibet_p154.jpg"
+  file: "A Journey to Lhasa and Central Tibet p154.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: yule-bridge
+  folder: illustrations
+  period: company-age
+  title: "A bridge of roots, 1844"
+  alt: "A pen drawing of a stream full of boulders, across which the roots of a tree have grown into a bridge with a railing"
+  caption: "Drawn by the engineer Henry Yule, with measurements."
+  made: "1844"
+  place: "Khasi hills, Meghalaya"
+  creator: "Henry Yule (1820–1889)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:LIVING_ROOT_BRIDGE_H_YULE.jpg"
+  file: "LIVING ROOT BRIDGE H YULE.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: root-bridge-double
+  folder: regional-history
+  period: epilogue
+  title: "The double bridge at Umshiang, 2021"
+  alt: "Two long bridges of dark twisted roots, one above the other, between the banks of a stream in the forest"
+  caption: "Two bridges over the same stream, one above the other."
+  place: "Nongriat, Meghalaya"
+  creator: "Ganesh Mohan T"
+  photographed: "30 December 2021"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Umshiang_Double-Decker_Root_Bridge_01.jpg"
+  file: "Umshiang Double-Decker Root Bridge 01.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: lewin-hills
+  folder: illustrations
+  period: raj-freedom
+  title: "Chandraguna, about 1866"
+  alt: "A wood engraving of a broad river with a wooded hill and a house on top, and the words Chandraguna, my head-quarters in the Chittagong Hill Tracts"
+  caption: "The seat of Captain Lewin, the superintendent. From his memoirs."
+  made: "1885"
+  creator: "Printed in Thomas Lewin’s A Fly on the Wheel"
+  collection: "The British Library, London"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Image_taken_from_page_298_of_%27A_Fly_on_the_Wheel;_or,_How_I_helped_to_govern_India%27_(11306866794).jpg"
+  file: "Image taken from page 298 of 'A Fly on the Wheel; or, How I helped to govern India' (11306866794).jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: sangu-river
+  folder: regional-history
+  period: epilogue
+  title: "On the Sangu, 2014"
+  alt: "A green river between low fields and steep wooded hills, with a boat with a round roof near the bank"
+  caption: "For a long time the rivers were the only roads into the hills."
+  place: "Ruma, Bandarban, Bangladesh"
+  creator: "Adam Jones"
+  photographed: "14 March 2014"
+  licence: CC BY-SA 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:River_Scene_-_Ruma_Bazar_-_Chittagong_Hill_Tracts_-_Bangladesh_-_01_(13185651764).jpg"
+  file: "River Scene - Ruma Bazar - Chittagong Hill Tracts - Bangladesh - 01 (13185651764).jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: chakma-weaver
+  folder: historical-photographs
+  period: epilogue
+  title: "A Chakma woman at the loom, about 1968"
+  alt: "A colour photograph of a woman who sits on the ground before a house and weaves a red cloth, one end of which is tied behind her back, while two others watch"
+  caption: "The loom has no frame. She holds the threads tight with her own back."
+  photographed: "About 1968"
+  creator: "Harrison Forman (1904–1978)"
+  collection: "American Geographical Society Library, Milwaukee"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Chakma_woman_weaving_textiles,_Bangladesh_(2).jpg"
+  file: "Chakma woman weaving textiles, Bangladesh (2).jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: kaptai-lake
+  folder: regional-history
+  period: epilogue
+  title: "The Kaptai lake, 2014"
+  alt: "A wide still lake with low islands and blue hills, seen over the edge of a roof of split bamboo"
+  caption: "Under the water lie the best fields of the hills and the old palace of the Chakma chief."
+  place: "Rangamati, Bangladesh"
+  creator: "Adam Jones"
+  photographed: "17 March 2014"
+  licence: CC BY-SA 2.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  source: "https://commons.wikimedia.org/wiki/File:View_over_Kaptai_Lake_-_Rangamati_-_Chittagong_Hill_Tracts_-_Bangladesh_(13240544693).jpg"
+  file: "View over Kaptai Lake - Rangamati - Chittagong Hill Tracts - Bangladesh (13240544693).jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: lepcha-group
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Lepchas at Darjeeling, about 1880"
+  alt: "A brown photograph of ten barefoot people, most of them men with long hair and striped cloths, who stand under a big tree"
+  caption: "Lepcha men wore their hair long."
+  made: "About 1880"
+  place: "Darjeeling, West Bengal"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_group_of_Lepchas_in_Darjeeling_(c._1880).jpg"
+  file: "A group of Lepchas in Darjeeling (c. 1880).jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: lepcha-carriers
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Lepcha water carriers, 1868"
+  alt: "An oval brown photograph of three people beside a hut with a thatched roof, two of them with long bamboo tubes, in which water was carried"
+  caption: "The water is in the tubes of bamboo."
+  made: "1868"
+  place: "Sikkim"
+  creator: "Printed in The People of India"
+  collection: "New York Public Library"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Lepcha_water_carriers,_aboriginal,_Sikhim_(NYPL_b13409080-1128410).jpg"
+  file: "Lepcha water carriers, aboriginal, Sikhim (NYPL b13409080-1128410).jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: limbu-couple
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A Limbu man and a Limbu woman, about 1868"
+  alt: "Two oval brown photographs side by side: a man with a moustache, a cap and a cloth over his shoulder, and a woman with a veil, large earrings and rings and chains of silver round her neck"
+  caption: "From The People of India, eight volumes of photographs in which the government had its subjects sorted by tribe and caste."
+  made: "About 1868"
+  creator: "Printed in The People of India"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Limbumaleandfemalenipal.jpg"
+  file: "Limbumaleandfemalenipal.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+  focus: "50% 8%"
+- id: sirijunga-statue
+  folder: regional-history
+  period: epilogue
+  title: "Memorial to Sirijunga, 2024"
+  alt: "A dark statue on a high base, of a man tied to a post with arrows in his body, with blue flags around it"
+  caption: "He is shown bound and pierced with arrows."
+  creator: "Paruhangkirati"
+  photographed: "18 June 2024"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Sirijunga_Thebe_Limbu.jpg"
+  file: "Sirijunga Thebe Limbu.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+  focus: "50% 0%"
+- id: limbu-alphabet
+  folder: documents
+  period: epilogue
+  title: "The Limbu alphabet"
+  alt: "A chart with the consonants, vowel signs and numbers of a rounded script in black, each with its sound in Latin letters"
+  caption: "The letters as they are used today."
+  made: "2026"
+  creator: "Symphonicallyu"
+  licence: CC0 1.0
+  licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Limbu_Alphabet_Chart_(ᤕᤠᤰᤌᤢᤱ_ᤐᤠᤴ).png"
+  file: "Limbu Alphabet Chart (ᤕᤠᤰᤌᤢᤱ ᤐᤠᤴ).png"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: tharu-woman
+  folder: regional-history
+  period: epilogue
+  title: "A Rana Tharu woman and child, 2004"
+  alt: "A smiling woman in a skirt of coloured stripes who holds a small child in front of a white wall with soft ridges of clay"
+  caption: "The wall behind her is of clay, shaped by hand."
+  place: "Far western Nepal"
+  creator: "Yves Picq"
+  photographed: "May 2004"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Népal_rana_tharu1423a.jpg"
+  file: "Népal rana tharu1423a.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: tharu-wall
+  folder: regional-history
+  period: epilogue
+  title: "Painted wall of a Tharu house, 2023"
+  alt: "A door with a striped curtain in a white clay wall, with raised patterns of flowers, peacocks and elephants in red and white"
+  caption: "The women model the patterns in wet clay and paint them."
+  creator: "Sanjib Chaudhary"
+  photographed: "16 November 2023"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Mokha_Art1.jpg"
+  file: "Mokha Art1.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: skardu-fort
+  folder: illustrations
+  period: company-age
+  title: "Skardu, 1852"
+  alt: "A coloured lithograph of a wide valley with trees and a fort with towers on a flat rock in the middle, between bare mountains"
+  caption: "From the book of the botanist Thomas Thomson, who was there in the winter of 1847."
+  made: "1852"
+  place: "Skardu, Gilgit-Baltistan"
+  creator: "Printed in Thomas Thomson’s Western Himalaya and Tibet"
+  material: "Lithograph"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:THOMSON(1852)_p232_ISKARDO_FORT.jpg"
+  file: "THOMSON(1852) p232 ISKARDO FORT.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: shigar-fort
+  folder: regional-history
+  period: epilogue
+  title: "The fort of Shigar, 2015"
+  alt: "A court between walls of grey stone and black wooden beams in turn, with a flight of steps and a balcony"
+  caption: "Stone and timber are laid in turn, as in the older houses of the whole region."
+  place: "Shigar, Gilgit-Baltistan"
+  creator: "Furqanlw"
+  photographed: "10 April 2015"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Shigar_Fort_Gilgit_Baltistan.jpg"
+  file: "Shigar Fort Gilgit Baltistan.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: baltit-fort
+  folder: regional-history
+  period: epilogue
+  title: "Baltit Fort, 2016"
+  alt: "The roof of a white building with wooden beams in its walls and a carved porch, before a wall of rock and snow peaks"
+  caption: "On the roof. The wooden beams hold the clay and stone together."
+  place: "Karimabad, Hunza, Gilgit-Baltistan"
+  creator: "Shaukatjaveed"
+  photographed: "16 August 2016"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Baltit_Fort_and_Ultar_Sar_Peak.jpg"
+  file: "Baltit Fort and Ultar Sar Peak.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: nazim-khan
+  folder: paintings
+  period: raj-freedom
+  title: "Nazim Khan, Mir of Hunza, 1931"
+  alt: "A portrait in pastel of a man with a dark beard, a soft black cap and a yellow coat, with his name written below in English and Persian letters"
+  caption: "Painted by Alexandre Yacovleff, who came through with a French motor expedition. The Mir signed it."
+  made: "June 1931"
+  creator: "Alexandre Yacovleff (1887–1938)"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Nazim_Khan_by_Yakovlev.jpg"
+  file: "Nazim Khan by Yakovlev.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: chilas-stupa
+  folder: inscriptions
+  period: gupta-age
+  title: "A stupa on a rock at Chilas"
+  alt: "A dark rock with a drawing scratched in light lines: a stupa on steps, with a small dome, a tall tower of seven discs and long banners"
+  caption: "From about 300 to 350 CE, judging by the writing around it."
+  place: "Chilas, Gilgit-Baltistan"
+  creator: "B. Degel"
+  made: "About 300–350 CE"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Chilas_petroglyphs,_Buddhist_stupa_circa_300-350_CE.jpg"
+  file: "Chilas petroglyphs, Buddhist stupa circa 300-350 CE.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: chilas-rays
+  folder: inscriptions
+  period: epilogue
+  title: "A figure with rays, Chilas"
+  alt: "A tall smooth boulder with a scratched figure on it, whose round head or body is surrounded by a ring of short rays"
+  caption: "At the place that the scholars call Chilas II. What the figure means is not known."
+  place: "Chilas, Gilgit-Baltistan"
+  creator: "Ziegler175"
+  photographed: "October 1990"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:KKHFelsbilderChilasII.jpg"
+  file: "KKHFelsbilderChilasII.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: chilas-donor
+  folder: inscriptions
+  period: gupta-age
+  title: "A worshipper at Thalpan, about 600 to 700 CE"
+  alt: "A brown rock with a scratched picture of a person in a belted patterned coat, with something round in a raised hand, and a line of writing above"
+  caption: "He worships a stupa, and his name stands beside him in Sanskrit."
+  made: "About 600–700 CE"
+  place: "Thalpan, Gilgit-Baltistan"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Donor_with_Sanskrit_name_venerating_a_stupa,_Thalpan-Ziyarat,_northern_Pakistan,_circa_7th_century_CE.jpg"
+  file: "Donor with Sanskrit name venerating a stupa, Thalpan-Ziyarat, northern Pakistan, circa 7th century CE.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: karakoram-indus
+  folder: regional-history
+  period: epilogue
+  title: "The Indus near Chilas"
+  alt: "A bare brown valley with a river and a thin line of green, before snow mountains under a dark blue sky"
+  caption: "There is green only where water is led to it."
+  place: "Chilas, Gilgit-Baltistan"
+  creator: "Jamalguide"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:River-indus-near-chilas.jpg"
+  file: "River-indus-near-chilas.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: kafir-effigy
+  folder: sculptures
+  period: raj-freedom
+  title: "Ancestors from Kafiristan"
+  alt: "Two carved wooden figures with pale faces: the left one with a pointed helmet on a horse, the right one with a horned cap on a chair"
+  caption: "Small models of the figures that were set up by the grave a year after a death. A man rides and a woman sits. They were given food."
+  collection: "Wellcome Collection, London"
+  creator: "Not recorded"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Ancestral_effigies,_Kafiristan,_India._Wellcome_M0014164.jpg"
+  file: "Ancestral effigies, Kafiristan, India. Wellcome M0014164.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: kalash-festival
+  folder: regional-history
+  period: epilogue
+  title: "A Kalasha festival"
+  alt: "Women in black dresses with bright embroidery and long headdresses of beads and shells, in circles in a crowded square"
+  caption: "The women dance in lines and in circles."
+  place: "Kalash valleys, Chitral, Pakistan"
+  creator: "KamalZain"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Pakistan_valley_kalash_people_festival.jpg"
+  file: "Pakistan valley kalash people festival.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: nicobar-hut
+  folder: illustrations
+  period: company-age
+  title: "A house on Car Nicobar"
+  alt: "A small watercolour of a round house with a pointed thatched roof on tall posts, with a ladder leaning against it and a palm tree beside it"
+  caption: "From a French notebook. The mountains behind are the painter’s own idea, for the island is flat."
+  place: "Car Nicobar"
+  collection: "Wellcome Collection, London"
+  credit: "Cropped for this site"
+  creator: "Not recorded"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Maison_de_Carnicobar_Wellcome_L0049843.jpg"
+  file: "Maison de Carnicobar Wellcome L0049843.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: nicobar-salt
+  folder: illustrations
+  period: company-age
+  title: "View at Car Nicobar, 1809"
+  alt: "An engraving of a beach with round houses on posts under palms, tall poles with tufts, and islanders with coconuts, barrels and spears"
+  caption: "On the beach lie coconuts and barrels. From the book about Lord Valentia’s journey, on which Salt was the draughtsman."
+  made: "1809"
+  place: "Car Nicobar"
+  creator: "James Fittler (1758–1835), after Henry Salt"
+  material: "Engraving"
+  credit: "Cropped for this site"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Henry_Salt_-_View_at_Car_Nicobar.jpg"
+  file: "Henry Salt - View at Car Nicobar.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: nicobar-statue
+  folder: sculptures
+  period: raj-freedom
+  title: "A kareau with wings"
+  alt: "A slim carved figure of a man with a black top hat, arms thrown up, feathered wings on his back and European shoes"
+  caption: "The healer who carved it gave him the hat of a captain and the wings of a spirit."
+  made: "1880–1925"
+  collection: "Science Museum, London, from the Wellcome collection"
+  material: "Carved and painted wood"
+  dimensions: "134 × 103 × 29 cm"
+  creator: "Not recorded"
+  licence: CC BY 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Wooden_statue,_Nicobar_Islands,_India,_1880-1925_Wellcome_L0058866.jpg"
+  file: "Wooden statue, Nicobar Islands, India, 1880-1925 Wellcome L0058866.jpg"
+  retrieved: 2027-01-02
+  verification: museum-record
+
+- id: nicobar-interior
+  folder: illustrations
+  period: company-age
+  title: "Inside a house on Car Nicobar, 1860"
+  alt: "An engraving of a round room under a high dome of basketwork, with people who sit on the floor of planks, things hung from the roof, and ladders"
+  caption: "The roof is made like a basket. From the travel magazine Le Tour du Monde."
+  made: "1860"
+  place: "Car Nicobar"
+  creator: "Printed in Le Tour du Monde"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Interior_of_a_hut_in_Car_Nicobar.jpg"
+  file: "Interior of a hut in Car Nicobar.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: chanda-1818
+  folder: documents
+  period: company-age
+  title: "Plan of Chanda, 1818"
+  alt: "A printed plan of a town inside a long crooked wall with round towers, with a lake, rivers and the positions of guns outside"
+  caption: "The wall round the town was the work of the Gond kings. British guns broke through it in May 1818."
+  made: "1825"
+  place: "Chandrapur, Maharashtra"
+  creator: "Printed in Journals of the Sieges of the Madras Army"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Siege_of_Chanda,_May_1818.jpg"
+  file: "Siege of Chanda, May 1818.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: gond-dance
+  folder: regional-history
+  period: epilogue
+  title: "A Gussadi dancer, 2022"
+  alt: "A dancer with a blue painted face, a huge round crown of peacock feathers, garlands of marigolds and an orange cloth"
+  caption: "In autumn, around Diwali, groups of Gonds go from village to village and dance."
+  place: "Adilabad, Telangana"
+  creator: "Storysbyharish"
+  photographed: "23 October 2022"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Dandari_Gussadi_dance_07.jpg"
+  file: "Dandari Gussadi dance 07.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: bison-muria
+  folder: regional-history
+  period: epilogue
+  title: "A Muria drummer with horns, 2005"
+  alt: "A dancer with the horns of a bison, feathers and strings of shells before the face, and a long drum, in the yard of a house with a tiled roof"
+  caption: "He is dressed for the bison dance."
+  place: "Bastar, Chhattisgarh"
+  creator: "Yves Picq"
+  photographed: "February 2005"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Inde_bison_muria9471a.jpg"
+  file: "Inde bison muria9471a.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: toda-hut
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Todas before their hut, about 1870"
+  alt: "A brown photograph of a hut like half a barrel, with a front of planks and a tiny door, and six people in cloaks on the grass before it"
+  caption: "One creeps in through the small opening in front."
+  made: "About 1870"
+  place: "Nilgiri hills, Tamil Nadu"
+  creator: "Not recorded"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Toda_people_in_front_of_their_hut_in_the_Nilgiri_Hills_(c._1870).jpg"
+  file: "Toda people in front of their hut in the Nilgiri Hills (c. 1870).jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+  focus: "50% 75%"
+- id: toda-embroidery
+  folder: artefacts
+  period: epilogue
+  title: "Toda embroidery"
+  alt: "A showcase with a black cloth with yellow patterns, a red carpet-like cloth, a white shawl with red and black bands, and two small bags"
+  caption: "At the right the white cloak with its red and black bands."
+  collection: "National Crafts Museum, New Delhi"
+  creator: "Niranjan Ramamurthy"
+  photographed: "26 April 2022"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Toda_embroidery_and_poothkuli_shawls,_National_Crafts_Museum,_New_Delhi.jpg"
+  file: "Toda embroidery and poothkuli shawls, National Crafts Museum, New Delhi.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: toda-couple-1873
+  folder: historical-photographs
+  period: raj-freedom
+  title: "An old Toda couple, 1873"
+  alt: "A photograph of an old man with a white beard and a staff and a woman with long hair, close together in heavy cloaks"
+  caption: "From the book of a colonel who measured the heads of the Todas."
+  made: "1873"
+  place: "Nilgiri hills, Tamil Nadu"
+  creator: "Printed in William E. Marshall’s A Phrenologist amongst the Todas"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Elderly_Toda_Couple,_William_E._Marshall,_1873.jpg"
+  file: "Elderly Toda Couple, William E. Marshall, 1873.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: toda-shrine
+  folder: historical-photographs
+  period: raj-freedom
+  title: "A Toda temple, about 1909"
+  alt: "A tall pointed tower of thatch with a stone on top, behind a wall of boulders, and two men in cloaks beside it"
+  caption: "There were only four of this kind, says Edgar Thurston."
+  made: "Before 1909"
+  place: "Nilgiri hills, Tamil Nadu"
+  creator: "Printed in Edgar Thurston’s Castes and Tribes of Southern India"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Cathredral_of_Todas_in_1900s.jpg"
+  file: "Cathredral of Todas in 1900s.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: bhil-hunters
+  folder: paintings
+  period: mughal-age
+  title: "A family of Bhil hunters, 18th century"
+  alt: "A painting of a family dressed in skirts of leaves: two men with bows, a man who carries a boar on his back, women who drink and eat, and one who lies on a red carpet"
+  caption: "The leaves are an idea of the painter and his rich customers. At court one liked such pictures of the forest."
+  made: "18th century"
+  material: "Opaque watercolour on paper"
+  creator: "Painter not recorded"
+  collection: "University of Michigan Museum of Art, Ann Arbor"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:A_family_of_Bhil_hunters.jpg"
+  file: "A family of Bhil hunters.jpg"
+  retrieved: 2027-01-02
+  verification: museum-record
+
+- id: bhil-arms
+  folder: illustrations
+  period: raj-freedom
+  title: "Bows, arrows and bangles of the Bhils, 1875"
+  alt: "A grey printed plate with a strung bow, quivers, arrows and a row of arm and leg rings"
+  caption: "From an article about the Bhils of Mewar in the journal of the Asiatic Society."
+  made: "1875"
+  creator: "Printed in the Journal of the Asiatic Society of Bengal"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Bhil_Arms_and_Ornaments.jpg"
+  file: "Bhil Arms and Ornaments.jpg"
+  retrieved: 2027-01-02
+  verification: archive-record
+
+- id: tantya-bhil
+  folder: historical-photographs
+  period: raj-freedom
+  title: "Tantya Bhil"
+  alt: "A printed photograph of a man with a beard, a pointed cloth cap, a long white shirt with straps and a long gun"
+  caption: "From a handbook of 1916 about the castes and tribes of central India."
+  creator: "Printed in R. V. Russell’s Tribes and Castes of the Central Provinces"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Tantia_bhil_dacoit.jpg"
+  file: "Tantia bhil dacoit.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: gavari-player
+  folder: regional-history
+  period: epilogue
+  title: "A mask for the Gavri, 2013"
+  alt: "A man in a yellow and green turban who ties on a string and has a big red mask with hair and brass teeth hanging before his chest"
+  caption: "The mask belongs to Budia, one of the chief figures of the play."
+  place: "Udaipur, Rajasthan"
+  creator: "Eklingdas"
+  photographed: "22 September 2013"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gavari_Budia_player_invoking_the_role%27s_tutelary_spirit.jpg"
+  file: "Gavari Budia player invoking the role's tutelary spirit.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: ahmad-shah-zorawar
+  folder: paintings
+  period: company-age
+  title: "Ahmad Shah of Baltistan before Zorawar Singh"
+  alt: "A detail of a painted cloth: two men in white robes sit opposite each other on a yellow floor, with rows of soldiers behind the left one"
+  caption: "A detail of a long painted scroll about the wars in Ladakh and Baltistan. Ahmad Shah sits on the left, the general from Jammu on the right."
+  made: "About 1840s"
+  creator: "Possibly Ganga Ram Nakashi"
+  licence: Public domain
+  licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source: "https://commons.wikimedia.org/wiki/File:Detail_of_%27King_Ahmad_Shah_of_Baltistan_being_produced_before_Wazir_Zorawar_Singh%27,_from_a_painted_scroll_documenting_the_joint_Dogra-Sikh_invasions_of_Ladakh,_Baltistan,_and_Western_Tibet,_ca.1840%27s.jpg"
+  file: "Detail of 'King Ahmad Shah of Baltistan being produced before Wazir Zorawar Singh', from a painted scroll documenting the joint Dogra-Sikh invasions of Ladakh, Baltistan, and Western Tibet, ca.1840's.jpg"
+  retrieved: 2027-01-02
+  verification: needs-check
+
+- id: khaplu-fort
+  folder: regional-history
+  period: epilogue
+  title: "The palace of Khaplu, 2016"
+  alt: "A white building with a wooden balcony of four storeys in the middle of its front, behind a green lawn, under a steep mountain"
+  caption: "The carved balcony is in the style of Kashmir."
+  place: "Khaplu, Gilgit-Baltistan"
+  creator: "Yahya Khan"
+  photographed: "19 August 2016"
+  licence: CC BY-SA 4.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  source: "https://commons.wikimedia.org/wiki/File:Full_view_of_khaplu_fort.jpg"
+  file: "Full view of khaplu fort.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
+
+- id: gilgit-town
+  folder: regional-history
+  period: epilogue
+  title: "Gilgit, 2015"
+  alt: "A grey river with a gravel bank between bare brown mountains, under a dark sky, with a town and trees on the far side"
+  caption: "The town lies on the river, where the valley is a little wider."
+  place: "Gilgit, Gilgit-Baltistan"
+  creator: "Asad"
+  photographed: "17 May 2015"
+  licence: CC BY-SA 3.0
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Gilgit_River_and_Gilgit_City.jpg"
+  file: "Gilgit River and Gilgit City.jpg"
+  retrieved: 2027-01-02
+  verification: photographer-record
 

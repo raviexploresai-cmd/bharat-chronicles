@@ -49,7 +49,7 @@ Two devotional movements changed the valleys for good. [[shankaradeva|Shankarade
 
 ## Empires
 
-Burmese armies held Assam and Manipur in the early nineteenth century ([[burmese-assam]]). The British threw them out in 1826 and stayed. In the plains they planted [[tea]], and brought in hundreds of thousands of labourers from central India to pick it, on contracts that made leaving a crime. In the hills they fought for most of the century: with the [[tirot-sing|Khasis]], the Pnar of Jaintia, the Nagas and the Lushais. Afterwards they left many clans to run their own affairs, and drew a line which outsiders needed a permit to cross.
+Burmese armies held Assam and Manipur in the early nineteenth century ([[burmese-assam]]). The British threw them out in 1826 and stayed. In the plains they planted [[tea]], and brought in hundreds of thousands of labourers from central India to pick it, on contracts that made leaving a crime. In the hills they fought for most of the century: with the [[tirot-sing|Khasis]], the [[kiang-nangbah|Pnar of Jaintia]], the [[khonoma|Nagas]], the [[lushai-expedition|Lushais]] and the [[adi-expedition|Adis]]. Afterwards they left many clans to run their own affairs, and drew a line which outsiders needed a permit to cross.
 
 The great [[earthquakes|earthquake]] of 1897 threw down every stone building from Shillong to Agartala. In 1944 the Japanese army came over the hills and was stopped at [[imphal-kohima|Imphal and Kohima]]. The women of Imphal had already shown twice, in 1904 and 1939, what a market can do to a government ([[nupi-lan]]).
 
@@ -57,4 +57,4 @@ The great [[earthquakes|earthquake]] of 1897 threw down every stone building fro
 
 In 1947 [[partition-1947|Partition]] cut the region off from its nearest port. What ties it to the rest of India is a corridor some twenty kilometres wide. Sylhet went to Pakistan by a vote, refugees came the other way, and in Tripura the hill peoples soon found themselves a minority. Tripura and Manipur joined India in October 1949.
 
-The Naga National Council declared the Nagas independent on 14 August 1947, a day before India was, and the fighting over it went on for decades [@dadm-nagas]. [[gaidinliu|Gaidinliu]], who had risen against the British at sixteen, went underground again in 1960, against them. Assam, which had once included nearly all of this, was divided into the states of today between 1963 and 1987.
+The Naga National Council declared the [[nagas|Nagas]] independent on 14 August 1947, a day before India was, and the fighting over it went on for decades [@dadm-nagas]. Its leader [[phizo|Phizo]] died in exile. The [[mizos|Mizos]] fought for twenty years as well, and got a state of their own in 1987. [[gaidinliu|Gaidinliu]], who had risen against the British at sixteen, went underground again in 1960, against them. Assam, which had once included nearly all of this, was divided into the states of today between 1963 and 1987.

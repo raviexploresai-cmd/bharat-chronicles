@@ -31,6 +31,6 @@ William Lambton began at Madras with a steel chain of a hundred feet laid in woo
 
 From Dehra Dun surveyors looked at the snow peaks of Nepal, which they were not allowed to enter. In 1852 the computers, most of them Bengalis, found that number XV was higher than all the others. It was named after a man who had never seen it and who objected. Tibetans call it Chomolungma.
 
-Beyond the frontier Indians went alone. The schoolmaster Nain Singh Rawat walked to Lhasa in 1865–66 as a pilgrim, counting paces on a rosary of a hundred beads where there should have been 108, with a thermometer in his staff.
+Beyond the frontier Indians went alone. The schoolmaster Nain Singh Rawat walked to Lhasa in 1865–66 as a pilgrim, counting paces on a rosary of a hundred beads where there should have been 108, with a thermometer in his staff. In 1913 two officers walked along the mountains east of Bhutan, and the [[mcmahon-line|McMahon Line]] was drawn on their map.
 
 Matthew Edney calls the result an image of an ordered India which the British believed and which reality never quite matched [@edney-1997].

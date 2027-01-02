@@ -35,6 +35,6 @@ Francis Xavier baptised fishing villages on the Tamil coast in the 1540s. Robert
 
 Protestant missions began at Tranquebar in 1706 with two Germans in Danish service, who printed a Tamil New Testament. William Carey and his colleagues at Serampore put all or part of the Bible into some forty languages from 1800. Often the first grammar, type and newspaper of a language came from a mission. So did schools for girls and hospitals. The missionaries' view of Hinduism also did lasting harm.
 
-Those who joined in large numbers after 1860 were mostly people for whom the old order held nothing: Dalits in the Punjab, Andhra and the far south, and the hill peoples of the north-east and Chotanagpur. Many found that caste sat in the pew beside them [@frykenberg-2008].
+Those who joined in large numbers after 1860 were mostly people for whom the old order held nothing: Dalits in the Punjab, Andhra and the far south, and the hill peoples of [[mizos|the north-east]] and Chotanagpur. Many found that caste sat in the pew beside them [@frykenberg-2008].
 
 [[pandita-ramabai|Pandita Ramabai]], Narayan Vaman Tilak and others looked for a faith that would be Christian and Indian at once.

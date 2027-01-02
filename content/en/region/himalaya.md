@@ -31,6 +31,6 @@ Farther east every valley has a history of its own. [[nepal|Nepal]] grew out of 
 
 After the [[anglo-nepalese-war|war with Nepal]] of 1814 to 1816 the hills from Kumaon to the Sutlej were British or under British protection. Shimla, Mussoorie and Darjeeling were founded to escape the heat, and from Shimla India was governed for half the year. Nepali workers came to the [[tea]] gardens of Darjeeling, and are the majority there now.
 
-Beyond the passes the British saw an empty space on the map, and in it they feared the Russians. Pandits disguised as pilgrims measured Tibet with their steps ([[survey-of-india]]). In [[lhasa-1904|1904 an army]] went to Lhasa. The line which Henry McMahon drew at a conference with Tibet in 1914 is the disputed frontier between India and China today.
+Beyond the passes the British saw an empty space on the map, and in it they feared the Russians. Pandits disguised as pilgrims measured Tibet with their steps ([[survey-of-india]]). In [[lhasa-1904|1904 an army]] went to Lhasa. The [[mcmahon-line|line]] which Henry McMahon drew at a conference with Tibet in 1914 is the disputed frontier between India and China today.
 
 The mountains themselves are not at rest. India is still being pushed under them, by about two centimetres a year, and the great [[earthquakes]] of 1905, 1934 and 1950 came from there [@bilham-2004].

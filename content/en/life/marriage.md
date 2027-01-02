@@ -39,7 +39,7 @@ A royal wedding was politics with music. For everybody else it was also the larg
 
 The *Laws of Manu* count eight kinds of marriage. The best is the gift of a daughter, dressed and decked, to a learned man whom the father has invited. Lower down come the marriage of two lovers who did not ask, marriage for a price, and marriage by capture. The last on the list is to come upon a girl while she sleeps. That one, and buying a bride, "must never be used". A father who takes even a small sum, the book says, "is a seller of his offspring". And then the line that everybody quotes: "Where women are honoured, there the gods are pleased" [@buhler-manu-1886].
 
-The list shows what was going on, or the author would not have had to forbid it. In much of the south a man married his cousin or his sister's daughter, which northern lawyers thought shocking. In the hills brothers shared a wife. A Muslim marriage is a contract, with a sum promised to the bride. Hindu law knew no divorce, but many castes did, and settled it before the council with a fine and a dinner.
+The list shows what was going on, or the author would not have had to forbid it. In much of the south a man married his cousin or his sister's daughter, which northern lawyers thought shocking. In the hills brothers shared a wife, in the Himalaya and among the [[todas|Todas]]. A Muslim marriage is a contract, with a sum promised to the bride. Hindu law knew no divorce, but many castes did, and settled it before the council with a fine and a dinner.
 
 [[akbar|Akbar]] disliked child marriage and forbade it, allowed widows to marry again, and wanted no woman burned against her will [@malleson-akbar]. Whether anyone outside the court noticed is not known.
 

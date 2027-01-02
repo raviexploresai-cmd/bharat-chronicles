@@ -46,4 +46,4 @@ In the plain of [[manipur|Manipur]] four Indian divisions, with British battalio
 
 It was the greatest defeat on land that the Japanese army had suffered until then. The British and Indian losses were about 16,500.
 
-Nagas had carried loads, brought in the wounded, and told Slim's officers what they saw behind the lines [@sempa-2023]. On the memorial stone, which they dragged up the hill, stands the inscription that many visitors know by heart: "When you go home, tell them of us and say, for your tomorrow, we gave our today." Beside it are the names of 917 Hindus and Sikhs who were cremated here according to their faith [@nam-imphal].
+[[nagas|Nagas]] had carried loads, brought in the wounded, and told Slim's officers what they saw behind the lines [@sempa-2023]. On the memorial stone, which they dragged up the hill, stands the inscription that many visitors know by heart: "When you go home, tell them of us and say, for your tomorrow, we gave our today." Beside it are the names of 917 Hindus and Sikhs who were cremated here according to their faith [@nam-imphal].

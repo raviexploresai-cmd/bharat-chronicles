@@ -20,7 +20,7 @@ On the map the islands look like stepping stones from Burma to Sumatra. For most
 
 The people of the Andamans hunted, fished and wanted no visitors ([[andamanese-peoples]]). Nobody can say how long they had been there when the first ships passed.
 
-The Nicobarese came from the other direction. Their language belongs to the same family as Khmer and that of the [[khasi-jaintia|Khasis]] in India. They lived in large houses on posts, kept pigs and sold coconuts. About 1900 there were 6,700 of them, and they had fifteen million nuts a year, of which they ate two thirds and exported the rest [@eb1911-nicobar]. Ships that wanted water and nuts called at the Nicobars. Ships that ran on a reef there were plundered.
+The [[nicobarese|Nicobarese]] came from the other direction. Their language belongs to the same family as Khmer and that of the [[khasi-jaintia|Khasis]] in India. They lived in large houses on posts, kept pigs and sold coconuts. About 1900 there were 6,700 of them, and they had fifteen million nuts a year, of which they ate two thirds and exported the rest [@eb1911-nicobar]. Ships that wanted water and nuts called at the Nicobars. Ships that ran on a reef there were plundered.
 
 The islands are on the list of places that the [[chola-srivijaya-raid|Chola fleet]] claimed to have visited in 1025.
 
@@ -28,7 +28,7 @@ The islands are on the list of places that the [[chola-srivijaya-raid|Chola flee
 
 ## Flags on the beach
 
-From the seventeenth century on missionaries tried the Nicobars, and died of fever. Denmark claimed them, and France, and Austria. Denmark tried hardest. In 1869 it handed its rights to Britain. A convict settlement at Nancowry was given up in 1888, because too many died there as well [@eb1911-nicobar].
+From the seventeenth century on missionaries tried the Nicobars, and died of fever. It was an islander, [[john-richardson|John Richardson]], who made the Nicobars Christian in the end. Denmark claimed them, and France, and Austria. Denmark tried hardest. In 1869 it handed its rights to Britain. A convict settlement at Nancowry was given up in 1888, because too many died there as well [@eb1911-nicobar].
 
 In the Andamans the British had come to stay. After the revolt of 1857 they needed a place for prisoners. The [[cellular-jail|penal colony]] of Port Blair took in about 83,000 people from India and Burma between 1858 and 1939 [@anderson-2018]. The forests were cut by convicts, and by workers brought from Ranchi and by Karens from Burma.
 

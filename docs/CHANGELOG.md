@@ -147,6 +147,19 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 64 pictures were added. For Hiralal Sen, P. K. Rosy, Palwankar Baloo, Muhammad Baqir, football, the Mughal news writers and the press laws no suitable picture with a certain licence was found. They have none.
 - Stories that are told everywhere and that no source of the time confirms are marked, such as Hitler's offer to Dhyan Chand and the wager behind the first Indian circus.
 
+## Hill and border peoples, 2 January 2027
+
+- 40 new articles of 190 to 420 words.
+  - **The north-east:** the Nagas, Khonoma, Jadonang and Phizo; the Mizos, the Lushai expedition, Ropuiliani and the famine after the bamboo flowers; the peoples of Arunachal, the Apatanis, Tawang, the sixth Dalai Lama, the Adi expedition and the McMahon line; the Garos, the Bodos, the Kuki rising, Kiang Nangbah; farming with fire and the root bridges; Verrier Elwin.
+  - **The Chittagong hills** and Kalindi Rani of the Chakmas.
+  - **Nepal and Sikkim:** the Kiratis, Sirijunga, the Lepchas, the Tharu.
+  - **The north-west:** Gilgit and Baltistan, the kingdoms of Baltistan and Hunza, the rock pictures of Chilas, Gilgit in 1947, the Kalasha.
+  - **The islands and the centre:** the Nicobarese, their carved scare-devils, Bishop John Richardson; the Gonds, the Bhils, the Todas, and the Bastar rising of 1910.
+- 24 older articles now lead to the new ones.
+- 107 sources were added. Many are articles in journals and newspapers, gazetteers and reports of British officers, and works by anthropologists. Much of what is written about these peoples was written by those who ruled them. The articles say so where it matters.
+- 70 pictures were added. Many are colonial photographs of people who were not asked and whose names were not recorded. For Jadonang, Phizo, Ropuiliani, Kalindi Rani, Kiang Nangbah and John Richardson no portrait with a certain licence was found. Their articles show a place or a thing instead.
+- Articles without an exact year now show what is known about the time below the title. Until now the line was left out.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.

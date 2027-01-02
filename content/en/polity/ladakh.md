@@ -30,7 +30,7 @@ weight: 2
 reviewed: 2026-12-26
 ---
 
-King Jamyang Namgyal of Ladakh marched against his Muslim neighbours in Baltistan about 1600 and was taken prisoner. While he was held there he fell in love with the ruler's daughter. She went home with him as queen, and their son became the best known of all the kings of Ladakh [@raffelsberger-2021].
+King Jamyang Namgyal of Ladakh marched against his Muslim neighbours in [[baltistan|Baltistan]] about 1600 and was taken prisoner. While he was held there he fell in love with the ruler's daughter. She went home with him as queen, and their son became the best known of all the kings of Ladakh [@raffelsberger-2021].
 
 The son, Sengge Namgyal, built the palace that stands over Leh. It has nine storeys, and sloping walls like a fort in Tibet. The man who designed it was a Muslim carpenter from Baltistan [@raffelsberger-2021].
 

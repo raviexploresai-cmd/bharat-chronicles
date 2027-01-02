@@ -25,7 +25,7 @@ const prev = row[at - 1], next = row[at + 1];
         <a class="onward-pic" href={link(locale, x.path)} data-age={ageOf(x)}>
           <Fragment set:html={img(heroIn(lib, x)!, { sizes: '(min-width: 60rem) 20rem, 80vw', alt: '' })} />
           <strong>{x.title}</strong>
-          <span>{typeLabel(x)}{x.start !== undefined && `, ${datesOf(x)}`}</span>
+          <span>{typeLabel(x)}{(x.start !== undefined || x.dates) && `, ${datesOf(x)}`}</span>
         </a>
       ))}
       {rest.length > 0 && <ul class="onward-list">{rest.map((x) => <li><a href={link(locale, x.path)} data-k={x.id}>{x.title}</a></li>)}</ul>}

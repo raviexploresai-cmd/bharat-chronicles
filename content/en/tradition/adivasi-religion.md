@@ -50,7 +50,7 @@ The clans have their names from animals and plants: Lakra is the tiger, Xaxa the
 
 Such religion has no book, no founder and no word for itself. The people of the plains called it superstition. Missionaries, who began to work here in the 1840s, looked for the Devil and found him in Maran Buru. A great number of Mundas, Oraons and Santals became Christians, partly because a missionary would go to court with them against a landlord. [[birsa-munda|Birsa Munda]] had been to a mission school before he preached a faith of his own.
 
-Elsewhere it looks different. The Gonds of central India worship Persa Pen, the great god, under a saja tree, with bards who know the songs of each clan. The peoples of [[northeast-india|the northeast]] have again other gods, and among the Khasis too there are woods that no one may enter.
+Elsewhere it looks different. The [[gonds|Gonds]] of central India worship Persa Pen, the great god, under a saja tree, with bards who know the songs of each clan. The peoples of [[northeast-india|the northeast]] have again other gods, and among the Khasis too there are woods that no one may enter.
 
 ## A box to tick
 

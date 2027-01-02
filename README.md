@@ -10,10 +10,10 @@ The site is a folder of ordinary web pages. It needs no server, database, accoun
 
 | | |
 | --- | --- |
-| Articles | 839 entries, about 246,000 words, in 15 sections |
-| Links between them | 4,390 recorded relationships |
-| Pictures | 976, all openly licensed or in the public domain, each with its source and licence |
-| Sources | 1,385 cited, from a register of 1,531 |
+| Articles | 879 entries, about 258,000 words, in 15 sections |
+| Links between them | 4,611 recorded relationships |
+| Pictures | 1,046, all openly licensed or in the public domain, each with its source and licence |
+| Sources | 1,492 cited, from a register of 1,640 |
 | Atlas | 1,379 dated outlines of states, 21 routes, capitals, sites, inscriptions and events, 10,000 BCE to 1947 |
 | Tools | Timeline, web of connections, comparison, family charts, road to 1947, relief model, six activities, search |
 

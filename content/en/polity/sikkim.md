@@ -34,7 +34,7 @@ Three holy men met at Yuksom, so the story goes, and enthroned a fourth man. Tha
 
 The historian Saul Mullard went through the oldest papers and found a plainer tale. There had been fighting, and one family came out on top. Religion was brought in to give it the right to rule. "The creation of the state was primarily a political event" [@wagner-2012].
 
-One of those papers is an agreement between three peoples, the Lho, the Mon and the Tsong. We would say Bhutia, Lepcha and Limbu. They signed it in 1663 and acknowledged the king. Lepchas and Limbus held high offices under him [@halkias-2012; @mohora-sikkim].
+One of those papers is an agreement between three peoples, the Lho, the Mon and the Tsong. We would say Bhutia, [[lepchas|Lepcha]] and [[kiratis|Limbu]]. They signed it in 1663 and acknowledged the king. Lepchas and Limbus held high offices under him [@halkias-2012; @mohora-sikkim].
 
 ## Between larger neighbours
 

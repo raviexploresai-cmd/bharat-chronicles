@@ -22,7 +22,7 @@ reviewed: 2026-12-26
 
 Until the eighteenth century the name Nepal meant one bowl-shaped valley. The country that carries the name today is the work of the hill kingdom of Gorkha.
 
-It has three belts, and each has a history of its own: the hot lowland of the Tarai, the hills, and the high valleys behind the main range, where people speak languages close to Tibetan. More than a hundred languages are spoken in it.
+It has three belts, and each has a history of its own: the hot lowland of the Tarai, home of the [[tharu|Tharus]], the hills, and the high valleys behind the main range, where people speak languages close to Tibetan. More than a hundred languages are spoken in it.
 
 ## The plains
 
@@ -40,7 +40,7 @@ The people of the valley, the Newars, speak a Tibeto-Burman language. Their wood
 
 From 1743 [[prithvi-narayan-shah|Prithvi Narayan Shah]] and his successors joined some sixty small states into [[gorkha-nepal|one kingdom]], and marched on to the Sutlej and the Tista. The [[anglo-nepalese-war|war with the East India Company]] in 1814–16 cost it a third of its land. The winners then began to recruit its soldiers, who are known to the world as [[gurkhas|Gurkhas]].
 
-Land was the pay of the army. Hill peoples such as the Limbus lost much of what they had held in common. Nepali, the language of Gorkha, became that of the state. Out of it came the Ramayana of [[bhanubhakta-acharya|Bhanubhakta Acharya]], the first book that nearly everybody in the country knew.
+Land was the pay of the army. Hill peoples such as the [[kiratis|Limbus]] lost much of what they had held in common. Nepali, the language of Gorkha, became that of the state. Out of it came the Ramayana of [[bhanubhakta-acharya|Bhanubhakta Acharya]], the first book that nearly everybody in the country knew.
 
 ## Ranas
 
