@@ -73,6 +73,7 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 - Later on 28 December 2026, after 42 more on artists, craftspeople and people from Bangladesh and Sri Lanka: 1,079 files were compared and all were identical. 14 of 14 browser checks passed. The 42 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge.
 - On 30 December 2026, after 41 more on work and migration: 1,049 files were compared and all were identical. 14 of 14 browser checks passed. The 41 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge. Lighthouse gave the article on servants 92 points on a phone, because the text moved when the fonts arrived (layout shift 0.178). The stand-in font was corrected the same day, and the same article then had 100 points and no shift. After that second publication 910 files were compared: 4 pages still came in their old form at first, and one of the 14 browser checks met an old page without its style sheet. A minute later all 910 were identical and 14 of 14 checks passed.
 - On 31 December 2026, after 45 more on film, theatre, sport and the press: 1,145 files were compared and all were identical. 14 of 14 browser checks passed. The 45 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge. Lighthouse gave three of the new articles 100 points in every category on a phone.
+- On 2 January 2027, after 40 more on hill and border peoples: 1,228 files were compared and all were identical. 14 of 14 browser checks passed. The 40 new articles and four older ones opened at 390 and 1440 px without an error, a missing picture or text off the edge. Lighthouse gave three of the new articles 100 points in every category on a phone.
 
 | Page, on Lighthouse's simulated phone | Performance | Accessibility | Best practices | SEO | Largest paint |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -118,6 +119,9 @@ Tested on 24 December 2026 at <https://bharat-chronicles.bharat-equity-intellige
 | Art (Cinema), added 31 December | 100 | 100 | 100 | 100 | 1.3 s |
 | Person (Dhyan Chand), added 31 December | 100 | 100 | 100 | 100 | 1.3 s |
 | Everyday life (Cricket), added 31 December | 100 | 100 | 100 | 100 | 1.3 s |
+| Everyday life (the Nagas), added 2 January | 100 | 100 | 100 | 100 | 1.4 s |
+| Region (the Chittagong hills), added 2 January | 100 | 100 | 100 | 100 | 1.6 s |
+| Person (the sixth Dalai Lama), added 2 January | 100 | 100 | 100 | 100 | 1.7 s |
 
 ## Outside links
 
