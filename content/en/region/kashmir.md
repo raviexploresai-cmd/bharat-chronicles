@@ -24,6 +24,6 @@ Between the ninth and eleventh centuries Kashmiri writers reshaped Indian aesthe
 
 ## Sultans and saints
 
-A Muslim dynasty came to power in 1339 without a conquest from outside. Sultan Zayn al-Abidin (reigned 1420–70) invited weavers and papermakers, protected Hindu subjects and had Sanskrit works translated. Akbar annexed the [[kashmir-sultanate|sultanate]] in 1586, and Mughal emperors laid out the gardens on Dal Lake. Afghan and Sikh rule followed. In 1846 the British sold the valley to Gulab Singh of Jammu for seven and a half million rupees.
+A Muslim dynasty came to power in 1339 without a conquest from outside. Sultan Zayn al-Abidin (reigned 1420–70) invited weavers and papermakers, protected Hindu subjects and had Sanskrit works translated. Akbar annexed the [[kashmir-sultanate|sultanate]] in 1586, and Mughal emperors laid out the [[shalimar-srinagar|gardens]] on [[dal-lake|Dal Lake]]. Afghan and Sikh rule followed. In 1846 the British sold the valley to Gulab Singh of Jammu for seven and a half million rupees.
 
 In October 1947 his descendant acceded to India during an invasion from the north-west. Five days later the garrison of [[gilgit-1947|Gilgit]] rose against him. The dispute that followed is outside the scope of this site.

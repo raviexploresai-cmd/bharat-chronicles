@@ -39,7 +39,7 @@ He learned English properly at Cork, and eloped with a girl from a Protestant fa
 
 ## Hookahs in Marylebone
 
-About 1807 the family moved to London. He gave steam baths to the rich at the house of a nabob, and in 1810 opened the Hindostanee Coffee House, off Portman Square. There were bamboo chairs, hookahs with “real Chilm tobacco”, and "Indian dishes, in the highest perfection". The gentlemen who had been in India had cooks of their own. In 1812 he was bankrupt, and others carried the coffee house on without him for twenty years [@fisher-whc-2013; @southasianbritain-mahomed].
+About 1807 the family moved to London. He gave steam baths to the rich at the house of a nabob, and in 1810 opened the Hindostanee [[coffee|Coffee]] House, off Portman Square. There were bamboo chairs, hookahs with “real Chilm tobacco”, and "Indian dishes, in the highest perfection". The gentlemen who had been in India had cooks of their own. In 1812 he was bankrupt, and others carried the coffee house on without him for twenty years [@fisher-whc-2013; @southasianbritain-mahomed].
 
 ## Shampoo
 

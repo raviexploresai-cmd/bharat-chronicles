@@ -33,6 +33,6 @@ From the flat fields of northern Bengal it looks like a hill, and *paharpur* mea
 
 The plan was something new. The temple is no longer at the back of a court but in the middle of it, in the shape of a cross with terraces rising to a central shaft. Pagan in Burma and Loro Jonggrang and Candi Sewu in Java have buildings on similar lines, and the route of ideas is not hard to imagine.
 
-The clay plaques around the base are cheerful and local. A man bends under two loads on a pole. A woman draws water. A jackal, a snake charmer, a bearded ascetic. Stone images below them are mostly of Hindu gods, and some may come from an older temple [@unesco-322].
+The clay plaques around the base are cheerful and local. A man bends under two loads on a pole. A woman draws water. A jackal, a [[snake-charmers|snake charmer]], a bearded ascetic. Stone images below them are mostly of Hindu gods, and some may come from an older temple [@unesco-322].
 
 Soldiers from eastern Bengal set the place on fire in the eleventh century, according to an inscription at Nalanda that commemorates the monk who died clinging to the Buddha's feet. It recovered for a time and then faded out.

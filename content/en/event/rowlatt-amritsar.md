@@ -40,7 +40,7 @@ The war was won. Indians expected something in return. In March 1919 the governm
 
 ## Amritsar
 
-On 9 April Hindus and Muslims in Amritsar celebrated a festival together, drinking from the same cups. That alarmed the authorities. Next morning their two leaders, the lawyer Saifuddin Kitchlew, a Muslim, and Dr Satyapal, a Hindu, were invited to the magistrate's bungalow and driven away. A crowd that went to ask for them was fired on at a bridge. It turned back into the city, burned banks and killed five Europeans. A missionary, Marcella Sherwood, was knocked off her bicycle and beaten. Indian neighbours saved her.
+On 9 April Hindus and Muslims in Amritsar celebrated a festival together, drinking from the same cups. That alarmed the authorities. Next morning their two leaders, the lawyer Saifuddin Kitchlew, a Muslim, and Dr Satyapal, a Hindu, were invited to the magistrate's bungalow and driven away. A crowd that went to ask for them was fired on at a bridge. It turned back into the city, burned banks and killed five Europeans. A missionary, Marcella Sherwood, was knocked off her [[bicycles|bicycle]] and beaten. Indian neighbours saved her.
 
 Dyer arrived on the 11th. On the 13th he had it announced in some streets that meetings were forbidden. It was the spring festival of Baisakhi. In the late afternoon fifteen to twenty thousand people were in [[jallianwala-bagh|Jallianwala Bagh]], some for a protest meeting and many just resting before the walk home to their villages.
 

@@ -27,7 +27,7 @@ weight: 1
 reviewed: 2026-12-28
 ---
 
-"This *sujni* was made for Barada Kanta Basu of Jangalbadhal by his daughter, me." The words are embroidered on a quilt that is so finely stitched that it looks the same from the front and from the back [@richardson-kantha-2022].
+"This *sujni* was made for Barada Kanta Basu of Jangalbadhal by his daughter, me." The words are embroidered on a [[quilts|quilt]] that is so finely stitched that it looks the same from the front and from the back [@richardson-kantha-2022].
 
 It is a *kantha*. For this, five to seven worn-out saris are laid on top of each other and sewn together with thousands of small stitches. The coloured thread is drawn from the borders of the same saris. Poor women made kanthas because blankets cost money. Others, like Manadasundari, made them for months or years, out of love, in the hours when the household did not need them. In every house in Bengal there was somebody who could do it, and hardly anyone thought of it as art.
 

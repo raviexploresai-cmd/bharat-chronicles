@@ -36,6 +36,6 @@ In 1877 grain was sent by rail out of the hungry districts to where people could
 
 The survivors left for [[leaving-home|Ceylon, Burma and Mauritius]] by the hundred thousand.
 
-A commission in 1880 laid down what was to be done in future: watch the signs, start public works early, feed those who cannot work. These famine codes were sensible, cautious and mean, and when they were applied in time they worked. In 1899 they were not enough. In Gujarat, which had not seen a famine for generations, farmers lost first their cattle and then their families [@davis-2001; @dyson-2018].
+A commission in 1880 laid down what was to be done in future: watch the signs, start public works early, feed those who cannot work. These famine codes were sensible, cautious and mean, and when they were applied in time they worked. In 1899 they were not enough. In Gujarat, which had not seen a famine for generations, farmers lost first their [[cattle|cattle]] and then their families [@davis-2001; @dyson-2018].
 
 Amartya Sen later showed that famines are seldom caused by an absolute lack of food. People starve when what they own or earn no longer buys it [@sen-1981].

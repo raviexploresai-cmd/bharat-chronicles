@@ -33,6 +33,6 @@ In 1580 officials of [[akbar|Akbar]]'s minister Todar Mal had measured fields wi
 
 This had two effects. Peasants had to sell their grain to get silver, and so markets, [[markets|moneylenders]] and coins reached every village. And an officer who was leaving soon had no reason to spare the land. François Bernier, a French doctor at the court, thought that this was ruining the country. Irfan Habib took the argument further: the peasant was squeezed until he ran away or rebelled, and in the end this brought the empire down [@habib-1963]. Others see growing trade and new wealth in the provinces up to 1750 [@alam-2013].
 
-India imported little except silver, gold, horses and curiosities. There were *karkhanas*, royal workshops, for carpets, robes, scent and guns, but most things were made in the house of the maker with tools worth a few rupees.
+India imported little except silver, gold, horses and curiosities. There were *karkhanas*, royal workshops, for carpets, robes, [[scent|scent]] and guns, but most things were made in the house of the maker with tools worth a few rupees.
 
 Shireen Moosvi's studies of the statistics in the *Ain-i Akbari* suggest that perhaps fifteen per cent of the people lived in towns, more than in 1900 [@moosvi-2008; @raychaudhuri-habib-1982].

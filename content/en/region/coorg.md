@@ -31,7 +31,7 @@ There is no history of Coorg by Coorgs before the eighteenth century, only stori
 
 ## Coffee
 
-In 1834 the last raja was deposed and Coorg was annexed. The inhabitants wished it, said the proclamation. In 1837 some of them rose against it [@aivarnad-2020]. Then Europeans found out what the slopes were good for. From the 1850s they cleared the forest for coffee, which grows here in the shade of big trees.
+In 1834 the last raja was deposed and Coorg was annexed. The inhabitants wished it, said the proclamation. In 1837 some of them rose against it [@aivarnad-2020]. Then Europeans found out what the slopes were good for. From the 1850s they cleared the forest for [[coffee|coffee]], which grows here in the shade of big trees.
 
 Coorg was a province by itself, with a commissioner instead of a governor. In 1950 it became a state of the Union, the smallest again, and in 1956 it was joined to Mysore, which is Karnataka now.
 

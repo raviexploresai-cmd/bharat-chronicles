@@ -23,7 +23,7 @@ stream: colonial
 weight: 1
 ---
 
-Mir Qasim, whom the Company had made nawab in 1760, was too good at it. He balanced the budget, drilled an army, and objected when Englishmen used their free pass to trade in salt and betel without duty, and to ruin his own subjects. When he abolished duties for everybody they went to war with him.
+Mir Qasim, whom the Company had made nawab in 1760, was too good at it. He balanced the budget, drilled an army, and objected when Englishmen used their free pass to trade in salt and [[paan|betel]] without duty, and to ruin his own subjects. When he abolished duties for everybody they went to war with him.
 
 He found refuge in Awadh. The homeless emperor Shah Alam was there too.
 

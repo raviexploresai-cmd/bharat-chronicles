@@ -33,7 +33,7 @@ In the weeks before Dussehra the story of [[ramayana|Rama]] is played all over n
 
 The most famous Ramlila is that of the Raja of Benares, at Ramnagar on the other bank of the Ganga. It goes back to Udit Narayan Singh, who ruled from 1795 to 1835. His successor Ishwari Prasad had poets write the dialogue. There are gardens, tanks and buildings which serve as Ayodhya, the forest and Lanka, miles apart. Actors and audience go from one to the other. Lanka alone is a field of 600 by 900 feet [@lothspeich-ramlila-2020; @schechner-ramlila-2000].
 
-Twelve Brahmins chant the poem of [[tulsidas|Tulsidas]]. Then the actors shout their lines, for there are no microphones. When somebody set them up in the 1940s, the audience smashed them. The light comes from lanterns and flares.
+Twelve Brahmins chant the poem of [[tulsidas|Tulsidas]]. Then the actors shout their lines, for there are no microphones. When somebody set them up in the 1940s, the audience smashed them. The light comes from [[light|lanterns]] and flares.
 
 The boys who play Rama, his brothers and Sita are gods for the month. The Raja, in whom people see Shiva, watches every evening. On the day of Ravana's death he goes home early. "It is not proper for one king to witness the death of another" [@schechner-ramlila-2000].
 

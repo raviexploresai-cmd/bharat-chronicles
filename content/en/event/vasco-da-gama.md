@@ -32,7 +32,7 @@ The first man sent ashore was a convict. Two merchants from Tunis met him and ad
 
 They found spices. For three months they also believed that they had found Christians, and prayed in a Hindu temple, though one of the company remarked that if this was the Devil he worshipped the true God.
 
-The king, called Samudri or Zamorin, sat on a green couch chewing betel. The gifts for him were striped cloth, hats, coral, hand basins, sugar, oil and honey. His officers laughed: the poorest merchant from Mecca gave more. Business was slow.
+The king, called Samudri or Zamorin, sat on a green couch chewing [[paan|betel]]. The gifts for him were striped cloth, hats, coral, hand basins, sugar, oil and honey. His officers laughed: the poorest merchant from Mecca gave more. Business was slow.
 
 The sea the Portuguese had entered was old, busy and in no one's possession. What they added was artillery on ships, and the claim that nobody else might sail without their permission. On his second voyage da Gama stopped a vessel with [[hajj|pilgrims coming home from Mecca]], took its goods, and burned it with hundreds of men, women and children on board. He then bombarded Calicut.
 

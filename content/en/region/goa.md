@@ -32,7 +32,7 @@ At first only the islands were ruled by it. Bardez and Salcete were added in 154
 
 ![[rachol|right]]
 
-A culture of its own came out of it. Here the first books in India were [[printing|printed]], in 1556. A doctor, [[garcia-de-orta]], wrote on its plants, and an English priest wrote the [[krista-purana]]. Chillies, cashew nuts and pineapples came ashore from Brazil. Konkani is written in several scripts. The law that sons and daughters inherit alike came from Lisbon and has been kept.
+A culture of its own came out of it. Here the first books in India were [[printing|printed]], in 1556. A doctor, [[garcia-de-orta]], wrote on its plants, and an English priest wrote the [[krista-purana]]. [[new-plants|Chillies, cashew nuts and pineapples]] came ashore from Brazil. Konkani is written in several scripts. The law that sons and daughters inherit alike came from Lisbon and has been kept.
 
 ## 1961
 

@@ -28,4 +28,4 @@ On a terrace above the marshes of the Jhelum people dug pits up to four metres d
 
 They had polished axes, bone harpoons and needles, and rectangular knives with holes that look very like those of northern China. A pot with a horned head, and another holding 950 beads of agate and carnelian, came from the Indus plain.
 
-A stone slab shows two hunters attacking a stag, one with a spear and one with a bow, below what may be two suns or a sun and a star. Dogs, wolves and ibex were buried with humans or by themselves [@coningham-2015; @singh-2008].
+A stone slab shows two hunters attacking a stag, one with a spear and one with a bow, below what may be two suns or a sun and a star. [[house-animals|Dogs]], wolves and ibex were buried with humans or by themselves [@coningham-2015; @singh-2008].

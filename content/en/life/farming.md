@@ -42,11 +42,11 @@ Everything hung on the monsoon. The handbook tells the farmer how to forecast it
 
 ## What grew
 
-Most fields gave two crops a year, one for the rains and one for the winter. The *Ain-i Akbari* of [[abul-fazl|Abul Fazl]], in the 1590s, lists thirty-nine for the province of Agra and forty-three for Delhi, and says that Bengal had fifty kinds of rice. Farmers were quick to take up what paid. Tobacco reached the Mughal court in 1604 and was in fields all over the country a few years later. Maize, chillies and potatoes had come from [[food|America]] as well [@ncert-peasants].
+Most fields gave two crops a year, one for the rains and one for the winter. The *Ain-i Akbari* of [[abul-fazl|Abul Fazl]], in the 1590s, lists thirty-nine for the province of Agra and forty-three for Delhi, and says that Bengal had fifty kinds of rice. Farmers were quick to take up what paid. [[tobacco|Tobacco]] reached the Mughal court in 1604 and was in fields all over the country a few years later. [[new-plants|Maize, chillies and potatoes]] had come from [[food|America]] as well [@ncert-peasants].
 
 ![[harvest-1888|left]]
 
-Water was led in from tanks and canals, or lifted. In Punjab it was done with a wheel and a chain of pots, which an ox turned. Around Agra oxen pulled up a leather bucket on a rope, and one man drove while another emptied. [[babur|Babur]] watched them at it and wrote down how it was done [@ncert-peasants]. In the south men used their own weight. They walked up and down a beam that hung over the well with a bucket at one end, and held on to a rail.
+Water was led in from tanks and canals, or lifted. In Punjab it was done with a wheel and a chain of pots, which an ox turned. Around Agra [[cattle|oxen]] pulled up a leather bucket on a rope, and one man drove while another emptied. [[babur|Babur]] watched them at it and wrote down how it was done [@ncert-peasants]. In the south men used their own weight. They walked up and down a beam that hung over the well with a bucket at one end, and held on to a rail.
 
 Women sowed, transplanted, weeded, threshed and winnowed. In western India they were not to touch the plough while they had their periods [@ncert-peasants]. They also ground the grain of the day before dawn. Volunteers have been collecting the songs that go with it in Maharashtra since the 1980s, more than a hundred thousand of them, from over three thousand singers [@pari-grindmill-2017].
 

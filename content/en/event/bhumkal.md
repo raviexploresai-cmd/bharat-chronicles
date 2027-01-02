@@ -29,7 +29,7 @@ reviewed: 2027-01-02
 
 In the first weeks of 1910 something was passed from hand to hand in the villages of Bastar: a mango twig, a lump of earth, an arrow and some chillies. Whoever took it was in [@singh-bhumkal-2020].
 
-Bastar had a raja, and behind the raja stood a British official. In 1905 they had been told that two thirds of the forest would be "reserved". There would be no more [[jhum|clearing]], no hunting and no gathering in it. In 1907 and 1908 there was famine. Then contractors were let into the same forest, to cut sleepers for the railway. On top of that came unpaid labour for officials, and a ban on home-made liquor [@singh-bhumkal-2020].
+Bastar had a raja, and behind the raja stood a British official. In 1905 they had been told that two thirds of the forest would be "reserved". There would be no more [[jhum|clearing]], no hunting and no gathering in it. In 1907 and 1908 there was famine. Then contractors were let into the same forest, to cut sleepers for the railway. On top of that came unpaid labour for officials, and a ban on home-made [[drink|liquor]] [@singh-bhumkal-2020].
 
 On 2 February the market at Pushpal was looted, and the grain was shared out. Police stations, schools and the houses of moneylenders and officials burned. Most of the rebels were Dhurwas, from the forest in which the reserves were to begin. Their leader was Gunda Dhur, from the village of Nethanar [@singh-bhumkal-2020].
 

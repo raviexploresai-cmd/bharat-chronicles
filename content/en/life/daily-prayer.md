@@ -43,7 +43,7 @@ It does not need a building. One sees it done on a roof, on a river boat, beside
 
 ## The open gate
 
-The gate of the mosque is "always on the latch, without locks, bars, or bolts," she noticed. Behind it is a paved yard with a tank. Shoes stay at the edge. Inside there are mats, a plain wooden pulpit, and "not the slightest ornament" [@hassan-ali-1832]. The big mosques of kings were another matter.
+The gate of the mosque is "always on the latch, without locks, bars, or bolts," she noticed. Behind it is a paved yard with a tank. [[shoes|Shoes]] stay at the edge. Inside there are mats, a plain wooden pulpit, and "not the slightest ornament" [@hassan-ali-1832]. The big mosques of kings were another matter.
 
 A man climbed up and called. He also kept the place clean, and lived on what people gave him.
 

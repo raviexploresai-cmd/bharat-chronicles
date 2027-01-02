@@ -37,7 +37,7 @@ The Portuguese horse dealer Domingo Paes walked through [[vijayanagara|Vijayanag
 
 ![[figures-stall|wide]]
 
-In Delhi the princess [[jahanara|Jahanara]] laid out Chandni Chowk around 1650, with a canal down the middle, an eight-sided pool that caught the moon, and 1,560 shops. One could sit in a coffee house. There were spectacles from China for sale [@kapoor-chandni]. François Bernier, who knew Paris, missed the shop windows. The best goods, he noticed, were kept out of sight in a storeroom [@bernier].
+In Delhi the princess [[jahanara|Jahanara]] laid out Chandni Chowk around 1650, with a canal down the middle, an eight-sided pool that caught the moon, and 1,560 shops. One could sit in a [[coffee|coffee house]]. There were spectacles from China for sale [@kapoor-chandni]. François Bernier, who knew Paris, missed the shop windows. The best goods, he noticed, were kept out of sight in a storeroom [@bernier].
 
 ## The sultan sets the price
 
@@ -55,6 +55,6 @@ At the other end was the village moneylender with his red ledger. He gave seed, 
 
 ## Bazaar and godown
 
-From about 1850 the [[railways|railways]] took wheat, cotton and [[jute|jute]] out of the village and brought in cloth from Lancashire. Prices were made in Liverpool and Karachi. The men in the picture are weighing raw cotton in Bombay, about 1856, for export. The bazaar did not die. It learned to sell bicycles, bangles from Bohemia and dye from Germany, and went on giving credit to people whom no bank would let in.
+From about 1850 the [[railways|railways]] took wheat, cotton and [[jute|jute]] out of the village and brought in cloth from Lancashire. Prices were made in Liverpool and Karachi. The men in the picture are weighing raw cotton in Bombay, about 1856, for export. The bazaar did not die. It learned to sell [[bicycles|bicycles]], [[bangles|bangles]] from Bohemia and dye from Germany, and went on giving credit to people whom no bank would let in.
 
 ![[our-bazaar|wide]]

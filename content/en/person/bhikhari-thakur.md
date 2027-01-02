@@ -27,7 +27,7 @@ weight: 2
 reviewed: 2026-12-30
 ---
 
-From the villages of Saran many men went away to work, in Calcutta or beyond the sea. In 1914, a year of hunger, a young barber with a wife and two children went too, to Kharagpur, to Puri and then to Calcutta, where he shaved people [@ht-bhikhari-2021].
+From the villages of Saran many men went away to work, in Calcutta or beyond the sea. In 1914, a year of hunger, a young [[barbers|barber]] with a wife and two children went too, to Kharagpur, to Puri and then to Calcutta, where he shaved people [@ht-bhikhari-2021].
 
 There he saw theatre. A man from his own country, Babulal, ran a hall for *naach*, dance with song and comedy, and they became partners. Bhikhari Thakur had never been to school. He had taught himself to read and knew the [[tulsidas|Ramcharitmanas]] of Tulsidas by heart [@chaturvedi-bidesia-2017].
 

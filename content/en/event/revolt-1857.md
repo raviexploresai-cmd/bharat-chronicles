@@ -115,7 +115,7 @@ At **Kanpur** Nana Sahib, adopted son of the last Peshwa, had promised the garri
 
 In Delhi the regiments wrote themselves a constitution of twelve points. A court of ten was to meet every day, six from the army and four civilians elected as "intelligent, wise and capable". The emperor could attend, and his seal went on what it decided. The draft first divided the seats between Hindus and Muslims. Those words were then crossed out [@farooqui-2017; @heena-jmi].
 
-It did not manage to feed the city. In the middle of June a newspaper complained that there was no pumpkin or aubergine to be had, and that the water-carriers had stopped working [@ncert-rebels].
+It did not manage to feed the city. In the middle of June a newspaper complained that there was no pumpkin or aubergine to be had, and that the [[water-carriers|water-carriers]] had stopped working [@ncert-rebels].
 
 ## In the villages
 

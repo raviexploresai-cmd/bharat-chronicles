@@ -45,7 +45,7 @@ Burning won, for most. [[buddhism|Buddhists]] burned the Buddha and built mounds
 
 The picture above was taken about 1890, at one of the two landing places in [[varanasi|Varanasi]] where the dead are burned. A hundred years later nothing had stopped. "The funeral pyres burn without interruption throughout the day and night," the curator Richard Blurton wrote in 1995 [@blurton-1995]. To die in this city means to be free from being born again. People come here for that, and wait.
 
-It needs many hands. The Doms sell the fire and tend it, and are shunned for doing so. Barbers shave the sons. Boatmen, sellers of wood, and priests of several kinds, some of whom take the sins of the dead upon them with the gifts, all live by it and quarrel about shares. An electric crematorium opened beside them in the 1980s. It is cheaper, when there is power [@blurton-1995].
+It needs many hands. The Doms sell the fire and tend it, and are shunned for doing so. [[barbers|Barbers]] shave the sons. Boatmen, sellers of wood, and priests of several kinds, some of whom take the sins of the dead upon them with the gifts, all live by it and quarrel about shares. An electric crematorium opened beside them in the 1980s. It is cheaper, when there is power [@blurton-1995].
 
 ## Stones for the brave
 

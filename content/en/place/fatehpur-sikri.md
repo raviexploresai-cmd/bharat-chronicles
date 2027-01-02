@@ -38,6 +38,6 @@ None of [[akbar|Akbar]]'s sons had lived. Shaikh Salim of Sikri promised him thr
 
 The English merchant Ralph Fitch, who came in 1585, reported that Agra and Fatehpur were "two very great cities, either of them much greater than London and very populous."
 
-The palace is planned as a set of linked courts at right angles. Its builders treated stone like timber, with posts, brackets and beams, in the manner of Gujarat and Gwalior. In one small square building a single column in the centre spreads into a flower of thirty-six brackets and carries a round platform, with bridges to the corners. The emperor may have sat there, above the debate, or stored his jewels there. Nobody knows. The names used by the guides, Birbal's House, Jodh Bai's Palace, were made up later.
+The palace is planned as a set of linked courts at right angles. Its builders treated stone like timber, with posts, brackets and beams, in the manner of Gujarat and Gwalior. In one small square building a single column in the centre spreads into a flower of thirty-six brackets and carries a round platform, with bridges to the corners. The emperor may have sat there, above the debate, or stored his jewels there. Nobody knows. The names used by the guides, [[birbal|Birbal's]] House, Jodh Bai's Palace, were made up later.
 
 On the high gate of the mosque a Persian inscription quotes Jesus: the world is a bridge, pass over it but build no house upon it. The white tomb of the saint inside is hung with threads tied to its screens by people who want a child [@unesco-255; @asher-1992].

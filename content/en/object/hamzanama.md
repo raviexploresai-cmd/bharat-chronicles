@@ -15,7 +15,7 @@ stream: art
 weight: 1
 ---
 
-Amir Hamza was the uncle of the Prophet. In the story he fights dragons, rescues princesses and fools sorcerers, and storytellers in every bazaar from Cairo to Delhi could go on about him for months. [[akbar|Akbar]] never learned to read well. He loved this book and is said to have told parts of it himself.
+Amir Hamza was the uncle of the Prophet. In the story he fights dragons, rescues princesses and fools sorcerers, and [[storytellers|storytellers]] in every bazaar from Cairo to Delhi could go on about him for months. [[akbar|Akbar]] never learned to read well. He loved this book and is said to have told parts of it himself.
 
 Two Persian masters, whom his father had brought to Kabul, directed a hundred painters, binders and calligraphers for fifteen years. The painters came from Gwalior, Gujarat, Lahore and Kashmir. In the first pages one can still tell the hands apart. At the end there is a new style: crowded, fast, with real trees and real fear in the faces.
 

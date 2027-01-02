@@ -28,7 +28,7 @@ reviewed: 2026-12-28
 
 A nine-year-old boy looks past us, in a white shirt and a red turban. *Ramlal*, the painter has written. He was a weaver of carpets from Kanpur. In the summer of 1886 he sat at a loom in South Kensington, in a courtyard called the Indian Palace, and people paid to see him [@rct-ramlal].
 
-The programme promised genuine artisans, such as the visitor might meet in the bazaars. There were thirty-four of them: weavers of carpets, of silk and of gold brocade, a stone-cutter, a coppersmith, a maker of sweets. What the visitors were not told loudly was that Dr Tyler, who had brought them, was the superintendent of the jail at Agra, and that most had learned the craft from him [@briefel-1886].
+The programme promised genuine artisans, such as the visitor might meet in the bazaars. There were thirty-four of them: weavers of carpets, of silk and of gold brocade, a stone-cutter, a coppersmith, a maker of [[sweets|sweets]]. What the visitors were not told loudly was that Dr Tyler, who had brought them, was the superintendent of the jail at Agra, and that most had learned the craft from him [@briefel-1886].
 
 ## The old potter
 

@@ -28,7 +28,7 @@ weight: 2
 reviewed: 2026-12-30
 ---
 
-When the Nawab's army stood before Calcutta in 1756, the cooks ran away. They "left us to starve in the midst of plenty", wrote one of the besieged [@sinha-servant-2021].
+When the Nawab's army stood before Calcutta in 1756, the [[cooks|cooks]] ran away. They "left us to starve in the midst of plenty", wrote one of the besieged [@sinha-servant-2021].
 
 Well-to-do houses, Indian and European, employed twenty to thirty people. The *khansama* ran the kitchen and the shopping, the *khidmatgar* waited at table, the bearer looked after his master's person, the *bheesty* brought water in a skin and the sweeper took away what nobody else would touch. An English adviser listed thirty-nine kinds. *Naukar*, the word for the better sort, could mean anyone in paid service, up to a clerk or a soldier. Today *naukari* is any respectable job [@sinha-jha-2022].
 

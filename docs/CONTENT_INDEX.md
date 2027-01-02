@@ -1,6 +1,6 @@
 # Content index
 
-This file is written by `npm run docs`. It lists every entry on the site: 923 entries and 270,217 words, joined by 4,889 recorded relationships.
+This file is written by `npm run docs`. It lists every entry on the site: 972 entries and 284,330 words, joined by 5,330 recorded relationships.
 
 ## Ages (13)
 
@@ -34,25 +34,25 @@ This file is written by `npm run docs`. It lists every entry on the site: 923 en
 - **Chartered company**: French India; Portuguese India; The Dutch in South Asia; The East India Company.
 - **Confederacy**: The Khanate of Kalat; The Marathas; The Sikh Misls.
 
-## People (269)
+## People (273)
 
 - **Ruler**: Abbakka of Ullal; Ahilyabai Holkar; Akbar; Alauddin Khalji; Ashoka; Aurangzeb; Babur; Bahadur Shah Zafar; Begum Hazrat Mahal; Begum Samru; Chand Bibi; Chandragupta II; Chandragupta Maurya; Dharmapala; Dona Catherina of Kandy; Dutthagamani; Gautamiputra Satakarni; Haidar Ali; Harsha of Kannauj; Humayun; Iltutmish; Jahangir; Kalindi Rani; Kanishka; Krishnadevaraya; Lakshmibai, Rani of Jhansi; Lalitaditya Muktapida; Mahendravarman I; Mahmud of Ghazni; Marthanda Varma; Menander; Muhammad bin Tughluq; Nur Jahan; Parakramabahu I; Prabhavatigupta; Prithvi Narayan Shah; Pulakeshin II; Rajaraja I; Rajendra I; Rani Durgavati; Ranjit Singh; Ranjitsinhji; Razia Sultan; Ropuiliani; Rudradaman I; Rudrama Devi; Samudragupta; Shah Jahan; Sher Shah Sur; Shivaji; Sri Vikrama Rajasinha; Tarabai; Tipu Sultan; Tirot Sing; Zhabdrung Ngawang Namgyal.
 - **Artist**: Abbasuddin Ahmed; Abdul Karim Khan; Allauddin Khan; Amany and the Dancers of 1838; Amrita Sher-Gil; Arniko; Bal Gandharva; Balasaraswati; Bangalore Nagarathnamma; Bhikhari Thakur; Binodini Dasi; Dadasaheb Phalke; Daswanth; Devika Rani and Himanshu Rai; Fatma Begum; Fearless Nadia; Gauhar Jaan; Hiralal Sen; Homai Vyarawalla; K. L. Saigal; Mansur; Mardana; Nainsukh; P. K. Rosy; Raja Ravi Varma; Rukmini Devi Arundale; Tansen; The Thanjavur Quartet; Tyagaraja.
 - **Political leader**: A. K. Fazlul Huq; Abdul Ghaffar Khan; Abul Kalam Azad; Bal Gangadhar Tilak; Bhagat Singh; Bhimrao Ramji Ambedkar; Dadabhai Naoroji; Dakshayani Velayudhan; Jaipal Singh Munda; Jang Bahadur Rana; Jawaharlal Nehru; Jogendranath Mandal; K. Natesa Iyer and Meenachi Ammal; Komaram Bheem; M. Singaravelar; Makhan Singh; Mangoo Ram; Mohandas Karamchand Gandhi; Muhammad Ali Jinnah; Phizo; Pritilata Waddedar; Sarojini Naidu; Subhas Chandra Bose; Vallabhbhai Patel; Warren Hastings.
-- **Historical figure**: A. M. Jeevanjee; Abdul Karim, the Queen's Munshi; Chanakya, also called Kautilya; David Sassoon; Dean Mahomed; Dhyan Chand; Ganesh Shankar Vidyarthi; Gouramma; Jahanara Begum; James Augustus Hicky; James Prinsep; Kunti of Fiji; Muhammad Baqir; Naval Kishore; Palwankar Baloo; Sembiyan Mahadevi; The Great Gama; The Jagat Seths; Valliammai.
+- **Historical figure**: A. M. Jeevanjee; Abdul Karim, the Queen's Munshi; Birbal; Chanakya, also called Kautilya; David Sassoon; Dean Mahomed; Dhyan Chand; Ganesh Shankar Vidyarthi; Gouramma; Jahanara Begum; James Augustus Hicky; James Prinsep; Kunti of Fiji; Muhammad Baqir; Naval Kishore; Palwankar Baloo; Sembiyan Mahadevi; The Great Gama; The Jagat Seths; Valliammai.
 - **Philosopher**: Abhinavagupta; Madhva; Nagarjuna; Ramanuja; Shankara.
-- **Writer**: Abul Fazl; Akka Mahadevi; Alaol; Amir Khusrau; Ananda Coomaraswamy; Ananda Ranga Pillai; Andal; Banarasidas; Bhanubhakta Acharya; Bhima Bhoi; Bulleh Shah; Chandravati; Chokhamela and his family; Dara Shukoh; Eknath; Faxian; Gajaman Nona; Gulbadan Begum; Hason Raja; Hemachandra; Ibn Battuta; Janabai; Jnaneshwar; Kabir; Kalhana; Kalidasa; Kazi Nazrul Islam; Khushal Khan Khattak; Lal Ded; Lalon; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Munshi Rahman Khan; Namdev; Premchand; Purandaradasa; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Robert Knox; Rokeya Sakhawat Hossain; Sachal Sarmast; Shah Abdul Latif; Subramania Bharati; The Sixth Dalai Lama; Totaram Sanadhya; Tukaram; Tulsidas; Verrier Elwin; Xuanzang.
+- **Writer**: Abul Fazl; Akka Mahadevi; Alaol; Amir Khusrau; Ananda Coomaraswamy; Ananda Ranga Pillai; Andal; Banarasidas; Bhanubhakta Acharya; Bhima Bhoi; Bulleh Shah; Chandravati; Chokhamela and his family; Dara Shukoh; Eknath; Faxian; Gajaman Nona; Gulbadan Begum; Hason Raja; Hemachandra; Ibn Battuta; Janabai; Jnaneshwar; Kabir; Kalhana; Kalidasa; Kazi Nazrul Islam; Khushal Khan Khattak; Lal Ded; Lalon; Lutfullah; Mah Laqa Bai Chanda; Mirabai; Mukta Salve; Munshi Rahman Khan; Namdev; Pragyasundari Devi; Premchand; Purandaradasa; Rabindranath Tagore; Raghunath Murmu; Rashsundari Debi; Ravidas; Robert Knox; Rokeya Sakhawat Hossain; Sachal Sarmast; Shah Abdul Latif; Subramania Bharati; The Sixth Dalai Lama; Totaram Sanadhya; Tukaram; Tulsidas; Verrier Elwin; Xuanzang.
 - **Scientist**: Al-Biruni; C. V. Raman; Jagadish Chandra Bose; Panini; Waldemar Haffkine.
 - **Artisan**: Allahdad and the astrolabe makers of Lahore; Amanat Khan; Bakshiram and the Artisans of 1886; Bhai Ram Singh; Devendra Mulachari; Dubraj Das; Jadunath Pal; Mallitamma; Manadasundari Dasi; Panchanan Karmakar; Ustad Ahmad Lahori.
 - **Religious thinker**: Anagarika Dharmapala; Atisha; Baba Farid; Bahauddin Zakariya of Multan; Birsa Munda; Buddhaghosa; Chaitanya; Dadu Dayal and the Dadupanth; Gaidinliu; Gautama Buddha; Ghasidas; Govind Guru; Guru Amar Das; Guru Angad; Guru Arjan; Guru Gobind Singh; Guru Har Krishan; Guru Har Rai; Guru Hargobind; Guru Nanak; Guru Ram Das; Guru Tegh Bahadur; Hujwiri; Jadonang; John Richardson; Mahavira; Nizamuddin Auliya; Pema Lingpa; Ramakrishna; Ramalinga Adigal; Shah Jalal; Shah Waliullah of Delhi; Shankaradeva; Sirijunga; Swami Vivekananda; V. S. Azariah.
 - **Reformer**: Anasuya Sarabhai; Annie Besant; Arumuka Navalar; Ayyankali; Basava; Bhatkhande and Paluskar; C. F. Andrews; Dayananda Sarasvati; Dudu Miyan and the Faraizis; E. V. Ramasamy, called Periyar; Iyothee Thass; Jyotirao and Savitribai Phule; Narayan Meghaji Lokhande; Narayana Guru; Nawab Faizunnesa; Pandita Ramabai; Rammohun Roy; Syed Ahmad Khan; Titumir.
 - **Mathematician**: Aryabhata; Bhaskara II; Brahmagupta; Madhava of Sangamagrama; Srinivasa Ramanujan.
 - **Military leader**: Bajirao I; Kiang Nangbah; Lachit Borphukan; Malik Ambar; Robert Clive.
-- **Physician**: Garcia de Orta; Kadambini Ganguly; Rukhmabai.
+- **Physician**: Garcia de Orta; Haimabati Sen; Kadambini Ganguly; Rukhmabai.
 
-## Sites and monuments (119)
+## Sites and monuments (121)
 
-- **Historical location**: Aapravasi Ghat, Mauritius; Kolar Gold Fields; Prayag and the Kumbh Mela; Sri Pada; The Cellular Jail.
+- **Historical location**: Aapravasi Ghat, Mauritius; Dal Lake; Kolar Gold Fields; Prayag and the Kumbh Mela; Sri Pada; The Cellular Jail.
 - **Fort**: Agra Fort; Chittor; Daulatabad; Gulbarga and Bidar; Gwalior; Lahore Fort and the Shalimar Gardens; Mehrangarh and the Desert Forts; Punakha Dzong; Raigad and the Hill Forts of the Marathas; The Red Fort and Shahjahanabad; Tughlaqabad and Hauz Khas.
 - **Historic city**: Ahmedabad and Champaner; Anuradhapura; Bombay (Mumbai); Calcutta (Kolkata); Dhaka; Fatehpur Sikri; Gaya: Where the Dead Are Fed; Golconda and Hyderabad; Hampi, City of Vijayanagara; Jaipur and the Jantar Mantar; Kanchipuram; Kannauj; Lucknow; Mathura; Pataliputra; Polonnaruwa; The Kathmandu Valley; Varanasi.
 - **Rock-cut caves**: Ajanta; Bamiyan; Elephanta; Ellora; Karla and Bhaja; The Barabar Caves; Udayagiri, near Vidisha.
@@ -65,6 +65,7 @@ This file is written by `npm run docs`. It lists every entry on the site: 923 en
 - **Monument**: Jallianwala Bagh; Rani ki Vav; Shravanabelagola; The Paradesi Synagogue and Jew Town.
 - **Church**: Old Goa; Our Lady of Velankanni.
 - **Monastery**: Lumbini; Nalanda; Sarnath; Somapura Mahavihara, Paharpur; Tabo and Alchi; Takht-i-Bahi; Taktsang and the Dzongs of Bhutan; Tawang.
+- **Garden**: Shalimar Bagh, Srinagar.
 - **Palace**: Sigiriya; Sivasagar and Charaideo.
 
 ## Battles, movements and events (78)
@@ -78,32 +79,32 @@ This file is written by `npm run docs`. It lists every entry on the site: 923 en
 - **Archaeological discovery**: The Discovery of the Indus Civilisation; The Reading of Brahmi.
 - **Epidemic**: The Influenza of 1918; The Plague.
 
-## Religion and philosophy (28)
+## Religion and philosophy (29)
 
 - **Religious tradition**: Buddhism in South Asia; Christianity in South Asia; Hindu Traditions: Vishnu, Shiva and the Goddess; Islam in South Asia; Jainism; Khojas and Bohras: The Ismailis of India; Newar Buddhism; Religion of the Adivasis; Sikhism; The Bhutas of Tulunadu; The Followers of Chaitanya; The Jews of India; The Kabirpanth: Followers of Kabir; The Nath Yogis; The Parsis; The Pushtimarg and Nathdwara; The Swaminarayan Movement; The Vedic Religion; Village Gods; Yogis and Ascetics.
-- **Religious movement**: Bhakti: Songs of Devotion; Reform Movements of the Nineteenth Century; Sufism in South Asia; Tantra; The Ajivikas; The School at Deoband.
+- **Religious movement**: Bhakti: Songs of Devotion; Bishnois; Reform Movements of the Nineteenth Century; Sufism in South Asia; Tantra; The Ajivikas; The School at Deoband.
 - **Philosophical school**: Philosophy in India; The Buddhist Schools.
 
-## Science and knowledge (19)
+## Science and knowledge (20)
 
 - **Science**: Astronomy and the Calendar; Calendars and Clocks; Earthquakes; Grammar and the Study of Language; Mathematics in India; Medicine: Ayurveda, Unani and Surgery; Modern Science under the Raj; Smallpox and the Needle; The Decimal Numbers and Zero; The Great Trigonometrical Survey; The Kerala School.
-- **Technology**: Jhum, Farming with Fire; Metals: Bronze, Iron, Steel and Zinc; Printing in India; Radio; Schools, Monasteries and Universities; Ships and Navigation; Tanks, Canals and Stepwells; The Living Root Bridges.
+- **Technology**: Jhum, Farming with Fire; Metals: Bronze, Iron, Steel and Zinc; Printing in India; Radio; Schools, Monasteries and Universities; Ships and Navigation; Tanks, Canals and Stepwells; The bicycle; The Living Root Bridges.
 
-## Art and architecture (24)
+## Art and architecture (25)
 
-- **Art tradition**: Cartoons; Chola Bronzes; Cinema; Company Painting; Gupta and Vakataka Art; Jatra, Nautanki, Tamasha and Yakshagana; Kalighat Painting; Kathakali; Kutiyattam; Modern Painting and the Nation; Mughal Painting; Painted Books before the Mughals; Parsi Theatre; Photography; Puppets and Shadow Plays; Rajput and Pahari Painting; The Art of Gandhara; The Art of Mathura; Theatre.
+- **Art tradition**: Cartoons; Chola Bronzes; Cinema; Company Painting; Gupta and Vakataka Art; Jatra, Nautanki, Tamasha and Yakshagana; Kalighat Painting; Kathakali; Kutiyattam; Modern Painting and the Nation; Mughal Painting; Pabuji's painted cloth; Painted Books before the Mughals; Parsi Theatre; Photography; Puppets and Shadow Plays; Rajput and Pahari Painting; The Art of Gandhara; The Art of Mathura; Theatre.
 - **Architectural style**: Architecture Cut from the Rock; Colonial Architecture; Indo-Islamic Architecture; The Hindu Temple; The Stupa.
 
-## Everyday life, language and society (82)
+## Everyday life, language and society (121)
 
-- **Society**: Adivasi Peoples; Ayahs and the Voyage to London; Buddhist Nuns; Caste; Childhood; Gurkhas, Soldiers from Nepal; How Many People?; Illness and Healers; Indians in Burma; Indians in East Africa; Indians in Fiji, the Girmitiyas; Indians in South Africa; Indians in the Caribbean; Jain Monks and Nuns; Marriage; Mosque Schools; Punjabis in California and Canada; Saturday Oilmen: The Bene Israel; Schools and Schooling; Servants; Sherpas of Darjeeling; Slavery; Sweepers and Scavengers; Syrian Christian Households; Tamils on the Rubber Estates of Malaya; Temple Women: the Devadasis; The Apatani Valley; The Bhils; The Bodos; The Cameleers of Australia; The Garos; The Gonds; The Kalasha and the Kafirs; The Kirati Peoples; The Lepchas; The Meos and the Preachers; The Mizos; The Nagas; The Nicobarese; The Paravas of the Pearl Coast; The Peoples of Arunachal; The Peoples of the Andamans; The Sepoy; The Tamils of Ceylon's Plantations; The Tharus; The Todas; The Veddas; Village Christians of Punjab and Andhra; Women in South Asian History.
-- **Cultural practice**: A Day at a Sufi Shrine; A Day in a Monastery; A Parsi Household; Circus; Clothes; Cricket; Death and the Dead; Fasts and Vows; Festivals and the Year; Five Times a Day; Food and Cooking; Football and the Shield of 1911; Games; Houses and Homes; Hunting; Kalaripayattu; Magazines for Women; Muharram; Music, Dance and Theatre; News Writers of the Mughals; Newspapers; On the Road; Pilgrimage; Polo; Ramlila; The Chariot of Bunga Dyah; The Farmer's Year; The Hajj from India; The Kumari of Kathmandu; When a Spirit Will Not Leave; Worship at Home and in the Temple; Wrestling.
+- **Society**: Adivasi Peoples; Ayahs and the Voyage to London; Barbers; Buddhist Nuns; Camels and the Raikas; Caste; Cattle; Childhood; Cooks and cookbooks; Elephants and mahouts; Gurkhas, Soldiers from Nepal; How Many People?; Illness and Healers; Indians in Burma; Indians in East Africa; Indians in Fiji, the Girmitiyas; Indians in South Africa; Indians in the Caribbean; Jain Monks and Nuns; Marriage; Midwives; Mohanas, people of the boats; Mosque Schools; Old age; Potters; Punjabis in California and Canada; Saturday Oilmen: The Bene Israel; Schools and Schooling; Servants; Sherpas of Darjeeling; Slavery; Snake charmers; Sweepers and Scavengers; Syrian Christian Households; Tailors; Tamils on the Rubber Estates of Malaya; Temple Women: the Devadasis; The Apatani Valley; The Bhils; The Bodos; The Cameleers of Australia; The Garos; The Gonds; The Kalasha and the Kafirs; The Kirati Peoples; The Lepchas; The Meos and the Preachers; The Mizos; The Nagas; The Nicobarese; The Paravas of the Pearl Coast; The Peoples of Arunachal; The Peoples of the Andamans; The Sepoy; The Tamils of Ceylon's Plantations; The Tharus; The Todas; The Veddas; Village Christians of Punjab and Andhra; Washing clothes; Water carriers; Women in South Asian History.
+- **Cultural practice**: A Day at a Sufi Shrine; A Day in a Monastery; A Parsi Household; Ajrak; Bangles; Betel; Bihu; Circus; Clothes; Coffee; Cricket; Death and the Dead; Dogs and pigeons; Fasts and Vows; Festivals and the Year; Five Times a Day; Food and Cooking; Football and the Shield of 1911; Games; Houses and Homes; Hunting; Ice and keeping cool; Jokes and clever men; Kalaripayattu; Light after dark; Looms of Assam; Magazines for Women; Muharram; Music, Dance and Theatre; News Writers of the Mughals; Newspapers; On the Road; Phulkari; Pilgrimage; Polo; Quilts; Raja Parba; Ramlila; Scent; Shoes; Songs of the grindstone; Storytellers; Sweets; Tattoos and henna; The Chariot of Bunga Dyah; The Farmer's Year; The Hajj from India; The hujra; The kitchen at Puri; The Kumari of Kathmandu; The string bed; Tobacco; Toddy and arrack; Wazwan; When a Spirit Will Not Leave; Winter in Kashmir; Worship at Home and in the Temple; Wrestling.
 - **Language**: Languages and Scripts.
 
-## Trade and economy (29)
+## Trade and economy (30)
 
 - **Trade network**: Lascars, Seamen of the Empire; Pepper and Spices; The Banjaras; The Chettiars, Bankers of the Bay of Bengal; The Indian Ocean World; The Post; The Sindhworkis, Merchants from Hyderabad in Sindh.
-- **Economic history**: Coal; Cotton Mills and Mill Hands; Cowries; Dock Workers of Calcutta and Bombay; Indentured Labour and the Diaspora; Jute and the Mills on the Hooghly; Leaving Home for Work; Markets and Bazaars; Merchant Guilds and Bankers; Railway Workers; Salt and the People Who Made It; Tea; Textiles: What India Sold to the World; The Mughal Economy; The People Who Built the Railways; The Railways; The Ruin of the Weavers; The Uganda Railway; Two and a Half Thousand Years of Coins.
+- **Economic history**: Coal; Cotton Mills and Mill Hands; Cowries; Dock Workers of Calcutta and Bombay; Indentured Labour and the Diaspora; Jute and the Mills on the Hooghly; Leaving Home for Work; Markets and Bazaars; Merchant Guilds and Bankers; Plants from America; Railway Workers; Salt and the People Who Made It; Tea; Textiles: What India Sold to the World; The Mughal Economy; The People Who Built the Railways; The Railways; The Ruin of the Weavers; The Uganda Railway; Two and a Half Thousand Years of Coins.
 - **Trade route**: The Grand Trunk Road; The Land Routes to Central Asia; The Roman Trade.
 
 ## Texts, inscriptions and documents (34)

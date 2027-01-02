@@ -46,7 +46,7 @@ He reached Dandi on 5 April. "I want world sympathy in this battle of right agai
 
 ## All over the country
 
-Salt was boiled in pans on Bombay's terraces. C. Rajagopalachari marched to Vedaranyam in the south, K. Kelappan to Payyanur. Where there was no sea people cut government forest, refused the village watchman's tax or picketed shops for foreign cloth and liquor. [[women-freedom-movement|Women]] came out in numbers never seen before.
+Salt was boiled in pans on Bombay's terraces. C. Rajagopalachari marched to Vedaranyam in the south, K. Kelappan to Payyanur. Where there was no sea people cut government forest, refused the village watchman's tax or picketed shops for foreign cloth and [[drink|liquor]]. [[women-freedom-movement|Women]] came out in numbers never seen before.
 
 In Peshawar on 23 April armoured cars drove into followers of [[abdul-ghaffar-khan]], and troops fired on them. The government counted thirty dead, others over two hundred. Two platoons of the Garhwal Rifles, Hindus, refused to fire on Muslims and were sent to prison for it. In Sholapur mill workers held the town for days.
 

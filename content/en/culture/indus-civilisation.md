@@ -62,7 +62,7 @@ More than a thousand settlements of the urban period are now known, in Pakistan,
 
 The Indus country lies on a border between two kinds of weather. In the west rain falls in winter, and wheat, barley and pulses are sown in autumn. In the east and south it comes with the summer monsoon, which suits millet, rice and cotton [@petrie-2017]. Many farmers could draw on both. In villages near [[rakhigarhi|Rakhigarhi]] they were growing millet, rice and summer pulses as well as winter crops by the time the cities rose [@petrie-2016]. Two harvests spread the risk of a bad year.
 
-Humped cattle and water buffalo are the commonest animals in the rubbish heaps. What went into the pot was less simple. Chemists who tested the fat soaked into 172 potsherds from north-west India found little sign of milk, and much fat from animals such as pigs. Town and village cooks used their pots in the same way [@suryanarayan-2021].
+Humped [[cattle|cattle]] and water buffalo are the commonest animals in the rubbish heaps. What went into the pot was less simple. Chemists who tested the fat soaked into 172 potsherds from north-west India found little sign of milk, and much fat from animals such as pigs. Town and village cooks used their pots in the same way [@suryanarayan-2021].
 
 ## Five cities
 

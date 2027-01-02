@@ -27,7 +27,7 @@ weight: 1
 reviewed: 2026-12-26
 ---
 
-A widow with a herd of camels had put herself under the protection of the Rind. Some young men of the Lashari killed the young ones. The two tribes, close kin, fought each other for thirty years over it [@badalkhan-2004]. At the end both were ruined, and Mir Chakar, chief of the Rind, went away to the Punjab with those who were left.
+A widow with a herd of [[camels|camels]] had put herself under the protection of the Rind. Some young men of the Lashari killed the young ones. The two tribes, close kin, fought each other for thirty years over it [@badalkhan-2004]. At the end both were ruined, and Mir Chakar, chief of the Rind, went away to the Punjab with those who were left.
 
 That is the frame of the oldest poetry in Balochi. Until modern times hardly anything was written in the language. Everything worth knowing was sung [@elfenbein-iranica].
 

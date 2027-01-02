@@ -30,11 +30,11 @@ stream: social
 weight: 1
 ---
 
-"A woman must be guarded by her father in childhood, by her husband in youth and by her sons in old age," is the most quoted line of the *Laws of Manu*. That is what some Brahmin men wanted. Did it describe anybody's life?
+"A woman must be guarded by her father in childhood, by her husband in youth and by her sons in [[old-age|old age]]," is the most quoted line of the *Laws of Manu*. That is what some Brahmin men wanted. Did it describe anybody's life?
 
 ## Voices
 
-The *[[therigatha|Therigatha]]* contains verses by [[buddhist-nuns|Buddhist nuns]], some very old. Mutta is glad to be free from three crooked things: her mortar, her pestle and her crooked husband. In the Upanishads Gargi asks what the world is woven on, and is told to stop asking or her head will burst. Tamil anthologies have about thirty women poets. Avvaiyar went to war councils and drank with a chief. In the twelfth century [[akka-mahadevi|Akka Mahadevi]] left her husband for a god, and [[janabai|Janabai]], a maid, had hers help her with the grinding.
+The *[[therigatha|Therigatha]]* contains verses by [[buddhist-nuns|Buddhist nuns]], some very old. Mutta is glad to be free from three crooked things: her mortar, her pestle and her crooked husband. In the Upanishads Gargi asks what the world is woven on, and is told to stop asking or her head will burst. Tamil anthologies have about thirty women poets. Avvaiyar went to war councils and drank with a chief. In the twelfth century [[akka-mahadevi|Akka Mahadevi]] left her husband for a god, and [[janabai|Janabai]], a maid, had hers help her with the [[grinding-songs|grinding]].
 
 ## Power
 

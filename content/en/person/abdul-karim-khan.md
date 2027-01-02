@@ -38,6 +38,6 @@ From 1915 on he was a regular guest at the Dasara festival in Mysore. He listene
 
 ## Teaching
 
-In 1910 he opened a music school. Music had declined, he said, through its association "with indolence and vice" [@katz-ustad-2025]. It is often told that the new schools of [[bhatkhande-paluskar|Bhatkhande and Paluskar]] saved music from the *ustads*, who guarded it jealously. Here was an ustad who founded a school himself. He also trained his dog Tipu to give the right note, and took it on stage in Pune and Bombay [@sampath-karimkhan-2019].
+In 1910 he opened a music school. Music had declined, he said, through its association "with indolence and vice" [@katz-ustad-2025]. It is often told that the new schools of [[bhatkhande-paluskar|Bhatkhande and Paluskar]] saved music from the *ustads*, who guarded it jealously. Here was an ustad who founded a school himself. He also trained his [[house-animals|dog]] Tipu to give the right note, and took it on stage in Pune and Bombay [@sampath-karimkhan-2019].
 
 ![[miraj-dargah|wide]]

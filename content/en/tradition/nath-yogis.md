@@ -43,4 +43,4 @@ In 1803 Man Singh, besieged and almost beaten, was told by a Nath to hold out fo
 
 ## With wives
 
-Most Naths are not monks. They are families of singers, snake charmers, weavers and farmers, often poor. Husbands pass the horn on to sons. In the villages of Rajasthan and Bengal they came at dawn with a fiddle, sang of a king who gave up his throne, and were paid in grain. Some are Muslims.
+Most Naths are not monks. They are families of singers, [[snake-charmers|snake charmers]], weavers and farmers, often poor. Husbands pass the horn on to sons. In the villages of Rajasthan and Bengal they came at dawn with a fiddle, sang of a king who gave up his throne, and were paid in grain. Some are Muslims.

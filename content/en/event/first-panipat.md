@@ -26,6 +26,6 @@ weight: 1
 
 For a week nothing happened. On the Friday morning, 20 April by most conversions of Babur's date although the books say the 21st, Ibrahim's army came on fast, saw the line, hesitated, and was crowded from behind. Flying columns rode round it and shot arrows into its rear. Two master gunners fired from the front. By noon it was over. The sultan was found dead under a heap of bodies.
 
-Babur put his enemy at 100,000 men and nearly 1,000 elephants. These figures were hearsay. Many Afghan chiefs disliked Ibrahim and had not come.
+Babur put his enemy at 100,000 men and nearly 1,000 [[elephants|elephants]]. These figures were hearsay. Many Afghan chiefs disliked Ibrahim and had not come.
 
 Firearms were not quite new in India, but nobody there had used guns, carts and cavalry in one plan. The next year at Khanua it worked a second time, against Rana Sanga of Mewar and a much more willing army [@thackston-2002; @dale-2004].

@@ -31,7 +31,7 @@ weight: 1
 
 A hymn of the Rigveda, a late one, describes how the gods cut up the first man. His mouth became the priest, his arms the warrior, his thighs the commoner, and his feet the servant. This is the theory of the four *varnas*. The law books, above all the *Laws of Manu* of about the second century CE, built on it a world of duties and punishments.
 
-Real life runs by *jati*, "birth": potters of one district, Telugu merchants of a certain kind, a clan of herdsmen. One marries inside it. One used to share food, water and the hookah within it, and had a council that could expel people. There are several thousand of them, and which one stands higher than which has been fought over in every century.
+Real life runs by *jati*, "birth": [[potters|potters]] of one district, Telugu merchants of a certain kind, a clan of herdsmen. One marries inside it. One used to share food, water and the [[tobacco|hookah]] within it, and had a council that could expel people. There are several thousand of them, and which one stands higher than which has been fought over in every century.
 
 ## Below the line
 

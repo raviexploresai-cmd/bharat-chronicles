@@ -26,7 +26,7 @@ weight: 1
 reviewed: 2026-12-26
 ---
 
-They set out after the harvest, twenty or thirty from one village, with a pot, a blanket, some roasted grain and money sewn into the hem. Old people went who did not expect to come back. Widows went, for whom it was the only journey they would ever make. The family walked with them as far as the last field.
+They set out after the harvest, twenty or thirty from one village, with a pot, a blanket, some roasted grain and money sewn into the hem. Old people went who did not expect to come back. [[old-age|Widows]] went, for whom it was the only journey they would ever make. The family walked with them as far as the last field.
 
 ## A place to cross
 

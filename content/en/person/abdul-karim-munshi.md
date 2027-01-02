@@ -30,7 +30,7 @@ reviewed: 2026-12-30
 
 "Tall with a fine serious countenance", the Queen wrote in her journal in June 1887. Two Indians had been sent for her Golden Jubilee to wait on her. One of them was a clerk in his mid-twenties at the prison in Agra where his father worked as a hospital assistant. The superintendent of the prison had picked him, and given him some lessons in English and in court manners [@hunt-abdul-2017].
 
-He cooked a curry with dal and pilau at Osborne, and she found it excellent. Within two months she was writing to him directly, and soon he was no longer a waiter but her teacher, the *munshi*. The Empress of India, who never saw India, learned Hindustani from him. The sixth volume of her exercise diaries runs from November 1893 to March 1894. She signed her notes to him "your loving mother" [@time-abdul-2017].
+He cooked a curry with dal and pilau at Osborne, and she found it excellent. Within two months she was writing to him directly, and soon he was no longer a waiter but her teacher, the *[[lutfullah|munshi]]*. The Empress of India, who never saw India, learned Hindustani from him. The sixth volume of her exercise diaries runs from November 1893 to March 1894. She signed her notes to him "your loving mother" [@time-abdul-2017].
 
 She gave him a cottage at Windsor for himself and his wife, a carriage, medals, and land near Agra, and took him along to Florence and the Riviera [@ou-abdul-karim]. The gentlemen and ladies of the household could not bear it. They wrote hostile letters about him, and her doctor spoke of "Munshi mania".
 

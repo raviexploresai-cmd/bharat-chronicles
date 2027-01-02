@@ -31,7 +31,7 @@ The new province of Eastern Bengal and Assam had a Muslim majority, which offici
 
 On the day it came into force no fires were lit in Calcutta's kitchens. People walked barefoot to the river and tied threads on each other's wrists. [[rabindranath-tagore|Tagore]] had suggested the threads and walked at the head. A song that he wrote then about golden Bengal is now the national anthem of Bangladesh.
 
-*Swadeshi*, "of one's own country", meant buying Indian cloth, soap, matches and sugar, and burning the foreign kind. National schools, a steamship company at Tuticorin and a chemical works were founded. Students picketed shops. Women gave up their glass bangles.
+*Swadeshi*, "of one's own country", meant buying Indian cloth, soap, matches and sugar, and burning the foreign kind. National schools, a steamship company at Tuticorin and a chemical works were founded. Students picketed shops. Women gave up their glass [[bangles|bangles]].
 
 Sumit Sarkar's classic study also counts what went wrong. Indian cloth cost more, and poor buyers, many of them Muslim and low caste peasants, were threatened by landlords' men if they went on using Manchester cloth. Hindu imagery put Muslims off. In 1906 and 1907 there were riots in the eastern districts. Tagore turned away in disgust, and wrote *The Home and the World* [@sarkar-1973].
 

@@ -22,7 +22,7 @@ weight: 3
 
 [[calendars|Dates]] follow the moon, corrected by the sun, so they wander a few weeks. Muslim ones follow the moon alone and wander through the entire year.
 
-**Diwali**, the row of lights on the darkest night of autumn, has a different reason in every house. Rama comes home to Ayodhya. Lakshmi visits merchants, who open new account books. Jains remember the night on which [[mahavira]] died. Al-Biruni about 1030 described the lamps, the new clothes and the betel [@sachau-1888].
+**Diwali**, the row of lights on the darkest night of autumn, has a different reason in every house. Rama comes home to Ayodhya. Lakshmi visits merchants, who open new account books. Jains remember the night on which [[mahavira]] died. Al-Biruni about 1030 described the lamps, the new clothes and the [[paan|betel]] [@sachau-1888].
 
 At **Holi** people threw coloured water at each other in Sanskrit plays of the seventh century and in Mughal miniatures. **[[muharram|Muharram]]** mourns Husain, killed at Karbala in 680. Hindus in many towns carried his paper tombs along with Shias and Sunnis, until reformers on both sides objected.
 

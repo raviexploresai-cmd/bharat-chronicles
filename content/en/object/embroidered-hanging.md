@@ -19,4 +19,4 @@ The *Estado da Índia* was also a chain of shops. In Hooghly in Bengal and in Gu
 
 Whether it was made for a European house or an Indian one nobody has recorded. Tents, too, were lined with cloth like this, and at court the floor, the wall and the robe could all be a garden.
 
-Little of such work has a name or date. The craft of quilting and stitching survives in the villages of Bengal as *[[manadasundari|kantha]]* [@rec-embroidered-hanging; @subrahmanyam-2012; @pearson-1987].
+Little of such work has a name or date. The craft of [[quilts|quilting]] and stitching survives in the villages of Bengal as *[[manadasundari|kantha]]* [@rec-embroidered-hanging; @subrahmanyam-2012; @pearson-1987].

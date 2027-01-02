@@ -34,7 +34,7 @@ reviewed: 2026-12-26
 
 The woman in the photograph sits by the roadside with her stock around her: roots, bark, seed pods, bottles. The library that keeps the picture calls her a "woman doctor". She would have asked where it hurts, haggled, and explained how to boil it. For most people through most of history she was the health service.
 
-There were others. A *vaidya* read the Sanskrit books of [[ayurveda|Ayurveda]] and balanced wind, bile and phlegm. A *hakim* felt the pulse and followed Ibn Sina, which is to say the Greeks. A barber let blood, set bones and lanced boils. The *dai*, the midwife, came from the lowest [[caste|castes]], since birth was thought to pollute. For some illnesses one did not go to a person at all but to a goddess.
+There were others. A *vaidya* read the Sanskrit books of [[ayurveda|Ayurveda]] and balanced wind, bile and phlegm. A *hakim* felt the pulse and followed Ibn Sina, which is to say the Greeks. A [[barbers|barber]] let blood, set bones and lanced boils. The *dai*, the [[midwives|midwife]], came from the lowest [[caste|castes]], since birth was thought to pollute. For some illnesses one did not go to a person at all but to a goddess.
 
 Nobody saw a contradiction. One began with the cheapest, and when nothing helped one went [[healing|to a shrine]].
 

@@ -57,7 +57,7 @@ Akbar means "great", so that "Akbar the Great" says it twice. When his father di
 
 He was born in the desert of Sindh, at Umarkot, where a Hindu chief had given his homeless parents shelter. Before he was two they had to flee to Iran, and left him behind. His uncle Askari, from whom they were running away, took the baby to Kandahar, and there Askari's wife brought him up with affection [@sharma-2022]. He was then sent through the snow to Kabul and to another hostile uncle, Kamran. During one siege Kamran threatened to put the boy on the wall, in the line of [[humayun|Humayun]]'s guns. Abul Fazl says that he did so. Bayazid, who was present, does not mention it [@malleson-1890].
 
-He rode, [[hunting|hunted]], flew pigeons and wore out his [[childhood|tutors]]. He did not learn to read.
+He rode, [[hunting|hunted]], flew [[house-animals|pigeons]] and wore out his [[childhood|tutors]]. He did not learn to read.
 
 ## The terrace at Agra
 
@@ -119,7 +119,7 @@ Hardly any king of his time was described by so many people who had stood in fro
 
 ## The end, and after
 
-His last years were bitter. Birbal, the friend who made him laugh, was killed in the hills beyond Peshawar in 1586, and for two days the emperor did not eat [@mukhoty-2020]. Two of his three sons died of drink. The third, Salim, set up a court of his own at Allahabad and had Abul Fazl murdered. They were reconciled before Akbar died at Agra in October 1605, probably of dysentery.
+His last years were bitter. [[birbal|Birbal]], the friend who made him laugh, was killed in the hills beyond Peshawar in 1586, and for two days the emperor did not eat [@mukhoty-2020]. Two of his three sons died of drink. The third, Salim, set up a court of his own at Allahabad and had Abul Fazl murdered. They were reconciled before Akbar died at Agra in October 1605, probably of dysentery.
 
 He was buried at Sikandra near by. In 1688 Jat rebels broke into the tomb and carried off its gold and carpets. The Venetian Manucci reports that they burned the bones as well [@manucci-1907].
 

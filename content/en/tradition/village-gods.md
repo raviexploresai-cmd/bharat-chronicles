@@ -53,7 +53,7 @@ Many of the stories have the same shape. A Brahmin girl is married to a man who 
 
 ![[udaipur-shrine|right]]
 
-The priest is a potter, a washerman or a barber. "The pujaris are drawn from all the other castes", Whitehead noted, that is, from all but the Brahmins [@whitehead-1921]. At the yearly feast everybody has a task: one brings the pots, one beats the drum, one carries the goddess round the boundary, one used to kill the buffalo. In the drum and the buffalo the Dalits had an office that no one else could do. It gave them a place, and it told them which.
+The priest is a [[potters|potter]], a [[washermen|washerman]] or a [[barbers|barber]]. "The pujaris are drawn from all the other castes", Whitehead noted, that is, from all but the Brahmins [@whitehead-1921]. At the yearly feast everybody has a task: one brings the pots, one beats the drum, one carries the goddess round the boundary, one used to kill the buffalo. In the drum and the buffalo the Dalits had an office that no one else could do. It gave them a place, and it told them which.
 
 Women carry pots of rice or fire on their heads. Some fall into a trance, and then it is the goddess who speaks and can be asked things.
 

@@ -41,4 +41,4 @@ The songs are older than the stories. Eight are in a manuscript copied at Fatehp
 
 One of them describes a town called Begampura, the city without sorrow. "No grief, no taxes on commodities." "No second or third, only oneness there." People stroll about as they please. "One who resides in my town is my friend" [@begampura-2020].
 
-The picture above was painted in the Punjab hills. Ravidas squats in front of his house and pares leather on a block. The hides lie in a basket, a pair of shoes is ready, and a visitor with a book has sat down opposite him. In the Punjab of the 1920s the followers of [[mangoo-ram|Mangoo Ram]] counted him among the teachers of a religion of their own [@gill-2019].
+The picture above was painted in the Punjab hills. Ravidas squats in front of his house and pares leather on a block. The hides lie in a basket, a pair of [[shoes|shoes]] is ready, and a visitor with a book has sat down opposite him. In the Punjab of the 1920s the followers of [[mangoo-ram|Mangoo Ram]] counted him among the teachers of a religion of their own [@gill-2019].

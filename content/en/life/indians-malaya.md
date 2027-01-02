@@ -34,7 +34,7 @@ This is how most Indian workers came to Malaya. Of all who were brought to work 
 
 In 1911 sixty-three of every thousand people on the estates died, most of them of malaria. By 1923 it was thirteen. An act of the Indian legislature in 1922 demanded that families should go, not only men.
 
-An official committee set the wage, thirty-five cents a day for a man in 1924 and twenty-seven for a woman. In the slump it fell to little more than twenty [@arokiam-2019]. The estate ran a shop for toddy, the fermented juice of the palm, and earned from it. When the planters cut wages again in 1938, India forbade its people to be recruited for Malaya.
+An official committee set the wage, thirty-five cents a day for a man in 1924 and twenty-seven for a woman. In the slump it fell to little more than twenty [@arokiam-2019]. The estate ran a shop for [[drink|toddy]], the fermented juice of the palm, and earned from it. When the planters cut wages again in 1938, India forbade its people to be recruited for Malaya.
 
 ## Klang, 1941
 

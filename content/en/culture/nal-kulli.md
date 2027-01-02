@@ -29,7 +29,7 @@ reviewed: 2026-12-26
 
 The clay bull has a hump, a dewlap and a cup on its back, and it can be filled and drunk from. It comes from Nindowari, a town in the hills south of Kalat, and was made between 2300 and 2000 BC. The people who made it lived a few days' walk from the [[indus-civilisation|cities of the Indus]]. They knew them well and went on doing things in their own way.
 
-They were not the first potters in these valleys. The mound of Sohr Damb, near the village of Nal, was settled about 3800 BC [@gorsdorf-2007]. The jars from its graves are painted with fish, leaves and patterns like steps, some of them in several colours. Such pots were carried to every part of southern Balochistan, and as far away as Sistan in Iran people copied them [@franke-balochistan].
+They were not the first [[potters|potters]] in these valleys. The mound of Sohr Damb, near the village of Nal, was settled about 3800 BC [@gorsdorf-2007]. The jars from its graves are painted with fish, leaves and patterns like steps, some of them in several colours. Such pots were carried to every part of southern Balochistan, and as far away as Sistan in Iran people copied them [@franke-balochistan].
 
 ![[nal-pot|right]]
 

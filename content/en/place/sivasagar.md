@@ -32,4 +32,4 @@ At Charaideo, "the shining town on the hill", kings and queens were laid in vaul
 
 **Rangpur**, near the great tank of Sivasagar, was laid out in 1707. The Talatal Ghar had four floors above ground and three below. The oval Rang Ghar, from which the king watched buffalo fights and wrestling, has a roof like an upturned boat with stone crocodiles at its ends. Bricks were moulded to shape for each place and bonded with a paste of sticky rice, eggs, fish and lime.
 
-The hill of **Kamakhya** above Guwahati is one of the main seats of the Goddess in India. She has no image. In a cave a spring wets a cleft in the rock, and each June the temple closes for three days while she menstruates [@unesco-1711; @gait-1926].
+The hill of **Kamakhya** above Guwahati is one of the main seats of the Goddess in India. She has no image. In a cave a spring wets a cleft in the rock, and each June the temple closes for three days while she [[raja-parba|menstruates]] [@unesco-1711; @gait-1926].

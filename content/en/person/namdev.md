@@ -34,7 +34,7 @@ weight: 2
 reviewed: 2027-01-02
 ---
 
-His father printed cloth, his mother came from a family of tailors. Both trades stood low [@scroll-namdeo]. When he sang at [[pandharpur|Pandharpur]], the maid [[janabai|Janabai]] and the Mahar [[chokhamela|Chokhamela]] sang with him, and [[jnaneshwar|Jnaneshwar]], a Brahmin, was his friend. That is how the songs have it.
+His father printed cloth, his mother came from a family of [[tailors|tailors]]. Both trades stood low [@scroll-namdeo]. When he sang at [[pandharpur|Pandharpur]], the maid [[janabai|Janabai]] and the Mahar [[chokhamela|Chokhamela]] sang with him, and [[jnaneshwar|Jnaneshwar]], a Brahmin, was his friend. That is how the songs have it.
 
 What he sings about is the name of God. It can be said by anyone, at work, and it needs no priest.
 

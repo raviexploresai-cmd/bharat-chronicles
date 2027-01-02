@@ -34,7 +34,7 @@ weight: 1
 
 In the late 320s BCE the plains of the Punjab were divided among dozens of kingdoms and self-governing clans. Persia had claimed the western part for almost two centuries. Alexander came to collect the last provinces of the empire he had taken.
 
-His army fought its way through Swat in 327, storming one hill town after another. [[taxila|Taxila]] opened its gates, because its king had a quarrel with his neighbour. That neighbour, whom the Greeks call Porus, probably a Paurava, held the east bank of the Jhelum with elephants and heavy chariots. Alexander let him grow used to false alarms, crossed upstream on a stormy night, and attacked from the side. In the mud the chariots stuck. The elephants, driven mad by arrows, trampled friend and enemy.
+His army fought its way through Swat in 327, storming one hill town after another. [[taxila|Taxila]] opened its gates, because its king had a quarrel with his neighbour. That neighbour, whom the Greeks call Porus, probably a Paurava, held the east bank of the Jhelum with [[elephants|elephants]] and heavy chariots. Alexander let him grow used to false alarms, crossed upstream on a stormy night, and attacked from the side. In the mud the chariots stuck. The elephants, driven mad by arrows, trampled friend and enemy.
 
 Asked how he wished to be treated, Porus is supposed to have answered: like a king.
 

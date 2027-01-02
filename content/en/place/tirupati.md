@@ -53,6 +53,6 @@ Others wanted to be paid too. The Nawab of Arcot demanded tribute. The East Indi
 
 ## Hair and sweets
 
-Many vow their hair. Rows of barbers shave men, women and babies, day and night. It is sorted by length and auctioned, and goes to makers of wigs all over the world. What the pilgrims take home is a *laddu*, a ball of chick-pea flour, sugar and butter, baked by the hundred thousand.
+Many vow their hair. Rows of [[barbers|barbers]] shave men, women and babies, day and night. It is sorted by length and auctioned, and goes to makers of wigs all over the world. What the pilgrims take home is a *laddu*, a ball of chick-pea flour, sugar and butter, baked by the hundred thousand.
 
 About twelve million come in a year [@krishna-tirumala-2024]. The god of the rich, he is called, and of those who want to become so. In the queue farmers from Tamil Nadu stand next to software engineers from California.

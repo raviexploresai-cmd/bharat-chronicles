@@ -35,7 +35,7 @@ stream: political
 weight: 1
 ---
 
-Kalinga lay between the Ganga plain and the south and controlled ports and elephant forests. That is reason enough, but the edict gives none.
+Kalinga lay between the Ganga plain and the south and controlled ports and [[elephants|elephant]] forests. That is reason enough, but the edict gives none.
 
 "One hundred and fifty thousand were deported, one hundred thousand were killed and many more died (from other causes)," says the text in Ven. S. Dhammika's version [@dhammika-1993]. The king then turns to people whom conquerors seldom mention: those who had done nothing, and who lost friends, relatives and servants. That, he says, weighs on him. The conquest he now considers best is conquest by Dhamma.
 

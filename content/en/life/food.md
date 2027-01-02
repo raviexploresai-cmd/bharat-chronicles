@@ -29,9 +29,9 @@ Somebody at [[mehrgarh|Mehrgarh]] baked bread from barley. In the Indus cities t
 
 Cooks later drew a line between food cooked in *ghee*, which can be taken from many hands, and food cooked in water, which cannot. A meal says exactly how close people are. Ashoka reports with some embarrassment that where thousands of animals used to be killed for his kitchen every day, now it is two peacocks and a deer, "and the deer not always".
 
-Persian and Central Asian cooks brought *pulao*, the *tandur* habit, stuffed pastry, and sweets soaked in syrup. The sultan of Mandu had his favourite recipes painted about 1500. The *Ain-i Akbari* gives the recipes of [[akbar|Akbar]]'s kitchen by weight, saffron included.
+Persian and Central Asian cooks brought *pulao*, the *tandur* habit, stuffed pastry, and [[sweets|sweets]] soaked in syrup. The sultan of Mandu had his favourite recipes painted about 1500. The *Ain-i Akbari* gives the recipes of [[akbar|Akbar]]'s kitchen by weight, saffron included.
 
-Then came the ships. The Portuguese planted chillies on the west coast in the sixteenth century, and within two hundred years everybody believed that their grandmothers had always used them. Before that sharpness had come from pepper and ginger. Potatoes reached Bengal's kitchens around 1800. Orthodox households did not trust them, or tomatoes, for a long time.
+Then came the ships. The Portuguese planted [[new-plants|chillies]] on the west coast in the sixteenth century, and within two hundred years everybody believed that their grandmothers had always used them. Before that sharpness had come from pepper and ginger. Potatoes reached Bengal's kitchens around 1800. Orthodox households did not trust them, or tomatoes, for a long time.
 
 *Curry* is an English word for a hundred dishes with their own names. [[tea|Tea]] was grown in Assam from the 1830s, for export. Only after 1900 did companies send out vans to give free cups and teach people to brew it, and Indians put in milk, sugar and ginger, against the advice of the experts [@achaya-2003].
 

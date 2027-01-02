@@ -33,7 +33,7 @@ It was a good story. Every writer who came later copied it, and every one set ou
 
 ## What Knox also says
 
-The tame ones, he reports, bring the officers of the king of Kandy tusks, honey, wax and venison. Even the wild ones had their own bounds in the woods, and gave hunting dogs with a daughter when she married. The chronicles and village registers know Veddas as bowmen in the royal army, as watchmen at the borders, as catchers of elephants and as chiefs with titles. In what is now the district of Kandy there were once more than ninety Vedda villages [@mirror-veddas-2023]. In 1818 one of their leaders, Kivulegedera Mohottala, was executed because he had joined the great rising against the British, and people made a god of him.
+The tame ones, he reports, bring the officers of the king of Kandy tusks, honey, wax and venison. Even the wild ones had their own bounds in the woods, and gave hunting [[house-animals|dogs]] with a daughter when she married. The chronicles and village registers know Veddas as bowmen in the royal army, as watchmen at the borders, as catchers of elephants and as chiefs with titles. In what is now the district of Kandy there were once more than ninety Vedda villages [@mirror-veddas-2023]. In 1818 one of their leaders, Kivulegedera Mohottala, was executed because he had joined the great rising against the British, and people made a god of him.
 
 Most became Sinhalese in the course of time, or in the east Tamils. They took rice fields, a new name, a new marriage. Nobody drove them out. Gananath Obeyesekere supposes that very many inhabitants of the island have Vedda ancestors [@obeyesekere-vadda].
 

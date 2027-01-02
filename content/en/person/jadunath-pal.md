@@ -22,7 +22,7 @@ weight: 1
 reviewed: 2026-12-28
 ---
 
-The figures are as long as a hand. The potter's muscles are tense, the old woman's skin hangs, the clerk has a real cotton shirt on. They are made of unbaked clay from the river Jalangi, and a wet finger would be the end of them.
+The figures are as long as a hand. The [[potters|potter's]] muscles are tense, the old woman's skin hangs, the clerk has a real cotton shirt on. They are made of unbaked clay from the river Jalangi, and a wet finger would be the end of them.
 
 In Krishnanagar in [[bengal|Bengal]] men by the name of Pal, potters, had modelled gods for the [[puja|festivals]] for generations, each year new ones, which are sunk in the river afterwards. In the nineteenth century a second trade grew out of it. The British wanted to have the peoples and professions of India to look at, and one could not put them on a shelf alive [@macgregor-clay-2023].
 

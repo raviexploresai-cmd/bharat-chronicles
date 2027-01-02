@@ -26,7 +26,7 @@ weight: 3
 
 He was brave, kind to a fault and easily distracted. Astrology arranged his week. On each day he wore the colour of its planet and received a different class of petitioner.
 
-He conquered Malwa and Gujarat and let them slip. While he rested for months in Bengal, [[sher-shah|Sher Khan]] cut the road behind him. At Chausa in 1539 he escaped across the Ganga on a water-carrier's inflated skin, and later let the man sit on the throne for a day to thank him. Kannauj, the next year, finished it.
+He conquered Malwa and Gujarat and let them slip. While he rested for months in Bengal, [[sher-shah|Sher Khan]] cut the road behind him. At Chausa in 1539 he escaped across the Ganga on a [[water-carriers|water-carrier's]] inflated skin, and later let the man sit on the throne for a day to thank him. Kannauj, the next year, finished it.
 
 His brothers would not help. In the desert of Sindh, at the fort of a Hindu chief at Umarkot, his young wife gave birth to [[akbar]]. The couple went on to Iran, leaving the baby behind. The shah gave him troops, on conditions concerning religion that Humayun's friends preferred not to talk about.
 

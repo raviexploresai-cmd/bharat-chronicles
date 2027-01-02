@@ -30,7 +30,7 @@ weight: 1
 reviewed: 2026-12-26
 ---
 
-About 1816 a painter from Delhi stood in a lane at Rania, north-west of the city, and left nothing out. There are straw roofs propped up on poles, and jars of clay, taller than a man, in which the grain was kept. A woman spins with a child beside her. An old woman bends over a mortar. There are cows at the trough, a buffalo, two camels. Villages are the least recorded places in Indian history, and this one had the luck of a good painter.
+About 1816 a painter from Delhi stood in a lane at Rania, north-west of the city, and left nothing out. There are straw roofs propped up on poles, and jars of clay, taller than a man, in which the grain was kept. A woman spins with a child beside her. An old woman bends over a mortar. There are [[cattle|cows]] at the trough, a buffalo, two camels. Villages are the least recorded places in Indian history, and this one had the luck of a good painter.
 
 Houses of mud leave a low mound and some post holes. That is why books show temples and forts, and why what is known about ordinary homes comes from a few digs, a few travellers and the last two hundred years.
 

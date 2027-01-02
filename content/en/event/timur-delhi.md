@@ -27,7 +27,7 @@ weight: 2
 
 Timur, whose capital was Samarkand, explained that the sultans of Delhi were too tolerant of idolaters. Many of those he killed on the way were Muslims.
 
-The Tughluq army brought its armoured elephants. Ditches, iron spikes and camels loaded with burning hay were ready for them. The sultan fled. Delhi paid a ransom for its life. Then soldiers who had come in for provisions quarrelled with the inhabitants, and the city was plundered for days. Only the quarter of the scholars was spared, by order.
+The Tughluq army brought its armoured [[elephants|elephants]]. Ditches, iron spikes and [[camels|camels]] loaded with burning hay were ready for them. The sultan fled. Delhi paid a ransom for its life. Then soldiers who had come in for provisions quarrelled with the inhabitants, and the city was plundered for days. Only the quarter of the scholars was spared, by order.
 
 He stayed for two weeks, admired the mosque of Firuz Shah, and picked out masons to build him one like it. Captured elephants hauled the stone in Samarkand.
 

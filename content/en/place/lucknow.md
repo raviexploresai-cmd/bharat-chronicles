@@ -31,6 +31,6 @@ Stone was dear, so Lucknow was made of thin bricks and very hard white plaster, 
 
 European adventurers fitted in. Claude Martin, a French soldier, made a fortune in guns, indigo and watches. He built a palace with lions in its battlements and left it as a school.
 
-This was a city of manners. "After you" could go on until the train left. Its cooks invented slow steaming in a sealed pot, and a kebab so soft that a toothless nawab could eat it. Its courtesans were consulted on verse.
+This was a city of manners. "After you" could go on until the train left. Its [[cooks|cooks]] invented slow steaming in a sealed pot, and a kebab so soft that a toothless nawab could eat it. Its courtesans were consulted on verse.
 
 In 1857 some three thousand people held out in the Residency for nearly five months. When the British retook the city, they looted it and blew broad roads through the quarter that had resisted most. The ruins of the Residency have been left as they were, first as a memorial of the besieged, now with one for the besiegers opposite [@metcalf-2012].

@@ -38,9 +38,9 @@ The temple of Kali on an old arm of the Ganges gave the city, people say, its na
 
 ![[kalighat-broom|right]]
 
-In 1873 a young clerk killed his wife Elokeshi with a fish knife. The head priest of the temple at Tarakeswar, she had confessed, had forced or seduced her. Clerk and priest were both tried and both sentenced. Calcutta talked about nothing else, theatres played it, and the painters of Kalighat turned out the whole case in sheets: the meeting, the betel, the knife, the court, the priest at the oil press in jail [@roy-kalighat-2018].
+In 1873 a young clerk killed his wife Elokeshi with a fish knife. The head priest of the temple at Tarakeswar, she had confessed, had forced or seduced her. Clerk and priest were both tried and both sentenced. Calcutta talked about nothing else, theatres played it, and the painters of Kalighat turned out the whole case in sheets: the meeting, the [[paan|betel]], the knife, the court, the priest at the oil press in jail [@roy-kalighat-2018].
 
-They mocked the *babu* too, the new rich man with a parted head of hair, buckled shoes and a woman who hits him with a broom.
+They mocked the *babu* too, the new rich man with a parted head of hair, buckled [[shoes|shoes]] and a woman who hits him with a broom.
 
 ## The end and after
 

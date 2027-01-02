@@ -25,7 +25,7 @@ stream: archaeology
 weight: 3
 ---
 
-Travellers in northern Karnataka had long wondered about certain grey mounds, some ten metres high. Legend called them the funeral pyres of demons. Excavation showed that they are vitrified cow dung. Herds were penned on one spot for years and the dung was set alight again and again in great blazes, perhaps at seasonal festivals.
+Travellers in northern Karnataka had long wondered about certain grey mounds, some ten metres high. Legend called them the funeral pyres of demons. Excavation showed that they are vitrified [[cattle|cow dung]]. Herds were penned on one spot for years and the dung was set alight again and again in great blazes, perhaps at seasonal festivals.
 
 The herders lived on terraces among granite hills. They ground axes from dolerite at a quarry near Sanganakallu that supplied a wide region. Their first crops were native: two small millets, mung bean and horsegram [@fuller-2006]. The south was therefore one of the places in the world where farming began from local plants.
 

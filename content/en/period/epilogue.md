@@ -69,7 +69,7 @@ A border can divide a province, but not a river. The Indus Waters Treaty of 1960
 
 Things were divided too. Museums, libraries, typewriters and railway engines were counted and shared out in 1947. The [[priest-king|Priest-King]] of Mohenjo-daro is in Karachi and the [[dancing-girl|Dancing Girl]] in Delhi, though the two were found within a year or so of each other in the same city.
 
-Other things went on as if there were no line. Languages first written a thousand years ago became the basis of states in India after 1953, and of a nation in Bangladesh. Cricket, film songs, saints' tombs, sweets and wedding customs cross every frontier. Many families still have a photograph of a house they cannot visit.
+Other things went on as if there were no line. Languages first written a thousand years ago became the basis of states in India after 1953, and of a nation in Bangladesh. Cricket, film songs, saints' tombs, [[sweets|sweets]] and wedding customs cross every frontier. Many families still have a photograph of a house they cannot visit.
 
 ## The past in the present
 

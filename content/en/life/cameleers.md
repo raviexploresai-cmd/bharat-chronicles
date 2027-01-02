@@ -28,7 +28,7 @@ weight: 1
 reviewed: 2026-12-30
 ---
 
-On New Year's Eve 1865 the *Blackwell* put 124 camels ashore at Port Augusta in South Australia. Thirty-one men came with them. They were on contracts of three years and had been engaged by a landowner, Thomas Elder, for his station at Beltana [@edwards-afghans-2001].
+On New Year's Eve 1865 the *Blackwell* put 124 [[camels|camels]] ashore at Port Augusta in South Australia. Thirty-one men came with them. They were on contracts of three years and had been engaged by a landowner, Thomas Elder, for his station at Beltana [@edwards-afghans-2001].
 
 Strings of camels took stores inland and brought the wool out. They supplied the telegraph line across the continent. Between 1870 and 1900 more than two thousand cameleers came, with some 15,000 animals [@seager-cameleers]. An expedition set out in 1872 with a cameleer called Kamran, and came upon a huge red rock. The leader, William Gosse, named it after the premier of the colony. The people who lived there call it Uluru.
 

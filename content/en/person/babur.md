@@ -29,7 +29,7 @@ He inherited a small kingdom at eleven, when his father fell off a cliff along w
 
 In 1504 he seized Kabul with a few hundred ragged followers. From there he looked back towards Central Asia until it was hopeless, and then across the Indus. Afghan nobles unhappy with their sultan invited him. On 20 April 1526 he won at [[first-panipat|Panipat]]. The next year he defeated Rana Sanga of Mewar at Khanua, having first sworn off wine and smashed his cups before the army.
 
-He did not like India much. "There is no beauty in its people," he wrote, and no good horses, grapes, ice, baths, candles or colleges. On the other side were its size, its gold, its countless craftsmen and the air in the rains. Then he set out gardens, and listed its animals, birds, trees and flowers with a naturalist's eye [@thackston-2002].
+He did not like India much. "There is no beauty in its people," he wrote, and no good horses, grapes, [[ice|ice]], baths, candles or colleges. On the other side were its size, its gold, its countless craftsmen and the air in the rains. Then he set out gardens, and listed its animals, birds, trees and flowers with a naturalist's eye [@thackston-2002].
 
 His men wanted to go home. He stayed, and when a melon was brought to him from Kabul he wept.
 

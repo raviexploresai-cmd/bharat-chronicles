@@ -21,7 +21,7 @@ weight: 3
 reviewed: 2027-01-02
 ---
 
-His father was a village clergyman in the far south of the Tamil country. The family belonged to a caste that had climbed palms for toddy [@killingley-azariah].
+His father was a village clergyman in the far south of the Tamil country. The family belonged to a caste that had climbed palms for [[drink|toddy]] [@killingley-azariah].
 
 For years he travelled for the Young Men's Christian Association. In 1902 he saw in Ceylon that Tamils there paid for their own mission. Why did Indians leave it to the English? With friends he founded one society, and in 1905 in Calcutta a second one for all India. Indian money and Indian people only. One field was the country round Dornakal, a railway junction in the Nizam's state, where they spoke Telugu. In 1909 he gave up his office and went there himself [@enc-azariah; @killingley-azariah].
 

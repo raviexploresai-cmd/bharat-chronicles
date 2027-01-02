@@ -172,6 +172,20 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 80 sources were added: 22 articles in journals and collections, 17 articles in encyclopaedias, 6 newer books and theses, 4 books and reports of the nineteenth and early twentieth century, and 31 newspaper articles and web pages, mostly about places and customs of today. Where only a summary or an extract could be read, the register says so.
 - 67 pictures were added. For Baba Farid and Pakpattan, the Hurs, the Meos and Shah Waliullah none with a certain licence was found. Some pictures of the fire temple at Udvada, the school at Deoband and the grave of Shah Waliullah were left out, because the licence given for them on Wikimedia Commons looked doubtful.
 
+## Everyday life, second round, 2 January 2027
+
+- 49 new articles of 230 to 370 words.
+  - **People in and around the house:** midwives, barbers, washermen, water carriers, tailors, potters, old age, Haimabati Sen, Lutfullah.
+  - **Cloth, body and comfort:** quilts, phulkari, ajrak, shoes, bangles, tattoos and henna, scent, light after dark, the string bed, ice.
+  - **Food, drink and leaf:** cooks and cookbooks, Pragyasundari Devi, sweets, coffee, toddy, betel, tobacco, the plants that came from America.
+  - **Animals and roads:** cattle, elephants, camels, dogs and pigeons, snake charmers, the bicycle.
+  - **Talk and song:** storytellers, jokes, Birbal, songs of the grindstone.
+  - **Regions that were thin:** Pabuji’s cloth and the Bishnois (Rajasthan), the winter, the wazwan, Dal Lake and Shalimar Bagh (Kashmir), the kitchen at Puri and Raja Parba (Odisha), looms and Bihu (Assam), the Mohanas and the hujra (Pakistan).
+- Shalimar Bagh is the first entry of the type `garden`.
+- 75 older articles now lead to the new ones.
+- 94 sources were added: 12 articles in journals, 2 books, 2 chapters, 5 articles in encyclopaedias, 2 museum pages, 3 old works, and 68 newspaper and magazine articles and web pages, 11 of them from Sahapedia. Everyday life is written about in newspapers more than in books that can be read free of charge, and the register says of each what it is.
+- 86 pictures were added. Left out were a picture of the kitchen at Puri that had been put together from parts, a “coffee estate” that shows tea, camels that turned out to be sheep, and a museum hanging that is filed as Bengal work and does not look like it.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.
