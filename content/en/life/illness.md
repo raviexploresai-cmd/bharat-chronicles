@@ -36,7 +36,7 @@ The woman in the photograph sits by the roadside with her stock around her: root
 
 There were others. A *vaidya* read the Sanskrit books of [[ayurveda|Ayurveda]] and balanced wind, bile and phlegm. A *hakim* felt the pulse and followed Ibn Sina, which is to say the Greeks. A barber let blood, set bones and lanced boils. The *dai*, the midwife, came from the lowest [[caste|castes]], since birth was thought to pollute. For some illnesses one did not go to a person at all but to a goddess.
 
-Nobody saw a contradiction. One began with the cheapest.
+Nobody saw a contradiction. One began with the cheapest, and when nothing helped one went [[healing|to a shrine]].
 
 ## The goddess and the germ
 

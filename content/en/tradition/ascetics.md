@@ -42,7 +42,7 @@ Some hold an arm in the air until it withers, or stand for twelve years. Early y
 
 ## Who is who
 
-- **Naths** or Jogis go back to Gorakhnath, who lived perhaps in the twelfth century. They took in Muslims and people of low caste. [[kabir|Kabir]] argues with them, and stories from Punjab to Bengal are full of them. Their first organisation for all India dates only from 1906 [@mallinson-yogic].
+- **[[nath-yogis|Naths]]** or Jogis go back to Gorakhnath, who lived perhaps in the twelfth century. They took in Muslims and people of low caste. [[kabir|Kabir]] argues with them, and stories from Punjab to Bengal are full of them. Their first organisation for all India dates only from 1906 [@mallinson-yogic].
 - **Dasnamis** follow Shiva and have ten surnames, Giri, Puri, Bharati and so on. They have thick ropes of matted hair. Some branches live in monasteries as scholars.
 - **Ramanandis**, for whom God is Rama, are now the largest order of all [@mallinson-yogic]. They wear upright marks on the forehead and no longer ask about caste as they once claimed never to have done.
 - **Udasis** look back to a son of [[guru-nanak|Guru Nanak]]. They kept many Sikh shrines until [[gurdwara-reform|the 1920s]].

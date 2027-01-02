@@ -26,7 +26,7 @@ stream: art
 weight: 3
 ---
 
-**Multan** was famous before Islam for a temple of the sun, whose image the Arab governors kept as a hostage. After 1200 its Sufi masters of the Suhrawardi order advised sultans and owned land. The tomb of Rukn-e-Alam is an octagon of red brick tied with bands of wood. Its walls lean inwards under a white dome that can be seen for forty kilometres. Ghiyasuddin Tughluq is supposed to have built it for himself.
+**Multan** was famous before Islam for a temple of the sun, whose image the Arab governors kept as a hostage. After 1200 its Sufi masters of the Suhrawardi order, [[bahauddin-zakariya|Bahauddin Zakariya]] first of all, advised sultans and owned land. The tomb of Rukn-e-Alam is an octagon of red brick tied with bands of wood. Its walls lean inwards under a white dome that can be seen for forty kilometres. Ghiyasuddin Tughluq is supposed to have built it for himself.
 
 At Makli, near **Thatta**, close to half a million people are thought to be buried on a ridge ten kilometres long. Samma and Tarkhan kings have tombs of stone carved like Gujarati wood, and others of brick covered with tile.
 

@@ -57,4 +57,4 @@ Hymns in the languages of ordinary people changed things again. That is told und
 
 Followers of Vishnu and Shiva also fought. In the south they contested [[puri-bhubaneswar|temples]], and at the bathing festival of Hardwar in 1760 their [[ascetics|armed monks]] left hundreds dead. And most temples were closed to the castes that cleaned the streets in front of them until [[temple-entry-vaikom|the twentieth century]].
 
-Under British rule reformers and officials, for different reasons, looked for one Hinduism behind the many. [[rammohun-roy|Rammohun Roy]] found it in the Upanishads, Dayananda Saraswati in the Veda, [[vivekananda]] in Vedanta [@doniger-2009; @flood-2003].
+Under British rule reformers and officials, for different reasons, looked for one Hinduism behind the many. [[rammohun-roy|Rammohun Roy]] found it in the Upanishads, [[dayananda|Dayananda Saraswati]] in the Veda, [[vivekananda]] in Vedanta [@doniger-2009; @flood-2003].

@@ -31,7 +31,7 @@ reviewed: 2026-12-25
 
 The new theatres of Calcutta wanted women for women's parts, and no respectable family would send a daughter. They found their actresses in the red-light district. Binodini's mother had her taught by a singer, Ganga Baiji, from the age of nine. At twelve, in 1874, she was on the stage [@biswas-binodini].
 
-She was trained by the actor and playwright Girish Chandra Ghosh. In 1884 she was the young [[chaitanya|Chaitanya]] in *Chaitanya Lila*. The holy man Ramakrishna came to see it and blessed her [@biswas-binodini].
+She was trained by the actor and playwright Girish Chandra Ghosh. In 1884 she was the young [[chaitanya|Chaitanya]] in *Chaitanya Lila*. The holy man [[ramakrishna|Ramakrishna]] came to see it and blessed her [@biswas-binodini].
 
 ![[binodini-bilasini|right]]
 

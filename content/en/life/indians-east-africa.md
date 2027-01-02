@@ -33,7 +33,7 @@ In 1832 Seyyid Said, the ruler of Oman, moved his capital to Zanzibar. He needed
 
 ## Up-country
 
-Some went inland. Musa Mzuri, a Khoja from Surat, travelled with caravans from 1825 [@oonk-2008].
+Some went inland. Musa Mzuri, a [[ismailis|Khoja]] from Surat, travelled with caravans from 1825 [@oonk-2008].
 
 Allidina Visram was twelve when he came from Kutch to Zanzibar in 1863 and began as a shop assistant. He dealt in cloves, wax and ivory. When the [[uganda-railway|railway]] was built he sold food to the Indian workers and opened a store at one place after another along the line. In Kampala he had a shop from 1903, in 1910 a factory for ginning cotton, and on his seven plantations worked more than three thousand people. Where there was no bank he cashed cheques, for three to five per cent [@monitor-visram].
 

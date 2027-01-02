@@ -34,7 +34,7 @@ It has three belts, and each has a history of its own: the hot lowland of the Ta
 
 A pillar of 464 at [[changu-narayan|Changu Narayan]] opens the written history of the valley. On it King Manadeva tells how he kept his mother from following his dead father into the fire. The [[licchavi-malla-nepal|Licchavi]] kings used Sanskrit, traded with Tibet and supported Buddhists and Hindus alike. The two great stupas of [[boudha-swayambhu|Swayambhu and Boudha]] go back to their time.
 
-The people of the valley, the Newars, speak a Tibeto-Burman language. Their woodcarvers, metalworkers and painters worked for Tibetan monasteries and for the Mongol court [@slusser-1982]. One of them, [[arniko|Arniko]], went there in 1260 and became head of the workshops of Kublai Khan. Under the Mallas, from about 1200, three rival cities competed in palaces and temples. Their squares are among the finest urban spaces in Asia. The [[earthquakes]] of 1934 and 2015 did great damage to them.
+The people of the valley, the [[newar-buddhism|Newars]], speak a Tibeto-Burman language. Their woodcarvers, metalworkers and painters worked for Tibetan monasteries and for the Mongol court [@slusser-1982]. One of them, [[arniko|Arniko]], went there in 1260 and became head of the workshops of Kublai Khan. Under the Mallas, from about 1200, three rival cities competed in palaces and temples. Their squares are among the finest urban spaces in Asia. The [[earthquakes]] of 1934 and 2015 did great damage to them.
 
 ## The Gorkha conquest
 

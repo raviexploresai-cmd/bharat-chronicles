@@ -20,9 +20,9 @@ stream: religion
 weight: 2
 ---
 
-"The lovers' religion is different from all others," wrote Rumi, and his South Asian readers agreed. The Sufi tries to lose himself and find God, through repetition of the divine names, breath control, music or silence, under a master. When the master dies he does not leave. His grave becomes a court.
+"The lovers' religion is different from all others," wrote Rumi, and his South Asian readers agreed. The Sufi tries to lose himself and find God, through repetition of the divine names, breath control, music or silence, under a master. When the master dies he does not leave. His grave becomes a [[shrine-life|court]].
 
-Ali Hujwiri, buried in Lahore about 1072, is called the Giver of Treasure. Muinuddin Chishti settled in [[ajmer|Ajmer]] about 1200. His successors in the **Chishti** order lived on gifts that had to be given away before evening, refused land and stayed out of palaces, at least in theory. They listened to music in assemblies until some fell into ecstasy. [[amir-khusrau|Amir Khusrau]]'s verses for [[nizamuddin-auliya|Nizamuddin]] are still performed at his tomb every Thursday. The **Suhrawardis** in Multan thought that a rich saint could do more good.
+[[hujwiri|Ali Hujwiri]], buried in Lahore about 1072, is called the Giver of Treasure. Muinuddin Chishti settled in [[ajmer|Ajmer]] about 1200. His successors in the **Chishti** order lived on gifts that had to be given away before evening, refused land and stayed out of palaces, at least in theory. They listened to music in assemblies until some fell into ecstasy. [[amir-khusrau|Amir Khusrau]]'s verses for [[nizamuddin-auliya|Nizamuddin]] are still performed at his tomb every Thursday. The **Suhrawardis** in [[bahauddin-zakariya|Multan]] thought that a rich saint could do more good.
 
 They wrote Persian for the learned, and for others they or their pupils used Hindavi, Punjabi, Sindhi, Dakhni and Bengali. [[bulleh-shah|Bulleh Shah]] in the Punjab and [[shah-abdul-latif|Shah Abdul Latif]] in Sindh are sung by people who cannot read. There are songs for grinding corn that teach the unity of God in time with the millstone. Hindi romances such as [[padmavat|Padmavat]] tell of a prince who becomes a yogi out of love, and of the soul. In Kashmir Nuruddin, whom Hindus call Nand Rishi, took up the voice of [[lal-ded]].
 

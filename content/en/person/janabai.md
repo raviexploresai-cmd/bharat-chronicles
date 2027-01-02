@@ -29,7 +29,7 @@ weight: 3
 reviewed: 2026-12-25
 ---
 
-She was a Shudra girl from Gangakhed, and at about seven she came to the family of the tailor Namdev, the best-known poet of [[pandharpur|Pandharpur]]. She stayed as a servant for the rest of her life. That is almost everything the tradition knows. The fuller story was written by Mahipati in the eighteenth century [@pawar-janabai].
+She was a Shudra girl from Gangakhed, and at about seven she came to the family of the tailor [[namdev|Namdev]], the best-known poet of [[pandharpur|Pandharpur]]. She stayed as a servant for the rest of her life. That is almost everything the tradition knows. The fuller story was written by Mahipati in the eighteenth century [@pawar-janabai].
 
 The songs are about work. Hers is the grindstone, the broom and the water pot. The god whom others visit in his temple comes to the kitchen. "You leave your greatness behind you to grind and pound with me," she tells him. "Proudly you carry the water and gather dung with your own two hands." The song is signed "Jani, Namdev's *dasi*", his servant [@janabai-grind].
 

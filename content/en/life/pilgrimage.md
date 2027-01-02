@@ -36,7 +36,7 @@ The Sanskrit word is *tirtha*, a ford. At a ford one gets over a river, and at a
 
 ## A map made by walking
 
-In time the whole subcontinent was covered with a net of such places. Four of them mark its corners: Badrinath in the snow, [[puri-bhubaneswar|Puri]] on the eastern sea, Rameswaram in the south, Dwarka in the west. The limbs of a goddess lie in fifty-one spots, from [[hinglaj|Balochistan]] to [[kamakhya|Assam]]. Jains climb [[shatrunjaya|Shatrunjaya]], Buddhists go to [[bodh-gaya|Bodh Gaya]], Muslims to [[ajmer|Ajmer]], and those who can afford the passage [[hajj|to Mecca]].
+In time the whole subcontinent was covered with a net of such places. Four of them mark its corners: Badrinath in the snow, [[puri-bhubaneswar|Puri]] on the eastern sea, [[rameswaram|Rameswaram]] in the south, Dwarka in the west. The limbs of a goddess lie in fifty-one spots, from [[hinglaj|Balochistan]] to [[kamakhya|Assam]]. Jains climb [[shatrunjaya|Shatrunjaya]], Buddhists go to [[bodh-gaya|Bodh Gaya]], Muslims to [[ajmer|Ajmer]], and those who can afford the passage [[hajj|to Mecca]].
 
 This has often been called the first map of India. It had no borders. It also had holes where nobody's god lived, and it ran on into Nepal, Tibet and Sri Lanka.
 

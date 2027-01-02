@@ -17,7 +17,7 @@ The name means monastery, and in the early medieval centuries monasteries were w
 
 ## The country of the seekers
 
-North of the Ganga lay the Vajji confederacy and [[vaishali]], where clan elders governed by assembly. South of it was [[magadha]], first ruled from Rajgir, whose stone ramparts run for forty kilometres along the hills. [[gautama-buddha|Siddhartha Gautama]] became the Buddha at [[bodh-gaya|Bodh Gaya]], and [[mahavira]] was born near Vaishali. Johannes Bronkhorst has argued that ideas of karma and rebirth belonged first to this eastern culture, and entered Brahmanism from it [@bronkhorst-2007]. Not everyone accepts the argument, but it has changed how the period is discussed.
+North of the Ganga lay the Vajji confederacy and [[vaishali]], where clan elders governed by assembly. South of it was [[magadha]], first ruled from Rajgir, whose stone ramparts run for forty kilometres along the hills. [[gautama-buddha|Siddhartha Gautama]] became the Buddha at [[bodh-gaya|Bodh Gaya]], a few miles from [[gaya|the place]] where Hindus feed their dead, and [[mahavira]] was born near Vaishali. Johannes Bronkhorst has argued that ideas of karma and rebirth belonged first to this eastern culture, and entered Brahmanism from it [@bronkhorst-2007]. Not everyone accepts the argument, but it has changed how the period is discussed.
 
 ## Seat of empires
 

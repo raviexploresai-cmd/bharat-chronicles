@@ -34,7 +34,7 @@ reviewed: 2026-12-26
 
 Their father had become an ascetic, and then, because his teacher ordered him to, had gone home to his wife again. For the Brahmins of the town this was unheard of. Four children were born to a man who was officially dead. They were outcasts. The parents, so the story goes, drowned themselves in the hope that the children would be forgiven.
 
-The eldest, Nivritti, had learned from a [[ascetics|Nath yogi]] and taught the others. Jnandev was the second. The youngest was a girl, Muktabai.
+The eldest, Nivritti, had learned from a [[nath-yogis|Nath yogi]] and taught the others. Jnandev was the second. The youngest was a girl, Muktabai.
 
 ## For whom the Gita is meant
 
@@ -50,6 +50,6 @@ At the end he asks for a fee, a prayer that Marathi schoolchildren still recite.
 
 ## Alandi
 
-He went on pilgrimage with Namdev the tailor and met [[chokhamela|Chokhamela]] and [[janabai|Janabai]]. In 1296, when he thought he was done, he sat down in a pit at Alandi, his friends around him, and the opening was closed with a stone. He was about twenty-five. The other three were dead within a year.
+He went on pilgrimage with [[namdev|Namdev]] the tailor and met [[chokhamela|Chokhamela]] and [[janabai|Janabai]]. In 1296, when he thought he was done, he sat down in a pit at Alandi, his friends around him, and the opening was closed with a stone. He was about twenty-five. The other three were dead within a year.
 
 Every summer a silver palanquin leaves Alandi with his sandals in it. Hundreds of thousands walk behind it to [[pandharpur|Pandharpur]]. They call each other *mauli*, mother, which is what they call him.

@@ -36,6 +36,6 @@ Buddhist monasteries added scale. **[[nalanda|Nalanda]]** in Bihar had, on the l
 
 In the south temples paid for schools. An inscription of [[rajendra-i|Rajendra]]'s time at Ennayiram fixes the daily rice for 270 junior and 70 senior students and fourteen teachers.
 
-A *madrasa* taught Arabic grammar, law and logic, and Persian literature. After 1700 the course drawn up at Firangi Mahal in Lucknow was used from Kabul to Calcutta. Hindus of the writing castes went to Persian schools as well, since that was the language of offices. At Navadvipa in Bengal logic was taught in thatched sheds, and one could get a degree from no one but one's teacher.
+A [[mosque-schools|madrasa]] taught Arabic grammar, law and logic, and Persian literature. After 1700 the course drawn up at Firangi Mahal in Lucknow was used from Kabul to Calcutta. Hindus of the writing castes went to Persian schools as well, since that was the language of offices. At Navadvipa in Bengal logic was taught in thatched sheds, and one could get a degree from no one but one's teacher.
 
 Surveys in Madras and Bengal in the 1820s and 30s found a schoolmaster in most larger villages. These schools withered when money and jobs went to those who knew English. By 1857 there were three universities on the model of London, which held examinations. Critics never ceased to say that they produced clerks. They also produced nearly everyone who later asked the British to leave [@singh-2008; @sastri-1976; @metcalf-2012].

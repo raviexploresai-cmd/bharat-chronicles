@@ -101,7 +101,7 @@ It used to be described as a wall against Islam. Its kings employed Muslim arche
 
 ## Voices outside the court
 
-[[kabir|Kabir]], a weaver of Varanasi, mocked priests and mullahs alike. [[lal-ded|Lal Ded]] in Kashmir and Namdev and others in Maharashtra spoke in the language of the street. In Bengal and Odisha [[chaitanya|Chaitanya]] danced for Krishna in the open road. In the Punjab [[guru-nanak|Guru Nanak]] gathered the community from which [[sikhism|Sikhism]] grew, and had its members eat together in one row.
+[[kabir|Kabir]], a weaver of Varanasi, mocked priests and mullahs alike. [[lal-ded|Lal Ded]] in Kashmir and [[namdev|Namdev]] and others in Maharashtra spoke in the language of the street. In Bengal and Odisha [[chaitanya|Chaitanya]] danced for Krishna in the open road. In the Punjab [[guru-nanak|Guru Nanak]] gathered the community from which [[sikhism|Sikhism]] grew, and had its members eat together in one row.
 
 Their words were remembered in song long before most were written down, so what each of them actually said is often hard to establish [@hawley-2015]. What they shared was impatience. Pilgrimage, fasting, priests, castes and holy languages all stood between a person and God, and could be left out.
 

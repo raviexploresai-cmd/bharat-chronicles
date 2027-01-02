@@ -32,7 +32,7 @@ The priest was Thomas Stephens, an Englishman from Wiltshire. A Catholic had no 
 
 ## The Bible as a purana
 
-He knew what a purana should sound like. The verse is the *ovi*, the metre of [[jnaneshwar|Jnaneshvar]] and Eknath, made to be sung. Heaven is Vaikuntha, and God is its king, in words that a worshipper of Vishnu would have used. But no name of Vishnu himself is ever given to him. The first part goes from the creation to the prophets, the second tells the life of Christ. Together they have more than 10,000 stanzas [@eliasson-2017].
+He knew what a purana should sound like. The verse is the *ovi*, the metre of [[jnaneshwar|Jnaneshvar]] and [[eknath|Eknath]], made to be sung. Heaven is Vaikuntha, and God is its king, in words that a worshipper of Vishnu would have used. But no name of Vishnu himself is ever given to him. The first part goes from the creation to the prophets, the second tells the life of Christ. Together they have more than 10,000 stanzas [@eliasson-2017].
 
 One passage is a praise of Marathi. Among languages it is what jasmine is among flowers and musk among perfumes [@eliasson-2017].
 

@@ -24,4 +24,4 @@ Villages with [[painted-grey-ware]] lie beneath towns named in the [[mahabharata
 
 ## Awadh and after
 
-The nawabs of [[awadh|Awadh]] made Lucknow the capital of Urdu manners, kathak dance and ornamental brick. When the Company deposed the last of them in 1856 it helped to cause the [[revolt-1857|rising]] of the following year, and Lucknow, Kanpur and Jhansi saw some of its hardest fighting. Aligarh, Deoband and Banaras later became centres of three different answers to the question of how to be modern [@metcalf-2012].
+The nawabs of [[awadh|Awadh]] made Lucknow the capital of Urdu manners, kathak dance and ornamental brick. When the Company deposed the last of them in 1856 it helped to cause the [[revolt-1857|rising]] of the following year, and Lucknow, Kanpur and Jhansi saw some of its hardest fighting. Aligarh, [[deoband|Deoband]] and Banaras later became centres of three different answers to the question of how to be modern [@metcalf-2012].

@@ -160,6 +160,18 @@ The site went online at <https://bharat-chronicles.bharat-equity-intelligence.wo
 - 70 pictures were added. Many are colonial photographs of people who were not asked and whose names were not recorded. For Jadonang, Phizo, Ropuiliani, Kalindi Rani, Kiang Nangbah and John Richardson no portrait with a certain licence was found. Their articles show a place or a thing instead.
 - Articles without an exact year now show what is known about the time below the title. Until now the line was left out.
 
+## Religion, second round, 2 January 2027
+
+- 44 new articles of 170 to 370 words.
+  - **Muslims:** a day at a Sufi shrine, Baba Farid and Pakpattan, Hujwiri, Bahauddin Zakariya, Uch, Sehwan, Sachal Sarmast, the Hurs; daily prayer, mosque schools, Shah Waliullah, Deoband, the Meos and the Tablighi Jamaat, Khojas and Bohras.
+  - **Christians:** the villages of Punjab and Andhra, V. S. Azariah, the Paravas, Velankanni, Syrian Christian households.
+  - **Parsis and Jews:** a Parsi household, the fire of Udvada, the Bene Israel, the synagogue at Cochin, David Sassoon.
+  - **Hindus and the poet-saints:** the Kabirpanth, Namdev, Eknath, Dadu, the followers of Chaitanya, the Pushtimarg, the Swaminarayan movement, the Nath yogis, Ramakrishna, Dayananda, Ramalinga Adigal, Narayana Guru, Chidambaram, Rameswaram, Gaya, and healing at shrines.
+  - **Nepal:** Newar Buddhism, the Kumari, the chariot of Bunga Dyah.
+- 49 older articles now lead to the new ones or got one of the new pictures.
+- 80 sources were added: 22 articles in journals and collections, 17 articles in encyclopaedias, 6 newer books and theses, 4 books and reports of the nineteenth and early twentieth century, and 31 newspaper articles and web pages, mostly about places and customs of today. Where only a summary or an extract could be read, the register says so.
+- 67 pictures were added. For Baba Farid and Pakpattan, the Hurs, the Meos and Shah Waliullah none with a certain licence was found. Some pictures of the fire temple at Udvada, the school at Deoband and the grave of Shah Waliullah were left out, because the licence given for them on Wikimedia Commons looked doubtful.
+
 ## Corrections
 
 Mistakes of fact found after publication are recorded here: date, page, what was wrong, what is right, source.

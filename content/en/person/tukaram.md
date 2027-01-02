@@ -34,7 +34,7 @@ reviewed: 2026-12-26
 
 In 1629 the rains failed for the second time. Rakhma, his wife, called for bread and died. A small son died too, and the cattle. Tukaram, twenty-one years old, the head of a family of grain dealers and collectors of the market dues, lost the shop, the office and his good name [@manas-tukaram; @chitre-tukaram].
 
-He began to go up a hill behind the village and sit there. One night, he says, Namdev appeared to him in a dream, a poet dead for three hundred years, and with him the god. They told him to finish what Namdev had left undone. So he wrote.
+He began to go up a hill behind the village and sit there. One night, he says, [[namdev|Namdev]] appeared to him in a dream, a poet dead for three hundred years, and with him the god. They told him to finish what Namdev had left undone. So he wrote.
 
 ## Speech of the market
 

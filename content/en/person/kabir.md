@@ -9,6 +9,7 @@ period: [sultanates-vijayanagara]
 regions: [uttar-pradesh, gangetic-plains]
 summary: "A weaver of Varanasi whose blunt couplets mocked priests and mullahs alike, and are quoted every day in north India."
 hero: kabir
+images: [kabir-weaving, four-sants]
 facts:
   Community: "Julaha, Muslim weavers"
   Language: Old Hindi mixed with Bhojpuri and Punjabi
@@ -34,6 +35,6 @@ His family were weavers who had become Muslim, perhaps a few generations before.
 
 What did he believe? He addresses Ram, and explains that he does not mean the son of Dasharatha. God has no form, no birth and no address. If he lives in a mosque, whose is the rest of the world? If shaving the head brought heaven, sheep would be there first. A Brahmin born of a Brahmin mother should have come by some other way.
 
-No manuscript goes back to his own time. The oldest were written about 1570 and after, in the Punjab and Rajasthan, and each region has a somewhat different Kabir. The one in the [[guru-granth-sahib|Sikh scripture]] is concerned with work and family. The one from Rajasthan is more of a lover. The *Bijak* of the eastern monasteries is the harshest [@hawley-2015].
+No manuscript goes back to his own time. The oldest were written about 1570 and after, in the Punjab and Rajasthan, and each region has a somewhat different Kabir. The one in the [[guru-granth-sahib|Sikh scripture]] is concerned with work and family. The one from Rajasthan is more of a lover. The *Bijak* of the [[kabirpanth|eastern monasteries]] is the harshest [@hawley-2015].
 
 To die in Varanasi brings release, people said, and to die in Maghar brings rebirth as an ass. He moved to Maghar.

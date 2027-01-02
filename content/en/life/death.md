@@ -39,7 +39,7 @@ Were they afraid that the dead would walk away, or that they would come back? No
 
 In [[burzahom|Kashmir]] dogs were buried like people. In the south families raised great [[megalithic-south-india|stones]] over their dead. The hymns of the [[rigveda|Rigveda]] speak to the fire that carries a man to his fathers, and ask it not to burn him altogether. They also have a line for the earth, which is to open like a mother who wraps her son in the hem of her garment [@jamison-2014].
 
-Burning won, for most. [[buddhism|Buddhists]] burned the Buddha and built mounds over what was left. [[islam-in-south-asia|Muslims]] and [[christianity-india|Christians]] bury their dead. Graves of saints became places where everybody goes with a wish, whatever god they pray to.
+Burning won, for most. [[buddhism|Buddhists]] burned the Buddha and built mounds over what was left. [[islam-in-south-asia|Muslims]] and [[christianity-india|Christians]] bury their dead. [[shrine-life|Graves of saints]] became places where everybody goes with a wish, whatever god they pray to.
 
 ## Varanasi
 

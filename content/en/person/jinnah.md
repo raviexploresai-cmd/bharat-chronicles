@@ -43,7 +43,7 @@ He wore suits from London and stiff collars, and gave his great speeches in Engl
 
 ![[jinnah-1910|right]]
 
-He was the eldest child of a merchant in Karachi, from a family of Khojas, a Shia trading community. The family came from Kathiawar, as [[gandhi|Gandhi]]'s did. He left school at sixteen without a certificate and was sent to London to learn the shipping business. It bored him. He petitioned Lincoln's Inn to excuse him from the Latin paper, shortened his father's name, Jinnahbhai, to Jinnah, and was called to the bar in 1896. He was nineteen, by his own count [@lincolns-inn-jinnah; @shaikh-2022].
+He was the eldest child of a merchant in Karachi, from a family of [[ismailis|Khojas]], a Shia trading community. The family came from Kathiawar, as [[gandhi|Gandhi]]'s did. He left school at sixteen without a certificate and was sent to London to learn the shipping business. It bored him. He petitioned Lincoln's Inn to excuse him from the Latin paper, shortened his father's name, Jinnahbhai, to Jinnah, and was called to the bar in 1896. He was nineteen, by his own count [@lincolns-inn-jinnah; @shaikh-2022].
 
 In Bombay he had no connections and for three years hardly any work. In 1900 he turned down a permanent post as magistrate at 1,500 rupees a month. He intended, he said, to earn that much in a day. Before long he did [@wolpert-1984].
 

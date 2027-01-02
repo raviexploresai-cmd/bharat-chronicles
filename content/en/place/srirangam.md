@@ -32,6 +32,6 @@ In the older plan the tallest tower stood over the god. From the twelfth century
 
 The inner enclosures are for worship. In the three outer ones are streets with houses, shops and schools. Hundreds of inscriptions in Tamil, Sanskrit, Telugu and Kannada record gifts of land, cows, jewels and gardens. A chronicle kept by the temple tells how in 1323, when an army from Delhi approached, priests walled up the main image and carried the festival image about the south for almost fifty years.
 
-At **Chidambaram** the god is Shiva as dancer. Its Chola and later gateways show the positions of the dance, each with a verse from the manual. The priests own the temple in common and wear their hair in a knot on one side.
+At [[chidambaram|Chidambaram]] the god is Shiva as dancer. Its Chola and later gateways show the positions of the dance, each with a verse from the manual. The priests own the temple in common and wear their hair in a knot on one side.
 
 Gods leave their temples on chariots of carved wood several times a year, so that those who cannot or may not go in can see them [@sastri-1976; @michell-1977].

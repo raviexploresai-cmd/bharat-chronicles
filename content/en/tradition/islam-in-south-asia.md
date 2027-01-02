@@ -37,16 +37,16 @@ Arab sailors had been coming to the west coast since long before Islam. They wen
 
 Rulers in Delhi after 1206 were mostly not interested in converting peasants. A few people changed religion for a post at court, some castes of weavers and butchers did as a body, and slaves had no choice.
 
-The large numbers came elsewhere and slowly. Richard Eaton compared maps and censuses and found that Islam spread most in places where Brahmin society was new or thin and where forest was being turned into fields. In **eastern Bengal** men with a land grant and a name for holiness led the clearing. The mosque of thatch was the first public building. The same people taught rice farming and the name of Allah. Over centuries God, angels and prophets pushed the older gods aside. In the **western Punjab** herding clans that settled by the rivers attached themselves to the shrine of Baba Farid. It took them some four hundred years to give their children Muslim names [@eaton-1993].
+The large numbers came elsewhere and slowly. Richard Eaton compared maps and censuses and found that Islam spread most in places where Brahmin society was new or thin and where forest was being turned into fields. In **eastern Bengal** men with a land grant and a name for holiness led the clearing. The mosque of thatch was the first public building. The same people taught rice farming and the name of Allah. Over centuries God, angels and prophets pushed the older gods aside. In the **western Punjab** herding clans that settled by the rivers attached themselves to the [[pakpattan|shrine]] of [[baba-farid|Baba Farid]]. It took them some four hundred years to give their children Muslim names [@eaton-1993].
 
 ## A South Asian Islam
 
-The [[sufism|Sufis]] mattered most. Bengali poets wrote lives of the Prophet with Krishna in the background, and *ginans* of the Ismailis greet the tenth avatar. Urdu, Sindhi and Dakhni became literary languages. Scholars in Delhi and Lucknow wrote on law and tradition for the entire Muslim world. In the eighteenth century Shah Waliullah translated the Qur'an into Persian so that people might understand it.
+For most people religion was what one did: the [[daily-prayer|daily prayers]], the fast, the visit to a grave. The [[sufism|Sufis]] mattered most. Bengali poets wrote lives of the Prophet with Krishna in the background, and *ginans* of the [[ismailis|Ismailis]] greet the tenth avatar. Urdu, Sindhi and Dakhni became literary languages. Scholars in Delhi and Lucknow wrote on law and tradition for the entire Muslim world. In the eighteenth century [[shah-waliullah|Shah Waliullah]] translated the Qur'an into Persian so that people might understand it.
 
 Caste did not vanish. Families who claimed Arab, Persian or Turkish descent, *ashraf*, looked down on converts, *ajlaf*, and still do.
 
 ## After empire
 
-The loss of power forced a question. One answer was to purify belief: the *madrasa* at Deoband, founded in 1866, trained thousands of teachers. Another was to learn English, as at [[syed-ahmad-khan|Aligarh]]. A third came from Barelwi scholars, who defended the saints.
+The loss of power forced a question. One answer was to purify belief: the *madrasa* at [[deoband|Deoband]], founded in 1866, trained thousands of teachers. Another was to learn English, as at [[syed-ahmad-khan|Aligarh]]. A third came from Barelwi scholars, who defended the saints.
 
 Whether Muslims were a nation as well as a religion became in the 1940s [[partition-1947|a question about borders]]. Maulana Azad and most scholars of Deoband said no. Today Pakistan, India and Bangladesh are three of the four countries with the largest Muslim populations in the world [@metcalf-2012; @green-2012; @malik-2008].

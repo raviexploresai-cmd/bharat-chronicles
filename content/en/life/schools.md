@@ -46,7 +46,7 @@ William Adam, a Scottish missionary who had been converted by [[rammohun-roy|Ram
 | 3 | Plantain leaf | Sums, land measurement | Two to three years |
 | 4 | Paper | Accounts, letters, the *Ramayana* | Up to two years |
 
-It was practical. A boy who had done it could keep a shop, draw up a bond and check that nobody was cheating him [@adam-reports]. For more there were Sanskrit schools and *madrasas*, with learned teachers, a dozen pupils and no fees. The [[universities|high schools]] of grammar, logic and law were places for scholars.
+It was practical. A boy who had done it could keep a shop, draw up a bond and check that nobody was cheating him [@adam-reports]. For more there were Sanskrit schools and [[mosque-schools|madrasas]], with learned teachers, a dozen pupils and no fees. The [[universities|high schools]] of grammar, logic and law were places for scholars.
 
 Older boys taught the younger. Andrew Bell, chaplain at Madras, saw it, called it the Madras System, and sold it to England as the cheapest way to teach the poor [@rao-schools-2024].
 

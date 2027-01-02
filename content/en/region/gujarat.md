@@ -21,8 +21,8 @@ Whoever has ruled Gujarat, its merchants have usually mattered more. They traded
 
 ## Temples, wells and mosques
 
-Under the [[chaulukyas|Chaulukyas]] of Patan (about 940–1244) came the sun temple at [[modhera]], the marble shrines of [[dilwara]], and the [[rani-ki-vav|queen's stepwell]]. Zoroastrians from Iran, the [[parsis|Parsis]], had settled on the coast by then. The [[gujarat-sultanate|sultans of Ahmedabad]] employed the same families of masons, whose mosques carry the brackets and lotus ceilings of temple halls.
+Under the [[chaulukyas|Chaulukyas]] of Patan (about 940–1244) came the sun temple at [[modhera]], the marble shrines of [[dilwara]], and the [[rani-ki-vav|queen's stepwell]]. Zoroastrians from Iran, the [[parsis|Parsis]], had settled on the coast by then. Their oldest fire burns at [[udvada|Udvada]]. The [[gujarat-sultanate|sultans of Ahmedabad]] employed the same families of masons, whose mosques carry the brackets and lotus ceilings of temple halls.
 
 ## Under the Mughals and after
 
-Surat was the port of the Mughal empire and of [[hajj|the pilgrimage to Mecca]]. Block-printed Gujarati cottons have been found in medieval rubbish heaps near Cairo. From 1861 Ahmedabad built cotton [[mills|mills]]. [[gandhi|Gandhi]], born at Porbandar in 1869, set up his ashram beside the Sabarmati there, and from it began the [[civil-disobedience|walk to the sea]] in 1930.
+Surat was the port of the Mughal empire and of [[hajj|the pilgrimage to Mecca]]. About 1800 [[swaminarayan|Sahajanand Swami]] came to Saurashtra and won over farmers with a stricter life. Block-printed Gujarati cottons have been found in medieval rubbish heaps near Cairo. From 1861 Ahmedabad built cotton [[mills|mills]]. [[gandhi|Gandhi]], born at Porbandar in 1869, set up his ashram beside the Sabarmati there, and from it began the [[civil-disobedience|walk to the sea]] in 1930.

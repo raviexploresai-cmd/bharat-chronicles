@@ -20,7 +20,7 @@ stream: religion
 weight: 2
 ---
 
-He studied Western philosophy and asked every religious man he met whether he had seen God. Ramakrishna, an unlettered temple priest with ecstatic visions, answered that he had, as plainly as he saw the young man in front of him, only more intensely.
+He studied Western philosophy and asked every religious man he met whether he had seen God. [[ramakrishna|Ramakrishna]], an unlettered temple priest with ecstatic visions, answered that he had, as plainly as he saw the young man in front of him, only more intensely.
 
 After Ramakrishna's death he walked for some five years through India, sleeping in palaces and in the huts of sweepers. What he saw was hunger. In 1893 friends in Madras paid his way to Chicago. He was not on the list, and got in with the help of a Harvard professor. "Sisters and brothers of America," he began, and the audience rose.
 

@@ -26,7 +26,7 @@ At school he had to sit in the last row, or outside. His father supplied leather
 
 In 1913 he joined the [[ghadar|Ghadar]] party and found that among its fighters nobody asked. Two years later he volunteered to bring weapons to Punjab for a rising. The plan was discovered on the way. He was in jail and then in hiding in Manila for years [@gill-2019; @ramnath-2011].
 
-He was back in 1925. Abroad he had been "treated as an individual rather than as a Chamar", as his biographer puts it [@ramnath-2011]. The village treated him as before. In June 1926 a small group of Chamars met in Mugowal and founded Ad Dharm, the original religion. The people held to be untouchable, they declared, had been here before the Hindus and were not part of them. They had teachers of their own, [[ravidas|Ravidas]], [[kabir|Kabir]] and Namdev.
+He was back in 1925. Abroad he had been "treated as an individual rather than as a Chamar", as his biographer puts it [@ramnath-2011]. The village treated him as before. In June 1926 a small group of Chamars met in Mugowal and founded Ad Dharm, the original religion. The people held to be untouchable, they declared, had been here before the Hindus and were not part of them. They had teachers of their own, [[ravidas|Ravidas]], [[kabir|Kabir]] and [[namdev|Namdev]].
 
 "We are not Hindus. We strongly request the government not to list us as such." The test was the census of 1931. The official report speaks of pressure in the villages "not infrequently bordering on terrorism". Even so 418,789 people had the clerk write down Ad Dharmi [@gill-2019].
 

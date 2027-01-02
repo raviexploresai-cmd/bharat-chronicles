@@ -10,6 +10,7 @@ period: [sultanates-vijayanagara]
 regions: [uttar-pradesh, punjab]
 summary: "A leather-worker of Varanasi who put his trade into his hymns. The important Brahmins of the city, he noted, now bowed down to him."
 hero: ravidas-shoemaker
+images: [four-sants]
 facts:
   Trade: "Leather, a Chamar by caste"
   City: Varanasi

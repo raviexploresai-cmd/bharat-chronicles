@@ -42,7 +42,7 @@ reviewed: 2026-12-26
 
 He was eighteen when he became Guru. His eldest brother set up as a rival a few streets away and had hymns of his own in circulation.
 
-In the middle of his father's pool Arjan built a house for singing. It stands lower than the ground around it, so that one goes down to enter, and it has doors on four sides. To make sure what should be sung in it, he collected the hymns of the four Gurus before him and of holy men such as [[kabir|Kabir]] and Farid. He added more than two thousand of his own, among them the long *Sukhmani*, "Peace of Mind". In 1604 the book was carried in and laid on a cushion. [[guru-granth-sahib|It has an article of its own.]]
+In the middle of his father's pool Arjan built a house for singing. It stands lower than the ground around it, so that one goes down to enter, and it has doors on four sides. To make sure what should be sung in it, he collected the hymns of the four Gurus before him and of holy men such as [[kabir|Kabir]] and [[baba-farid|Farid]]. He added more than two thousand of his own, among them the long *Sukhmani*, "Peace of Mind". In 1604 the book was carried in and laid on a cushion. [[guru-granth-sahib|It has an article of its own.]]
 
 He asked every Sikh for a tenth of what he earned. The money went into tanks, a house for lepers at Tarn Taran, new towns, and trade in horses. His people called him the True King. That was poetry. But there was another king, and it could be heard differently.
 

@@ -48,7 +48,7 @@ What the god has tasted comes back as *prasad*. It is given to everybody, a swee
 
 ## A king in his palace
 
-In a large temple the same thing is done in the style of a court. The god is woken with music. He is bathed in milk, dressed, shown to the public, fed and put to bed, three to six times a day [@falk-puja]. He owns land and jewels and goes out in procession on his birthday. In southern temples the priests are Brahmins whose families have had the right to certain hours for centuries. For the outing there are lighter gods of bronze, and some of these are [[chola-bronzes|the finest sculptures in India]].
+In a large temple the same thing is done in the style of a court. The god is woken with music. He is bathed in milk, dressed, shown to the public, [[pushtimarg|fed and put to bed]], three to six times a day [@falk-puja]. He owns land and jewels and goes out in procession on his birthday. In southern temples the priests are Brahmins whose families have had the right to certain hours for centuries. For the outing there are lighter gods of bronze, and some of these are [[chola-bronzes|the finest sculptures in India]].
 
 Until the twentieth century the castes that swept the street in front of the door [[temple-entry-vaikom|were not allowed through it]].
 

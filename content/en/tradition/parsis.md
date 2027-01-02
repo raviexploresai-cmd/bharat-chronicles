@@ -8,6 +8,7 @@ period: [regional-kingdoms, company-age, raj-freedom]
 regions: [gujarat, maharashtra, sindh]
 summary: "Zoroastrians from Iran who settled on the coast of Gujarat. In Bombay they built ships, mills, hospitals and a cricket team."
 hero: naoroji
+images: [parsi-family, parsi-menant]
 facts:
   Arrived: Between the 8th and 10th centuries
   Told in: "Qissa-i Sanjan, a poem of 1599"
@@ -24,7 +25,7 @@ stream: religion
 weight: 3
 ---
 
-After the Arab conquest of Iran in the seventh century those who kept to the religion of Zoroaster became a poor minority. Some sailed. They called their first settlement Sanjan, and the fire that they consecrated there is still burning, after several moves, at Udvada. It is never touched by sunlight.
+After the Arab conquest of Iran in the seventh century those who kept to the religion of Zoroaster became a poor minority. Some sailed. They called their first settlement Sanjan, and the fire that they consecrated there is still burning, after several moves, at [[udvada|Udvada]]. It is never touched by sunlight.
 
 Fire, water and earth must not be polluted. That is why the [[death|dead]] were laid in round open towers for the vultures. Since a drug given to cattle killed nearly all the vultures of India in the 1990s, the community has had to think again.
 

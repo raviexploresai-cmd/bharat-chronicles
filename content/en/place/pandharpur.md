@@ -35,7 +35,7 @@ Pundalik was rubbing his old father's feet when the god came to visit him. He co
 
 Where he comes from is not clear. Some scholars see in him a hero of the herdsmen, others a god of the Kannada country, and he was taken early for Krishna. The temple is on the Bhima, which makes a bend here like the new moon and is called Chandrabhaga for that. Until not long ago one could put one's head on his feet and hold on to him.
 
-Since the thirteenth century he has had the best poets. [[jnaneshwar|Jnaneshwar]] was a Brahmin without caste, Namdev a tailor, [[janabai|Janabai]] his maid, and [[tukaram|Tukaram]] a grocer. [[chokhamela|Chokhamela]] was a Mahar and was not let in. His grave is outside at the foot of the steps. Whoever goes to the god passes it first.
+Since the thirteenth century he has had the best poets. [[jnaneshwar|Jnaneshwar]] was a Brahmin without caste, [[namdev|Namdev]] a tailor, [[janabai|Janabai]] his maid, and [[tukaram|Tukaram]] a grocer. [[chokhamela|Chokhamela]] was a Mahar and was not let in. His grave is outside at the foot of the steps. Whoever goes to the god passes it first.
 
 ## The walk
 

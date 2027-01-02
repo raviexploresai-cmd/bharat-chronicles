@@ -26,4 +26,4 @@ Sebuktigin, a slave who had risen in the Samanid army, took over Ghazni in 977 a
 
 Mahmud's armies included Indian soldiers under Indian officers, used against Muslim enemies in Central Asia. His silver coins for Lahore carry the Islamic creed in Sanskrit [@flood-2009].
 
-Defeat by the Seljuks at Dandanaqan in 1040 cost the family Iran. They held eastern Afghanistan and the Punjab for another century and a half. Lahore became a centre of Persian poetry, and the Sufi al-Hujwiri settled there. His tomb, Data Darbar, still draws crowds. The [[ghurids]] took Ghazni in the mid-twelfth century and Lahore in 1186.
+Defeat by the Seljuks at Dandanaqan in 1040 cost the family Iran. They held eastern Afghanistan and the Punjab for another century and a half. Lahore became a centre of Persian poetry, and the Sufi [[hujwiri|al-Hujwiri]] settled there. His tomb, Data Darbar, still draws crowds. The [[ghurids]] took Ghazni in the mid-twelfth century and Lahore in 1186.

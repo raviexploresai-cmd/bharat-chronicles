@@ -33,4 +33,4 @@ The Sanskrit theatre of the temples, [[kutiyattam|Kutiyattam]], is still played,
 
 ## Caste and reform
 
-Caste rules here were among the harshest anywhere, down to the distance that people had to keep from one another. Narayana Guru, [[ayyankali|Ayyankali]] and the [[temple-entry-vaikom|Vaikom satyagraha]] of 1924–25 fought them, and Travancore opened its temples to all Hindus in 1936.
+Caste rules here were among the harshest anywhere, down to the distance that people had to keep from one another. [[narayana-guru|Narayana Guru]], [[ayyankali|Ayyankali]] and the [[temple-entry-vaikom|Vaikom satyagraha]] of 1924–25 fought them, and Travancore opened its temples to all Hindus in 1936.
